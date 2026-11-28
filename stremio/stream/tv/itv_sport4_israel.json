@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "ישראל TV+\n[FHD ראשי]",
-      "title": "ספורט 4 FHD (Sport 4)\n📡 TVNow247 CORS + HamalSport Dual-Live (2 שרתים חיים)\n⚠️ ממסר צד שלישי",
-      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU4MjM0NDU1Njl9",
+      "title": "ספורט 4 FHD (Sport 4)\n📡 HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)\n⚠️ ממסר צד שלישי",
+      "url": "https://2lacasaba.site/yessport4/index.m3u8?token=967b2c6bf3fa3df36c004987d2f915f9928ff733&expires=1795909095",
       "behaviorHints": {
         "bingeGroup": "itv-live"
       }
