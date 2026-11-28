@@ -697,20 +697,20 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport1.il",
   "hamalSlug": "yes-1",
-  "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU4MjM0NDMwNjV9",
+  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=371a6ad21d080641f8df29325ab7c39e0489b8af&expires=1795909092",
   "fallbackUrls": [
-   "https://2lacasaba.site/yessport1/index.m3u8?token=a3ad8a1b461b398f04237e514ca910def2cb0cf1&expires=1795828843"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTE5Mjl9"
   ],
   "backups": [
-   "https://2lacasaba.site/yessport1/index.m3u8?token=a3ad8a1b461b398f04237e514ca910def2cb0cf1&expires=1795828843"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTE5Mjl9"
   ],
   "webOk": true,
   "src": {
-   "by": "TVNow247 CORS + HamalSport Dual-Live (2 שרתים חיים)",
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
    "kind": "restream",
-   "host": "chunk.tvnow247.today",
+   "host": "2lacasaba.site",
    "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "✅ עובד בדפדפן ובכל האפליקציות (CORS *)"
+   "web": "✅"
   },
   "tvnowId": "140"
  },
@@ -729,20 +729,20 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport2.il",
   "hamalSlug": "yes-2",
-  "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU4MjM0NDM5NjB9",
+  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=060478e5f22298af0bcb1c79e863256aff5a71fe&expires=1795909093",
   "fallbackUrls": [
-   "https://2lacasaba.site/yessport2/index.m3u8?token=c3aadeb6607b4917095a160439b1c2b07e64d53a&expires=1795828844"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTI3OTh9"
   ],
   "backups": [
-   "https://2lacasaba.site/yessport2/index.m3u8?token=c3aadeb6607b4917095a160439b1c2b07e64d53a&expires=1795828844"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTI3OTh9"
   ],
   "webOk": true,
   "src": {
-   "by": "TVNow247 CORS + HamalSport Dual-Live (2 שרתים חיים)",
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
    "kind": "restream",
-   "host": "chunk.tvnow247.today",
+   "host": "2lacasaba.site",
    "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "✅ עובד בדפדפן ובכל האפליקציות (CORS *)"
+   "web": "✅"
   },
   "tvnowId": "141"
  },
@@ -761,20 +761,20 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport3.il",
   "hamalSlug": "yes-3",
-  "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU4MjM0NDQ3MjV9",
+  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=c3d66b56cbd56a9dc5f53a7eaa15f3ddab2e6c6b&expires=1795909094",
   "fallbackUrls": [
-   "https://2lacasaba.site/yessport3/index.m3u8?token=964cb0a9252531ebb53d4e45ebc4c6d161d04695&expires=1795828845"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTM2ODB9"
   ],
   "backups": [
-   "https://2lacasaba.site/yessport3/index.m3u8?token=964cb0a9252531ebb53d4e45ebc4c6d161d04695&expires=1795828845"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTM2ODB9"
   ],
   "webOk": true,
   "src": {
-   "by": "TVNow247 CORS + HamalSport Dual-Live (2 שרתים חיים)",
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
    "kind": "restream",
-   "host": "chunk.tvnow247.today",
+   "host": "2lacasaba.site",
    "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "✅ עובד בדפדפן ובכל האפליקציות (CORS *)"
+   "web": "✅"
   },
   "tvnowId": "142"
  },
@@ -793,20 +793,20 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport4.il",
   "hamalSlug": "yes-4",
-  "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU4MjM0NDU1Njl9",
+  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=967b2c6bf3fa3df36c004987d2f915f9928ff733&expires=1795909095",
   "fallbackUrls": [
-   "https://2lacasaba.site/yessport4/index.m3u8?token=964cb0a9252531ebb53d4e45ebc4c6d161d04695&expires=1795828845"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTQ1NDd9"
   ],
   "backups": [
-   "https://2lacasaba.site/yessport4/index.m3u8?token=964cb0a9252531ebb53d4e45ebc4c6d161d04695&expires=1795828845"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU5MDM2OTQ1NDd9"
   ],
   "webOk": true,
   "src": {
-   "by": "TVNow247 CORS + HamalSport Dual-Live (2 שרתים חיים)",
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
    "kind": "restream",
-   "host": "chunk.tvnow247.today",
+   "host": "2lacasaba.site",
    "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "✅ עובד בדפדפן ובכל האפליקציות (CORS *)"
+   "web": "✅"
   },
   "tvnowId": "143"
  },
@@ -2020,7 +2020,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
   "url": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-  "fallbackUrls": [],
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
+  ],
   "badge": "FHD",
   "color": "#ef4444",
   "isIsraeli": true,
@@ -2035,7 +2037,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "backups": []
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
+  ]
  },
  {
   "id": "sport5_israel_hd",
@@ -7520,8 +7524,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
   "url": "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
-  "backups": [],
-  "fallbackUrls": [],
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8"
+  ],
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8"
+  ],
   "badge": "HD",
   "desc": "ערוץ החדשות והאקטואליה הבינלאומי i24NEWS בשידור חי בעברית 24/7",
   "lang": "he",
@@ -11153,7 +11161,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "category": "מסורת וקהילה",
   "categoryEn": "heritage",
   "kind": "tv",
-  "url": "https://edge1.il.kab.tv/rtplive/tv66-heb-medium.stream/playlist.m3u8",
+  "url": "https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8",
   "backups": [],
   "fallbackUrls": [],
   "logo": "",
@@ -11165,9 +11173,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 635,
   "webOk": true,
   "src": {
-   "by": "Official Israeli CDN",
+   "by": "קבלה לעם – שרת רשמי",
    "kind": "official",
-   "host": "edge1.il.kab.tv",
+   "host": "edge3.uk.kab.tv",
    "found": "שידור רשמי ישיר",
    "web": "✅"
   }

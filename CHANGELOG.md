@@ -1,3 +1,9 @@
+## 4.8.101
+- **🔍 בדיקת ערוצים מלאה (`406` ערוצים) ותיקונים ממוקדים:**
+  - **צ'רלטון ספורט 1–4 (`sport1_israel`–`sport4_israel`):** החלפת סדר השרתים כך ש-`2lacasaba.site` (`hamalsport.tv`, שהיה זמין ומהיר בבדיקה החיה) הוא השרת הראשי לטעינה מיידית, ו-`chunk.tvnow247.today` נשמר כשרת גיבוי חי אוטומטי.
+  - **קבלה לעם (ערוץ 66, `kabbalah_66_hd`):** עדכון לכתובת השידור הפעילה (`edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8`).
+  - **`i24NEWS עברית` ו-`i24NEWS צרפתית`:** הוספת שרתי גיבוי חיים מ-FreeTV CloudFront (`d1zqtf09wb8nt5.cloudfront.net`).
+
 ## 4.8.100
 - **⚽ תיקון טעינה וייצוב ניגון בספורט 2 וספורט 4 (צ'רלטון):** הגדלת `manifestLoadingTimeOut` / `levelLoadingTimeOut` (`10s`) ו-`stallWait` (`12s`) והתאמת באפר `TARGETDURATION: 10` עבור שרתי `tvnow247.today` ו-`2lacasaba.site` כדי שטעינת המניפסט והמקטעים לא תיפול על Timeout לפני תחילת השידור.
 
