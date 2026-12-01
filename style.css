@@ -4822,3 +4822,99 @@ body.phone #live-clock-badge {
 }
 .wtriv-opt.correct { background: rgba(22,163,74,0.48) !important; border-color: #4ade80 !important; }
 .wtriv-opt.wrong { background: rgba(220,38,38,0.48) !important; border-color: #f87171 !important; }
+
+/* 🤖 AI TV Concierge Overlay */
+.wlp-ai {
+  background: linear-gradient(135deg, rgba(16,185,129,0.38), rgba(56,189,248,0.42), rgba(139,92,246,0.38)) !important;
+  border-color: rgba(56,189,248,0.75) !important;
+}
+#wow-ai-modal {
+  position: fixed; inset: 0; z-index: 9999; display: none; align-items: center; justify-content: center;
+  background: rgba(4, 8, 18, 0.84); backdrop-filter: blur(18px); padding: 14px;
+}
+.wai-box {
+  width: min(720px, 96vw); height: min(86vh, 720px); display: flex; flex-direction: column;
+  border-radius: 26px; padding: 18px;
+  background: linear-gradient(180deg, rgba(14,24,48,0.96), rgba(7,12,26,0.98));
+  border: 1.5px solid rgba(56,189,248,0.48); box-shadow: 0 24px 80px rgba(0,0,0,0.7);
+  color: #fff; direction: rtl;
+}
+.wai-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.wai-title-wrap { display: flex; align-items: center; gap: 11px; }
+.wai-orb {
+  width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; background: linear-gradient(135deg, #10b981, #38bdf8, #8b5cf6);
+  box-shadow: 0 0 22px rgba(56,189,248,0.55); flex-shrink: 0;
+}
+.wai-title-wrap h3 { margin: 0; font-size: 1.15rem; font-weight: 800; }
+.wai-title-wrap small { display: block; font-size: 0.78rem; color: #93c5fd; margin-top: 2px; }
+.wai-head-actions { display: flex; align-items: center; gap: 8px; }
+.wai-icon-btn {
+  background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.18); color: #e2e8f0;
+  border-radius: 999px; padding: 6px 12px; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+}
+.wai-key-bar {
+  display: flex; gap: 8px; margin-bottom: 10px; padding: 8px; border-radius: 14px;
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+}
+.wai-key-bar.hidden { display: none; }
+.wai-key-bar select, .wai-key-bar input {
+  background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.2); color: #fff;
+  border-radius: 10px; padding: 7px 10px; font-size: 0.85rem;
+}
+.wai-key-bar input { flex: 1; min-width: 0; }
+.wai-chips {
+  display: flex; gap: 7px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; flex-shrink: 0;
+}
+.wai-chips::-webkit-scrollbar { display: none; }
+.wai-chip {
+  white-space: nowrap; background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.38);
+  color: #e0f2fe; border-radius: 999px; padding: 6px 12px; font-size: 0.83rem; font-weight: 700; cursor: pointer;
+}
+.wai-chip:hover { background: rgba(56,189,248,0.28); }
+.wai-chat {
+  flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding: 8px 4px;
+}
+.wai-msg { display: flex; flex-direction: column; gap: 8px; }
+.wai-msg.user { align-items: flex-start; }
+.wai-msg.bot { align-items: stretch; }
+.wai-bubble {
+  max-width: 90%; padding: 10px 14px; border-radius: 16px; font-size: 0.94rem; line-height: 1.48;
+}
+.wai-msg.user .wai-bubble {
+  background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; border-bottom-right-radius: 4px;
+}
+.wai-msg.bot .wai-bubble {
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); color: #f1f5f9;
+}
+.wai-recs {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px;
+}
+.wai-rec-card {
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15); border-radius: 14px;
+  padding: 9px 11px; display: flex; flex-direction: column; gap: 7px;
+}
+.wai-rec-top { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.wai-rec-logo {
+  width: 36px; height: 26px; border-radius: 6px; background: rgba(0,0,0,0.35);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden;
+}
+.wai-rec-logo img { max-width: 90%; max-height: 90%; object-fit: contain; }
+.wai-rec-info { min-width: 0; flex: 1; }
+.wai-rec-info strong { display: block; font-size: 0.86rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wai-rec-info small { display: block; font-size: 0.74rem; color: #94a3b8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wai-rec-btns { display: flex; gap: 6px; }
+.wai-play-btn, .wai-mv-btn {
+  flex: 1; border: 0; border-radius: 9px; padding: 6px 8px; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+}
+.wai-play-btn { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
+.wai-mv-btn { background: rgba(255,255,255,0.12); color: #e2e8f0; }
+.wai-input-row { display: flex; gap: 8px; margin-top: 10px; }
+.wai-input-row input {
+  flex: 1; min-width: 0; border-radius: 14px; border: 1.5px solid rgba(56,189,248,0.4);
+  background: rgba(255,255,255,0.08); color: #fff; padding: 11px 14px; font-size: 0.96rem; outline: none;
+}
+.wai-send-btn {
+  border: 0; border-radius: 14px; padding: 0 18px; font-size: 0.92rem; font-weight: 800; cursor: pointer;
+  background: linear-gradient(135deg, #38bdf8, #8b5cf6); color: #fff;
+}
