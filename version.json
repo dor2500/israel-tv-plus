@@ -1,16 +1,19 @@
 {
-  "version": "4.8.101",
-  "code": 202611282208,
-  "app": 40901,
+  "version": "4.8.102",
+  "code": 202612012130,
+  "app": 40902,
   "shell": 3,
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "notes": [
-    "🔍 בדיקת ערוצים מלאה (406 ערוצים) ותיקונים ממוקדים:",
-    "צ'רלטון ספורט 1–4 (sport1_israel–sport4_israel): החלפת סדר השרתים כך ש-2lacasaba.site (hamalsport.tv, שהיה זמין ומהיר בבדיקה החיה) הוא השרת הראשי לטעינה מיידית, ו-chunk.tvnow247.today נשמר כשרת גיבוי חי אוטומטי.",
-    "קבלה לעם (ערוץ 66, kabbalah_66_hd): עדכון לכתובת השידור הפעילה (edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8).",
-    "i24NEWS עברית ו-i24NEWS צרפתית: הוספת שרתי גיבוי חיים מ-FreeTV CloudFront (d1zqtf09wb8nt5.cloudfront.net)."
+    "🤖 חדש! עוזר AI חכם לטלוויזיה (Israel TV+ AI Concierge) בכל הפלטפורמות (Windows, Android, Android TV, דפדפן, webOS, Tizen):"
   ],
   "history": [
+    {
+      "version": "4.8.102",
+      "notes": [
+        "🤖 חדש! עוזר AI חכם לטלוויזיה (Israel TV+ AI Concierge) בכל הפלטפורמות (Windows, Android, Android TV, דפדפן, webOS, Tizen):"
+      ]
+    },
     {
       "version": "4.8.101",
       "notes": [
@@ -222,52 +225,44 @@
         "העברת כל 89 הערוצים הראשיים + ניקוי/עדכון 76 רשימות גיבוי לשרת הפעיל והמאומת zybrpjv6.zyntras.top (130 מזהי שידור אומתו כפעילים).",
         "רענון כל קבצי הפלייליסט, Stremio ו-Home Assistant בהתאם."
       ]
-    },
-    {
-      "version": "4.8.77",
-      "notes": [
-        "תמיכה מלאה בקבצי M3U / IPTV כערוצים חיים גם באפליקציית Android (Kotlin/Compose) וגם בגרסת Web/TV/Desktop:",
-        "הוספת קטגוריית רשימות M3U / IPTV אישיות ישירות בהגדרות באנדרואיד עם בורר קבצים מהמכשיר (.m3u / .m3u8), טעינה מקישור URL, רענון, הפעלה/השבתה ומחיקה.",
-        "כל הערוצים מהקובץ מתווספים אוטומטית כערוצים חיים רגילים (כולל קטגוריות לפי group-title, לוגו tvg-logo, מספרי ערוצים, חיפוש, מועדפים וניגון מלא ב-ExoPlayer)."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.8.101",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.101/IsraelTVPlus-android.apk"
+      "version": "4.8.102",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.102/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.8.101",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.101/IsraelTVPlus-windows-setup.exe"
+      "version": "4.8.102",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.102/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.8.101",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.101/com.israeltv.plus_all.ipk",
+      "version": "4.8.102",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.102/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.8.101",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.101/IsraelTVPlus-tizen-project.zip"
+      "version": "4.8.102",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.102/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.8.101",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.101/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.8.102",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.102/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.8.101",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.101/IsraelTVPlus-linux-x64.zip"
+      "version": "4.8.102",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.102/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.8.101",
-      "app": 1040901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.101/IsraelTVPlus-wearos.apk"
+      "version": "4.8.102",
+      "app": 1040902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.102/IsraelTVPlus-wearos.apk"
     }
   }
 }

@@ -28,14 +28,17 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.pager.VerticalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
@@ -53,7 +56,10 @@ import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -62,6 +68,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -113,6 +120,7 @@ import kotlin.math.sin
 import kotlin.random.Random
 
 enum class WowExperience {
+    AI_CONCIERGE,
     REELS,
     COMMAND_WALL,
     GLOBE_3D,
@@ -122,7 +130,7 @@ enum class WowExperience {
 }
 
 /**
- * Futuristic 6-card Neon Launchpad shown right at the top of the Home Screen.
+ * Futuristic Neon Launchpad shown right at the top of the Home Screen.
  */
 @Composable
 fun WowLaunchpadStrip(
@@ -131,6 +139,11 @@ fun WowLaunchpadStrip(
 ) {
     val cards = remember {
         listOf(
+            Triple(
+                WowExperience.AI_CONCIERGE,
+                "🤖 עוזר AI חכם",
+                "המלצות, מה משודר וחיפוש חופשי",
+            ) to listOf(Color(0xFF10B981), Color(0xFF38BDF8)),
             Triple(
                 WowExperience.REELS,
                 "🔥 רילס TV חי",
@@ -1471,6 +1484,237 @@ fun TvTriviaOverlayCard(
                 ) {
                     Text("שאלה הבאה ⬅️", color = Color.White, fontWeight = FontWeight.ExtraBold)
                 }
+            }
+        }
+    }
+}
+
+private data class AiChatEntry(
+    val isUser: Boolean,
+    val text: String,
+    val channels: List<Channel> = emptyList(),
+)
+
+/**
+ * 🤖 AI TV Concierge for Android Mobile — instant Hebrew/English smart recommendations + direct channel play.
+ */
+@Composable
+fun AiConciergeScreen(
+    data: ChannelData,
+    logo: (Channel) -> Any?,
+    onPlay: (Channel, List<Channel>) -> Unit,
+    onClose: () -> Unit,
+) {
+    BackHandler { onClose() }
+    val allPlayable = remember(data) {
+        data.channels.filter { it.url.isNotBlank() && it.kind != "app" }
+    }
+
+    fun answerQuery(raw: String): AiChatEntry {
+        val q = raw.trim().lowercase()
+        val tv = allPlayable.filter { !it.isRadio }
+        val cleanQ = q.replace(Regex("^(שים לי|תשים לי|שים|תשים|הפעל|תפעיל|פתח לי|תפתח|פתח|צפה ב|play|watch|open)\\s+"), "").trim()
+        if (cleanQ.length >= 2) {
+            val direct = allPlayable.filter {
+                "${it.name} ${it.title} ${it.number} ${it.id}".lowercase().contains(cleanQ)
+            }
+            if (direct.isNotEmpty() && (q != cleanQ || direct.size <= 4)) {
+                return AiChatEntry(
+                    isUser = false,
+                    text = "מצאתי את \"${direct.first().name}\" — לחץ לצפייה מיידית:",
+                    channels = direct.take(4),
+                )
+            }
+        }
+        if (Regex("(ספורט|כדורגל|כדורסל|צ.?רלטון|מכבי|הפועל|ליגה|משחק|sport|football|soccer|one)").containsMatchIn(q)) {
+            val priority = listOf("sport1_israel", "sport2_israel", "sport3_israel", "sport4_israel", "sport_5_4k", "sport5_israel_hd", "sport5_plus_hd", "one_1_hd")
+            val sports = tv.filter { "${it.category} ${it.id} ${it.name}".contains("sport", ignoreCase = true) || it.category.contains("ספורט") || it.id.startsWith("one_") }
+                .sortedBy { val i = priority.indexOf(it.id); if (i == -1) 99 else i }
+            return AiChatEntry(false, "⚽ ערוצי הספורט החיים המובילים (צ׳רלטון 1–4, ספורט 5 ו-ONE):", sports.take(6))
+        }
+        if (Regex("(חדשות|אקטואליה|מהדורה|news|i24|cnn|11|12|13|14)").containsMatchIn(q)) {
+            val news = tv.filter { "${it.category} ${it.name} ${it.id}".contains("חדשות") || it.id.contains("news", ignoreCase = true) || it.id.contains("i24", ignoreCase = true) }
+            return AiChatEntry(false, "📰 שידורי החדשות החיים עכשיו:", news.take(6))
+        }
+        if (Regex("(ילדים|מצויר|אנימציה|kids|cartoon|anime|nick|disney)").containsMatchIn(q)) {
+            val kids = tv.filter { it.isKidsChannel || it.category.contains("ילדים") }
+            return AiChatEntry(false, "🧸 ערוצי הילדים הפעילים עכשיו:", kids.take(6))
+        }
+        if (Regex("(סרט|סדרה|סדרות|קומדיה|אקשן|vod|movie|cinema|comedy)").containsMatchIn(q)) {
+            val mov = tv.filter { "${it.category} ${it.name}".contains("סרט") || it.category.contains("סדרות") || it.categoryEn == "vod" || it.category.contains("קומדיה") }
+            return AiChatEntry(false, "🎬 ההמלצות החמות לסרטים, סדרות ובידור:", mov.take(6))
+        }
+        if (Regex("(מוזיקה|שירים|רדיו|גלגלצ|music|radio)").containsMatchIn(q)) {
+            val mus = allPlayable.filter { it.isRadio || it.category.contains("מוזיקה") }
+            return AiChatEntry(false, "🎵 תחנות רדיו ישראליות וערוצי מוזיקה חיים:", mus.take(6))
+        }
+        val pool = tv.filter { it.country == "IL" }.ifEmpty { tv }.shuffled()
+        return AiChatEntry(false, "✨ הנה מבחר ערוצים מומלצים לצפייה ממש עכשיו:", pool.take(6))
+    }
+
+    var input by remember { mutableStateOf("") }
+    val messages = remember {
+        mutableStateListOf(
+            AiChatEntry(
+                isUser = false,
+                text = "היי! אני עוזר ה-AI של ישראל TV+ 🤖✨\nשאל אותי מה לראות עכשיו, בקש ספורט/סרטים/חדשות, או כתוב שם ערוץ להפעלה מיידית!",
+                channels = allPlayable.filter { !it.isRadio && it.country == "IL" }.take(4),
+            )
+        )
+    }
+    val listState = rememberLazyListState()
+    val scope = rememberCoroutineScope()
+
+    fun send(q: String) {
+        val clean = q.trim()
+        if (clean.isEmpty()) return
+        messages.add(AiChatEntry(true, clean))
+        messages.add(answerQuery(clean))
+        input = ""
+        scope.launch { listState.animateScrollToItem(messages.lastIndex) }
+    }
+
+    val chips = listOf(
+        "📺 מה לראות עכשיו?" to "מה משודר עכשיו",
+        "⚽ ספורט חי" to "ספורט וכדורגל חי",
+        "🎬 סרט או סדרה" to "סרטים וסדרות",
+        "📰 חדשות" to "חדשות",
+        "🎲 תפתיע אותי" to "תפתיע אותי",
+        "🧸 ילדים" to "ילדים",
+    )
+
+    Column(
+        Modifier
+            .fillMaxSize()
+            .background(Brush.verticalGradient(listOf(Color(0xFF0A1428), Color(0xFF050814))))
+            .windowInsetsPadding(WindowInsets.statusBars)
+            .navigationBarsPadding()
+            .imePadding()
+            .padding(horizontal = 14.dp, vertical = 10.dp),
+    ) {
+        Row(
+            Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween,
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Box(
+                    Modifier
+                        .size(38.dp)
+                        .clip(CircleShape)
+                        .background(Brush.linearGradient(listOf(Color(0xFF10B981), Color(0xFF38BDF8), Color(0xFF8B5CF6)))),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text("✨", fontSize = 18.sp)
+                }
+                Column {
+                    Text("עוזר ה-AI של ישראל TV+", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold)
+                    Text("המלצות חכמות והפעלת ערוצים מיידית", color = Color(0xFF93C5FD), fontSize = 11.sp)
+                }
+            }
+            IconButton(onClick = onClose) {
+                Icon(Icons.Rounded.Close, contentDescription = "סגירה", tint = Color.White)
+            }
+        }
+
+        Spacer(Modifier.height(8.dp))
+        LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            items(chips) { (label, query) ->
+                Box(
+                    Modifier
+                        .clip(RoundedCornerShape(999.dp))
+                        .background(Color(0xFF38BDF8).copy(alpha = 0.16f))
+                        .border(1.dp, Color(0xFF38BDF8).copy(alpha = 0.45f), RoundedCornerShape(999.dp))
+                        .clickable { send(query) }
+                        .padding(horizontal = 12.dp, vertical = 7.dp),
+                ) {
+                    Text(label, color = Color(0xFFE0F2FE), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                }
+            }
+        }
+
+        Spacer(Modifier.height(10.dp))
+        LazyColumn(
+            state = listState,
+            modifier = Modifier.weight(1f).fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            items(messages.toList()) { msg ->
+                Column(
+                    Modifier.fillMaxWidth(),
+                    horizontalAlignment = if (msg.isUser) Alignment.Start else Alignment.End,
+                ) {
+                    Box(
+                        Modifier
+                            .fillMaxWidth(if (msg.isUser) 0.82f else 1f)
+                            .clip(RoundedCornerShape(16.dp))
+                            .background(
+                                if (msg.isUser) Brush.linearGradient(listOf(Color(0xFF2563EB), Color(0xFF7C3AED)))
+                                else Brush.linearGradient(listOf(Color.White.copy(alpha = 0.09f), Color.White.copy(alpha = 0.05f)))
+                            )
+                            .padding(horizontal = 13.dp, vertical = 10.dp),
+                    ) {
+                        Text(msg.text, color = Color.White, fontSize = 14.sp, lineHeight = 20.sp)
+                    }
+                    if (msg.channels.isNotEmpty()) {
+                        Spacer(Modifier.height(6.dp))
+                        LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            items(msg.channels, key = { it.id }) { ch ->
+                                Column(
+                                    Modifier
+                                        .width(142.dp)
+                                        .clip(RoundedCornerShape(14.dp))
+                                        .background(Color.White.copy(alpha = 0.08f))
+                                        .border(1.dp, Color.White.copy(alpha = 0.16f), RoundedCornerShape(14.dp))
+                                        .clickable { onPlay(ch, msg.channels) }
+                                        .padding(10.dp),
+                                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                                ) {
+                                    Text(ch.name, color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                    Text(ch.category.substringBefore(" ("), color = Color(0xFF94A3B8), fontSize = 11.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                    Box(
+                                        Modifier
+                                            .fillMaxWidth()
+                                            .clip(RoundedCornerShape(8.dp))
+                                            .background(Color(0xFF10B981))
+                                            .padding(vertical = 5.dp),
+                                        contentAlignment = Alignment.Center,
+                                    ) {
+                                        Text("▶ צפה", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.ExtraBold)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        Spacer(Modifier.height(8.dp))
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            OutlinedTextField(
+                value = input,
+                onValueChange = { input = it },
+                placeholder = { Text("שאל כל דבר או כתוב שם ערוץ...", color = Color(0xFF94A3B8), fontSize = 13.sp) },
+                singleLine = true,
+                colors = OutlinedTextFieldDefaults.colors(
+                    focusedTextColor = Color.White,
+                    unfocusedTextColor = Color.White,
+                    focusedBorderColor = Color(0xFF38BDF8),
+                    unfocusedBorderColor = Color.White.copy(alpha = 0.25f),
+                    focusedContainerColor = Color.White.copy(alpha = 0.07f),
+                    unfocusedContainerColor = Color.White.copy(alpha = 0.07f),
+                ),
+                shape = RoundedCornerShape(14.dp),
+                modifier = Modifier.weight(1f),
+            )
+            Button(
+                onClick = { send(input) },
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF38BDF8)),
+                shape = RoundedCornerShape(14.dp),
+                modifier = Modifier.height(52.dp),
+            ) {
+                Text("שלח ✨", color = Color(0xFF04101D), fontWeight = FontWeight.ExtraBold)
             }
         }
     }

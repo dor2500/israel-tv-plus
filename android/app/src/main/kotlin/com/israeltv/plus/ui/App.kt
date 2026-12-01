@@ -75,6 +75,7 @@ import com.israeltv.plus.ui.screens.VodScreen
 import com.israeltv.plus.ui.screens.StyleScreen
 import com.israeltv.plus.ui.screens.UpdateModal
 import com.israeltv.plus.ui.screens.UpdatingScreen
+import com.israeltv.plus.ui.screens.AiConciergeScreen
 import com.israeltv.plus.ui.screens.CommandWallScreen
 import com.israeltv.plus.ui.screens.Globe3dExplorerScreen
 import com.israeltv.plus.ui.screens.JackpotSlotModal
@@ -241,6 +242,15 @@ fun ItvApp(
         if (curWow != null && curData != null && page == Page.Feed) {
             Box(Modifier.fillMaxSize().zIndex(45f)) {
                 when (curWow) {
+                    WowExperience.AI_CONCIERGE -> AiConciergeScreen(
+                        data = curData,
+                        logo = logo,
+                        onPlay = { ch, list ->
+                            activeWow = null
+                            onPlay(ch, list)
+                        },
+                        onClose = { activeWow = null },
+                    )
                     WowExperience.REELS -> LiveTvReelsScreen(
                         data = curData,
                         prefs = prefs,
