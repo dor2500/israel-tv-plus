@@ -276,6 +276,26 @@ fun HomeScreen(
                             fontWeight = FontWeight.Bold,
                         )
                     }
+                    if (!isKids && onOpenWow != null) {
+                        Row(
+                            Modifier
+                                .clip(RoundedCornerShape(18.dp))
+                                .background(Color(0xFF0EA5E9).copy(alpha = 0.2f))
+                                .border(1.dp, Color(0xFF38BDF8).copy(alpha = 0.55f), RoundedCornerShape(18.dp))
+                                .clickable { onOpenWow(WowExperience.AI_CONCIERGE) }
+                                .padding(horizontal = 13.dp, vertical = 9.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(5.dp),
+                        ) {
+                            Text("🤖", fontSize = 14.sp)
+                            Text(
+                                "שאל AI",
+                                color = Color(0xFFE0F2FE),
+                                fontSize = 13.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                            )
+                        }
+                    }
                     if (liveNowItems.isNotEmpty()) {
                         Text(
                             "🔴 משודר עכשיו (${liveNowItems.size})",

@@ -1446,9 +1446,21 @@
       return false;
     });
     if (q) {
+      var qClean = q.replace(/^(מה יש|מה משודר|מעניין|שקשור ל|קשור ל|תמצא לי|איפה יש|איפה משודר|תראה לי|חפש)\s+/gi, '')
+        .replace(/^(ב|ל|ה)/, '').replace(/[?!.]/g, '').trim();
+      var qTerms = (qClean || q).split(/\s+/).filter(function (w) { return w.length >= 2; });
       r = r.filter(function (c) {
-        return c.name.toLowerCase().indexOf(q) !== -1 || (c.title && c.title.toLowerCase().indexOf(q) !== -1) ||
-          (c.desc && c.desc.toLowerCase().indexOf(q) !== -1) || String(c.number) === q;
+        var hay = ((c.name || '') + ' ' + (c.title || '') + ' ' + (c.category || '') + ' ' + (c.desc || '')).toLowerCase();
+        if (hay.indexOf(q) !== -1 || (qClean && hay.indexOf(qClean) !== -1) || String(c.number) === q) return true;
+        var pi = (!c.isVod && !isRadioCh(c)) ? getEpgProgramInfo(c) : null;
+        var epgHay = pi ? (((pi.cur && pi.cur[2]) || '') + ' ' + ((pi.next && pi.next[2]) || '')).toLowerCase() : '';
+        if (epgHay && (epgHay.indexOf(q) !== -1 || (qClean && epgHay.indexOf(qClean) !== -1))) return true;
+        if (qTerms.length > 1) {
+          for (var ti = 0; ti < qTerms.length; ti++) {
+            if (hay.indexOf(qTerms[ti]) !== -1 || (epgHay && epgHay.indexOf(qTerms[ti]) !== -1)) return true;
+          }
+        }
+        return false;
       });
     }
     state.list = r;
@@ -1644,6 +1656,14 @@
     if (!has) buildCategories();
   }
 
+  function getAiShelfTitle() {
+    var hr = new Date().getHours();
+    if (hr >= 6 && hr < 12) return '☀️ בוקר חכם עם AI · מומלץ עבורך';
+    if (hr >= 12 && hr < 18) return '🌤️ צהריים AI · נבחר עבורך';
+    if (hr >= 18 && hr < 23) return '🌙 פריים טיים AI · מומלץ עבורך';
+    return '🌌 לילה חכם עם AI · מומלץ עבורך';
+  }
+
   function getRecommendedChannels(limit) {
     var maxN = limit || 14;
     var stats = lsGet('itv_watch_stats', { cats: {}, chs: {} }) || { cats: {}, chs: {} };
@@ -1657,17 +1677,24 @@
         favCats[c.category] = (favCats[c.category] || 0) + 2;
       }
     });
-    var hasSignals = Object.keys(catWeights).length > 0 || Object.keys(favCats).length > 0;
-    if (!hasSignals) return [];
+    var hr = new Date().getHours();
+    var timeRe = (hr >= 6 && hr < 12) ? /חדשות|אוכל|בישול|רדיו|מוזיקה|כאן|12|13/i
+      : (hr >= 12 && hr < 18) ? /אוכל|בישול|דוקו|טבע|מוזיקה|ספורט|קומד/i
+      : (hr >= 18 && hr < 23) ? /כאן|קשת|רשת|14|ספורט|סרט|אוכל|בידור/i
+      : /מוזיקה|סרט|דוקו|טבע|nasa|stingray|קומד/i;
     var recentSet = {};
     (state.recents || []).slice(0, 4).forEach(function (id) { recentSet[id] = 1; });
     var scored = [];
     for (var i = 0; i < state.all.length; i++) {
       var ch = state.all[i];
       if (!ch || isApp(ch) || (S.kids && !isKidsCh(ch))) continue;
-      var score = (catWeights[ch.category] || 0) * 3 + (favCats[ch.category] || 0) * 4 + (chWeights[ch.id] || 0) * 2;
+      var personal = (catWeights[ch.category] || 0) * 3 + (favCats[ch.category] || 0) * 4 + (chWeights[ch.id] || 0) * 2;
+      var hay = (ch.name || '') + ' ' + (ch.category || '') + ' ' + (ch.id || '');
+      var timeBoost = timeRe.test(hay) ? 2.5 : 0;
+      var ilBoost = ch.country === 'IL' ? 1.5 : 0;
+      var score = personal + timeBoost + ilBoost;
       if (score <= 0) continue;
-      if (recentSet[ch.id]) score *= 0.35;
+      if (recentSet[ch.id]) score *= 0.45;
       if (isFav(ch)) score += 1.5;
       scored.push({ ch: ch, score: score });
     }
@@ -2446,7 +2473,7 @@
     var recents = macro ? [] : state.recents.map(function (id) { return state.all[indexInAll(id)]; }).filter(Boolean);
     if (recents.length) shelves.push({ id: 'RECENT', title: 'המשך צפייה', list: recents, wide: true });
     var recs = macro ? [] : getRecommendedChannels(14);
-    if (recs.length) shelves.push({ id: 'RECOMMENDED', title: '✨ מומלץ עבורך', list: recs });
+    if (recs.length) shelves.push({ id: 'RECOMMENDED', title: getAiShelfTitle(), list: recs });
     var favs = macro ? [] : state.all.filter(isFav);
     if (favs.length) shelves.push({ id: 'FAVORITES', title: 'המועדפים שלי', list: favs });
     var dubShelf = null, israeli = /ישראל|בעברית|מנויים|מסורת/;
@@ -2476,9 +2503,12 @@
       var wowWrap = document.createElement('section');
       wowWrap.className = 'wow-launchpad';
       wowWrap.innerHTML =
-        '<div class="wow-lp-head"><span>✨ חוויות מיוחדות · מעבדת העתיד</span><b>חדש!</b></div>' +
+        '<div class="wow-lp-head"><span>✨ חוויות מיוחדות · מעבדת העתיד וה-AI</span><b>AI Live</b></div>' +
         '<div class="wow-lp-row">' +
-          '<button class="wow-lp-card wlp-ai" data-wow="ai"><strong>🤖 עוזר AI חכם</strong><small>המלצות, מה משודר וחיפוש חופשי</small></button>' +
+          '<button class="wow-lp-card wlp-ai" data-wow="ai"><strong>🤖 עוזר AI חכם</strong><small>שאל כל דבר, מה משודר והמלצות</small></button>' +
+          '<button class="wow-lp-card wlp-brief" data-wow="brief"><strong>📡 בריף AI חי</strong><small>תקציר חכם של כל מה שחם עכשיו</small></button>' +
+          '<button class="wow-lp-card wlp-mood" data-wow="mood"><strong>🎭 מצב רוח AI</strong><small>בחר אווירה וה-AI יתאים ערוצים</small></button>' +
+          '<button class="wow-lp-card wlp-zap" data-wow="zap"><strong>⚡ זפזופ AI חכם</strong><small>מעבר מיידי לערוץ שה-AI בחר לך</small></button>' +
           '<button class="wow-lp-card wlp-reels" data-wow="reels"><strong>🔥 רילס TV חי</strong><small>זפזופ אנכי בסגנון טיקטוק</small></button>' +
           '<button class="wow-lp-card wlp-wall" data-wow="wall"><strong>🛰️ חמ״ל 4 ערוצים</strong><small>קיר שידורים 2×2 בו-זמנית</small></button>' +
           '<button class="wow-lp-card wlp-globe" data-wow="globe"><strong>🌍 גלובוס 3D חי</strong><small>סובבו את כדור הארץ וצפו</small></button>' +
@@ -2490,6 +2520,9 @@
         btn.onclick = function () {
           var act = btn.getAttribute('data-wow');
           if (act === 'ai') openAiConciergeOverlay();
+          else if (act === 'brief') openAiBriefOverlay();
+          else if (act === 'mood') openAiMoodOverlay();
+          else if (act === 'zap') runAiSmartZap();
           else if (act === 'reels') openTvReelsOverlay();
           else if (act === 'wall') openCommandWallDialog();
           else if (act === 'globe') openGlobe3dOverlay();
@@ -2790,6 +2823,7 @@
     ['מועדפים', 'mine'], ['לוח שידורים', 'guide'],
     ['חיפוש', 'search'],
     ['✨ חוויות', 'wow_hub'],
+    ['🤖 AI', 'ai_chat'],
     ['פיצול מסך', 'multiview'],
     ['הקלטות Drive', 'gdrive'],
     ['הגדרות', 'settings']
@@ -2819,8 +2853,11 @@
       var q = atv.query.trim().toLowerCase();
       var res = !q ? [] : state.all.filter(function (c) {
         if (S.kids && !isKidsCh(c)) return false;
+        var epg = getEpgProgramInfo(c);
+        var epgMatch = epg && epg.cur && ((epg.cur[2] || '') + ' ' + (epg.cur[3] || '')).toLowerCase().indexOf(q) !== -1;
         return c.name.toLowerCase().indexOf(q) !== -1 || String(c.number) === q ||
-          (c.countryHe && c.countryHe.indexOf(q) !== -1) || (c.title && c.title.toLowerCase().indexOf(q) !== -1);
+          (c.countryHe && c.countryHe.indexOf(q) !== -1) || (c.title && c.title.toLowerCase().indexOf(q) !== -1) ||
+          (c.category && c.category.toLowerCase().indexOf(q) !== -1) || (c.desc && c.desc.toLowerCase().indexOf(q) !== -1) || epgMatch;
       });
       return [{ id: 'search', title: q ? (S.kids ? 'תוצאות לחיפוש ילדים "' : 'תוצאות לחיפוש "') + atv.query.trim() + '" · ' + res.length : (S.kids ? 'הקלידו שם ערוץ ילדים' : 'הקלידו שם ערוץ'), list: res }];
     }
@@ -2941,7 +2978,7 @@
     });
     if (mine.length) rows.push({ id: 'mine', title: 'צפייה לאחרונה ומועדפים', list: mine });
     var tvRecs = getRecommendedChannels(14);
-    if (tvRecs.length) rows.push({ id: 'recommended', title: '✨ מומלץ עבורך', list: tvRecs });
+    if (tvRecs.length) rows.push({ id: 'recommended', title: getAiShelfTitle(), list: tvRecs });
     ATV_ROWS.forEach(function (r) {
       var list = buckets[r[0]];
       if (IS_WEB) list = list.filter(function (x) { return !appOnly(x); }).concat(list.filter(appOnly));
@@ -3032,7 +3069,7 @@
     if (!pill) return;
     try {
       var tabs = ATV_TABS.filter(function (t) {
-        return t[1] === 'profiles' || t[1] === 'all_channels' || t[1] === 'top' || t[1] === 'vod' || t[1] === 'search' || t[1] === 'wow_hub' || t[1] === 'multiview' || t[1] === 'guide' || t[1] === 'gdrive' || t[1] === 'settings' || atvRowIndex(t[1]) !== -1 || (atv.search && t[1] !== 'mine');
+        return t[1] === 'profiles' || t[1] === 'all_channels' || t[1] === 'top' || t[1] === 'vod' || t[1] === 'search' || t[1] === 'wow_hub' || t[1] === 'ai_chat' || t[1] === 'multiview' || t[1] === 'guide' || t[1] === 'gdrive' || t[1] === 'settings' || atvRowIndex(t[1]) !== -1 || (atv.search && t[1] !== 'mine');
       });
       if (!tabs || !tabs.length) {
         tabs = [['מי צופה?', 'profiles'], ['כל הערוצים', 'all_channels'], ['צפייה כעת', 'top'], ['סדרות VOD', 'vod'], ['מדריך שידורים', 'guide'], ['חיפוש', 'search'], ['הגדרות', 'settings']];
@@ -3181,7 +3218,16 @@
     atv.flip = !atv.flip;
     if (!ch) { other.className = 'atv-meta'; target.className = 'atv-meta'; return; }
     var q = isApp(ch) ? 'אפליקציה' : isRadioCh(ch) ? 'רדיו' : (ch.badge || 'HD');
+    var hrNow = new Date().getHours();
+    var aiReason = /sport|ספורט|one_|charlton/i.test((ch.category || '') + ' ' + (ch.id || ''))
+      ? '✨ AI: ספורט חי עכשיו'
+      : isFav(ch)
+        ? '✨ AI: מהאהובים שלך'
+        : (hrNow >= 23 || hrNow < 6) && /סרט|movie|מוזיקה|vod/i.test((ch.category || '') + ' ' + (ch.name || ''))
+          ? '✨ AI: בינג׳ לילה מומלץ'
+          : (ch.country === 'IL' ? '✨ AI: שידור מומלץ עכשיו' : '');
     var tags = (ch.isVod ? '' : '<span class="atv-live"><i></i>LIVE</span>') + '<span class="atv-pill-q">' + esc(q) + '</span>' +
+      (aiReason ? '<span class="atv-ai-tag">' + aiReason + '</span>' : '') +
       '<span class="atv-tag">' + esc(splitCat(ch.category)) + '</span>' +
       (ch.countryHe ? '<span class="atv-tag">' + esc(ch.countryHe) + '</span>' : '') +
       (isFav(ch) ? '<span class="atv-tag">★ מועדף</span>' : '') +
@@ -4278,7 +4324,7 @@
   }
 
   // 0. AI TV Concierge (Accurate Hybrid Hebrew/English EPG Brain + Streaming Chat + Superpowers + Optional Gemini/OpenAI)
-  function openAiConciergeOverlay() {
+  function openAiConciergeOverlay(contextCh) {
     var ov = document.getElementById('wow-ai-modal');
     if (!ov) {
       ov = document.createElement('div');
@@ -4320,6 +4366,7 @@
           '<button class="wai-chip" data-q="מה משודר עכשיו בטלוויזיה?">📺 מה משודר עכשיו?</button>' +
           '<button class="wai-chip" data-q="מה יש הערב בפריים טיים?">🌙 מה יש הערב?</button>' +
           '<button class="wai-chip" data-q="מה יש בספורט ובכדורגל חי?">⚽ ספורט חי</button>' +
+          '<button class="wai-chip" data-q="מה יש מעניין שקשור לאוכל?">🍳 אוכל ובישול</button>' +
           '<button class="wai-chip" data-q="מה יש בערוץ 12 עכשיו?">📡 ערוץ 12</button>' +
           '<button class="wai-chip" data-q="תמליץ לי על סרט או סדרה">🎬 סרט / סדרה</button>' +
           '<button class="wai-chip" data-q="מה המועדפים שלי?">⭐ המועדפים שלי</button>' +
@@ -4766,9 +4813,47 @@
         var mus = all.filter(function (c) { return isRadioCh(c) || /מוזיקה|music|mtv|24/i.test((c.category || '') + ' ' + (c.name || '')); });
         return { text: '🎵 תחנות רדיו ישראליות וערוצי מוזיקה חיים:', recs: mus.slice(0, 6) };
       }
-      if (/(דוקו|טבע|מדע|חלל|היסטוריה|אוכל|בישול|טיולים)/.test(q)) {
-        var doc = playableTv.filter(function (c) { return /דוקו|טבע|מדע|אוכל|טיולים|doc|food|travel/i.test((c.category || '') + ' ' + (c.name || '')); });
-        return { text: '🌍 ערוצי הדוקו, האוכל והטיולים המומלצים עכשיו:', recs: doc.slice(0, 6) };
+      if (/(אוכל|בישול|מתכונ|מאסטר\s*שף|משחקי\s*השף|בואו\s*לאכול|שף|מסעד|קולינר|אפייה|קינוח|מטבח|food|cook|chef|kitchen|bake)/i.test(q)) {
+        var foodRe = /אוכל|בישול|שף|מאסטר שף|משחקי השף|בואו לאכול|אהרוני|מתכונ|אפייה|קונדיטור|מטבח|מסעד|קולינר|food|cook|chef|kitchen|tastemade|bon appetit|gusto|jamie/i;
+        var foodEpg = [];
+        for (var fi = 0; fi < playableTv.length; fi++) {
+          var fc = playableTv[fi];
+          var fpi = getEpgProgramInfo(fc);
+          if (fpi && fpi.cur && foodRe.test((fpi.cur[2] || '') + ' ' + (fpi.cur[3] || ''))) {
+            foodEpg.push({ ch: fc, line: '• ' + fc.name + ' (עכשיו): ' + fpi.cur[2] });
+          } else if (fpi && fpi.next && foodRe.test((fpi.next[2] || '') + ' ' + (fpi.next[3] || ''))) {
+            foodEpg.push({ ch: fc, line: '• ' + fc.name + ' (' + formatEpgTime(fpi.next[0]) + '): ' + fpi.next[2] });
+          }
+          if (foodEpg.length >= 4) break;
+        }
+        var foodChs = playableTv.filter(function (c) {
+          return /אוכל|בישול|food|cook|kitchen|tastemade|bon_appetit|gusto|jamie|chef/i.test((c.category || '') + ' ' + (c.name || '') + ' ' + (c.id || ''));
+        });
+        foodChs.sort(function (a, b) {
+          var ia = (a.country === 'IL' || /foody|keshet_food/.test(a.id)) ? 0 : 1;
+          var ib = (b.country === 'IL' || /foody|keshet_food/.test(b.id)) ? 0 : 1;
+          return ia - ib;
+        });
+        var foodRecs = [];
+        var seenFood = {};
+        for (var fci = 0; fci < foodEpg.length; fci++) {
+          if (!seenFood[foodEpg[fci].ch.id]) { seenFood[foodEpg[fci].ch.id] = true; foodRecs.push(foodEpg[fci].ch); }
+        }
+        for (var fci2 = 0; fci2 < foodChs.length && foodRecs.length < 6; fci2++) {
+          if (!seenFood[foodChs[fci2].id]) { seenFood[foodChs[fci2].id] = true; foodRecs.push(foodChs[fci2]); }
+        }
+        var foodMsg = '🍳 הנה מה שיש עכשיו ומעניין בעולם האוכל והבישול:\n';
+        if (foodEpg.length) foodMsg += foodEpg.map(function (x) { return x.line; }).join('\n') + '\n';
+        if (foodChs.length) foodMsg += '📺 ערוצי אוכל חיים (' + foodChs.length + ' ערוצים זמינים, כולל פודי וקשת אוכל בעברית):';
+        return { text: foodMsg, recs: foodRecs };
+      }
+      if (/(טיולים|חופשות|נופש|travel)/i.test(q)) {
+        var trv = playableTv.filter(function (c) { return /טיולים|travel/i.test((c.category || '') + ' ' + (c.name || '')); });
+        if (trv.length) return { text: '✈️ ערוצי הטיולים והמסעות הפעילים עכשיו:', recs: trv.slice(0, 6) };
+      }
+      if (/(דוקו|טבע|מדע|חלל|היסטוריה|doc|nature|science|history)/i.test(q)) {
+        var doc = playableTv.filter(function (c) { return /דוקו|טבע|מדע|היסטוריה|doc|nature|science|history/i.test((c.category || '') + ' ' + (c.name || '')); });
+        return { text: '🌍 ערוצי הדוקו, הטבע והמדע המומלצים עכשיו:', recs: doc.slice(0, 6) };
       }
 
       // 9. EPG Deep Search for specific show/keyword across all live programs
@@ -4822,7 +4907,22 @@
 
     function askCloudAi(q, key, prov) {
       var ctxLines = [];
-      var top = (state.all || []).filter(function (c) { return c && c.url && !isApp(c) && (c.country === 'IL' || /sport/i.test(c.id)); }).slice(0, 26);
+      var qWords = String(q || '').toLowerCase().split(/\s+/).filter(function (w) { return w.length >= 2; });
+      var allPlay = (state.all || []).filter(function (c) { return c && c.url && !isApp(c); });
+      var matched = allPlay.filter(function (c) {
+        var hay = ((c.name || '') + ' ' + (c.category || '') + ' ' + (c.id || '')).toLowerCase();
+        for (var wi = 0; wi < qWords.length; wi++) {
+          if (hay.indexOf(qWords[wi]) !== -1) return true;
+        }
+        return false;
+      }).slice(0, 12);
+      var ilTop = allPlay.filter(function (c) { return c.country === 'IL' || /sport/i.test(c.id); }).slice(0, 22);
+      var top = [];
+      var seenCtx = {};
+      matched.concat(ilTop).forEach(function (c) {
+        if (!seenCtx[c.id]) { seenCtx[c.id] = true; top.push(c); }
+      });
+      top = top.slice(0, 30);
       top.forEach(function (c) {
         var pi = getEpgProgramInfo(c);
         ctxLines.push(c.id + ' | ' + c.name + (pi && pi.cur ? ' | משודר עכשיו: ' + pi.cur[2] : ''));
@@ -4921,11 +5021,165 @@
 
     epgReadyPromise.then(function () {
       if (aiMem.closed) return;
-      var welcome = runLocalAiBrain('מה משודר עכשיו');
-      appendBotInstant('היי! אני עוזר ה-AI של ישראל TV+ 🤖✨\nאפשר לשאול אותי מה משודר עכשיו או הערב, לחפש תוכנית, לנהל מועדפים, לפתוח חוויות, או להפעיל כל ערוץ בקול או בטקסט!', welcome.recs.slice(0, 4));
+      if (contextCh && contextCh.id) {
+        aiMem.lastChannel = contextCh;
+        var cpi = (!contextCh.isVod && !isRadioCh(contextCh) && !isApp(contextCh)) ? getEpgProgramInfo(contextCh) : null;
+        var ctxLine = (cpi && cpi.cur) ? (' (משודר כעת: ' + cpi.cur[2] + ')') : '';
+        appendBotInstant('היי! אתה כרגע על "' + contextCh.name + '"' + ctxLine + ' 🤖✨\nאפשר לשאול אותי "ומה אחר כך?", לבקש ערוצים דומים, או לשאול כל דבר!', [contextCh]);
+      } else {
+        var welcome = runLocalAiBrain('מה משודר עכשיו');
+        appendBotInstant('היי! אני עוזר ה-AI של ישראל TV+ 🤖✨\nאפשר לשאול אותי מה משודר עכשיו או הערב, לחפש תוכנית, לנהל מועדפים, לפתוח חוויות, או להפעיל כל ערוץ בקול או בטקסט!', welcome.recs.slice(0, 4));
+      }
     });
     setTimeout(function () { try { if (!TVUI) inputEl.focus(); } catch (e) { } }, 80);
   }
+
+  // A2. AI Live Daily Brief (scans live EPG & surfaces top highlights across categories)
+  function openAiBriefOverlay() {
+    var ov = document.getElementById('wow-brief-modal');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'wow-brief-modal';
+      ov.className = 'wai-submodal';
+      document.body.appendChild(ov);
+    }
+    var all = (state.all || []).filter(function (c) { return c && c.url && !isApp(c) && !isRadioCh(c); });
+    var buckets = [
+      { title: '🇮🇱 שידור מרכזי בישראל', re: /kan11|keshet12|reshet13|now14|i24/i },
+      { title: '⚽ ספורט חם עכשיו', re: /sport|ספורט|one_|charlton/i },
+      { title: '🍳 אוכל ובישול', re: /אוכל|בישול|food|cook|kitchen|hellskitchen|foody/i },
+      { title: '🎬 סרטים, דוקו ומוזיקה', re: /סרט|movie|דוקו|טבע|מוזיקה|music|stingray|nasa/i }
+    ];
+    var cardsHtml = '';
+    buckets.forEach(function (bk) {
+      var hits = all.filter(function (c) {
+        return bk.re.test((c.id || '') + ' ' + (c.name || '') + ' ' + (c.category || ''));
+      });
+      if (!hits.length) return;
+      var pick = hits[0];
+      for (var i = 0; i < Math.min(6, hits.length); i++) {
+        var pi = getEpgProgramInfo(hits[i]);
+        if (pi && pi.cur && pi.isLive) { pick = hits[i]; break; }
+      }
+      var info = getEpgProgramInfo(pick);
+      var sub = (info && info.cur) ? ('משודר עכשיו: ' + info.cur[2]) : (pick.desc || splitCat(pick.category || ''));
+      cardsHtml +=
+        '<button class="wbrief-card" data-chid="' + esc(pick.id) + '">' +
+          '<div class="wbrief-tag">' + bk.title + '</div>' +
+          '<strong>' + esc(pick.name) + '</strong>' +
+          '<small>' + esc(sub) + '</small>' +
+        '</button>';
+    });
+    ov.innerHTML =
+      '<div class="wai-box wbrief-box">' +
+        '<div class="wai-head">' +
+          '<div class="wai-title-wrap"><div class="wai-orb">📡</div><div><h3>בריף AI חי — מה חם עכשיו</h3><small>תקציר אוטומטי מלוח השידורים והערוצים החיים</small></div></div>' +
+          '<button class="wslot-close" id="wbrief-close">✕</button>' +
+        '</div>' +
+        '<div class="wbrief-grid">' + cardsHtml + '</div>' +
+        '<div class="wbrief-foot">' +
+          '<button class="wai-send-btn" id="wbrief-zap">⚡ זפזופ AI חכם</button>' +
+          '<button class="wai-icon-btn" id="wbrief-ask">💬 שאל את עוזר ה-AI</button>' +
+        '</div>' +
+      '</div>';
+    ov.style.display = 'flex';
+    document.getElementById('wbrief-close').onclick = function () { ov.style.display = 'none'; };
+    ov.onclick = function (e) { if (e.target === ov) ov.style.display = 'none'; };
+    Array.prototype.forEach.call(ov.querySelectorAll('.wbrief-card'), function (btn) {
+      btn.onclick = function () {
+        var ch = all.find(function (c) { return c.id === btn.getAttribute('data-chid'); });
+        ov.style.display = 'none';
+        if (ch) { if (TVUI) atvWatch(ch); else openPlayer(ch); }
+      };
+    });
+    document.getElementById('wbrief-zap').onclick = function () { ov.style.display = 'none'; runAiSmartZap(); };
+    document.getElementById('wbrief-ask').onclick = function () { ov.style.display = 'none'; openAiConciergeOverlay(); };
+  }
+
+  // A3. AI Mood / Vibe Selector
+  function openAiMoodOverlay() {
+    var ov = document.getElementById('wow-mood-modal');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'wow-mood-modal';
+      ov.className = 'wai-submodal';
+      document.body.appendChild(ov);
+    }
+    var moods = [
+      { id: 'food', icon: '🍳', title: 'אוכל ובישול', desc: 'פודי, קשת אוכל, גורדון רמזי וטעימות', re: /אוכל|בישול|food|cook|kitchen|hellskitchen|foody/i },
+      { id: 'sport', icon: '🔥', title: 'אדרנלין וספורט', desc: 'צ׳רלטון 1–4, ספורט 5 ו-ONE חי', re: /sport|ספורט|one_|charlton/i },
+      { id: 'chill', icon: '🌙', title: 'צ׳יל ומוזיקה', desc: 'קליפים 24/7, גלגלצ, טבע ונופים', re: /מוזיקה|music|stingray|טבע|דוקו|nasa/i },
+      { id: 'laugh', icon: '😂', title: 'קומדיה ובידור', desc: 'סדרות, צחוק, בידור וסרטים', re: /קומד|comedy|בידור|סרט|movie|pluto_action/i },
+      { id: 'news', icon: '📰', title: 'חדשות ועדכונים', desc: 'כאן 11, 12, 13, 14, i24 וחדשות מהעולם', re: /חדשות|news|kan11|keshet12|reshet13|now14|i24/i },
+      { id: 'family', icon: '🧸', title: 'משפחה וילדים', desc: 'חינוכית, ניק, הופ וערוצי ילדים', re: /ילדים|kids|nick|disney|junior|hop|חינוכית/i }
+    ];
+    ov.innerHTML =
+      '<div class="wai-box wbrief-box">' +
+        '<div class="wai-head">' +
+          '<div class="wai-title-wrap"><div class="wai-orb">🎭</div><div><h3>בחר מצב רוח — ה-AI יבחר ערוץ</h3><small>התאמה מיידית של שידור חי לפי האווירה שלך</small></div></div>' +
+          '<button class="wslot-close" id="wmood-close">✕</button>' +
+        '</div>' +
+        '<div class="wbrief-grid">' +
+          moods.map(function (m) {
+            return '<button class="wbrief-card wmood-card" data-mood="' + m.id + '">' +
+              '<div class="wbrief-tag">' + m.icon + ' ' + m.title + '</div>' +
+              '<small>' + m.desc + '</small>' +
+            '</button>';
+          }).join('') +
+        '</div>' +
+      '</div>';
+    ov.style.display = 'flex';
+    document.getElementById('wmood-close').onclick = function () { ov.style.display = 'none'; };
+    ov.onclick = function (e) { if (e.target === ov) ov.style.display = 'none'; };
+    Array.prototype.forEach.call(ov.querySelectorAll('.wmood-card'), function (btn) {
+      btn.onclick = function () {
+        var mid = btn.getAttribute('data-mood');
+        var mood = moods.find(function (m) { return m.id === mid; });
+        var all = (state.all || []).filter(function (c) { return c && c.url && !isApp(c); });
+        var pool = all.filter(function (c) {
+          return mood.re.test((c.id || '') + ' ' + (c.name || '') + ' ' + (c.category || ''));
+        });
+        ov.style.display = 'none';
+        if (pool.length) {
+          var pick = pool[Math.floor(Math.random() * Math.min(pool.length, 6))];
+          toast('🤖 מצב רוח "' + mood.title + '" → מפעיל את ' + pick.name);
+          if (TVUI) atvWatch(pick); else openPlayer(pick);
+        }
+      };
+    });
+  }
+
+  // A4. AI Smart Zap (learns from favorites & recent history, avoids repeating current)
+  function runAiSmartZap() {
+    var all = (state.all || []).filter(function (c) { return c && c.url && !isApp(c) && !isRadioCh(c); });
+    if (!all.length) return;
+    var recent0 = (S.recent && S.recent[0]) || '';
+    var favSet = {};
+    (S.favs || []).forEach(function (id) { favSet[id] = true; });
+    var scored = all.filter(function (c) { return c.id !== recent0; }).map(function (c) {
+      var pi = getEpgProgramInfo(c);
+      var sc = (favSet[c.id] ? 6 : 0) + (c.country === 'IL' ? 4 : 0) + (pi && pi.cur && pi.isLive ? 3 : 0) + Math.random() * 5;
+      return { ch: c, sc: sc, pi: pi };
+    });
+    scored.sort(function (a, b) { return b.sc - a.sc; });
+    var pick = scored[0];
+    if (!pick) return;
+    var why = favSet[pick.ch.id] ? 'מהמועדפים שלך' : (pick.pi && pick.pi.cur ? ('משדר עכשיו: ' + pick.pi.cur[2]) : 'בחירת AI חכמה');
+    toast('⚡ זפזופ AI → ' + pick.ch.name + ' (' + why + ')');
+    if (TVUI) atvWatch(pick.ch); else openPlayer(pick.ch);
+  }
+
+  // Floating AI button for instant 1-tap access on Web / Mobile
+  (function initAiFab() {
+    if (TVUI || document.getElementById('wai-fab')) return;
+    var fab = document.createElement('button');
+    fab.id = 'wai-fab';
+    fab.className = 'wai-fab';
+    fab.title = 'עוזר AI חכם';
+    fab.innerHTML = '✨<span>AI</span>';
+    fab.onclick = openAiConciergeOverlay;
+    document.body.appendChild(fab);
+  })();
 
   // B. Neon Vegas Slot-Machine Jackpot Spinner
   function openJackpotSlotOverlay() {
@@ -5465,6 +5719,7 @@
       if (t === 'profiles') openTvProfiles();
       else if (t === 'search') atvOpenSearch();
       else if (t === 'wow_hub') openWowHubDialog();
+      else if (t === 'ai_chat') openAiConciergeOverlay(atvCurrent() || state.playing);
       else if (t === 'multiview') openMultiView(atvCurrent() || state.playing);
       else if (t === 'guide') { if (Guide) Guide.open(); }
       else if (t === 'gdrive') openDriveRecordingsDialog();
@@ -9389,44 +9644,6 @@
     el.perrorRetry.addEventListener('click', function (e) { e.stopPropagation(); if (state.playing) loadStream(state.playing); });
     if (el.perrorSwitch) el.perrorSwitch.addEventListener('click', function (e) { e.stopPropagation(); switchBackupServer(); });
     el.perrorNext.addEventListener('click', function (e) { e.stopPropagation(); zap(1); });
-    el.perrorBack.addEventListener('click', function (e) { e.stopPropagation(); closePlayer(false); });
-    if (el.drawerTabs) {
-      el.drawerTabs.addEventListener('click', function (e) {
-        var tb = e.target.closest('.drawer-tab');
-        if (!tb) return;
-        e.stopPropagation();
-        state.drawerTab = tb.getAttribute('data-dtab') || 'cat';
-        renderDrawerList();
-      });
-    }
-    el.drawerList.addEventListener('click', function (e) {
-      var it = e.target.closest('.drawer-item');
-      if (!it) return;
-      e.stopPropagation();
-      var i = parseInt(it.getAttribute('data-i'), 10);
-      playDrawerItem(i);
-    });
-    el.menuList.addEventListener('click', function (e) {
-      var it = e.target.closest('.menu-item');
-      if (it) runMenuItem(parseInt(it.getAttribute('data-i'), 10));
-    });
-    el.menu.addEventListener('click', function (e) { if (e.target === el.menu) closeMenu(); });
-    el.settingsNav.addEventListener('click', function (e) {
-      var it = e.target.closest('.nav-item');
-      if (!it) return;
-      blurInputs();
-      state.setSection = parseInt(it.getAttribute('data-i'), 10);
-      state.setZone = 'nav';
-      state.setIdx = 0;
-      renderSettings();
-    });
-    el.settingsRows.addEventListener('click', function (e) {
-      var row = e.target.closest('.set-row');
-      if (!row) return;
-      state.setZone = 'rows';
-      state.setIdx = parseInt(row.getAttribute('data-i'), 10);
-      var r = rowsOf()[state.setIdx];
-      if (e.target.tagName === 'INPUT') { markFocus(); return; }
       if (r.type === 'choice') { r.step(1); if (PHONE) haptic('segment'); }
       else if (r.type === 'toggle') { r.act(); if (PHONE) haptic(r.on() ? 'on' : 'off'); }
       else if (r.type === 'action' || r.type === 'card') { if (PHONE) haptic('press'); r.act(); }
@@ -9474,6 +9691,21 @@
     else if (a === 'cast') openCastDialog(state.playing);
     else if (a === 'server') switchBackupServer();
     else if (a === 'multiview') openMultiView(state.playing);
+    else if (a === 'ai_ask') openAiConciergeOverlay();
+    else if (a === 'ai_similar') {
+      var cur = state.playing;
+      var pool = (state.all || []).filter(function (c) {
+        return c && c.url && !isApp(c) && !isRadioCh(c) && (!cur || c.id !== cur.id) &&
+          (!cur || c.category === cur.category || (cur.country === 'IL' && c.country === 'IL'));
+      });
+      if (pool.length) {
+        var sameCat = pool.filter(function (c) { return cur && c.category === cur.category; });
+        var pickPool = sameCat.length ? sameCat : pool;
+        var pick = pickPool[Math.floor(Math.random() * Math.min(pickPool.length, 8))];
+        toast('⚡ AI דומה ל-' + (cur ? cur.name : '') + ' → ' + pick.name);
+        if (TVUI) atvWatch(pick); else openPlayer(pick);
+      }
+    }
     if (PHONE) haptic('tick');
     showOsd();
   }
@@ -10165,6 +10397,7 @@
     else if (code === 73) toggleTelemetryHud();
     else if (code === 78) toggleNewsTicker();
     else if (code === 71) toggleSportsScoreboard();
+    else if (code === 65) openAiConciergeOverlay(state.playing);
     else if (code === 90) cycleVarZoom();
   }
 

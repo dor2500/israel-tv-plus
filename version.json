@@ -1,17 +1,27 @@
 {
-  "version": "4.8.103",
-  "code": 202612020628,
-  "app": 40903,
+  "version": "4.8.104",
+  "code": 202612020759,
+  "app": 40904,
   "shell": 3,
   "date": "2026-12-02",
   "notes": [
-    "🤖 שדרוג עמוק לעוזר ה-AI (Israel TV+ AI Concierge):",
-    "דיוק מלא בזיהוי ערוצים ולוח שידורים: זיהוי מדויק של ערוצי ישראל (11, 12, 13, 14, 9, ספורט 1–4, ספורט 5, ONE), המתנה אוטומטית לטעינת ה-EPG לפני תשובה, הצגת תוכנית נוכחית + אחוז התקדמות + תוכנית הבאה.",
-    "חוויית שיחה אמיתית כמו צ'אט: אינדיקטור חשיבה מונפש (🔍 בודק לוח שידורים חי... ⟵ 🧠 מנתח ערוצים... ⟵ ✨ מנסח תשובה...) והזרמת טקסט הדרגתית מילה-אחר-מילה.",
-    "יכולות חדשות: חיפוש תוכניות עומק בלוח השידורים (\"איפה משודר...\"), מה יש הערב בפריים טיים (\"מה יש הערב?\"), זיכרון שיחה (\"הפעל את הראשון\", \"ומה אחר כך?\"), ניהול מועדפים והיסטוריה דרך הצ'אט, השקת כל חוויות האפליקציה (רילס, גלובוס, מכונת הזמן, טריוויה, רולטה, חמ״ל 2×2), וקלט קולי בעברית (🎤).",
-    "🧹 ניקוי ובדיקת 406 ערוצים (396 ערוצים חיים): קידום שרתי גיבוי עובדים לראשי (i24NEWS עברית/צרפתית/אנגלית, סדרות VOD של כאן), תיקון TRT World HD, והסרת 10 ערוצים מתים."
+    "✨ שדרוג UI/UX והטמעת AI בכל אזורי האפליקציה:",
+    "סרגל ה-TV והמחשב (#atv-pill + #atv-meta): כפתור גישה ישיר 🤖 AI בסרגל העליון, ותגיות הקשר חכמות של ה-AI על כרטיסיית הערוץ הממוקדת (✨ AI: ספורט חי עכשיו, ✨ AI: מהאהובים שלך, ✨ AI: בינג׳ לילה מומלץ).",
+    "חיפוש חכם מבוסס AI (atvSearch): חיפוש בטלוויזיה/Windows מזהה כעת גם ז׳אנרים, תיאורים ושמות תוכניות שמשודרות כרגע ב-EPG.",
+    "הקשר צפייה חי בנגן (קיצור A במקלדת): פתיחת ה-AI בזמן צפייה מזהה אוטומטית את הערוץ והתוכנית המשודרת כעת ומאפשרת לשאול מיד *\"ומה אחר כך?\"*.",
+    "אנדרואיד מובייל (HomeScreen): כפתור 🤖 שאל AI מהיר בשורת הפעולות המהירות במסך הבית, לצד שדרוגי תאורה, מעברי קפיץ (.wow-lp-card) ובועת AI מונפשת."
   ],
   "history": [
+    {
+      "version": "4.8.104",
+      "notes": [
+        "✨ שדרוג UI/UX והטמעת AI בכל אזורי האפליקציה:",
+        "סרגל ה-TV והמחשב (#atv-pill + #atv-meta): כפתור גישה ישיר 🤖 AI בסרגל העליון, ותגיות הקשר חכמות של ה-AI על כרטיסיית הערוץ הממוקדת (✨ AI: ספורט חי עכשיו, ✨ AI: מהאהובים שלך, ✨ AI: בינג׳ לילה מומלץ).",
+        "חיפוש חכם מבוסס AI (atvSearch): חיפוש בטלוויזיה/Windows מזהה כעת גם ז׳אנרים, תיאורים ושמות תוכניות שמשודרות כרגע ב-EPG.",
+        "הקשר צפייה חי בנגן (קיצור A במקלדת): פתיחת ה-AI בזמן צפייה מזהה אוטומטית את הערוץ והתוכנית המשודרת כעת ומאפשרת לשאול מיד *\"ומה אחר כך?\"*.",
+        "אנדרואיד מובייל (HomeScreen): כפתור 🤖 שאל AI מהיר בשורת הפעולות המהירות במסך הבית, לצד שדרוגי תאורה, מעברי קפיץ (.wow-lp-card) ובועת AI מונפשת."
+      ]
+    },
     {
       "version": "4.8.103",
       "notes": [
@@ -221,53 +231,44 @@
         "הפרדת ערוץ ניקלודיאון ישראל HD (12240) מערוץ ניק ג'וניור ישראל HD (2337) וערוץ טין ניק ישראל HD (32148) – כל אחד עם השידור הייחודי שלו.",
         "הסרת 23 ערוצים כפולים שהופיעו פעמיים עם אותו מקור שידור (בערוצי הילדים, סרטים, אוכל ומוזיקה) לניקוי וסדר מלא של רשימת הערוצים."
       ]
-    },
-    {
-      "version": "4.8.79",
-      "notes": [
-        "תמיכה בארכיון והקלטות ספק (Catch-up / Archive) לערוצי M3U ולשרתי IPTV:",
-        "פענוח מלא של תכונות ארכיון בקובצי M3U (tvg-rec, catchup, catchup-days, catchup-source, timeshift) הן ב-Android והן בגרסת Web/TV/Desktop.",
-        "תמיכה בכתובות ארכיון של Flussonic (archive-{utc}-{duration}.m3u8), שרתי zyntras.top/ottrast, פרמטרי append/shift (?utc=...) ותבניות catchup-source מותאמות.",
-        "התאמת לוח שידורים אוטומטית (לפי tvg-id ושם הערוץ בעברית) + יצירת משבצות ארכיון שעתיות כשאין EPG זמין, כך שניתן ללחוץ על תוכניות קודמות במסך הקאץ' אפ ולצפות בהן ישירות מארכיון הספק."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.8.103",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.103/IsraelTVPlus-android.apk"
+      "version": "4.8.104",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.8.103",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.103/IsraelTVPlus-windows-setup.exe"
+      "version": "4.8.104",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.8.103",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.103/com.israeltv.plus_all.ipk",
+      "version": "4.8.104",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.8.103",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.103/IsraelTVPlus-tizen-project.zip"
+      "version": "4.8.104",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.8.103",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.103/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.8.104",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.8.103",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.103/IsraelTVPlus-linux-x64.zip"
+      "version": "4.8.104",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.8.103",
-      "app": 1040903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.103/IsraelTVPlus-wearos.apk"
+      "version": "4.8.104",
+      "app": 1040904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-wearos.apk"
     }
   }
 }
