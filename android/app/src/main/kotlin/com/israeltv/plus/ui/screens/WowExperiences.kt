@@ -1509,22 +1509,54 @@ fun AiConciergeScreen(
     val allPlayable = remember(data) {
         data.channels.filter { it.url.isNotBlank() && it.kind != "app" }
     }
+    var lastRecs by remember { mutableStateOf<List<Channel>>(emptyList()) }
+    var isThinking by remember { mutableStateOf(false) }
+
+    fun findExact(qRaw: String): List<Channel> {
+        val q = qRaw.lowercase()
+        val aliases = listOf(
+            Regex("(כאן\\s*11|ערוץ\\s*11|\\b11\\b)") to listOf("kan11_hd", "kan_11", "kan11"),
+            Regex("(קשת\\s*12|ערוץ\\s*12|\\b12\\b)") to listOf("keshet12_hd", "keshet_12", "keshet12"),
+            Regex("(רשת\\s*13|ערוץ\\s*13|\\b13\\b)") to listOf("reshet13_hd", "reshet_13", "reshet13"),
+            Regex("(עכשיו\\s*14|ערוץ\\s*14|\\b14\\b)") to listOf("now14_hd", "now_14", "ch14"),
+            Regex("(ספורט\\s*1|צ.?רלטון\\s*1)") to listOf("sport1_israel"),
+            Regex("(ספורט\\s*2|צ.?רלטון\\s*2)") to listOf("sport2_israel"),
+            Regex("(ספורט\\s*3|צ.?רלטון\\s*3)") to listOf("sport3_israel"),
+            Regex("(ספורט\\s*4|צ.?רלטון\\s*4)") to listOf("sport4_israel"),
+            Regex("(ספורט\\s*5\\s*4k|5\\s*4k)") to listOf("sport_5_4k"),
+            Regex("(5\\s*פלוס|5plus)") to listOf("sport5_plus_hd"),
+            Regex("(5\\s*לייב|5live)") to listOf("sport5_live_hd"),
+            Regex("(ספורט\\s*5|5\\s*ספורט|5sport)") to listOf("sport5_israel_hd", "sport5_live"),
+            Regex("(one\\s*2|וואן\\s*2)") to listOf("one_2_hd"),
+            Regex("(one\\s*1|\\bone\\b|וואן)") to listOf("one_1_hd"),
+        )
+        for ((re, ids) in aliases) {
+            if (re.containsMatchIn(q)) {
+                val hits = allPlayable.filter { it.id in ids || re.containsMatchIn(it.name.lowercase()) }
+                if (hits.isNotEmpty()) return hits
+            }
+        }
+        val cleanQ = q.replace(Regex("^(מה משודר ב|מה יש ב|שים לי|תשים לי|שים|תשים|הפעל|תפעיל|פתח לי|תפתח|פתח|צפה ב|play|watch|open)\\s*"), "")
+            .replace(Regex("[?!.]"), "").trim()
+        if (cleanQ.length < 2) return emptyList()
+        return allPlayable.filter { it.name.lowercase().contains(cleanQ) || it.id.lowercase() == cleanQ }
+    }
 
     fun answerQuery(raw: String): AiChatEntry {
         val q = raw.trim().lowercase()
         val tv = allPlayable.filter { !it.isRadio }
-        val cleanQ = q.replace(Regex("^(שים לי|תשים לי|שים|תשים|הפעל|תפעיל|פתח לי|תפתח|פתח|צפה ב|play|watch|open)\\s+"), "").trim()
-        if (cleanQ.length >= 2) {
-            val direct = allPlayable.filter {
-                "${it.name} ${it.title} ${it.number} ${it.id}".lowercase().contains(cleanQ)
-            }
-            if (direct.isNotEmpty() && (q != cleanQ || direct.size <= 4)) {
-                return AiChatEntry(
-                    isUser = false,
-                    text = "מצאתי את \"${direct.first().name}\" — לחץ לצפייה מיידית:",
-                    channels = direct.take(4),
-                )
-            }
+        if (Regex("(הראשון|ראשון)").containsMatchIn(q) && lastRecs.isNotEmpty()) {
+            return AiChatEntry(false, "▶ בוחר את \"${lastRecs.first().name}\" — לחץ לצפייה:", listOf(lastRecs.first()))
+        }
+        if (Regex("(השני|שני)").containsMatchIn(q) && lastRecs.size > 1) {
+            return AiChatEntry(false, "▶ בוחר את \"${lastRecs[1].name}\" — לחץ לצפייה:", listOf(lastRecs[1]))
+        }
+        if (Regex("(כמה ערוצים|סטטוס)").containsMatchIn(q)) {
+            return AiChatEntry(false, "📊 זמינים כרגע ${allPlayable.size} ערוצי טלוויזיה ורדיו פעילים (כולל צ׳רלטון 1–4, ספורט 5 ו-ONE).")
+        }
+        val exact = findExact(q)
+        if (exact.isNotEmpty()) {
+            return AiChatEntry(false, "📡 מצאתי את \"${exact.first().name}\" — לחץ לצפייה מיידית:", exact.take(4))
         }
         if (Regex("(ספורט|כדורגל|כדורסל|צ.?רלטון|מכבי|הפועל|ליגה|משחק|sport|football|soccer|one)").containsMatchIn(q)) {
             val priority = listOf("sport1_israel", "sport2_israel", "sport3_israel", "sport4_israel", "sport_5_4k", "sport5_israel_hd", "sport5_plus_hd", "one_1_hd")
@@ -1532,7 +1564,7 @@ fun AiConciergeScreen(
                 .sortedBy { val i = priority.indexOf(it.id); if (i == -1) 99 else i }
             return AiChatEntry(false, "⚽ ערוצי הספורט החיים המובילים (צ׳רלטון 1–4, ספורט 5 ו-ONE):", sports.take(6))
         }
-        if (Regex("(חדשות|אקטואליה|מהדורה|news|i24|cnn|11|12|13|14)").containsMatchIn(q)) {
+        if (Regex("(חדשות|אקטואליה|מהדורה|news|i24|cnn)").containsMatchIn(q)) {
             val news = tv.filter { "${it.category} ${it.name} ${it.id}".contains("חדשות") || it.id.contains("news", ignoreCase = true) || it.id.contains("i24", ignoreCase = true) }
             return AiChatEntry(false, "📰 שידורי החדשות החיים עכשיו:", news.take(6))
         }
@@ -1567,20 +1599,28 @@ fun AiConciergeScreen(
 
     fun send(q: String) {
         val clean = q.trim()
-        if (clean.isEmpty()) return
+        if (clean.isEmpty() || isThinking) return
         messages.add(AiChatEntry(true, clean))
-        messages.add(answerQuery(clean))
         input = ""
-        scope.launch { listState.animateScrollToItem(messages.lastIndex) }
+        isThinking = true
+        scope.launch {
+            listState.animateScrollToItem(messages.lastIndex)
+            delay(1500)
+            val reply = answerQuery(clean)
+            if (reply.channels.isNotEmpty()) lastRecs = reply.channels
+            isThinking = false
+            messages.add(reply)
+            listState.animateScrollToItem(messages.lastIndex)
+        }
     }
 
     val chips = listOf(
         "📺 מה לראות עכשיו?" to "מה משודר עכשיו",
         "⚽ ספורט חי" to "ספורט וכדורגל חי",
+        "📡 ערוץ 12" to "ערוץ 12",
         "🎬 סרט או סדרה" to "סרטים וסדרות",
         "📰 חדשות" to "חדשות",
         "🎲 תפתיע אותי" to "תפתיע אותי",
-        "🧸 ילדים" to "ילדים",
     )
 
     Column(
@@ -1609,7 +1649,7 @@ fun AiConciergeScreen(
                 }
                 Column {
                     Text("עוזר ה-AI של ישראל TV+", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold)
-                    Text("המלצות חכמות והפעלת ערוצים מיידית", color = Color(0xFF93C5FD), fontSize = 11.sp)
+                    Text("שיחה חכמה, זיהוי ערוצים וזפזופ מיידי", color = Color(0xFF93C5FD), fontSize = 11.sp)
                 }
             }
             IconButton(onClick = onClose) {
@@ -1685,6 +1725,18 @@ fun AiConciergeScreen(
                                 }
                             }
                         }
+                    }
+                }
+            }
+            if (isThinking) {
+                item {
+                    Box(
+                        Modifier
+                            .clip(RoundedCornerShape(16.dp))
+                            .background(Color.White.copy(alpha = 0.08f))
+                            .padding(horizontal = 14.dp, vertical = 10.dp),
+                    ) {
+                        Text("🔍 בודק ערוצים ומנסח תשובה...", color = Color(0xFFBAE6FD), fontSize = 13.sp)
                     }
                 }
             }

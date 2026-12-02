@@ -2019,10 +2019,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "name": "i24NEWS צרפתית ישראל FHD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
-  ],
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8",
+  "fallbackUrls": [],
   "badge": "FHD",
   "color": "#ef4444",
   "isIsraeli": true,
@@ -2031,15 +2029,13 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/i24news_fr_il.png",
   "number": 98,
   "src": {
-   "by": "i24NEWS – שרת רשמי",
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
-   "host": "i24newsfrench-cdn.encoders.immergo.tv",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
-  ]
+  "backups": []
  },
  {
   "id": "sport5_israel_hd",
@@ -2960,27 +2956,23 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "i24NEWS English World HD",
   "category": "חדשות מהעולם (News)",
   "categoryEn": "news",
-  "url": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8",
   "logo": "assets/logos/i24news_en.png",
   "badge": "FHD",
   "desc": "שידורי מהדורת החדשות הבינלאומית של i24NEWS מנמל יפו באנגלית באיכות FHD",
   "lang": "en",
   "country": "IL",
   "src": {
-   "by": "i24NEWS – שרת רשמי",
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
-   "host": "i24newsenglish-cdn.encoders.immergo.tv",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
    "found": "סריקת ערוצים מאומתת",
    "web": "✅"
   },
   "number": 183,
   "countryHe": "ישראל",
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
-  ],
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
-  ]
+  "fallbackUrls": [],
+  "backups": []
  },
  {
   "id": "sky_news_uk",
@@ -3333,7 +3325,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "name": "TRT World News FHD",
   "category": "חדשות מהעולם (News)",
   "categoryEn": "news",
-  "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+  "url": "https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8",
   "fallbackUrls": [],
   "badge": "FHD",
   "color": "#06b6d4",
@@ -3448,29 +3440,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "web": "✅ מתנגן בכל הפלטפורמות"
   },
   "number": 208,
-  "backups": [],
-  "fallbackUrls": []
- },
- {
-  "id": "music_1hd",
-  "name": "1HD Music Television",
-  "title": "1HD Music Television HD",
-  "category": "מוזיקה (Music TV)",
-  "categoryEn": "music",
-  "url": "http://176.118.197.101/1HD/index.m3u8",
-  "logo": "assets/logos/music_1hd.png",
-  "badge": "FHD",
-  "desc": "ערוץ מוזיקה בינלאומי באיכות תמונה וסאונד מדהימים",
-  "number": 212,
-  "lang": "music",
-  "iptv": "1HDMusicTelevision.ru",
-  "src": {
-   "by": "שרת IP ללא שם (1HD)",
-   "kind": "restream",
-   "host": "176.118.197.101",
-   "found": "iptv-org (1HDMusicTelevision.ru)",
-   "web": "❌ רק באפליקציה (HTTP)"
-  },
   "backups": [],
   "fallbackUrls": []
  },
@@ -7523,13 +7492,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ i24NEWS חדשות ישראל בעברית HD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8"
-  ],
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8"
-  ],
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8",
+  "backups": [],
+  "fallbackUrls": [],
   "badge": "HD",
   "desc": "ערוץ החדשות והאקטואליה הבינלאומי i24NEWS בשידור חי בעברית 24/7",
   "lang": "he",
@@ -7538,9 +7503,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "IL",
   "countryHe": "ישראל",
   "src": {
-   "by": "i24NEWS – שרת רשמי",
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
-   "host": "i24newshebrew-cdn.encoders.immergo.tv",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
@@ -7729,208 +7694,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   }
  },
  {
-  "id": "vod_manayek",
-  "name": "מנאייכ FHD (VOD)",
-  "title": "מנאייכ – עונות מלאות לצפייה ישירה 1080p",
-  "number": 502,
-  "category": "סדרות לצפייה ישירה (VOD)",
-  "categoryEn": "vod",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_4a6kir7n/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-  "fallbackUrls": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tsgj6ml2/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_u03397eb/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_si83kkaa/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_bghfulgx/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_f27osj0m/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0mppw3wa/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8787h75d/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1zxap76o/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_52mtat4f/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8j349kh7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_qnmt6aqc/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-  ],
-  "backups": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tsgj6ml2/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_u03397eb/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_si83kkaa/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_bghfulgx/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_f27osj0m/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0mppw3wa/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8787h75d/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1zxap76o/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_52mtat4f/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8j349kh7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_qnmt6aqc/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-  ],
-  "logo": "assets/logos/vod_manayek.jpg",
-  "badge": "VOD",
-  "quality": "1080p",
-  "language": "he",
-  "lang": "he",
-  "countryHe": "ישראל",
-  "desc": "דרמת מתח משטרתית זוכת פרסי האקדמיה. חוקר מח\"ש איזי בכר יוצא לחקור את חברו הטוב ביותר במשטרה, ברק הראל.",
-  "description": "דרמת מתח משטרתית זוכת פרסי האקדמיה. חוקר מח\"ש איזי בכר יוצא לחקור את חברו הטוב ביותר במשטרה, ברק הראל.",
-  "isVod": true,
-  "servers": [
-   {
-    "name": "פרק 1 - הבכורה",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_4a6kir7n/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 2 - בריחה",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tsgj6ml2/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 3 - אמת",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_u03397eb/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 4 - אודי",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_si83kkaa/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 5 - מבחן",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_bghfulgx/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 6 - מלכודות",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_f27osj0m/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 7 - מניע",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0mppw3wa/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 8 - תוצאות",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8787h75d/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 9 - התפרקות",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1zxap76o/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 10 (אחרון) - תקווה",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_52mtat4f/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 1 - לחץ",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8j349kh7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 2 - האשמה",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_qnmt6aqc/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   }
-  ],
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  }
- },
- {
-  "id": "vod_tehran",
-  "name": "טהרן FHD (VOD)",
-  "title": "טהרן – עונות מלאות לצפייה ישירה 1080p",
-  "number": 503,
-  "category": "סדרות לצפייה ישירה (VOD)",
-  "categoryEn": "vod",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_5kuznpwi/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-  "fallbackUrls": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_xov7asuv/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_am337lsk/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7g2761vp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_oh4gnroy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_l4f97mga/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2215001/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_vszyia2l/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fanlu3fh/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_88ds59jp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8ff00dg3/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2219499/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-  ],
-  "backups": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_xov7asuv/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_am337lsk/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7g2761vp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_oh4gnroy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_l4f97mga/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2215001/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_vszyia2l/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fanlu3fh/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_88ds59jp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8ff00dg3/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2219499/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-  ],
-  "logo": "assets/logos/vod_tehran.jpg",
-  "badge": "VOD",
-  "quality": "1080p",
-  "language": "he",
-  "lang": "he",
-  "countryHe": "ישראל",
-  "desc": "תמר רביניאן, האקרית מבריקה של המוסד, נשלחת בזהות בדויה ללב בירת איראן במטרה לנטרל את מערכות המכ\"ם של הכור הגרעיני.",
-  "description": "תמר רביניאן, האקרית מבריקה של המוסד, נשלחת בזהות בדויה ללב בירת איראן במטרה לנטרל את מערכות המכ\"ם של הכור הגרעיני.",
-  "isVod": true,
-  "servers": [
-   {
-    "name": "פרק 1 - עולם רדיואקטיבי",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_5kuznpwi/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 2 - אגרוף בפרצוף",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_xov7asuv/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 3 - בגוב האריות",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_am337lsk/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 4 - אל תוך האש",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7g2761vp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 5 - עסק לא גמור",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_oh4gnroy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 6 - אין מוצא",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_l4f97mga/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 7 - רגע האמת של ניסן",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2215001/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 8 - על סף תהום",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_vszyia2l/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 1 - 13,000",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fanlu3fh/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 2 - שינוי בתוכנית",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_88ds59jp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 3 - PTSD",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8ff00dg3/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   },
-   {
-    "name": "פרק 4 - בני עשירים",
-    "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2219499/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
-   }
-  ],
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  }
- },
- {
   "id": "vod_hayehudim_baim",
   "name": "היהודים באים FHD (VOD)",
   "title": "היהודים באים – עונות מלאות לצפייה ישירה 1080p",
@@ -8038,9 +7801,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 505,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2216527/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7poovgt4/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
   "fallbackUrls": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7poovgt4/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9yl7d297/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fy4x26np/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ew6rztg7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8053,7 +7815,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_di44iuo0/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
   ],
   "backups": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7poovgt4/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9yl7d297/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fy4x26np/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ew6rztg7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8341,9 +8102,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 508,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2197024/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194840/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
   "fallbackUrls": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194840/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2192956/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2189754/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2188482/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8356,7 +8116,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2158759/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
   ],
   "backups": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194840/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2192956/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2189754/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2188482/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8442,9 +8201,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 509,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_817geznm/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9r4v43jo/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
   "fallbackUrls": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9r4v43jo/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_a4d23hat/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_cae13m03/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_pawj9j8q/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8457,7 +8215,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_kl7p0u3r/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
   ],
   "backups": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9r4v43jo/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_a4d23hat/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_cae13m03/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_pawj9j8q/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8543,9 +8300,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 510,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ajaped1u/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fx0k9jpy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
   "fallbackUrls": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fx0k9jpy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_5ct5o3zt/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fnfjorco/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2ihb33gr/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8556,7 +8312,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_eq84htcy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
   ],
   "backups": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fx0k9jpy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_5ct5o3zt/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fnfjorco/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2ihb33gr/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -9484,27 +9239,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   }
  },
  {
-  "id": "love_nature_fast",
-  "name": "טבע פראי (Love Nature)",
-  "nameEn": "Love Nature",
-  "category": "טבע ודוקו (Documentary & Nature)",
-  "categoryEn": "docu",
-  "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
-  "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
-  "source": "FAST",
-  "number": 564,
-  "backups": [],
-  "fallbackUrls": [],
-  "badge": "HD",
-  "src": {
-   "by": "FAST Public CDN",
-   "kind": "fast",
-   "host": "aegis-cloudfront-1.tubi.video",
-   "found": "verified",
-   "web": "✅"
-  }
- },
- {
   "id": "better_life_nature",
   "name": "טבע ונופים (Better Life)",
   "nameEn": "Better Life Nature Channel",
@@ -9757,27 +9491,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   }
  },
  {
-  "id": "golf_kingdom",
-  "name": "גולף עולמי (Golf Kingdom)",
-  "nameEn": "30A Golf Kingdom",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
-  "logo": "https://i.imgur.com/Lv53nh4.png",
-  "source": "FAST",
-  "number": 577,
-  "backups": [],
-  "fallbackUrls": [],
-  "badge": "HD",
-  "src": {
-   "by": "FAST Public CDN",
-   "kind": "fast",
-   "host": "30a-tv.com",
-   "found": "verified",
-   "web": "✅"
-  }
- },
- {
   "id": "cc_south_park",
   "name": "סאות׳ פארק 24/7 (South Park)",
   "nameEn": "Comedy Central South Park",
@@ -9857,27 +9570,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
    "kind": "fast",
    "host": "jmp2.uk",
-   "found": "verified",
-   "web": "✅"
-  }
- },
- {
-  "id": "classic_movies_30a",
-  "name": "סרטים קלאסיים (Classic Movies)",
-  "nameEn": "30A TV Classic Movies",
-  "category": "סרטים וסדרות (Movies & Series)",
-  "categoryEn": "movies",
-  "url": "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8",
-  "logo": "",
-  "source": "FAST",
-  "number": 582,
-  "backups": [],
-  "fallbackUrls": [],
-  "badge": "HD",
-  "src": {
-   "by": "FAST Public CDN",
-   "kind": "fast",
-   "host": "30a-tv.com",
    "found": "verified",
    "web": "✅"
   }
@@ -10380,31 +10072,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 603
  },
  {
-  "id": "naruto_247",
-  "name": "נארוטו 24/7 (Naruto)",
-  "title": "נארוטו 24/7 (Naruto) (Naruto)",
-  "category": "ילדים מהעולם (Kids World)",
-  "categoryEn": "kids_world",
-  "kind": "tv",
-  "url": "https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8",
-  "logo": "https://i.imgur.com/M8X3Kvc.png",
-  "badge": "HD",
-  "desc": "נארוטו 24/7 (Naruto) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).",
-  "lang": "en",
-  "country": "JP",
-  "countryHe": "יפן",
-  "backups": [],
-  "fallbackUrls": [],
-  "src": {
-   "by": "FAST Public CDN",
-   "kind": "fast",
-   "host": "d21vn5eki5qsdi.cloudfront.net",
-   "found": "iptv-org verified",
-   "web": "✅"
-  },
-  "number": 604
- },
- {
   "id": "naruto_shippuden_247",
   "name": "נארוטו שיפודן 24/7 (Shippuden)",
   "title": "נארוטו שיפודן 24/7 (Shippuden) (Naruto Shippuden)",
@@ -10730,31 +10397,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 617
  },
  {
-  "id": "bbc_food_hd",
-  "name": "ערוץ הבישול הבריטי (BBC Food)",
-  "title": "ערוץ הבישול הבריטי (BBC Food) (BBC Food)",
-  "category": "ערוצי אוכל (Food Channels)",
-  "categoryEn": "food",
-  "kind": "tv",
-  "url": "https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8",
-  "logo": "https://i.imgur.com/kcmHcSx.png",
-  "badge": "HD",
-  "desc": "ערוץ הבישול הבריטי (BBC Food) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).",
-  "lang": "en",
-  "country": "GB",
-  "countryHe": "בריטניה",
-  "backups": [],
-  "fallbackUrls": [],
-  "src": {
-   "by": "FAST Public CDN",
-   "kind": "fast",
-   "host": "d1e9r0b71zfwk7.cloudfront.net",
-   "found": "iptv-org verified",
-   "web": "✅"
-  },
-  "number": 618
- },
- {
   "id": "jamie_oliver_tv",
   "name": "השף ג׳יימי אוליבר (Jamie Oliver)",
   "title": "השף ג׳יימי אוליבר (Jamie Oliver) (The Jamie Oliver Channel)",
@@ -11030,31 +10672,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 629
  },
  {
-  "id": "bbc_home_garden",
-  "name": "עיצוב הבית והגינה (BBC Home)",
-  "title": "עיצוב הבית והגינה (BBC Home) (BBC Home & Garden)",
-  "category": "לייף סטייל ובידור",
-  "categoryEn": "lifestyle",
-  "kind": "tv",
-  "url": "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8",
-  "logo": "https://i.imgur.com/rC0pi1D.png",
-  "badge": "HD",
-  "desc": "עיצוב הבית והגינה (BBC Home) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).",
-  "lang": "en",
-  "country": "GB",
-  "countryHe": "בריטניה",
-  "backups": [],
-  "fallbackUrls": [],
-  "src": {
-   "by": "FAST Public CDN",
-   "kind": "fast",
-   "host": "d11r33s5i066xh.cloudfront.net",
-   "found": "iptv-org verified",
-   "web": "✅"
-  },
-  "number": 630
- },
- {
   "id": "fashiontv_paris_orig",
   "name": "ערוץ האופנה פריז (FashionTV)",
   "title": "ערוץ האופנה פריז (FashionTV) (FashionTV Paris L'Original)",
@@ -11128,31 +10745,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "web": "✅"
   },
   "number": 633
- },
- {
-  "id": "tastemade_travel",
-  "name": "קולינריה וטיולים (Tastemade Travel)",
-  "title": "קולינריה וטיולים (Tastemade Travel) (Tastemade Travel)",
-  "category": "טיולים והרפתקאות (Travel)",
-  "categoryEn": "travel",
-  "kind": "tv",
-  "url": "https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8",
-  "logo": "https://i.imgur.com/8s6aRwv.png",
-  "badge": "HD",
-  "desc": "קולינריה וטיולים (Tastemade Travel) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).",
-  "lang": "en",
-  "country": "US",
-  "countryHe": "ארה״ב",
-  "backups": [],
-  "fallbackUrls": [],
-  "src": {
-   "by": "FAST Public CDN",
-   "kind": "fast",
-   "host": "d6ef3usc6d9cl.cloudfront.net",
-   "found": "iptv-org verified",
-   "web": "✅"
-  },
-  "number": 634
  },
  {
   "id": "kabbalah_66_hd",
