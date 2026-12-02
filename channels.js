@@ -126,7 +126,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ 9 ישראל בשפה הרוסית FHD (Channel 9 Israel)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch9/live.livx/playlist.m3u8",
+  "url": "https://contact.gostreaming.tv/Con-11/index.m3u8",
   "logo": "assets/logos/ch9.png",
   "badge": "FHD",
   "desc": "ערוץ 9 הישראלי ב-FHD – חדשות, אקטואליה ותוכניות תרבות מישראל",
@@ -134,21 +134,21 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "Channel9.il",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "GoStreaming – ספק השידור של ערוץ 9",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "contact.gostreaming.tv",
    "found": "iptv-org (Channel9.il)",
    "web": "✅"
   },
   "backups": [
-   "https://contact.gostreaming.tv/Con-11/index.m3u8",
-   "https://contact.gostreaming.tv/Channel9/myStream/playlist.m3u8"
+   "https://contact.gostreaming.tv/Channel9/myStream/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch9/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://contact.gostreaming.tv/Con-11/index.m3u8",
-   "https://contact.gostreaming.tv/Channel9/myStream/playlist.m3u8"
+   "https://contact.gostreaming.tv/Channel9/myStream/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch9/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -277,21 +277,20 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "רשת 13 שידור חי (Reshet 13 FHD)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
+  "url": "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
   "logo": "assets/logos/reshet13.png",
   "badge": "FHD",
   "desc": "ערוץ רשת 13 בשידור חי FHD – חדשות 13, האח הגדול, הישרדות, הצינור ובידור ישראלי",
   "number": 13,
   "lang": "he",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "רשת 13 – AWS CloudFront",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "d18b0e6mopany4.cloudfront.net",
    "found": "iptv-org (Reshet13.il)",
    "web": "✅"
   },
   "backups": [
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet13/live.livx/playlist.m3u8",
    "https://d18b0e6mopany4.cloudfront.net/out/v1/08bc71cf0a0f4712b6b03c732b0e6d25/index.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet13_subs/live.livx/playlist.m3u8",
@@ -301,12 +300,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_hevc/live.livx/playlist.m3u8",
    "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
    "https://reshet.g-mana.live/media/87f59c77-03f6-4bad-a648-897e095e7360/mainManifest.m3u8",
-   "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8"
+   "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet13/live.livx/playlist.m3u8",
    "https://d18b0e6mopany4.cloudfront.net/out/v1/08bc71cf0a0f4712b6b03c732b0e6d25/index.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet13_subs/live.livx/playlist.m3u8",
@@ -316,7 +315,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_hevc/live.livx/playlist.m3u8",
    "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
    "https://reshet.g-mana.live/media/87f59c77-03f6-4bad-a648-897e095e7360/mainManifest.m3u8",
-   "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8"
+   "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8"
   ],
   "iptv": "Reshet13.il",
   "backupUrls": [
@@ -376,7 +376,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ החדשות i24NEWS בעברית HD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8",
+  "url": "https://i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
   "logo": "assets/logos/i24news_he.png",
   "badge": "HD",
   "desc": "ערוץ החדשות והאקטואליה i24NEWS בעברית – שידור חי 24/7 מנמל יפו",
@@ -384,9 +384,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "i24NEWS.il",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "i24NEWS – שרת רשמי",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "i24newshebrew-cdn.encoders.immergo.tv",
    "found": "iptv-org (i24NEWSHebrew.il)",
    "web": "✅"
   },
@@ -394,8 +394,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24news/live.livx/playlist.m3u8",
    "https://bcovlive-a.akamaihd.net/d8958672620e4ff3925c42b38c93e86f/eu-central-1/5377161796001/playlist.m3u8",
    "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
-   "https://i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://hlspackager.akamaized.net/live/bitmovin-i24news/2589137645123855490/index.m3u8"
+   "https://hlspackager.akamaized.net/live/bitmovin-i24news/2589137645123855490/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
@@ -403,8 +403,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24news/live.livx/playlist.m3u8",
    "https://bcovlive-a.akamaihd.net/d8958672620e4ff3925c42b38c93e86f/eu-central-1/5377161796001/playlist.m3u8",
    "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
-   "https://i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://hlspackager.akamaized.net/live/bitmovin-i24news/2589137645123855490/index.m3u8"
+   "https://hlspackager.akamaized.net/live/bitmovin-i24news/2589137645123855490/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -413,7 +413,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ חדשות 16 ישראל – חדשות, אקטואליה ושידור חי HD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
+  "url": "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
   "logo": "assets/logos/channel16.png",
   "badge": "FHD",
   "desc": "ערוץ חדשות 16 בשידור חי 24/7 – חדשות, עדכונים שוטפים, אקטואליה ותוכניות מקור מישראל",
@@ -421,21 +421,21 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "Channel16.il",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "ערוץ 16 – שרת רשמי",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "ch16israel-cdn.encoders.immergo.tv",
    "found": "iptv-org (Channel16.il)",
    "web": "✅"
   },
   "backups": [
-   "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8?fmp4&renditions"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8?fmp4&renditions",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8?fmp4&renditions"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8?fmp4&renditions",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8"
   ],
   "isIsraeli": true,
   "kind": "tv"
@@ -525,7 +525,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ 24 הישראלי החדש HD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8",
+  "url": "https://mako-streaming.akamaized.net/direct/hls/live/2035340/ch24live/index.m3u8?as=1",
   "logo": "assets/logos/ch24.png",
   "badge": "HD",
   "desc": "ערוץ 24 – מוזיקה ישראלית, בידור, סדרות ואירוח",
@@ -533,25 +533,25 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "Channel24.il",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "קשת – ה-CDN של mako (עם הרשאת צפייה של mako)",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "mako-streaming.akamaized.net",
    "found": "iptv-org (Channel24.il)",
    "web": "✅"
   },
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch24/live.livx/playlist.m3u8",
    "https://mako-streaming.akamaized.net/stream/hls/live/2035897/ch24/index.m3u8",
-   "https://mako-streaming.akamaized.net/direct/hls/live/2035340/ch24live/index.m3u8?as=1",
-   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8"
+   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch24/live.livx/playlist.m3u8",
    "https://mako-streaming.akamaized.net/stream/hls/live/2035897/ch24/index.m3u8",
-   "https://mako-streaming.akamaized.net/direct/hls/live/2035340/ch24live/index.m3u8?as=1",
-   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8"
+   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -992,7 +992,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ ג'וניור לילדים בעברית (Junior Israel HD)",
   "category": "ילדים ונוער (בעברית)",
   "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8",
   "logo": "assets/logos/junior.png",
   "badge": "HD",
   "desc": "ערוץ ג'וניור – קלאסיקות הילדים האהובות, סדרות הרפתקאות ואנימציה בדיבוב לעברית",
@@ -1001,15 +1001,19 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "number": 54,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "fallbackUrls": [],
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8"
+  ],
   "iptv": "Junior.il",
-  "backups": []
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8"
+  ]
  },
  {
   "id": "yoyo_tv",
@@ -1265,7 +1269,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ הכנסת 99 שידור חי (Knesset Channel)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8",
+  "url": "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8",
   "logo": "assets/logos/knesset.png",
   "badge": "HD",
   "desc": "ערוץ הכנסת (אפיק 99) – שידורים חיים ממליאת הכנסת, ועדות הכנסת ומשדרי אקטואליה",
@@ -1273,25 +1277,25 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "KnessetChannel.il",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "ערוץ הכנסת – השידור של הכנסת (GoStreaming)",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "kneset.gostreaming.tv",
    "found": "iptv-org (KnessetChannel.il)",
    "web": "✅"
   },
   "backups": [
-   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/knesset/live.livx/playlist.m3u8",
    "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
-   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8"
+   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/knesset/live.livx/playlist.m3u8",
    "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
-   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8"
+   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -1402,10 +1406,10 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "כאן 11 עם כתוביות ותרגום לשפת הסימנים (Kan 11 Subtitles HD)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kan11_subs/live.livx/playlist.m3u8",
+  "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8",
   "fallbackUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kan11/live.livx/playlist.m3u8",
-   "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kan11_subs/live.livx/playlist.m3u8"
   ],
   "logo": "assets/logos/kan11.png",
   "badge": "נגיש",
@@ -1414,15 +1418,15 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שידור חי ונגיש של כאן 11 עם כתוביות מובנות לכבדי שמיעה",
   "number": 75,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "כאן – תאגיד השידור (CDN רשמי)",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "kancdn.medonecdn.net",
    "found": "iptv-org (Kan11Subs.il)",
    "web": "✅"
   },
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kan11/live.livx/playlist.m3u8",
-   "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kan11_subs/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -1465,10 +1469,10 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "רשת 13 עם כתוביות מובנות (Reshet 13 Subtitles HD)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8",
+  "url": "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
   "fallbackUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8"
   ],
   "logo": "assets/logos/reshet13.png",
   "badge": "נגיש",
@@ -1477,15 +1481,15 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שידור חי ונגיש של ערוץ רשת 13 עם כתוביות מובנות לכבדי שמיעה",
   "number": 77,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "רשת 13 – AWS CloudFront",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "d18b0e6mopany4.cloudfront.net",
    "found": "iptv-org (Reshet13Subs.il)",
    "web": "✅"
   },
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8"
   ],
   "backupUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
@@ -1498,7 +1502,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "עכשיו 14 (כבדי שמיעה) HD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch14_subs/live.livx/playlist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8",
   "logo": "assets/logos/now14.png",
   "badge": "HD",
   "desc": "שידור חי נגיש של עכשיו 14 עם כתוביות לכבדי שמיעה",
@@ -1507,19 +1511,19 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "number": 78,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "fallbackUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch14/live.livx/playlist.m3u8",
-   "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch14_subs/live.livx/playlist.m3u8"
   ],
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch14/live.livx/playlist.m3u8",
-   "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch14_subs/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -1731,30 +1735,30 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "i24NEWS English (Israel)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8",
+  "url": "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8",
   "lang": "en",
   "badge": "FHD",
   "desc": "ערוץ החדשות הבינלאומי של i24NEWS מישראל - באנגלית",
   "logo": "assets/logos/i24news_en.png",
   "number": 87,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "i24NEWS – CDN Akamai של השידור הרשמי",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "hlspackager.akamaized.net",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "backups": [
-   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8",
    "https://i24newsenglish-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8"
+   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8",
    "https://i24newsenglish-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8"
+   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -1763,7 +1767,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "i24NEWS צרפתית (French)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8",
+  "url": "https://i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
   "logo": "assets/logos/i24news_fr.png",
   "badge": "FHD",
   "desc": "שידורי i24NEWS בשפה הצרפתית",
@@ -1771,21 +1775,21 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "fr",
   "iptv": "i24NEWSFrench.il",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "i24NEWS – שרת רשמי",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "i24newsfrench-cdn.encoders.immergo.tv",
    "found": "iptv-org (i24NEWSFrench.il)",
    "web": "✅"
   },
   "backups": [
    "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-   "https://i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
    "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-   "https://i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -2043,7 +2047,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ הספורט ספורט 5 שידור חי (Sport 5 FHD)",
   "category": "ספורט (Sports)",
   "categoryEn": "sports",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
   "logo": "assets/logos/sport5_israel_hd.png",
   "badge": "FHD",
   "desc": "ערוץ הספורט (ספורט 5) – ליגת האלופות, יורוליג, ליגת העל בכדורסל, חדשות הספורט ויציע העיתונות",
@@ -2052,17 +2056,17 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 100,
   "countryHe": "ישראל",
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "backups": [
-   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
   ],
   "fallbackUrls": [
-   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
   ],
   "iptv": "Sport5.il",
   "backupUrls": [
@@ -2105,7 +2109,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ ספורט 5 לייב שידורים חיים (Sport 5 Live FHD)",
   "category": "ספורט (Sports)",
   "categoryEn": "sports",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
   "logo": "assets/logos/sport5_live.png",
   "badge": "FHD",
   "desc": "ספורט 5 לייב – שידורים ישירים סביב השעון, גביע המדינה, כדורסל, כדוריד וענפי ספורט נוספים",
@@ -2115,18 +2119,18 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 102,
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live_hevc/live.livx/playlist.m3u8",
-   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
   ],
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "fallbackUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live_hevc/live.livx/playlist.m3u8",
-   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
   ],
   "iptv": "Sport5Live.il",
   "hamalSlug": "yes-5-live"
@@ -2137,7 +2141,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ ספורט 5 גולד קלאסיקות ספורט (Sport 5 Gold HD)",
   "category": "ספורט (Sports)",
   "categoryEn": "sports",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8",
   "badge": "HD",
   "desc": "ספורט 5 גולד – הרגעים הגדולים בהיסטוריה של הספורט הישראלי והעולמי, משחקי עבר ודוקו",
   "lang": "he",
@@ -2146,18 +2150,18 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/sport5_gold_hd.png",
   "number": 103,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "fallbackUrls": [
-   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8"
   ],
   "iptv": "Sport5Gold.il",
   "backups": [
-   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8"
   ],
   "hamalSlug": "yes-5-gold"
  },
@@ -2222,7 +2226,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ הספורט ONE 1 ליגה ספרדית ואיטלקית FHD",
   "category": "ספורט (Sports)",
   "categoryEn": "sports",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8",
   "logo": "assets/logos/one_hd.png",
   "badge": "FHD",
   "desc": "ערוץ ONE HD – הליגה הספרדית (לה ליגה), הסרייה A האיטלקית ומשחקי הפאר של ריאל מדריד וברצלונה",
@@ -2231,17 +2235,19 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "number": 107,
   "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
   ],
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
   ],
   "iptv": "One.il",
   "hamalSlug": "One-1"
@@ -2252,7 +2258,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ הספורט ONE 2 שידורים ישירים FHD",
   "category": "ספורט (Sports)",
   "categoryEn": "sports",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8",
   "badge": "FHD",
   "desc": "ערוץ ONE 2 – שידורים חיים מהליגה הספרדית, הליגה האיטלקית וגביעים אירופיים",
   "lang": "he",
@@ -2261,17 +2267,19 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/one_2_hd.png",
   "number": 108,
   "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8"
   ],
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8"
   ],
   "iptv": "One2.il",
   "hamalSlug": "one-2"
@@ -2383,26 +2391,26 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ סברי מרנן (FreeTV)",
   "category": "סרטים וסדרות (Movies & Series)",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8",
+  "url": "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8",
   "lang": "he",
   "badge": "FHD",
   "desc": "כל העונות והפרקים של סברי מרנן ברצף 24/7 – ערוץ חינמי של קשת ו-FreeTV",
   "logo": "assets/logos/keshet12.png",
   "number": 156,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "קשת – ה-CDN של mako (עם הרשאת צפייה של mako)",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "mako-streaming.akamaized.net",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "backups": [
-   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -7599,9 +7607,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "number": 501,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2246979/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2248982/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
   "fallbackUrls": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2248982/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2244718/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2244719/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2244720/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -7611,10 +7618,10 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/1_ygac97dd/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_y8emnwxk/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_wy8yk2x8/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_6hu0lscj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_6hu0lscj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2246979/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
   ],
   "backups": [
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2248982/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2244718/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2244719/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2244720/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -7624,7 +7631,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/1_ygac97dd/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_y8emnwxk/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
    "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_wy8yk2x8/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_6hu0lscj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_6hu0lscj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2246979/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
   ],
   "logo": "assets/logos/vod_checkout.png",
   "badge": "VOD",

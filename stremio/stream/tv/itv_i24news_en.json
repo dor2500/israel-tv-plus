@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "ישראל TV+\n[FHD ראשי]",
-      "title": "i24NEWS English\n📡 FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
-      "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8",
+      "title": "i24NEWS English\n📡 i24NEWS – CDN Akamai של השידור הרשמי\n✅ שידור רשמי ישיר",
+      "url": "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8",
       "behaviorHints": {
         "bingeGroup": "itv-live"
       }

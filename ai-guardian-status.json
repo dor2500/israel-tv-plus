@@ -1,29 +1,109 @@
 {
-  "updatedAt": "2026-12-02T13:46:46.934095+00:00",
+  "updatedAt": "2026-12-02T13:53:07.041081+00:00",
   "total": 403,
-  "healthy": 399,
-  "promoted": 4,
-  "failed": 4,
+  "healthy": 342,
+  "promoted": 19,
+  "failed": 61,
   "failedChannels": [
     {
-      "id": "comedy_channel_freetv",
-      "name": "ערוץ הקומדיה הישראלי HD",
-      "err": "HTTP Error 404: Not Found"
+      "id": "home_design_israel_hd",
+      "name": "ערוץ בית ועיצוב ישראלי HD",
+      "err": "HTTP Error 403: Forbidden"
     },
     {
-      "id": "clubbing_tv_uk",
-      "name": "מוזיקה אלקטרונית (Clubbing TV)",
-      "err": "IncompleteRead(138 bytes read)"
+      "id": "keshet12",
+      "name": "קשת 12 FHD",
+      "err": "HTTP Error 403: Forbidden"
     },
     {
-      "id": "cars_tv_hd",
-      "name": "מכוניות על (Cars.TV)",
-      "err": "IncompleteRead(1667 bytes read)"
+      "id": "erez_nehederet_tv",
+      "name": "ערוץ ארץ נהדרת 24/7 HD",
+      "err": "HTTP Error 403: Forbidden"
     },
     {
-      "id": "nasa_tv_plus",
-      "name": "NASA+ Live – חלל בשידור חי",
-      "err": "HTTP Error 404: Not Found"
+      "id": "savri_maranan_tv",
+      "name": "ערוץ סברי מרנן 24/7 HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "foody_il",
+      "name": "ערוץ פודי Foody בישול ישראלי HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "viva_plus_il",
+      "name": "ערוץ ויוה איסטנבול HD (Viva Istanbul)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "viva_israel",
+      "name": "ערוץ ויוה טלנובלות HD (Viva)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "one_doco",
+      "name": "ערוץ ONE דוקו ספורט HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "arutz_hayeladim",
+      "name": "ערוץ הילדים HD (המקום האמיתי)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "logi_tv",
+      "name": "ערוץ לוגי HD (Logi)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "yalduti_tv",
+      "name": "ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "hop_pele_tv",
+      "name": "ערוץ הופ! פלא HD (Hop Pele)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "yoyo_tv",
+      "name": "ערוץ יויו HD (YoYo)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "baby_israel_tv",
+      "name": "ערוץ בייבי ישראל HD (BabyTV)",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "freetv_kids_family_il",
+      "name": "ערוץ סרטי ילדים ומשפחה HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "fomo_tv",
+      "name": "ערוץ FOMO לנוער ורשת HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "yalduti_songs_tv",
+      "name": "ערוץ שירי ילדותי HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "a_plus_kids_il",
+      "name": "ערוץ A+ ילדים HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "stars_kids_il",
+      "name": "ערוץ הכוכבים לילדים ונוער HD",
+      "err": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "beautyz_il",
+      "name": "ערוץ Beautyz אופנה ויופי HD",
+      "err": "HTTP Error 403: Forbidden"
     }
   ],
   "charlton": {
@@ -53,9 +133,24 @@
     }
   },
   "changes": [
-    "vod_hamefakedet: auto-promoted working backup (HTTP Error 404: Not Found)",
-    "vod_zehu_ze: auto-promoted working backup (HTTP Error 404: Not Found)",
-    "vod_rehearsals: auto-promoted working backup (HTTP Error 404: Not Found)",
-    "vod_valley_of_tears: auto-promoted working backup (HTTP Error 404: Not Found)"
+    "channel9: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "reshet13: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "i24news_he: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "channel16: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "channel24: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "junior_tv: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "knesset: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "kan11_subs_il: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "reshet13_subs_il: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "now14_subs_il: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "i24news_en: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "i24news_fr: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "sport5_israel_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "sport5_live_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "sport5_gold_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "one_1_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "one_2_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "savri_maranan: auto-promoted working backup (HTTP Error 403: Forbidden)",
+    "vod_checkout: auto-promoted working backup (HTTP Error 403: Forbidden)"
   ]
 }
