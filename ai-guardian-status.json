@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T13:53:07.041081+00:00",
-  "total": 403,
-  "healthy": 342,
-  "promoted": 19,
-  "failed": 61,
+  "updatedAt": "2026-12-02T15:12:43.178850+00:00",
+  "total": 445,
+  "healthy": 378,
+  "promoted": 0,
+  "failed": 67,
   "failedChannels": [
     {
       "id": "home_design_israel_hd",
@@ -108,49 +108,34 @@
   ],
   "charlton": {
     "sport1_israel": {
-      "live": false,
+      "live": true,
       "primaryHost": "2lacasaba.site",
-      "latencyMs": -1,
-      "liveServers": 0
+      "latencyMs": 1185,
+      "liveServers": 1
     },
     "sport2_israel": {
-      "live": false,
+      "live": true,
       "primaryHost": "2lacasaba.site",
-      "latencyMs": -1,
-      "liveServers": 0
+      "latencyMs": 1057,
+      "liveServers": 1
     },
     "sport3_israel": {
-      "live": false,
+      "live": true,
       "primaryHost": "2lacasaba.site",
-      "latencyMs": -1,
-      "liveServers": 0
+      "latencyMs": 3153,
+      "liveServers": 1
     },
     "sport4_israel": {
-      "live": false,
+      "live": true,
       "primaryHost": "2lacasaba.site",
-      "latencyMs": -1,
-      "liveServers": 0
+      "latencyMs": 1033,
+      "liveServers": 1
     }
   },
   "changes": [
-    "channel9: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "reshet13: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "i24news_he: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "channel16: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "channel24: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "junior_tv: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "knesset: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "kan11_subs_il: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "reshet13_subs_il: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "now14_subs_il: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "i24news_en: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "i24news_fr: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "sport5_israel_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "sport5_live_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "sport5_gold_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "one_1_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "one_2_hd: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "savri_maranan: auto-promoted working backup (HTTP Error 403: Forbidden)",
-    "vod_checkout: auto-promoted working backup (HTTP Error 403: Forbidden)"
+    "sport1_israel: refreshed token on 2lacasaba.site (1185ms)",
+    "sport2_israel: refreshed token on 2lacasaba.site (1057ms)",
+    "sport3_israel: refreshed token on 2lacasaba.site (3153ms)",
+    "sport4_israel: refreshed token on 2lacasaba.site (1033ms)"
   ]
 }
