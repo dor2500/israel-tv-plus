@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_jp_nhk_world_japan",
+    "type": "tv",
+    "name": "781. NHK World-Japan (יפן)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: cdn.pishow.tv\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "יפן"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "יפן"
+  }
+}

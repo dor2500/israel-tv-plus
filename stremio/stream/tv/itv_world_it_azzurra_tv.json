@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "Azzurra TV (איטליה)\n📡 ed05.top-ix.org\n⚠️ ממסר צד שלישי",
+      "url": "https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

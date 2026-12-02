@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "ABC Kids (אוסטרליה)\n📡 c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "url": "https://c.mjh.nz/abc-kids.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_gb_afghanistan_international",
+    "type": "tv",
+    "name": "704. Afghanistan International (בריטניה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: hls.afintl.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "בריטניה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "בריטניה"
+  }
+}

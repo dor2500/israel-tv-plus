@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_fr_brionnais_tv",
+    "type": "tv",
+    "name": "747. Brionnais TV (צרפת)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: stream2.mandarine.media\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "צרפת"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "צרפת"
+  }
+}

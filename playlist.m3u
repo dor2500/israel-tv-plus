@@ -1064,3 +1064,231 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="i24NEWS ערבית ישראל FHD" tvg-chno="688" tvg-logo="" group-title="ערוצי ישראל",i24NEWS ערבית ישראל FHD
 https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="6 Wise Tv (ארה״ב)" tvg-chno="689" tvg-logo="" group-title="ערוצי עולם פופולריים",6 Wise Tv (ארה״ב)
+https://edge.enhdtv.com/8150/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="48 Hours (ארה״ב)" tvg-chno="690" tvg-logo="" group-title="ערוצי עולם פופולריים",48 Hours (ארה״ב)
+https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News Live 1 (ארה״ב)" tvg-chno="691" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC News Live 1 (ארה״ב)
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News Live 6 (ארה״ב)" tvg-chno="692" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC News Live 6 (ארה״ב)
+https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News Live 7 (ארה״ב)" tvg-chno="693" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC News Live 7 (ארה״ב)
+https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News Live 8 (ארה״ב)" tvg-chno="694" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC News Live 8 (ארה״ב)
+https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News Live 9 (ארה״ב)" tvg-chno="695" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC News Live 9 (ארה״ב)
+https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News Live 10 (ארה״ב)" tvg-chno="696" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC News Live 10 (ארה״ב)
+https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABHP TV (ארה״ב)" tvg-chno="697" tvg-logo="" group-title="ערוצי עולם פופולריים",ABHP TV (ארה״ב)
+https://vietprocast.app/hls/abhp/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABN Afghanistan (ארה״ב)" tvg-chno="698" tvg-logo="" group-title="ערוצי עולם פופולריים",ABN Afghanistan (ארה״ב)
+https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABN Africa (ארה״ב)" tvg-chno="699" tvg-logo="" group-title="ערוצי עולם פופולריים",ABN Africa (ארה״ב)
+https://mediaserver.abnvideos.com/streams/abnafrica.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABN Bible Movies (ארה״ב)" tvg-chno="700" tvg-logo="" group-title="ערוצי עולם פופולריים",ABN Bible Movies (ארה״ב)
+https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABN China (ארה״ב)" tvg-chno="701" tvg-logo="" group-title="ערוצי עולם פופולריים",ABN China (ארה״ב)
+https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABN Freedom of Speech (ארה״ב)" tvg-chno="702" tvg-logo="" group-title="ערוצי עולם פופולריים",ABN Freedom of Speech (ארה״ב)
+https://mediaserver.abnvideos.com/streams/freedom_of_speech.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABN I AM (ארה״ב)" tvg-chno="703" tvg-logo="" group-title="ערוצי עולם פופולריים",ABN I AM (ארה״ב)
+https://mediaserver.abnvideos.com/streams/i_am_.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Afghanistan International (בריטניה)" tvg-chno="704" tvg-logo="" group-title="ערוצי עולם פופולריים",Afghanistan International (בריטניה)
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ahlulbayt TV (בריטניה)" tvg-chno="705" tvg-logo="" group-title="ערוצי עולם פופולריים",Ahlulbayt TV (בריטניה)
+https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ATN Bangla UK (בריטניה)" tvg-chno="706" tvg-logo="" group-title="ערוצי עולם פופולריים",ATN Bangla UK (בריטניה)
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC News Europe (בריטניה)" tvg-chno="707" tvg-logo="" group-title="ערוצי עולם פופולריים",BBC News Europe (בריטניה)
+https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC News North America (בריטניה)" tvg-chno="708" tvg-logo="" group-title="ערוצי עולם פופולריים",BBC News North America (בריטניה)
+https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC News South Asia (בריטניה)" tvg-chno="709" tvg-logo="" group-title="ערוצי עולם פופולריים",BBC News South Asia (בריטניה)
+https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC News UK HD (בריטניה)" tvg-chno="710" tvg-logo="" group-title="ערוצי עולם פופולריים",BBC News UK HD (בריטניה)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC One (בריטניה)" tvg-chno="711" tvg-logo="" group-title="ערוצי עולם פופולריים",BBC One (בריטניה)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC Two HD (בריטניה)" tvg-chno="712" tvg-logo="" group-title="ערוצי עולם פופולריים",BBC Two HD (בריטניה)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bloomberg TV EMEA Live Event (בריטניה)" tvg-chno="713" tvg-logo="" group-title="ערוצי עולם פופולריים",Bloomberg TV EMEA Live Event (בריטניה)
+https://bloomberg.com/media-manifest/streams/eu-event.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Az Star TV (קנדה)" tvg-chno="714" tvg-logo="" group-title="ערוצי עולם פופולריים",Az Star TV (קנדה)
+https://live.livestreamtv.ca/azstar/ngrp:azstar/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Azan TV (קנדה)" tvg-chno="715" tvg-logo="" group-title="ערוצי עולם פופולריים",Azan TV (קנדה)
+https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="C Malayalam TV (קנדה)" tvg-chno="716" tvg-logo="" group-title="ערוצי עולם פופולריים",C Malayalam TV (קנדה)
+https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal Savoir (קנדה)" tvg-chno="717" tvg-logo="" group-title="ערוצי עולם פופולריים",Canal Savoir (קנדה)
+https://hls.savoir.media/live/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC News Network (קנדה)" tvg-chno="718" tvg-logo="" group-title="ערוצי עולם פופולריים",CBC News Network (קנדה)
+https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CityNews Calgary (קנדה)" tvg-chno="719" tvg-logo="" group-title="ערוצי עולם פופולריים",CityNews Calgary (קנדה)
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CityNews Edmonton (קנדה)" tvg-chno="720" tvg-logo="" group-title="ערוצי עולם פופולריים",CityNews Edmonton (קנדה)
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CityNews Toronto (קנדה)" tvg-chno="721" tvg-logo="" group-title="ערוצי עולם פופולריים",CityNews Toronto (קנדה)
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CityNews Vancouver (קנדה)" tvg-chno="722" tvg-logo="" group-title="ערוצי עולם פופולריים",CityNews Vancouver (קנדה)
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CP24 (קנדה)" tvg-chno="723" tvg-logo="" group-title="ערוצי עולם פופולריים",CP24 (קנדה)
+https://tvsen6.aynaott.com/cp24/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="10 Bold Adelaide (אוסטרליה)" tvg-chno="724" tvg-logo="" group-title="ערוצי עולם פופולריים",10 Bold Adelaide (אוסטרליה)
+https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC Entertains (אוסטרליה)" tvg-chno="725" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC Entertains (אוסטרליה)
+https://c.mjh.nz/abc-me.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC Kids (אוסטרליה)" tvg-chno="726" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC Kids (אוסטרליה)
+https://c.mjh.nz/abc-kids.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News (אוסטרליה)" tvg-chno="727" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC News (אוסטרליה)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV ACT (אוסטרליה)" tvg-chno="728" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV ACT (אוסטרליה)
+https://c.mjh.nz/abc-act.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV NSW (אוסטרליה)" tvg-chno="729" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV NSW (אוסטרליה)
+https://c.mjh.nz/abc-nsw.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV QLD (אוסטרליה)" tvg-chno="730" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV QLD (אוסטרליה)
+https://c.mjh.nz/abc-qld.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV SA (אוסטרליה)" tvg-chno="731" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV SA (אוסטרליה)
+https://c.mjh.nz/abc-sa.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV VIC (אוסטרליה)" tvg-chno="732" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV VIC (אוסטרליה)
+https://c.mjh.nz/abc-vic.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Action (צרפת)" tvg-chno="733" tvg-logo="" group-title="ערוצי עולם פופולריים",Action (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ADN TV+ (צרפת)" tvg-chno="734" tvg-logo="" group-title="ערוצי עולם פופולריים",ADN TV+ (צרפת)
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Africa 24 (צרפת)" tvg-chno="735" tvg-logo="" group-title="ערוצי עולם פופולריים",Africa 24 (צרפת)
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Africa 24 English (צרפת)" tvg-chno="736" tvg-logo="" group-title="ערוצי עולם פופולריים",Africa 24 English (צרפת)
+https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Africa 24 Sport (צרפת)" tvg-chno="737" tvg-logo="" group-title="ערוצי עולם פופולריים",Africa 24 Sport (צרפת)
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Africanews English (צרפת)" tvg-chno="738" tvg-logo="" group-title="ערוצי עולם פופולריים",Africanews English (צרפת)
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Africanews French (צרפת)" tvg-chno="739" tvg-logo="" group-title="ערוצי עולם פופולריים",Africanews French (צרפת)
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Animaux (צרפת)" tvg-chno="740" tvg-logo="" group-title="ערוצי עולם פופולריים",Animaux (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="arte (צרפת)" tvg-chno="741" tvg-logo="" group-title="ערוצי עולם פופולריים",arte (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Automoto la chaine (צרפת)" tvg-chno="742" tvg-logo="" group-title="ערוצי עולם פופולריים",Automoto la chaine (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BFM2 (צרפת)" tvg-chno="743" tvg-logo="" group-title="ערוצי עולם פופולריים",BFM2 (צרפת)
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BFM Business (צרפת)" tvg-chno="744" tvg-logo="" group-title="ערוצי עולם פופולריים",BFM Business (צרפת)
+https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BFM Lyon (צרפת)" tvg-chno="745" tvg-logo="" group-title="ערוצי עולם פופולריים",BFM Lyon (צרפת)
+https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BFM TV (צרפת)" tvg-chno="746" tvg-logo="" group-title="ערוצי עולם פופולריים",BFM TV (צרפת)
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brionnais TV (צרפת)" tvg-chno="747" tvg-logo="" group-title="ערוצי עולם פופולריים",Brionnais TV (צרפת)
+https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Adventure Earth (גרמניה)" tvg-chno="748" tvg-logo="" group-title="ערוצי עולם פופולריים",Adventure Earth (גרמניה)
+https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Alex Berlin (גרמניה)" tvg-chno="749" tvg-logo="" group-title="ערוצי עולם פופולריים",Alex Berlin (גרמניה)
+https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Allgäu TV (גרמניה)" tvg-chno="750" tvg-logo="" group-title="ערוצי עולם פופולריים",Allgäu TV (גרמניה)
+https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ARD-alpha (גרמניה)" tvg-chno="751" tvg-logo="" group-title="ערוצי עולם פופולריים",ARD-alpha (גרמניה)
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Augsburg TV (גרמניה)" tvg-chno="752" tvg-logo="" group-title="ערוצי עולם פופולריים",Augsburg TV (גרמניה)
+https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Autentic History (גרמניה)" tvg-chno="753" tvg-logo="" group-title="ערוצי עולם פופולריים",Autentic History (גרמניה)
+https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Autentic Travel (גרמניה)" tvg-chno="754" tvg-logo="" group-title="ערוצי עולם פופולריים",Autentic Travel (גרמניה)
+https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bibel TV (גרמניה)" tvg-chno="755" tvg-logo="" group-title="ערוצי עולם פופולריים",Bibel TV (גרמניה)
+https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bibel TV Impuls (גרמניה)" tvg-chno="756" tvg-logo="" group-title="ערוצי עולם פופולריים",Bibel TV Impuls (גרמניה)
+https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BurrianaTeVe (ספרד)" tvg-chno="757" tvg-logo="" group-title="ערוצי עולם פופולריים",BurrianaTeVe (ספרד)
+https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="7 TeleValencia (ספרד)" tvg-chno="758" tvg-logo="" group-title="ערוצי עולם פופולריים",7 TeleValencia (ספרד)
+https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="7TV (ספרד)" tvg-chno="759" tvg-logo="" group-title="ערוצי עולם פופולריים",7TV (ספרד)
+https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="8 La Marina TV (ספרד)" tvg-chno="760" tvg-logo="" group-title="ערוצי עולם פופולריים",8 La Marina TV (ספרד)
+https://streaming005.gestec-video.com/hls/canal24.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="24 Horas (ספרד)" tvg-chno="761" tvg-logo="" group-title="ערוצי עולם פופולריים",24 Horas (ספרד)
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="28 kanala (ספרד)" tvg-chno="762" tvg-logo="" group-title="ערוצי עולם פופולריים",28 kanala (ספרד)
+https://streaming.28kanala.eus/hls/z.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A Punt (ספרד)" tvg-chno="763" tvg-logo="" group-title="ערוצי עולם פופולריים",A Punt (ספרד)
+https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Activa TV (ספרד)" tvg-chno="764" tvg-logo="" group-title="ערוצי עולם פופולריים",Activa TV (ספרד)
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Arabí TV (ספרד)" tvg-chno="765" tvg-logo="" group-title="ערוצי עולם פופולריים",Arabí TV (ספרד)
+https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Atlantico Television (ספרד)" tvg-chno="766" tvg-logo="" group-title="ערוצי עולם פופולריים",Atlantico Television (ספרד)
+https://live.atlanticotelevision.com/hls/hi/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BCN Gospel TV HD (ספרד)" tvg-chno="767" tvg-logo="" group-title="ערוצי עולם פופולריים",BCN Gospel TV HD (ספרד)
+https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bon Dia TV (ספרד)" tvg-chno="768" tvg-logo="" group-title="ערוצי עולם פופולריים",Bon Dia TV (ספרד)
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A2i TV (איטליה)" tvg-chno="769" tvg-logo="" group-title="ערוצי עולם פופולריים",A2i TV (איטליה)
+https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ACI Sport TV (איטליה)" tvg-chno="770" tvg-logo="" group-title="ערוצי עולם פופולריים",ACI Sport TV (איטליה)
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Alto Adige TV (איטליה)" tvg-chno="771" tvg-logo="" group-title="ערוצי עולם פופולריים",Alto Adige TV (איטליה)
+https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Antenna 2 TV (איטליה)" tvg-chno="772" tvg-logo="" group-title="ערוצי עולם פופולריים",Antenna 2 TV (איטליה)
+https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Antenna Sicilia (איטליה)" tvg-chno="773" tvg-logo="" group-title="ערוצי עולם פופולריים",Antenna Sicilia (איטליה)
+https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aurora Arte (איטליה)" tvg-chno="774" tvg-logo="" group-title="ערוצי עולם פופולריים",Aurora Arte (איטליה)
+https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Azzurra TV (איטליה)" tvg-chno="775" tvg-logo="" group-title="ערוצי עולם פופולריים",Azzurra TV (איטליה)
+https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BeJoy.kids (איטליה)" tvg-chno="776" tvg-logo="" group-title="ערוצי עולם פופולריים",BeJoy.kids (איטליה)
+https://stream.paroledivita.org/bejoy.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bike Channel HD (איטליה)" tvg-chno="777" tvg-logo="" group-title="ערוצי עולם פופולריים",Bike Channel HD (איטליה)
+https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Boing HD (איטליה)" tvg-chno="778" tvg-logo="" group-title="ערוצי עולם פופולריים",Boing HD (איטליה)
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bom Channel (איטליה)" tvg-chno="779" tvg-logo="" group-title="ערוצי עולם פופולריים",Bom Channel (איטליה)
+https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NHK General TV JOJG-DTV (יפן)" tvg-chno="780" tvg-logo="" group-title="ערוצי עולם פופולריים",NHK General TV JOJG-DTV (יפן)
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NHK World-Japan (יפן)" tvg-chno="781" tvg-logo="" group-title="ערוצי עולם פופולריים",NHK World-Japan (יפן)
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NHK World-Japan HD (יפן)" tvg-chno="782" tvg-logo="" group-title="ערוצי עולם פופולריים",NHK World-Japan HD (יפן)
+https://freem3u.xyz/api/live/play.m3u8?vid=106
+#EXTINF:-1 tvg-id="" tvg-name="QVC (יפן)" tvg-chno="783" tvg-logo="" group-title="ערוצי עולם פופולריים",QVC (יפן)
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sakuranbo TV (יפן)" tvg-chno="784" tvg-logo="" group-title="ערוצי עולם פופולריים",Sakuranbo TV (יפן)
+https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV-U Yamagata (יפן)" tvg-chno="785" tvg-logo="" group-title="ערוצי עולם פופולריים",TV-U Yamagata (יפן)
+https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Weathernews (יפן)" tvg-chno="786" tvg-logo="" group-title="ערוצי עולם פופולריים",Weathernews (יפן)
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="YTS Yamagata TV (יפן)" tvg-chno="787" tvg-logo="" group-title="ערוצי עולם פופולריים",YTS Yamagata TV (יפן)
+https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Arirang TV UN (קוריאה)" tvg-chno="788" tvg-logo="" group-title="ערוצי עולם פופולריים",Arirang TV UN (קוריאה)
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BTN TV (קוריאה)" tvg-chno="789" tvg-logo="" group-title="ערוצי עולם פופולריים",BTN TV (קוריאה)
+https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CJ OnStyle (קוריאה)" tvg-chno="790" tvg-logo="" group-title="ערוצי עולם פופולריים",CJ OnStyle (קוריאה)
+https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CJ OnStyle Plus (קוריאה)" tvg-chno="791" tvg-logo="" group-title="ערוצי עולם פופולריים",CJ OnStyle Plus (קוריאה)
+https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="EBS+ 1 (קוריאה)" tvg-chno="792" tvg-logo="" group-title="ערוצי עולם פופולריים",EBS+ 1 (קוריאה)
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="EBS+ 2 (קוריאה)" tvg-chno="793" tvg-logo="" group-title="ערוצי עולם פופולריים",EBS+ 2 (קוריאה)
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FGTV (קוריאה)" tvg-chno="794" tvg-logo="" group-title="ערוצי עולם פופולריים",FGTV (קוריאה)
+https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gongyoung Shopping (קוריאה)" tvg-chno="795" tvg-logo="" group-title="ערוצי עולם פופולריים",Gongyoung Shopping (קוריאה)
+https://etv.publichs.com/live5.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GS My Shop (קוריאה)" tvg-chno="796" tvg-logo="" group-title="ערוצי עולם פופולריים",GS My Shop (קוריאה)
+https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GS Shop (קוריאה)" tvg-chno="797" tvg-logo="" group-title="ערוצי עולם פופולריים",GS Shop (קוריאה)
+https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GugakTV 국악방송 (קוריאה)" tvg-chno="798" tvg-logo="" group-title="ערוצי עולם פופולריים",GugakTV 국악방송 (קוריאה)
+https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Home & Shopping (קוריאה)" tvg-chno="799" tvg-logo="" group-title="ערוצי עולם פופולריים",Home & Shopping (קוריאה)
+https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Hyundai Home Shopping (קוריאה)" tvg-chno="800" tvg-logo="" group-title="ערוצי עולם פופולריים",Hyundai Home Shopping (קוריאה)
+https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Hyundai Home Shopping Plus (קוריאה)" tvg-chno="801" tvg-logo="" group-title="ערוצי עולם פופולריים",Hyundai Home Shopping Plus (קוריאה)
+https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Korea TV (קוריאה)" tvg-chno="802" tvg-logo="" group-title="ערוצי עולם פופולריים",Korea TV (קוריאה)
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8

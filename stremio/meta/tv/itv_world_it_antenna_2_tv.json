@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_it_antenna_2_tv",
+    "type": "tv",
+    "name": "772. Antenna 2 TV (איטליה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 58f12ffd2447a.streamlock.net\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "איטליה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "איטליה"
+  }
+}

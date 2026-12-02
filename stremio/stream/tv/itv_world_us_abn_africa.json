@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "ABN Africa (ארה״ב)\n📡 mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+      "url": "https://mediaserver.abnvideos.com/streams/abnafrica.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_us_abc_news_live_6",
+    "type": "tv",
+    "name": "692. ABC News Live 6 (ארה״ב)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "ארה״ב"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ארה״ב"
+  }
+}

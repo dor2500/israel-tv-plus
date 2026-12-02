@@ -1,15 +1,31 @@
 {
-  "version": "4.8.109",
-  "code": 202612021730,
-  "app": 40909,
+  "version": "4.8.110",
+  "code": 202612022027,
+  "app": 40910,
   "shell": 3,
   "date": "2026-12-02",
   "notes": [
-    "🇮🇱 שחזור והוספת 87 ערוצים ישראליים חיים ומאומתים (532 ערוצים סה\"כ!):",
-    "הוחזרו ואומתו בשידור חי 83 ערוצי פרטנר TV / סלקום / HOT / yes (HOT 3, HOT HBO, HOT סינמה 1–5, yes TV אקשן/דרמה/קומדיה, yes קולנוע ישראלי/אקשן/דרמה/קומדיה/ילדים, HOT בידור, HOT 8, yes דוקו, ערוץ ההומור, ערוץ הריאליטי, הופ!, לולי, דיסני, ניקלודיאון, ניק ג׳וניור, טין ניק, זום, ויוה פרימיום, הערוץ הים תיכוני, נשיונל ג׳יאוגרפיק, דיסקברי, היסטוריה, ספורט 6 ועוד).",
-    "נוספו עוד 4 ערוצים ישראליים חיים: ספורט 5 מקס HD (5MAX), ONE Edge אקסטרים HD, ערוץ 16 ישראל HD ו-i24NEWS ערבית FHD."
+    "🤖 צוות הבוטים AI (4 סוכנים אוטונומיים באפליקציה) + 114 ערוצי עולם מאומתים (646 ערוצים סה\"כ!):",
+    "צוות הבוטים AI (openAiBotsOverlay):",
+    "🛡️ בוט שומר צ׳רלטון ורשת: סריקה חיה של צ׳רלטון 1–4 ישירות מהדפדפן.",
+    "🎛️ בוט Auto-Surf DJ: זפזופ אוטומטי חכם בין ערוצי ספורט, חדשות, סרטים או ישראל כל 12 שניות.",
+    "📺 בוט גילוי ערוצים (AI Discovery): חשיפת ערוצים ישראליים שעדיין לא צפית בהם.",
+    "⏰ בוט תזכורות EPG: קביעת תזכורות לשידורים קרובים עם התראה ומעבר אוטומטי כשהתוכנית מתחילה.",
+    "נוספו 114 ערוצים חיים ומאומתים מארה״ב, בריטניה, קנדה, אוסטרליה, צרפת, גרמניה, ספרד, איטליה, יפן וקוריאה (סה״כ 646 ערוצים)."
   ],
   "history": [
+    {
+      "version": "4.8.110",
+      "notes": [
+        "🤖 צוות הבוטים AI (4 סוכנים אוטונומיים באפליקציה) + 114 ערוצי עולם מאומתים (646 ערוצים סה\"כ!):",
+        "צוות הבוטים AI (openAiBotsOverlay):",
+        "🛡️ בוט שומר צ׳רלטון ורשת: סריקה חיה של צ׳רלטון 1–4 ישירות מהדפדפן.",
+        "🎛️ בוט Auto-Surf DJ: זפזופ אוטומטי חכם בין ערוצי ספורט, חדשות, סרטים או ישראל כל 12 שניות.",
+        "📺 בוט גילוי ערוצים (AI Discovery): חשיפת ערוצים ישראליים שעדיין לא צפית בהם.",
+        "⏰ בוט תזכורות EPG: קביעת תזכורות לשידורים קרובים עם התראה ומעבר אוטומטי כשהתוכנית מתחילה.",
+        "נוספו 114 ערוצים חיים ומאומתים מארה״ב, בריטניה, קנדה, אוסטרליה, צרפת, גרמניה, ספרד, איטליה, יפן וקוריאה (סה״כ 646 ערוצים)."
+      ]
+    },
     {
       "version": "4.8.109",
       "notes": [
@@ -223,53 +239,44 @@
         "בקרות נגן מתקדמות: בורר פסי קול (Audio Tracks), התאמת אזור בטוח (Overscan), עיצוב וסנכרון כתוביות (גודל, שקיפות רקע, הסטת זמן), ואבחון שידור ושרת חי (Diagnostics).",
         "מנהל תקינות מקורות והצמדת שרתים: בדיקת תקינות ערוצים ורשימות M3U מתוך ההגדרות, והצמדת שרת מועדף לכל ערוץ."
       ]
-    },
-    {
-      "version": "4.8.85",
-      "notes": [
-        "עיצוב Aurora Cinema חדש לכל הממשק:",
-        "פלטת צבעים חדשה (Aurora – כחול-תכלת חשמלי וסגול עמוק) כברירת מחדל במקום האפור המונוכרומטי.",
-        "רקע אווירה, סרגלים וקטגוריות בזכוכית כהה, באנר Hero משודרג, כרטיסי ערוצים עם הילת פוקוס זוהרת, תיבת EPG מזוגגת וסרגל OSD צף בנגן.",
-        "חבילות התקנה חתומות ומעודכנות לכל הפלטפורמות (Android, Android TV, Wear OS, webOS, Tizen, Windows, Kodi, Home Assistant)."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.8.109",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.109/IsraelTVPlus-android.apk"
+      "version": "4.8.110",
+      "app": 40910,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.8.109",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.109/IsraelTVPlus-windows-setup.exe"
+      "version": "4.8.110",
+      "app": 40910,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.8.109",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.109/com.israeltv.plus_all.ipk",
+      "version": "4.8.110",
+      "app": 40910,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.8.109",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.109/IsraelTVPlus-tizen-project.zip"
+      "version": "4.8.110",
+      "app": 40910,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.8.109",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.109/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.8.110",
+      "app": 40910,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.8.109",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.109/IsraelTVPlus-linux-x64.zip"
+      "version": "4.8.110",
+      "app": 40910,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.8.109",
-      "app": 1040909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.109/IsraelTVPlus-wearos.apk"
+      "version": "4.8.110",
+      "app": 1040910,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-wearos.apk"
     }
   }
 }

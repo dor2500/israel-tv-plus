@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_ca_cbc_news_network",
+    "type": "tv",
+    "name": "718. CBC News Network (קנדה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: aka-live1050.delivery.roku.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "קנדה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "קנדה"
+  }
+}

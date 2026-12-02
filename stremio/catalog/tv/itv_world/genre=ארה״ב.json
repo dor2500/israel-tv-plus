@@ -1,0 +1,184 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_us_6_wise_tv",
+      "type": "tv",
+      "name": "689. 6 Wise Tv (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: edge.enhdtv.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_48_hours",
+      "type": "tv",
+      "name": "690. 48 Hours (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: dai.google.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abc_news_live_1",
+      "type": "tv",
+      "name": "691. ABC News Live 1 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abc_news_live_6",
+      "type": "tv",
+      "name": "692. ABC News Live 6 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abc_news_live_7",
+      "type": "tv",
+      "name": "693. ABC News Live 7 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abc_news_live_8",
+      "type": "tv",
+      "name": "694. ABC News Live 8 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abc_news_live_9",
+      "type": "tv",
+      "name": "695. ABC News Live 9 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abc_news_live_10",
+      "type": "tv",
+      "name": "696. ABC News Live 10 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abhp_tv",
+      "type": "tv",
+      "name": "697. ABHP TV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: vietprocast.app\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abn_afghanistan",
+      "type": "tv",
+      "name": "698. ABN Afghanistan (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abn_africa",
+      "type": "tv",
+      "name": "699. ABN Africa (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abn_bible_movies",
+      "type": "tv",
+      "name": "700. ABN Bible Movies (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abn_china",
+      "type": "tv",
+      "name": "701. ABN China (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abn_freedom_of_speech",
+      "type": "tv",
+      "name": "702. ABN Freedom of Speech (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_abn_i_am",
+      "type": "tv",
+      "name": "703. ABN I AM (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_it_azzurra_tv",
+    "type": "tv",
+    "name": "775. Azzurra TV (איטליה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: ed05.top-ix.org\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "איטליה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "איטליה"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_gb_ahlulbayt_tv",
+    "type": "tv",
+    "name": "705. Ahlulbayt TV (בריטניה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: cd198.anystream.uk\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "בריטניה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "בריטניה"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_kr_gs_shop",
+    "type": "tv",
+    "name": "797. GS Shop (קוריאה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: gstv-gsshop.gsshop.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "קוריאה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "קוריאה"
+  }
+}

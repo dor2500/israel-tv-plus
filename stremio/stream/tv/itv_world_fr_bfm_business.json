@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "BFM Business (צרפת)\n📡 live-cdn-stream-euw1.bfmb.bct.nextradiotv.com\n⚠️ ממסר צד שלישי",
+      "url": "https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

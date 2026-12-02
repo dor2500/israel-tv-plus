@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_us_abn_freedom_of_speech",
+    "type": "tv",
+    "name": "702. ABN Freedom of Speech (ארה״ב)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "ארה״ב"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ארה״ב"
+  }
+}

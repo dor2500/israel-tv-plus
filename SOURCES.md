@@ -1,6 +1,6 @@
 # מקורות – מאיפה מגיע כל ערוץ
 
-נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **532** פריטים: 396 ערוצי טלוויזיה, 136 תחנות רדיו, 0 אפליקציות/שירותים.
+נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **646** פריטים: 510 ערוצי טלוויזיה, 136 תחנות רדיו, 0 אפליקציות/שירותים.
 
 ## איך הערוצים נאספו ונבדקו
 
@@ -20,7 +20,7 @@
 - **236 שידורים רשמיים** – מהשרתים של הגוף המשדר עצמו או של המפיץ שלו (כאן, 13, 14, i24NEWS, גלי צה"ל, תחנות הרדיו, DW, אל-ג'זירה...).
 - **103 ערוצי FAST** – ערוצים חינמיים עם פרסומות שהבעלים מפיצים בעצמם (Pluto TV, BabyFirst, LEGO, Baby Shark...).
 - **0 ערוצים מהעולם** – שידורים פתוחים מהמאגר הציבורי iptv-org (ייבוא אוטומטי, `tools/import_iptv.py`): כל אחד נבדק שהוא משדר ושיש בו תמונה, ללא ערוצים שדורשים מנוי/כתובת מיוחדת. רובם מהשרתים של הערוצים עצמם, אבל הבעלים לא נבדקו אחד-אחד.
-- **154 ממסרי צד שלישי** – בעיקר `stream.mcquack.net` (0 ערוצים). אלה **אינם** השרתים של הערוצים: אתר חיצוני קולט את השידור ומפיץ אותו מחדש. בהם נמצאים גם ערוצים בתשלום (HOT, yes, viju/TV1000, ערוצי ספורט) – סביר מאוד שההפצה הזו **ללא רישיון** מבעלי הזכויות, והם עלולים להיעלם בכל רגע. ההחלטה אם להשאיר אותם היא שלך; הסקריפטים לא מוסיפים ממסרים חדשים של ערוצים בתשלום.
+- **268 ממסרי צד שלישי** – בעיקר `stream.mcquack.net` (0 ערוצים). אלה **אינם** השרתים של הערוצים: אתר חיצוני קולט את השידור ומפיץ אותו מחדש. בהם נמצאים גם ערוצים בתשלום (HOT, yes, viju/TV1000, ערוצי ספורט) – סביר מאוד שההפצה הזו **ללא רישיון** מבעלי הזכויות, והם עלולים להיעלם בכל רגע. ההחלטה אם להשאיר אותם היא שלך; הסקריפטים לא מוסיפים ממסרים חדשים של ערוצים בתשלום.
 - **שירותי המנויים** (פרטנר, סלקום, STING, yes, HOT) – אין בפרויקט שום שידור שלהם; הכרטיס רק פותח את האפליקציה/האתר הרשמי, וצפייה דורשת מנוי.
 
 > הסיווג רשמי / FAST / ממסר נקבע לפי שם השרת שממנו מגיע השידור (למשל CDN של הגוף המשדר), ולא אושר מול כל גוף משדר בנפרד.
@@ -35,20 +35,27 @@
 | `jmp2.uk` | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | 41 |
 | `r.il.cdn-redge.media` | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | 24 |
 | `cdn.cybercdn.live` | CyberCDN – ה-CDN של תחנות הרדיו עצמן | ✅ רשמי | 18 |
+| `r.eu.cdn-redge.media` | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 8 |
+| `c.mjh.nz` | c.mjh.nz | ⚠️ ממסר צד שלישי | 7 |
 | `playerservices.streamtheworld.com` | Triton StreamTheWorld – מפיץ הרדיו של כאן | ✅ רשמי | 7 |
 | `lotus.stingray.com` | FAST Public CDN | ✅ FAST חינמי | 6 |
+| `abcnews-livestreams.akamaized.net` | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | 6 |
+| `mediaserver.abnvideos.com` | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | 6 |
 | `glzwizzlv.bynetcdn.com` | גלי צה"ל / גלגלצ – CDN רשמי (Bynet) | ✅ רשמי | 6 |
+| `tv-stream-test.daydreamer-json.cc` | iptv-org JP Verified Live | ✅ שידור חי | 5 |
 | `cast.breslevforyou.co.il` | רדיו ברסלב – שרת התחנה | ✅ רשמי | 5 |
 | `2lacasaba.site` | HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי) | ⚠️ ממסר צד שלישי | 4 |
 | `edge1.il.kab.tv` | edge1.il.kab.tv | ⚠️ ממסר צד שלישי | 4 |
 | `cdna.streamgates.net` | StreamGates – ה-CDN של התחנה | ✅ רשמי | 4 |
+| `citynewsregional.akamaized.net` | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | 4 |
 | `d1yd8hohnldm33.cloudfront.net` | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | 3 |
 | `kancdn.medonecdn.net` | כאן – תאגיד השידור (CDN רשמי) | ✅ רשמי | 3 |
 | `kneset.gostreaming.tv` | ערוץ הכנסת – השידור של הכנסת (GoStreaming) | ✅ רשמי | 3 |
 | `skynewsau-live.akamaized.net` | skynewsau-live.akamaized.net | ⚠️ ממסר צד שלישי | 3 |
 | `dash3.antik.sk` | Antik Telecom (סלובקיה), נתיבי test | ⚠️ ממסר צד שלישי | 3 |
 | `edge3.uk.kab.tv` | קבלה לעם – שרת רשמי | ✅ רשמי | 3 |
-| `r.eu.cdn-redge.media` | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 3 |
+| `bloomberg.com` | FAST Public CDN | ✅ FAST חינמי | 3 |
+| `directes-tv-int.3catdirectes.cat` | iptv-org ES Verified Live | ✅ שידור חי | 3 |
 | `live.alarabiya.net` | iptv-org AE Verified Live | ✅ שידור חי | 3 |
 | `jointil.com` | jointil.com | ⚠️ ממסר צד שלישי | 3 |
 | `live.wcdn.co.il` | live.wcdn.co.il | ✅ רשמי | 2 |
@@ -61,10 +68,18 @@
 | `636ffd31f0e12.streamlock.net` | 636ffd31f0e12.streamlock.net | ⚠️ ממסר צד שלישי | 2 |
 | `rgelive.akamaized.net` | ספורט 5 – השידור הרשמי של RGE (Akamai) | ✅ רשמי | 2 |
 | `stream-us-east-1.getpublica.com` | stream-us-east-1.getpublica.com | ⚠️ ממסר צד שלישי | 2 |
+| `dai.google.com` | dai.google.com | ⚠️ ממסר צד שלישי | 2 |
 | `mvg-mv-xumo.otteravision.com` | mvg-mv-xumo.otteravision.com | ⚠️ ממסר צד שלישי | 2 |
 | `a-cdn.klowdtv.com` | FAST Public CDN | ✅ FAST חינמי | 2 |
-| `bloomberg.com` | FAST Public CDN | ✅ FAST חינמי | 2 |
-| `directes-tv-int.3catdirectes.cat` | iptv-org ES Verified Live | ✅ שידור חי | 2 |
+| `boing.akamaized.net` | FAST Public CDN | ✅ FAST חינמי | 2 |
+| `mumbai-edge.smartplaytv.in` | iptv-org IN Verified Live | ✅ שידור חי | 2 |
+| `cdn.pishow.tv` | iptv-org IN Verified Live | ✅ שידור חי | 2 |
+| `amdlive-ch02-ctnd-com.akamaized.net` | iptv-org KR Verified Live | ✅ שידור חי | 2 |
+| `n-5-1.eu.cdn-redge.media` | n-5-1.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 2 |
+| `africa24.vedge.infomaniak.com` | africa24.vedge.infomaniak.com | ⚠️ ממסר צד שלישי | 2 |
+| `cdn-euronews.akamaized.net` | cdn-euronews.akamaized.net | ⚠️ ממסר צד שלישי | 2 |
+| `n-5-2.eu.cdn-redge.media` | n-5-2.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 2 |
+| `ebsonair.ebs.co.kr` | ebsonair.ebs.co.kr | ⚠️ ממסר צד שלישי | 2 |
 | `radio.streamgates.net` | StreamGates – ה-CDN של התחנה | ✅ רשמי | 2 |
 | `media2.93fm.co.il` | קול חי – שרת התחנה | ✅ רשמי | 2 |
 | `icecast.live` | icecast.live | ⚠️ ממסר צד שלישי | 2 |
@@ -107,7 +122,6 @@
 | `bein-xtra-bein.amagi.tv` | bein-xtra-bein.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
 | `d11k1mnrgfposz.cloudfront.net` | d11k1mnrgfposz.cloudfront.net | ⚠️ ממסר צד שלישי | 1 |
 | `amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv` | amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
-| `dai.google.com` | dai.google.com | ⚠️ ממסר צד שלישי | 1 |
 | `vodzong.mjunoon.tv` | Cartoon Network Broadcast Stream | ✅ שידור חי | 1 |
 | `s6.hopslan.com` | Disney Channel Stream | ✅ שידור חי | 1 |
 | `amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv` | amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
@@ -141,7 +155,6 @@
 | `media-tyo.hls.nhkworld.jp` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `d8975dc3.wurl.com` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `fastlive.cctvplus.com` | FAST Public CDN | ✅ FAST חינמי | 1 |
-| `boing.akamaized.net` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `lightning-fnf-samsungaus.amagi.tv` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `sr-live-weigel1.akamaized.net` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `linear-899.frequency.stream` | FAST Public CDN | ✅ FAST חינמי | 1 |
@@ -172,8 +185,6 @@
 | `panel.host-live.com` | panel.host-live.com | ⚠️ ממסר צד שלישי | 1 |
 | `videostream.shockmedia.com.ar` | iptv-org AR Verified Live | ✅ שידור חי | 1 |
 | `mdstrm.com` | iptv-org AR Verified Live | ✅ שידור חי | 1 |
-| `mumbai-edge.smartplaytv.in` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
-| `cdn.pishow.tv` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
 | `7xshreeshyam.akamaized.net` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
 | `stream.ottlive.co.in` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
 | `d3472rjicrodic.cloudfront.net` | iptv-org NL Verified Live | ✅ שידור חי | 1 |
@@ -188,10 +199,73 @@
 | `dash4.antik.sk` | iptv-org DE Verified Live | ✅ שידור חי | 1 |
 | `adriaapp.b-cdn.net` | iptv-org DE Verified Live | ✅ שידור חי | 1 |
 | `hamada.gaki-no-tsukai.stream` | iptv-org JP Verified Live | ✅ שידור חי | 1 |
-| `tv-stream-test.daydreamer-json.cc` | iptv-org JP Verified Live | ✅ שידור חי | 1 |
 | `vod2.abn.co.kr` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
-| `amdlive-ch02-ctnd-com.akamaized.net` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
 | `amdlive-ch01-ctnd-com.akamaized.net` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
+| `edge.enhdtv.com` | edge.enhdtv.com | ⚠️ ממסר צד שלישי | 1 |
+| `vietprocast.app` | vietprocast.app | ⚠️ ממסר צד שלישי | 1 |
+| `hls.afintl.com` | hls.afintl.com | ⚠️ ממסר צד שלישי | 1 |
+| `cd198.anystream.uk` | cd198.anystream.uk | ⚠️ ממסר צד שלישי | 1 |
+| `app.ncare.live` | app.ncare.live | ⚠️ ממסר צד שלישי | 1 |
+| `stream8.cinerama.uz` | Cinerama.uz – ספק IPTV באוזבקיסטן | ⚠️ ממסר צד שלישי | 1 |
+| `tvsen1.aynaott.com` | tvsen1.aynaott.com | ⚠️ ממסר צד שלישי | 1 |
+| `live.livestreamtv.ca` | live.livestreamtv.ca | ⚠️ ממסר צד שלישי | 1 |
+| `dbcanada.sonarbanglatv.com` | dbcanada.sonarbanglatv.com | ⚠️ ממסר צד שלישי | 1 |
+| `2-fss-2.streamhoster.com` | 2-fss-2.streamhoster.com | ⚠️ ממסר צד שלישי | 1 |
+| `hls.savoir.media` | hls.savoir.media | ⚠️ ממסר צד שלישי | 1 |
+| `aka-live1050.delivery.roku.com` | aka-live1050.delivery.roku.com | ⚠️ ממסר צד שלישי | 1 |
+| `tvsen6.aynaott.com` | tvsen6.aynaott.com | ⚠️ ממסר צד שלישי | 1 |
+| `dce3793146fef017.mediapackage.us-west-2.amazonaws.com` | dce3793146fef017.mediapackage.us-west-2.amazonaws.com | ⚠️ ממסר צד שלישי | 1 |
+| `abc-news-dmd-streams-1.akamaized.net` | abc-news-dmd-streams-1.akamaized.net | ⚠️ ממסר צד שלישי | 1 |
+| `d3b73b34o7cvkq.cloudfront.net` | d3b73b34o7cvkq.cloudfront.net | ⚠️ ממסר צד שלישי | 1 |
+| `edge20.vedge.infomaniak.com` | edge20.vedge.infomaniak.com | ⚠️ ממסר צד שלישי | 1 |
+| `d1ib1gsg71oarf.cloudfront.net` | d1ib1gsg71oarf.cloudfront.net | ⚠️ ממסר צד שלישי | 1 |
+| `live-cdn-stream-euw1.bfmb.bct.nextradiotv.com` | live-cdn-stream-euw1.bfmb.bct.nextradiotv.com | ⚠️ ממסר צד שלישי | 1 |
+| `live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com` | live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com | ⚠️ ממסר צד שלישי | 1 |
+| `stream2.mandarine.media` | stream2.mandarine.media | ⚠️ ממסר צד שלישי | 1 |
+| `a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com` | a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com | ⚠️ ממסר צד שלישי | 1 |
+| `alex-stream.rosebud-media.de` | alex-stream.rosebud-media.de | ⚠️ ממסר צד שלישי | 1 |
+| `stream01.welocal.stream` | stream01.welocal.stream | ⚠️ ממסר צד שלישי | 1 |
+| `mcdn.br.de` | mcdn.br.de | ⚠️ ממסר צד שלישי | 1 |
+| `stream02.welocal.stream` | stream02.welocal.stream | ⚠️ ממסר צד שלישי | 1 |
+| `9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com` | 9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com | ⚠️ ממסר צד שלישי | 1 |
+| `cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com` | cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com | ⚠️ ממסר צד שלישי | 1 |
+| `bibint01.iptv-playoutcenter.de` | bibint01.iptv-playoutcenter.de | ⚠️ ממסר צד שלישי | 1 |
+| `bibeltv02.iptv-playoutcenter.de` | bibeltv02.iptv-playoutcenter.de | ⚠️ ממסר צד שלישי | 1 |
+| `stream.burrianateve.com` | stream.burrianateve.com | ⚠️ ממסר צד שלישי | 1 |
+| `play.cdn.enetres.net` | play.cdn.enetres.net | ⚠️ ממסר צד שלישי | 1 |
+| `especial7tv.gestec-video.com` | especial7tv.gestec-video.com | ⚠️ ממסר צד שלישי | 1 |
+| `streaming005.gestec-video.com` | streaming005.gestec-video.com | ⚠️ ממסר צד שלישי | 1 |
+| `streaming.28kanala.eus` | streaming.28kanala.eus | ⚠️ ממסר צד שלישי | 1 |
+| `fastly.live.brightcove.com` | fastly.live.brightcove.com | ⚠️ ממסר צד שלישי | 1 |
+| `streamtv.mediasector.es` | streamtv.mediasector.es | ⚠️ ממסר צד שלישי | 1 |
+| `streamtv2.elitecomunicacion.cloud` | streamtv2.elitecomunicacion.cloud | ⚠️ ממסר צד שלישי | 1 |
+| `live.atlanticotelevision.com` | live.atlanticotelevision.com | ⚠️ ממסר צד שלישי | 1 |
+| `live1.ovalcast.com` | live1.ovalcast.com | ⚠️ ממסר צד שלישי | 1 |
+| `stream.sen-gt.com` | stream.sen-gt.com | ⚠️ ממסר צד שלישי | 1 |
+| `webstream.multistream.it` | webstream.multistream.it | ⚠️ ממסר צד שלישי | 1 |
+| `5f204aff97bee.streamlock.net` | 5f204aff97bee.streamlock.net | ⚠️ ממסר צד שלישי | 1 |
+| `58f12ffd2447a.streamlock.net` | 58f12ffd2447a.streamlock.net | ⚠️ ממסר צד שלישי | 1 |
+| `antennasicilialive.cdn.netrw.it` | antennasicilialive.cdn.netrw.it | ⚠️ ממסר צד שלישי | 1 |
+| `59d7d6f47d7fc.streamlock.net` | 59d7d6f47d7fc.streamlock.net | ⚠️ ממסר צד שלישי | 1 |
+| `ed05.top-ix.org` | ed05.top-ix.org | ⚠️ ממסר צד שלישי | 1 |
+| `stream.paroledivita.org` | stream.paroledivita.org | ⚠️ ממסר צד שלישי | 1 |
+| `018e1901ad234f04ae16388eda6778e5.msvdn.net` | 018e1901ad234f04ae16388eda6778e5.msvdn.net | ⚠️ ממסר צד שלישי | 1 |
+| `5f22d76e220e1.streamlock.net` | 5f22d76e220e1.streamlock.net | ⚠️ ממסר צד שלישי | 1 |
+| `freem3u.xyz` | freem3u.xyz | ⚠️ ממסר צד שלישי | 1 |
+| `d1flvb4iqlercm.cloudfront.net` | d1flvb4iqlercm.cloudfront.net | ⚠️ ממסר צד שלישי | 1 |
+| `rch01e-alive-hls.akamaized.net` | rch01e-alive-hls.akamaized.net | ⚠️ ממסר צד שלישי | 1 |
+| `btn.nowcdn.co.kr` | btn.nowcdn.co.kr | ⚠️ ממסר צד שלישי | 1 |
+| `live-ch1.cjonstyle.net` | live-ch1.cjonstyle.net | ⚠️ ממסר צד שלישי | 1 |
+| `live-ch2.cjonstyle.net` | live-ch2.cjonstyle.net | ⚠️ ממסר צד שלישי | 1 |
+| `fgtvlive.fgtv.com` | fgtvlive.fgtv.com | ⚠️ ממסר צד שלישי | 1 |
+| `etv.publichs.com` | etv.publichs.com | ⚠️ ממסר צד שלישי | 1 |
+| `gstv-myshop.gsshop.com` | gstv-myshop.gsshop.com | ⚠️ ממסר צד שלישי | 1 |
+| `gstv-gsshop.gsshop.com` | gstv-gsshop.gsshop.com | ⚠️ ממסר צד שלישי | 1 |
+| `mgugaklive.nowcdn.co.kr` | mgugaklive.nowcdn.co.kr | ⚠️ ממסר צד שלישי | 1 |
+| `s28.qtcdn.co.kr` | s28.qtcdn.co.kr | ⚠️ ממסר צד שלישי | 1 |
+| `livejj.hyundaihmall.com` | livejj.hyundaihmall.com | ⚠️ ממסר צד שלישי | 1 |
+| `dtvstreaming.hyundaihmall.com` | dtvstreaming.hyundaihmall.com | ⚠️ ממסר צד שלישי | 1 |
+| `hlive.ktv.go.kr` | hlive.ktv.go.kr | ⚠️ ממסר צד שלישי | 1 |
 | `eco-live.mediacast.co.il` | eco99fm – Mediacast (רשמי) | ✅ רשמי | 1 |
 | `102.livecdn.biz` | 102FM – LiveCDN (רשמי) | ✅ רשמי | 1 |
 | `1075.livecdn.biz` | רדיו חיפה – LiveCDN (רשמי) | ✅ רשמי | 1 |
@@ -711,6 +785,125 @@
 | 682 | ABN TV (קוריאה) | iptv-org KR Verified Live | ✅ שידור חי | שידור חי מאומת מקוריאה | ✅ |
 | 683 | Arirang Radio (קוריאה) | iptv-org KR Verified Live | ✅ שידור חי | שידור חי מאומת מקוריאה | ✅ |
 | 684 | Arirang TV (קוריאה) | iptv-org KR Verified Live | ✅ שידור חי | שידור חי מאומת מקוריאה | ✅ |
+
+## 📺 ערוצי עולם פופולריים (World TV)
+
+| # | ערוץ | שרת השידור | סוג | נמצא ב | באתר (דפדפן) |
+|---|---|---|---|---|---|
+| 689 | 6 Wise Tv (ארה״ב) | edge.enhdtv.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 690 | 48 Hours (ארה״ב) | dai.google.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 691 | ABC News Live 1 (ארה״ב) | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 692 | ABC News Live 6 (ארה״ב) | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 693 | ABC News Live 7 (ארה״ב) | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 694 | ABC News Live 8 (ארה״ב) | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 695 | ABC News Live 9 (ארה״ב) | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 696 | ABC News Live 10 (ארה״ב) | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 697 | ABHP TV (ארה״ב) | vietprocast.app | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 698 | ABN Afghanistan (ארה״ב) | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 699 | ABN Africa (ארה״ב) | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 700 | ABN Bible Movies (ארה״ב) | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 701 | ABN China (ארה״ב) | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 702 | ABN Freedom of Speech (ארה״ב) | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 703 | ABN I AM (ארה״ב) | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 704 | Afghanistan International (בריטניה) | hls.afintl.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 705 | Ahlulbayt TV (בריטניה) | cd198.anystream.uk | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 706 | ATN Bangla UK (בריטניה) | app.ncare.live | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 707 | BBC News Europe (בריטניה) | Cinerama.uz – ספק IPTV באוזבקיסטן | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 708 | BBC News North America (בריטניה) | tvsen1.aynaott.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 709 | BBC News South Asia (בריטניה) | mumbai-edge.smartplaytv.in | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 710 | BBC News UK HD (בריטניה) | n-5-1.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 711 | BBC One (בריטניה) | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 712 | BBC Two HD (בריטניה) | n-5-1.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 713 | Bloomberg TV EMEA Live Event (בריטניה) | bloomberg.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 714 | Az Star TV (קנדה) | live.livestreamtv.ca | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 715 | Azan TV (קנדה) | dbcanada.sonarbanglatv.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 716 | C Malayalam TV (קנדה) | 2-fss-2.streamhoster.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 717 | Canal Savoir (קנדה) | hls.savoir.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 718 | CBC News Network (קנדה) | aka-live1050.delivery.roku.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 719 | CityNews Calgary (קנדה) | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 720 | CityNews Edmonton (קנדה) | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 721 | CityNews Toronto (קנדה) | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 722 | CityNews Vancouver (קנדה) | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 723 | CP24 (קנדה) | tvsen6.aynaott.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 724 | 10 Bold Adelaide (אוסטרליה) | dce3793146fef017.mediapackage.us-west-2.amazonaws.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 725 | ABC Entertains (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 726 | ABC Kids (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 727 | ABC News (אוסטרליה) | abc-news-dmd-streams-1.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 728 | ABC TV ACT (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 729 | ABC TV NSW (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 730 | ABC TV QLD (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 731 | ABC TV SA (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 732 | ABC TV VIC (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 733 | Action (צרפת) | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 734 | ADN TV+ (צרפת) | d3b73b34o7cvkq.cloudfront.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 735 | Africa 24 (צרפת) | africa24.vedge.infomaniak.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 736 | Africa 24 English (צרפת) | edge20.vedge.infomaniak.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 737 | Africa 24 Sport (צרפת) | africa24.vedge.infomaniak.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 738 | Africanews English (צרפת) | cdn-euronews.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 739 | Africanews French (צרפת) | cdn-euronews.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 740 | Animaux (צרפת) | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 741 | arte (צרפת) | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 742 | Automoto la chaine (צרפת) | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 743 | BFM2 (צרפת) | d1ib1gsg71oarf.cloudfront.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 744 | BFM Business (צרפת) | live-cdn-stream-euw1.bfmb.bct.nextradiotv.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 745 | BFM Lyon (צרפת) | live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 746 | BFM TV (צרפת) | n-5-2.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 747 | Brionnais TV (צרפת) | stream2.mandarine.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 748 | Adventure Earth (גרמניה) | a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 749 | Alex Berlin (גרמניה) | alex-stream.rosebud-media.de | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 750 | Allgäu TV (גרמניה) | stream01.welocal.stream | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 751 | ARD-alpha (גרמניה) | mcdn.br.de | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 752 | Augsburg TV (גרמניה) | stream02.welocal.stream | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 753 | Autentic History (גרמניה) | 9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 754 | Autentic Travel (גרמניה) | cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 755 | Bibel TV (גרמניה) | bibint01.iptv-playoutcenter.de | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 756 | Bibel TV Impuls (גרמניה) | bibeltv02.iptv-playoutcenter.de | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 757 | BurrianaTeVe (ספרד) | stream.burrianateve.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 758 | 7 TeleValencia (ספרד) | play.cdn.enetres.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 759 | 7TV (ספרד) | especial7tv.gestec-video.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 760 | 8 La Marina TV (ספרד) | streaming005.gestec-video.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 761 | 24 Horas (ספרד) | n-5-2.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 762 | 28 kanala (ספרד) | streaming.28kanala.eus | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 763 | A Punt (ספרד) | fastly.live.brightcove.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 764 | Activa TV (ספרד) | streamtv.mediasector.es | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 765 | Arabí TV (ספרד) | streamtv2.elitecomunicacion.cloud | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 766 | Atlantico Television (ספרד) | live.atlanticotelevision.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 767 | BCN Gospel TV HD (ספרד) | live1.ovalcast.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 768 | Bon Dia TV (ספרד) | directes-tv-int.3catdirectes.cat | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 769 | A2i TV (איטליה) | stream.sen-gt.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 770 | ACI Sport TV (איטליה) | webstream.multistream.it | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 771 | Alto Adige TV (איטליה) | 5f204aff97bee.streamlock.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 772 | Antenna 2 TV (איטליה) | 58f12ffd2447a.streamlock.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 773 | Antenna Sicilia (איטליה) | antennasicilialive.cdn.netrw.it | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 774 | Aurora Arte (איטליה) | 59d7d6f47d7fc.streamlock.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 775 | Azzurra TV (איטליה) | ed05.top-ix.org | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 776 | BeJoy.kids (איטליה) | stream.paroledivita.org | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 777 | Bike Channel HD (איטליה) | 018e1901ad234f04ae16388eda6778e5.msvdn.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 778 | Boing HD (איטליה) | boing.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 779 | Bom Channel (איטליה) | 5f22d76e220e1.streamlock.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 780 | NHK General TV JOJG-DTV (יפן) | tv-stream-test.daydreamer-json.cc | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 781 | NHK World-Japan (יפן) | cdn.pishow.tv | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 782 | NHK World-Japan HD (יפן) | freem3u.xyz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 783 | QVC (יפן) | d1flvb4iqlercm.cloudfront.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 784 | Sakuranbo TV (יפן) | tv-stream-test.daydreamer-json.cc | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 785 | TV-U Yamagata (יפן) | tv-stream-test.daydreamer-json.cc | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 786 | Weathernews (יפן) | rch01e-alive-hls.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 787 | YTS Yamagata TV (יפן) | tv-stream-test.daydreamer-json.cc | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 788 | Arirang TV UN (קוריאה) | amdlive-ch02-ctnd-com.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 789 | BTN TV (קוריאה) | btn.nowcdn.co.kr | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 790 | CJ OnStyle (קוריאה) | live-ch1.cjonstyle.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 791 | CJ OnStyle Plus (קוריאה) | live-ch2.cjonstyle.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 792 | EBS+ 1 (קוריאה) | ebsonair.ebs.co.kr | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 793 | EBS+ 2 (קוריאה) | ebsonair.ebs.co.kr | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 794 | FGTV (קוריאה) | fgtvlive.fgtv.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 795 | Gongyoung Shopping (קוריאה) | etv.publichs.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 796 | GS My Shop (קוריאה) | gstv-myshop.gsshop.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 797 | GS Shop (קוריאה) | gstv-gsshop.gsshop.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 798 | GugakTV 국악방송 (קוריאה) | mgugaklive.nowcdn.co.kr | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 799 | Home & Shopping (קוריאה) | s28.qtcdn.co.kr | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 800 | Hyundai Home Shopping (קוריאה) | livejj.hyundaihmall.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 801 | Hyundai Home Shopping Plus (קוריאה) | dtvstreaming.hyundaihmall.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 802 | Korea TV (קוריאה) | hlive.ktv.go.kr | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 
 ## 📻 רדיו
 

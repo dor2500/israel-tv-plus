@@ -1,0 +1,124 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_gb_afghanistan_international",
+      "type": "tv",
+      "name": "704. Afghanistan International (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: hls.afintl.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_ahlulbayt_tv",
+      "type": "tv",
+      "name": "705. Ahlulbayt TV (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: cd198.anystream.uk\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_atn_bangla_uk",
+      "type": "tv",
+      "name": "706. ATN Bangla UK (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: app.ncare.live\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_news_europe",
+      "type": "tv",
+      "name": "707. BBC News Europe (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: Cinerama.uz – ספק IPTV באוזבקיסטן\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_news_north_america",
+      "type": "tv",
+      "name": "708. BBC News North America (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: tvsen1.aynaott.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_news_south_asia",
+      "type": "tv",
+      "name": "709. BBC News South Asia (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: mumbai-edge.smartplaytv.in\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_news_uk_hd",
+      "type": "tv",
+      "name": "710. BBC News UK HD (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_one",
+      "type": "tv",
+      "name": "711. BBC One (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_two_hd",
+      "type": "tv",
+      "name": "712. BBC Two HD (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bloomberg_tv_emea_live_event",
+      "type": "tv",
+      "name": "713. Bloomberg TV EMEA Live Event (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: bloomberg.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    }
+  ]
+}

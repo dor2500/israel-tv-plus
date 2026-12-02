@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_de_autentic_history",
+    "type": "tv",
+    "name": "753. Autentic History (גרמניה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: 9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "גרמניה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "גרמניה"
+  }
+}

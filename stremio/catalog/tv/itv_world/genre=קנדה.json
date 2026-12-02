@@ -1,0 +1,124 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_ca_az_star_tv",
+      "type": "tv",
+      "name": "714. Az Star TV (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: live.livestreamtv.ca\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_azan_tv",
+      "type": "tv",
+      "name": "715. Azan TV (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: dbcanada.sonarbanglatv.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_c_malayalam_tv",
+      "type": "tv",
+      "name": "716. C Malayalam TV (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: 2-fss-2.streamhoster.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_canal_savoir",
+      "type": "tv",
+      "name": "717. Canal Savoir (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: hls.savoir.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_cbc_news_network",
+      "type": "tv",
+      "name": "718. CBC News Network (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: aka-live1050.delivery.roku.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_citynews_calgary",
+      "type": "tv",
+      "name": "719. CityNews Calgary (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_citynews_edmonton",
+      "type": "tv",
+      "name": "720. CityNews Edmonton (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_citynews_toronto",
+      "type": "tv",
+      "name": "721. CityNews Toronto (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_citynews_vancouver",
+      "type": "tv",
+      "name": "722. CityNews Vancouver (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_cp24",
+      "type": "tv",
+      "name": "723. CP24 (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: tvsen6.aynaott.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    }
+  ]
+}

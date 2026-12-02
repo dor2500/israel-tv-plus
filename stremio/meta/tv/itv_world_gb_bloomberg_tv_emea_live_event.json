@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_gb_bloomberg_tv_emea_live_event",
+    "type": "tv",
+    "name": "713. Bloomberg TV EMEA Live Event (בריטניה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: bloomberg.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "בריטניה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "בריטניה"
+  }
+}

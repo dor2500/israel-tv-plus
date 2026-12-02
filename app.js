@@ -2546,6 +2546,7 @@
           '<button class="wow-lp-card wlp-zap" data-wow="zap"><strong>⚡ זפזופ AI חכם</strong><small>מעבר מיידי לערוץ שה-AI בחר לך</small></button>' +
           '<button class="wow-lp-card wlp-noc" data-wow="noc"><strong>🩺 מוניטור NOC AI</strong><small>ניטור בריאות שידורים וצ׳רלטון חי</small></button>' +
           '<button class="wow-lp-card wlp-sport" data-wow="sports_radar"><strong>⚽ רדאר ספורט AI</strong><small>משחקים, לייב וזמני שידור ספורט</small></button>' +
+          '<button class="wow-lp-card wlp-bots" data-wow="bots"><strong>🤖 צוות הבוטים AI</strong><small>בוט שומר, בוט גילוי, תזכורות ו-DJ</small></button>' +
           '<button class="wow-lp-card wlp-reels" data-wow="reels"><strong>🔥 רילס TV חי</strong><small>זפזופ אנכי בסגנון טיקטוק</small></button>' +
           '<button class="wow-lp-card wlp-wall" data-wow="wall"><strong>🛰️ חמ״ל 4 ערוצים</strong><small>קיר שידורים 2×2 בו-זמנית</small></button>' +
           '<button class="wow-lp-card wlp-globe" data-wow="globe"><strong>🌍 גלובוס 3D חי</strong><small>סובבו את כדור הארץ וצפו</small></button>' +
@@ -2563,6 +2564,7 @@
           else if (act === 'zap') runAiSmartZap();
           else if (act === 'noc') openNocHealthOverlay();
           else if (act === 'sports_radar') openSportsRadarOverlay();
+          else if (act === 'bots') openAiBotsOverlay();
           else if (act === 'reels') openTvReelsOverlay();
           else if (act === 'wall') openCommandWallDialog();
           else if (act === 'globe') openGlobe3dOverlay();
@@ -4192,6 +4194,7 @@
         '<button class="btn dlg-focus cmd-preset-btn wlp-zap" data-wowhub="zap"><strong>⚡ זפזופ AI חכם</strong><small>מעבר מיידי לערוץ שה-AI בחר לך</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-noc" data-wowhub="noc"><strong>🩺 מוניטור NOC AI</strong><small>דשבורד תקינות שידורים, תקלות וצ׳רלטון</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-sport" data-wowhub="sports_radar"><strong>⚽ רדאר ספורט AI</strong><small>כל ערוצי הספורט, מה משודר והשהיה</small></button>' +
+        '<button class="btn dlg-focus cmd-preset-btn wlp-bots" data-wowhub="bots"><strong>🤖 צוות הבוטים AI</strong><small>4 בוטים חכמים: שומר, גילוי, תזכורות ו-DJ</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-reels" data-wowhub="reels"><strong>🔥 רילס TV חי</strong><small>פיד שידורים אנכי בסגנון טיקטוק</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-wall" data-wowhub="wall"><strong>🛰️ חדר בקרה חמ״ל 2×2</strong><small>4 ערוצי חדשות / ספורט במקביל</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-globe" data-wowhub="globe"><strong>🌍 גלובוס שידורים 3D</strong><small>סובבו את כדור הארץ וצפו בשידור חי</small></button>' +
@@ -4218,6 +4221,7 @@
           else if (act === 'zap') runAiSmartZap();
           else if (act === 'noc') openNocHealthOverlay();
           else if (act === 'sports_radar') openSportsRadarOverlay();
+          else if (act === 'bots') openAiBotsOverlay();
           else if (act === 'reels') openTvReelsOverlay();
           else if (act === 'wall') openCommandWallDialog();
           else if (act === 'globe') openGlobe3dOverlay();
@@ -4727,6 +4731,9 @@
       }
       if (/(רדאר ספורט|ספורט עכשיו|איזה משחק)/i.test(q)) {
         return { text: '⚽ פותח את רדאר הספורט החי עם כל ערוצי הספורט, לוח השידורים וזמני התגובה!', recs: [], extra: { label: '⚽ פתח רדאר ספורט AI', fn: openSportsRadarOverlay } };
+      }
+      if (/(בוט|בוטים|תזכורת|אוטומטי|זפזופ אוטומטי)/i.test(q)) {
+        return { text: '🤖 צוות הבוטים AI מוכן לפעולה! בוט שומר צ׳רלטון, בוט גילוי ערוצים, בוט תזכורות EPG ובוט Auto-Surf DJ:', recs: [], extra: { label: '🤖 פתח צוות הבוטים AI', fn: openAiBotsOverlay } };
       }
 
       // 1. Follow-up memory ("הפעל את הראשון", "ומה אחר כך?", "תוסיף למועדפים")
@@ -5606,6 +5613,152 @@
       r.onclick = function () {
         var idx = indexInAll(r.getAttribute('data-cid'));
         if (idx !== -1) { ov.style.display = 'none'; openPlayer(); loadStream(state.all[idx]); }
+      };
+    });
+  }
+
+  // C0c. AI Bot Squad (4 Autonomous In-App Bots: Guardian, Discovery, Reminder, Auto-Surf DJ)
+  var aiReminders = [];
+  var aiReminderTimer = null;
+  var aiAutoSurfTimer = null;
+  function ensureReminderLoop() {
+    if (aiReminderTimer) return;
+    aiReminderTimer = setInterval(function () {
+      var nowSec = Math.floor(Date.now() / 1000);
+      for (var i = aiReminders.length - 1; i >= 0; i--) {
+        var r = aiReminders[i];
+        if (nowSec >= r.atSec) {
+          aiReminders.splice(i, 1);
+          toast('⏰ בוט התזכורות: "' + r.title + '" מתחיל עכשיו ב-' + r.chName + '!');
+          var idx = indexInAll(r.cid);
+          if (idx !== -1 && r.autoSwitch) { openPlayer(); loadStream(state.all[idx]); }
+        }
+      }
+    }, 15000);
+  }
+
+  function openAiBotsOverlay() {
+    ensureReminderLoop();
+    var ov = document.getElementById('wow-bots-overlay');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'wow-bots-overlay';
+      ov.className = 'wai-submodal';
+      document.body.appendChild(ov);
+    }
+    var g = window.ITV_GUARDIAN || {};
+    var recentIds = {};
+    (S.recent || []).forEach(function (id) { recentIds[id] = true; });
+    var allPlayable = (state.all || []).filter(function (c) { return c && c.url && !isApp(c) && !isRadioCh(c); });
+    var hiddenGems = allPlayable.filter(function (c) { return !recentIds[c.id] && c.country === 'IL'; }).slice(0, 6);
+    var upcoming = [];
+    allPlayable.slice(0, 55).forEach(function (c) {
+      var pi = getEpgProgramInfo(c);
+      if (pi && pi.next) upcoming.push({ ch: c, prog: pi.next });
+    });
+    upcoming.sort(function (a, b) { return a.prog[0] - b.prog[0]; });
+
+    ov.innerHTML =
+      '<div class="wai-box wnoc-box">' +
+        '<div class="wai-head"><div><strong>🤖 צוות הבוטים AI (4 סוכנים אוטונומיים)</strong><small>סריקה חיה, גילוי ערוצים, תזכורות שידור וזפזופ אוטומטי</small></div><button class="wai-icon-btn" id="wbots-close">✕</button></div>' +
+        '<div class="wbots-grid">' +
+          '<div class="wbots-card">' +
+            '<h4>🛡️ בוט שומר צ׳רלטון ורשת</h4>' +
+            '<p id="wbot-guard-txt">זמינות אחרונה: ' + (g.uptimePct || 99) + '% · ' + (g.healthy || allPlayable.length) + ' תקינים</p>' +
+            '<button class="wbots-btn" id="wbot-guard-run">⚡ סרוק צ׳רלטון 1–4 עכשיו</button>' +
+          '</div>' +
+          '<div class="wbots-card">' +
+            '<h4>🎛️ בוט Auto-Surf DJ</h4>' +
+            '<p>מזפזפ אוטומטית בין ערוצים חיים כל 12 שניות עד שתעצור</p>' +
+            '<div class="wbots-row">' +
+              '<select id="wbot-surf-cat"><option value="sport">⚽ ספורט</option><option value="news">📰 חדשות</option><option value="movies">🎬 סרטים</option><option value="il">🇮🇱 ישראל</option></select>' +
+              '<button class="wbots-btn" id="wbot-surf-toggle">' + (aiAutoSurfTimer ? '⏹ עצור DJ' : '▶ הפעל DJ') + '</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="wbots-card wbots-wide">' +
+            '<h4>📺 בוט מגלה ערוצים נסתרים (AI Discovery)</h4>' +
+            '<div class="wbots-chips">' +
+              hiddenGems.map(function (c) {
+                return '<button class="wbots-chip" data-play="' + esc(c.id) + '">✨ ' + esc(c.name) + '</button>';
+              }).join('') +
+            '</div>' +
+          '</div>' +
+          '<div class="wbots-card wbots-wide">' +
+            '<h4>⏰ בוט תזכורות שידור (' + aiReminders.length + ' פעילות)</h4>' +
+            '<div class="wbots-rem-list">' +
+              (upcoming.slice(0, 8).map(function (u) {
+                return '<button class="wbots-rem-row" data-cid="' + esc(u.ch.id) + '" data-at="' + u.prog[0] + '" data-title="' + esc(u.prog[2]) + '" data-cname="' + esc(u.ch.name) + '">' +
+                  '<span>🕒 ' + formatEpgTime(u.prog[0]) + '</span><strong>' + esc(u.prog[2]) + '</strong><small>' + esc(u.ch.name) + '</small><b>+ תזכיר לי</b>' +
+                '</button>';
+              }).join('') || '<small>לוח השידורים יופיע כאן מיד עם טעינת ה-EPG.</small>') +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    ov.style.display = 'flex';
+    document.getElementById('wbots-close').onclick = function () { ov.style.display = 'none'; };
+
+    document.getElementById('wbot-guard-run').onclick = function () {
+      var st = document.getElementById('wbot-guard-txt');
+      st.textContent = 'סורק את ערוצי צ׳רלטון 1–4 בזמן אמת...';
+      var ids = ['sport1_israel', 'sport2_israel', 'sport3_israel', 'sport4_israel'];
+      var done = 0, liveCnt = 0;
+      ids.forEach(function (cid) {
+        var idx = indexInAll(cid);
+        if (idx === -1) { done++; return; }
+        fetch(resolveTvnowUrl(state.all[idx].url, state.all[idx]), { mode: 'cors' }).then(function (r) {
+          if (r.ok) liveCnt++;
+        }).catch(function () { }).finally(function () {
+          done++;
+          if (done === ids.length) st.textContent = '✅ סריקה הושלמה: ' + liveCnt + '/4 שרתי צ׳רלטון זמינים ישירות מהדפדפן!';
+        });
+      });
+    };
+
+    document.getElementById('wbot-surf-toggle').onclick = function () {
+      if (aiAutoSurfTimer) {
+        clearInterval(aiAutoSurfTimer); aiAutoSurfTimer = null;
+        this.textContent = '▶ הפעל DJ';
+        toast('⏹ בוט Auto-Surf DJ נעצר');
+        return;
+      }
+      var mode = document.getElementById('wbot-surf-cat').value;
+      var pool = allPlayable.filter(function (c) {
+        if (mode === 'sport') return /(sport|ספורט|one)/i.test((c.name || '') + ' ' + (c.category || ''));
+        if (mode === 'news') return /(חדשות|11|12|13|14|news|i24)/i.test(c.name || '');
+        if (mode === 'movies') return /(סרט|cinema|yes|hot)/i.test((c.name || '') + ' ' + (c.category || ''));
+        return c.country === 'IL';
+      });
+      if (!pool.length) pool = allPlayable;
+      var si = 0;
+      ov.style.display = 'none';
+      openPlayer(); loadStream(pool[0]);
+      aiAutoSurfTimer = setInterval(function () {
+        if (!document.body.classList.contains('playing')) { clearInterval(aiAutoSurfTimer); aiAutoSurfTimer = null; return; }
+        si = (si + 1) % pool.length;
+        toast('🎛️ Auto-Surf DJ: ' + pool[si].name);
+        loadStream(pool[si]);
+      }, 12000);
+      toast('🎛️ בוט Auto-Surf DJ הופעל! מחליף ערוץ כל 12 שניות');
+    };
+
+    Array.prototype.forEach.call(ov.querySelectorAll('.wbots-chip[data-play]'), function (b) {
+      b.onclick = function () {
+        var idx = indexInAll(b.getAttribute('data-play'));
+        if (idx !== -1) { ov.style.display = 'none'; openPlayer(); loadStream(state.all[idx]); }
+      };
+    });
+    Array.prototype.forEach.call(ov.querySelectorAll('.wbots-rem-row'), function (b) {
+      b.onclick = function () {
+        aiReminders.push({
+          cid: b.getAttribute('data-cid'),
+          atSec: parseInt(b.getAttribute('data-at'), 10),
+          title: b.getAttribute('data-title'),
+          chName: b.getAttribute('data-cname'),
+          autoSwitch: true
+        });
+        b.querySelector('b').textContent = '✅ נקבעה תזכורת';
+        toast('⏰ נקבעה תזכורת אוטומטית ל-"' + b.getAttribute('data-title') + '"');
       };
     });
   }

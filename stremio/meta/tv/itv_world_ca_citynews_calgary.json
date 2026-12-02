@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_ca_citynews_calgary",
+    "type": "tv",
+    "name": "719. CityNews Calgary (קנדה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "קנדה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "קנדה"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_au_10_bold_adelaide",
+      "type": "tv",
+      "name": "724. 10 Bold Adelaide (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: dce3793146fef017.mediapackage.us-west-2.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_entertains",
+      "type": "tv",
+      "name": "725. ABC Entertains (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_kids",
+      "type": "tv",
+      "name": "726. ABC Kids (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_news",
+      "type": "tv",
+      "name": "727. ABC News (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: abc-news-dmd-streams-1.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_act",
+      "type": "tv",
+      "name": "728. ABC TV ACT (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_nsw",
+      "type": "tv",
+      "name": "729. ABC TV NSW (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_qld",
+      "type": "tv",
+      "name": "730. ABC TV QLD (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_sa",
+      "type": "tv",
+      "name": "731. ABC TV SA (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_vic",
+      "type": "tv",
+      "name": "732. ABC TV VIC (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    }
+  ]
+}

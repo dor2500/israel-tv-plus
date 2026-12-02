@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_es_28_kanala",
+    "type": "tv",
+    "name": "762. 28 kanala (ספרד)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streaming.28kanala.eus\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "ספרד"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ספרד"
+  }
+}

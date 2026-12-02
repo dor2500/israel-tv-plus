@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_it_a2i_tv",
+    "type": "tv",
+    "name": "769. A2i TV (איטליה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: stream.sen-gt.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "איטליה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "איטליה"
+  }
+}
