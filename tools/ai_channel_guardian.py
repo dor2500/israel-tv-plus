@@ -18,10 +18,12 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHANNELS_JSON = os.path.join(ROOT, "channels.json")
 STATUS_JSON = os.path.join(ROOT, "ai-guardian-status.json")
+FFPROBE_BIN = shutil.which("ffprobe")
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
 CTX = ssl.create_default_context()
@@ -108,9 +110,64 @@ def fetch_iptv_org_map():
     return out
 
 
+def redact_url(u):
+    if not u:
+        return ""
+    try:
+        p = urllib.parse.urlparse(u)
+        return f"{p.scheme}://{p.netloc}{p.path}" + ("?[redacted]" if p.query else "")
+    except Exception:
+        return u.split("?")[0]
+
+
+def classify_error(exc):
+    s = str(exc)
+    sl = s.lower()
+    if "403" in sl:
+        return "HTTP_403"
+    if "404" in sl:
+        return "HTTP_404"
+    if any(x in sl for x in ["500", "502", "503", "504"]):
+        return "HTTP_5XX"
+    if "timed out" in sl or "timeout" in sl:
+        return "TIMEOUT"
+    if "ssl" in sl or "certificate" in sl:
+        return "TLS_ERROR"
+    if "getaddrinfo" in sl or "name or service not known" in sl or "nodename" in sl:
+        return "DNS_ERROR"
+    return s[:50]
+
+
+def probe_media_ffprobe(url, hdrs=None):
+    """Layer 3 media probe (safe argv, no shell) when ffprobe is available."""
+    if not FFPROBE_BIN or not url or not url.startswith("http"):
+        return None
+    cmd = [FFPROBE_BIN, "-v", "error", "-rw_timeout", "5000000"]
+    if hdrs:
+        h_str = "".join(f"{k}: {v}\r\n" for k, v in hdrs.items())
+        cmd += ["-headers", h_str]
+    cmd += ["-show_entries", "stream=codec_type,width,height", "-of", "json", url]
+    try:
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=9, shell=False)
+        if res.returncode != 0:
+            return {"ok": False, "code": "DECODE_ERROR"}
+        j = json.loads(res.stdout or "{}")
+        streams = j.get("streams") or []
+        v = next((s for s in streams if s.get("codec_type") == "video"), None)
+        a = next((s for s in streams if s.get("codec_type") == "audio"), None)
+        if not v and not a:
+            return {"ok": False, "code": "NO_VIDEO"}
+        res_str = f"{v.get('width')}x{v.get('height')}" if (v and v.get("width")) else "audio"
+        return {"ok": True, "video": bool(v), "audio": bool(a), "resolution": res_str}
+    except subprocess.TimeoutExpired:
+        return {"ok": False, "code": "TIMEOUT"}
+    except Exception:
+        return None
+
+
 def test_stream(url, ch=None):
     if not url:
-        return False, 99999, "empty"
+        return False, 99999, "EMPTY_URL"
     if url.startswith("stalker://"):
         return True, 10, "stalker://"
     t0 = time.time()
@@ -126,7 +183,7 @@ def test_stream(url, ch=None):
             if ticket:
                 url = f"{url}{'&' if '?' in url else '?'}{ticket}"
         except Exception as e:
-            return False, 99999, f"mako ticket err: {str(e)[:50]}"
+            return False, 99999, f"MAKO_TICKET:{classify_error(e)}"
 
     hdrs = {}
     if "tvnow247.today" in url and ch.get("tvnowId"):
@@ -141,36 +198,45 @@ def test_stream(url, ch=None):
         try:
             st, _, _, data = req_bytes(url, hdrs, timeout=7, max_bytes=2048)
             ms = int((time.time() - t0) * 1000)
+            if st == 200 and data[:15].lstrip().lower().startswith((b"<html", b"<!doctype")):
+                return False, ms, "HTML_NOT_MEDIA"
             return (st == 200 and len(data) > 0), ms, f"HTTP {st} radio"
         except Exception as e:
-            return False, 99999, str(e)[:60]
+            return False, 99999, classify_error(e)
 
     try:
         st, final_url, _, data = req_bytes(url, hdrs, timeout=8, max_bytes=65536)
         txt = data.decode("utf-8", "replace")
+        if txt.lstrip()[:20].lower().startswith(("<html", "<!doctype")):
+            return False, int((time.time() - t0) * 1000), "HTML_NOT_MEDIA"
         if "#EXTM3U" in txt:
             lines = [l.strip() for l in txt.splitlines() if l.strip() and not l.strip().startswith("#") and "subtitle" not in l.lower()]
             if not lines:
-                return False, 99999, "empty playlist"
+                return False, 99999, "INVALID_PLAYLIST"
             nxt = urllib.parse.urljoin(final_url, lines[0])
+            seq_m = re.search(r"#EXT-X-MEDIA-SEQUENCE:(\d+)", txt)
             if any(ext in nxt.lower() for ext in [".m3u", ".m3u8", "mono.css", "playlist", "chunklist", "tracks-"]):
                 st2, final2, _, d2 = req_bytes(nxt, hdrs, timeout=8, max_bytes=65536)
                 t2 = d2.decode("utf-8", "replace")
                 if "#EXTM3U" not in t2:
-                    return False, 99999, f"sub HTTP {st2}"
+                    return False, 99999, f"INVALID_PLAYLIST_HTTP_{st2}"
+                seq_m = re.search(r"#EXT-X-MEDIA-SEQUENCE:(\d+)", t2) or seq_m
                 l2 = [l.strip() for l in t2.splitlines() if l.strip() and not l.strip().startswith("#")]
                 if not l2:
-                    return False, 99999, "empty sub"
+                    return False, 99999, "INVALID_PLAYLIST"
                 seg = urllib.parse.urljoin(final2, l2[-1])
             else:
                 seg = nxt
             st3, _, _, d3 = req_bytes(seg, hdrs, timeout=8, max_bytes=4096)
             ms = int((time.time() - t0) * 1000)
-            return (st3 == 200 and len(d3) > 128), ms, f"LIVE HTTP {st3}"
+            if st3 != 200 or len(d3) <= 128:
+                return False, ms, f"SEGMENT_ERROR_{st3}"
+            seq_tag = f" seq={seq_m.group(1)}" if seq_m else ""
+            return True, ms, f"LIVE HTTP {st3}{seq_tag}"
         ms = int((time.time() - t0) * 1000)
         return (st == 200 and len(data) > 0), ms, f"HTTP {st} direct"
     except Exception as e:
-        return False, 99999, str(e)[:60]
+        return False, 99999, classify_error(e)
 
 
 def scan_charlton(channels, iptv_map, changes):
@@ -241,16 +307,26 @@ def scan_charlton(channels, iptv_map, changes):
                 else:
                     changes.append(f"{cid}: refreshed token on {new_host} ({best_ms}ms)")
 
+            hdrs = {"Referer": "https://hamalsport.tv/", "Origin": "https://hamalsport.tv"} if ("2lacasaba.site" in new_primary or "hamalsport" in new_primary) else None
+            media = probe_media_ffprobe(new_primary, hdrs)
+            seq_val = None
+            for _, lbl, cu in live_ranked:
+                if cu == new_primary:
+                    break
+            state = "DEGRADED" if best_ms > 2500 else "ONLINE"
             charlton_status[cid] = {
                 "live": True,
+                "state": state,
                 "primaryHost": new_host,
                 "latencyMs": best_ms,
                 "liveServers": len(live_ranked),
+                "layers": {"connectivity": "OK", "hls": "OK", "media": ("OK " + media.get("resolution", "")) if (media and media.get("ok")) else ("SKIPPED" if not media else media.get("code", "WARN"))},
+                "resolution": media.get("resolution") if media else None,
             }
-            print(f"  [CHARLTON] {cid}: LIVE primary={new_host} ({best_ms}ms), {len(live_ranked)} live server(s)")
+            print(f"  [CHARLTON] {cid}: {state} primary={new_host} ({best_ms}ms), {len(live_ranked)} live server(s)")
         else:
-            charlton_status[cid] = {"live": False, "primaryHost": urllib.parse.urlparse(ch.get("url", "")).netloc, "latencyMs": -1, "liveServers": 0}
-            print(f"  [CHARLTON] {cid}: WARN no live server responded in this run")
+            charlton_status[cid] = {"live": False, "state": "OFFLINE", "primaryHost": urllib.parse.urlparse(ch.get("url", "")).netloc, "latencyMs": -1, "liveServers": 0, "layers": {"connectivity": "FAIL", "hls": "FAIL", "media": "SKIPPED"}}
+            print(f"  [CHARLTON] {cid}: OFFLINE no live server responded in this run")
 
     return charlton_status
 
@@ -333,15 +409,62 @@ def main():
     else:
         print("\nNo changes needed to channels.json.")
 
+    prev_status = {}
+    if os.path.exists(STATUS_JSON):
+        try:
+            with open(STATUS_JSON, "r", encoding="utf-8") as pf:
+                prev_status = json.load(pf)
+        except Exception:
+            prev_status = {}
+
+    now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    healthy_cnt = ok_cnt + promoted_cnt
+    uptime_pct = round((healthy_cnt / max(1, len(channels))) * 100.0, 1)
+
+    prev_incidents = {inc["id"]: inc for inc in (prev_status.get("incidents") or []) if isinstance(inc, dict) and inc.get("id")}
+    fail_ids = {f["id"] for f in fail_list}
+    incidents = []
+    for f in fail_list[:30]:
+        old = prev_incidents.get(f["id"])
+        incidents.append({
+            "id": f["id"],
+            "name": f["name"],
+            "state": "OPEN",
+            "reason": f["err"],
+            "openedAt": old.get("openedAt", now_iso) if old and old.get("state") == "OPEN" else now_iso,
+        })
+    for oid, old in prev_incidents.items():
+        if oid not in fail_ids and old.get("state") == "OPEN":
+            incidents.append({
+                "id": oid,
+                "name": old.get("name", oid),
+                "state": "RESOLVED",
+                "reason": old.get("reason", ""),
+                "openedAt": old.get("openedAt", now_iso),
+                "resolvedAt": now_iso,
+            })
+
+    history = (prev_status.get("history") or [])[-23:]
+    history.append({
+        "at": now_iso,
+        "healthy": healthy_cnt,
+        "failed": len(fail_list),
+        "uptimePct": uptime_pct,
+    })
+
     status_obj = {
-        "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "updatedAt": now_iso,
         "total": len(channels),
-        "healthy": ok_cnt + promoted_cnt,
+        "healthy": healthy_cnt,
         "promoted": promoted_cnt,
         "failed": len(fail_list),
-        "failedChannels": fail_list[:20],
+        "uptimePct": uptime_pct,
+        "probeLayers": ["Connectivity (DNS/TLS/HTTP)", "HLS Continuity & Anti-HTML", "FFprobe Media" if FFPROBE_BIN else "Segment Bytes"],
+        "failedChannels": fail_list[:30],
         "charlton": charlton_status,
-        "changes": changes[:30],
+        "incidents": incidents[:40],
+        "history": history,
+        "changes": [redact_url(c) for c in changes[:30]],
     }
     with open(STATUS_JSON, "w", encoding="utf-8") as f:
         json.dump(status_obj, f, ensure_ascii=False, indent=2)

@@ -1,141 +1,99 @@
 {
-  "updatedAt": "2026-12-02T15:12:43.178850+00:00",
+  "updatedAt": "2026-12-02T17:17:09.951485+00:00",
   "total": 445,
-  "healthy": 378,
-  "promoted": 0,
-  "failed": 67,
+  "healthy": 444,
+  "promoted": 2,
+  "failed": 1,
+  "uptimePct": 99.8,
+  "probeLayers": [
+    "Connectivity (DNS/TLS/HTTP)",
+    "HLS Continuity & Anti-HTML",
+    "FFprobe Media"
+  ],
   "failedChannels": [
     {
-      "id": "home_design_israel_hd",
-      "name": "ערוץ בית ועיצוב ישראלי HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "keshet12",
-      "name": "קשת 12 FHD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "erez_nehederet_tv",
-      "name": "ערוץ ארץ נהדרת 24/7 HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "savri_maranan_tv",
-      "name": "ערוץ סברי מרנן 24/7 HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "foody_il",
-      "name": "ערוץ פודי Foody בישול ישראלי HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "viva_plus_il",
-      "name": "ערוץ ויוה איסטנבול HD (Viva Istanbul)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "viva_israel",
-      "name": "ערוץ ויוה טלנובלות HD (Viva)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "one_doco",
-      "name": "ערוץ ONE דוקו ספורט HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "arutz_hayeladim",
-      "name": "ערוץ הילדים HD (המקום האמיתי)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "logi_tv",
-      "name": "ערוץ לוגי HD (Logi)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "yalduti_tv",
-      "name": "ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "hop_pele_tv",
-      "name": "ערוץ הופ! פלא HD (Hop Pele)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "yoyo_tv",
-      "name": "ערוץ יויו HD (YoYo)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "baby_israel_tv",
-      "name": "ערוץ בייבי ישראל HD (BabyTV)",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "freetv_kids_family_il",
-      "name": "ערוץ סרטי ילדים ומשפחה HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "fomo_tv",
-      "name": "ערוץ FOMO לנוער ורשת HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "yalduti_songs_tv",
-      "name": "ערוץ שירי ילדותי HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "a_plus_kids_il",
-      "name": "ערוץ A+ ילדים HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "stars_kids_il",
-      "name": "ערוץ הכוכבים לילדים ונוער HD",
-      "err": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "beautyz_il",
-      "name": "ערוץ Beautyz אופנה ויופי HD",
-      "err": "HTTP Error 403: Forbidden"
+      "id": "nasa_tv_plus",
+      "name": "NASA+ Live – חלל בשידור חי",
+      "err": "HTTP_404"
     }
   ],
   "charlton": {
     "sport1_israel": {
       "live": true,
+      "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1185,
-      "liveServers": 1
+      "latencyMs": 1046,
+      "liveServers": 1,
+      "layers": {
+        "connectivity": "OK",
+        "hls": "OK",
+        "media": "DECODE_ERROR"
+      },
+      "resolution": null
     },
     "sport2_israel": {
       "live": true,
+      "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1057,
-      "liveServers": 1
+      "latencyMs": 985,
+      "liveServers": 1,
+      "layers": {
+        "connectivity": "OK",
+        "hls": "OK",
+        "media": "DECODE_ERROR"
+      },
+      "resolution": null
     },
     "sport3_israel": {
       "live": true,
+      "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 3153,
-      "liveServers": 1
+      "latencyMs": 963,
+      "liveServers": 1,
+      "layers": {
+        "connectivity": "OK",
+        "hls": "OK",
+        "media": "DECODE_ERROR"
+      },
+      "resolution": null
     },
     "sport4_israel": {
       "live": true,
+      "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1033,
-      "liveServers": 1
+      "latencyMs": 928,
+      "liveServers": 1,
+      "layers": {
+        "connectivity": "OK",
+        "hls": "OK",
+        "media": "DECODE_ERROR"
+      },
+      "resolution": null
     }
   },
+  "incidents": [
+    {
+      "id": "nasa_tv_plus",
+      "name": "NASA+ Live – חלל בשידור חי",
+      "state": "OPEN",
+      "reason": "HTTP_404",
+      "openedAt": "2026-12-02T17:17:09.951485+00:00"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-02T17:17:09.951485+00:00",
+      "healthy": 444,
+      "failed": 1,
+      "uptimePct": 99.8
+    }
+  ],
   "changes": [
-    "sport1_israel: refreshed token on 2lacasaba.site (1185ms)",
-    "sport2_israel: refreshed token on 2lacasaba.site (1057ms)",
-    "sport3_israel: refreshed token on 2lacasaba.site (3153ms)",
-    "sport4_israel: refreshed token on 2lacasaba.site (1033ms)"
+    "://sport1_israel: refreshed token on 2lacasaba.site (1046ms)",
+    "://sport2_israel: refreshed token on 2lacasaba.site (985ms)",
+    "://sport3_israel: refreshed token on 2lacasaba.site (963ms)",
+    "://sport4_israel: refreshed token on 2lacasaba.site (928ms)",
+    "reshet13:// auto-promoted working backup (HTTP_404)",
+    "://reshet13_subs_il: auto-promoted working backup (HTTP_404)"
   ]
 }

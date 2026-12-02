@@ -1,15 +1,27 @@
 {
-  "version": "4.8.107",
-  "code": 202612021413,
-  "app": 40907,
+  "version": "4.8.108",
+  "code": 202612021717,
+  "app": 40908,
   "shell": 3,
   "date": "2026-12-02",
   "notes": [
-    "🌍 גלובוס שידורים 3D + מדריך AI עולמי + 42 ערוצים חדשים ממדינות פופולריות (445 ערוצים):",
-    "נוספו 42 ערוצים חיים ומאומתים מ-13 מדינות פופולריות (ספרד, איטליה, ברזיל, ארגנטינה, הודו, הולנד, טורקיה, אמירויות, צרפת, גרמניה, יפן, קוריאה + ישראל, ארה״ב, בריטניה, קנדה, אוסטרליה).",
-    "גלובוס 3D אינטראקטיבי משודרג (Web/TV/Windows + Android): 17 מדינות פופולריות על הכדור, לחיצה ישירה על נקודות המפה בגלובוס, תצוגת שעה מקומית וטיפ AI חי לכל מדינה, וכפתור 🎲 טוס למדינה (AI) לסיור עולמי מיידי."
+    "🌍 כדור הארץ 3D פוטוריאליסטי (WebGL + תמונת לוויין NASA):",
+    "מנוע תלת-ממד אמיתי ב-WebGL עם טקסטורת לוויין של כדור הארץ, קו יום ולילה בזמן אמת, תאורת ערים בלילה, השתקפות שמש על האוקיינוסים, עננים נעים, הילת אטמוספרה וכוכבים, גרירה עם אינרציה וזום.",
+    "🩺 דשבורד בריאות שידורים NOC AI + ⚽ רדאר ספורט AI:",
+    "בהשראת מפרט הניטור ההנדסי: שדרוג ai_channel_guardian.py לבדיקה רב-שכבתית (Connectivity, HLS Continuity, זיהוי HTML כוזב, FFprobe Media, Incident State Machine וטשטוש טוקנים).",
+    "מסך NOC AI בתוך האפליקציה עם מדדי זמינות, כרטיסי צ'רלטון 1–4, סינון, בדיקה חיה מהדפדפן (⚡ בדוק) ויומן תקלות, וכן רדאר ספורט AI ועוזר AI שיודע לדווח על תקינות השידורים."
   ],
   "history": [
+    {
+      "version": "4.8.108",
+      "notes": [
+        "🌍 כדור הארץ 3D פוטוריאליסטי (WebGL + תמונת לוויין NASA):",
+        "מנוע תלת-ממד אמיתי ב-WebGL עם טקסטורת לוויין של כדור הארץ, קו יום ולילה בזמן אמת, תאורת ערים בלילה, השתקפות שמש על האוקיינוסים, עננים נעים, הילת אטמוספרה וכוכבים, גרירה עם אינרציה וזום.",
+        "🩺 דשבורד בריאות שידורים NOC AI + ⚽ רדאר ספורט AI:",
+        "בהשראת מפרט הניטור ההנדסי: שדרוג ai_channel_guardian.py לבדיקה רב-שכבתית (Connectivity, HLS Continuity, זיהוי HTML כוזב, FFprobe Media, Incident State Machine וטשטוש טוקנים).",
+        "מסך NOC AI בתוך האפליקציה עם מדדי זמינות, כרטיסי צ'רלטון 1–4, סינון, בדיקה חיה מהדפדפן (⚡ בדוק) ויומן תקלות, וכן רדאר ספורט AI ועוזר AI שיודע לדווח על תקינות השידורים."
+      ]
+    },
     {
       "version": "4.8.107",
       "notes": [
@@ -223,52 +235,44 @@
         "התאמת פרופילי הבאפרינג וה-Latency לכל שרתי ה-IPTV (ottclub, ukminlt, megatv, zyntras, ottrast) למניעת תקיעות וטעינות איטיות.",
         "ריליס מלא וחתום לכל הפלטפורמות (Android, Android TV, Wear OS, webOS, Tizen, Windows, Kodi, Home Assistant)."
       ]
-    },
-    {
-      "version": "4.8.83",
-      "notes": [
-        "שחזור וגיבוי מלא לספורט צ'רלטון (1–4) + בניית ריליס חתום ומלא:",
-        "החזרת ספורט 1, ספורט 2, ספורט 3, ספורט 4 עם שרשרת של 10 כתובות שרתים וגיבויים עצמאיים למעבר אוטומטי חלק.",
-        "חתימה ובנייה מלאה של קובצי ההתקנה (Android / Android TV / Wear OS / webOS / Tizen / Kodi / Home Assistant) ופרסום ריליס רשמי ב-GitHub כדי שכל המכשירים יוכלו להתעדכן מיידית."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.8.107",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-android.apk"
+      "version": "4.8.108",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.108/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.8.107",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-windows-setup.exe"
+      "version": "4.8.108",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.108/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.8.107",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/com.israeltv.plus_all.ipk",
+      "version": "4.8.108",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.108/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.8.107",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-tizen-project.zip"
+      "version": "4.8.108",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.108/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.8.107",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.8.108",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.108/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.8.107",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-linux-x64.zip"
+      "version": "4.8.108",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.108/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.8.107",
-      "app": 1040907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-wearos.apk"
+      "version": "4.8.108",
+      "app": 1040908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.108/IsraelTVPlus-wearos.apk"
     }
   }
 }

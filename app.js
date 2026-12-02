@@ -2544,6 +2544,8 @@
           '<button class="wow-lp-card wlp-plan" data-wow="planner"><strong>📅 מתכנן הצפייה AI</strong><small>לוח מרתון אישי להיום והערב</small></button>' +
           '<button class="wow-lp-card wlp-mood" data-wow="mood"><strong>🎭 מצב רוח AI</strong><small>בחר אווירה וה-AI יתאים ערוצים</small></button>' +
           '<button class="wow-lp-card wlp-zap" data-wow="zap"><strong>⚡ זפזופ AI חכם</strong><small>מעבר מיידי לערוץ שה-AI בחר לך</small></button>' +
+          '<button class="wow-lp-card wlp-noc" data-wow="noc"><strong>🩺 מוניטור NOC AI</strong><small>ניטור בריאות שידורים וצ׳רלטון חי</small></button>' +
+          '<button class="wow-lp-card wlp-sport" data-wow="sports_radar"><strong>⚽ רדאר ספורט AI</strong><small>משחקים, לייב וזמני שידור ספורט</small></button>' +
           '<button class="wow-lp-card wlp-reels" data-wow="reels"><strong>🔥 רילס TV חי</strong><small>זפזופ אנכי בסגנון טיקטוק</small></button>' +
           '<button class="wow-lp-card wlp-wall" data-wow="wall"><strong>🛰️ חמ״ל 4 ערוצים</strong><small>קיר שידורים 2×2 בו-זמנית</small></button>' +
           '<button class="wow-lp-card wlp-globe" data-wow="globe"><strong>🌍 גלובוס 3D חי</strong><small>סובבו את כדור הארץ וצפו</small></button>' +
@@ -2559,6 +2561,8 @@
           else if (act === 'planner') openAiPlannerOverlay();
           else if (act === 'mood') openAiMoodOverlay();
           else if (act === 'zap') runAiSmartZap();
+          else if (act === 'noc') openNocHealthOverlay();
+          else if (act === 'sports_radar') openSportsRadarOverlay();
           else if (act === 'reels') openTvReelsOverlay();
           else if (act === 'wall') openCommandWallDialog();
           else if (act === 'globe') openGlobe3dOverlay();
@@ -4186,6 +4190,8 @@
         '<button class="btn dlg-focus cmd-preset-btn wlp-plan" data-wowhub="planner"><strong>📅 מתכנן הצפייה AI</strong><small>בניית לו״ז צפייה אישי להיום והערב</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-mood" data-wowhub="mood"><strong>🎭 מצב רוח AI</strong><small>בחרו אווירה וה-AI יתאים ערוצים חיים</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-zap" data-wowhub="zap"><strong>⚡ זפזופ AI חכם</strong><small>מעבר מיידי לערוץ שה-AI בחר לך</small></button>' +
+        '<button class="btn dlg-focus cmd-preset-btn wlp-noc" data-wowhub="noc"><strong>🩺 מוניטור NOC AI</strong><small>דשבורד תקינות שידורים, תקלות וצ׳רלטון</small></button>' +
+        '<button class="btn dlg-focus cmd-preset-btn wlp-sport" data-wowhub="sports_radar"><strong>⚽ רדאר ספורט AI</strong><small>כל ערוצי הספורט, מה משודר והשהיה</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-reels" data-wowhub="reels"><strong>🔥 רילס TV חי</strong><small>פיד שידורים אנכי בסגנון טיקטוק</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-wall" data-wowhub="wall"><strong>🛰️ חדר בקרה חמ״ל 2×2</strong><small>4 ערוצי חדשות / ספורט במקביל</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-globe" data-wowhub="globe"><strong>🌍 גלובוס שידורים 3D</strong><small>סובבו את כדור הארץ וצפו בשידור חי</small></button>' +
@@ -4210,6 +4216,8 @@
           else if (act === 'planner') openAiPlannerOverlay();
           else if (act === 'mood') openAiMoodOverlay();
           else if (act === 'zap') runAiSmartZap();
+          else if (act === 'noc') openNocHealthOverlay();
+          else if (act === 'sports_radar') openSportsRadarOverlay();
           else if (act === 'reels') openTvReelsOverlay();
           else if (act === 'wall') openCommandWallDialog();
           else if (act === 'globe') openGlobe3dOverlay();
@@ -4703,6 +4711,22 @@
       if (/(חמ.?ל|פיצול|4 מסכים|קיר שידור)/i.test(q)) {
         var preset = /חדשות/.test(q) ? 'il_news' : (/סרט/.test(q) ? 'movies' : 'sport');
         return { text: '🛰️ חדר הבקרה 2×2 מנגן 4 שידורים חיים במקביל!', recs: [], extra: { label: '🛰️ פתח חמ״ל 4 ערוצים', fn: function () { launchCommandWallPreset(preset); } } };
+      }
+      if (/(בריאות|תקלות|מוניטור|noc|סטטוס שידור|שידורים תקינים|guardian)/i.test(q)) {
+        var g = window.ITV_GUARDIAN || {};
+        var up = g.uptimePct ? (g.uptimePct + '%') : (g.total ? Math.round((g.healthy / g.total) * 100) + '%' : 'פעיל');
+        var chSum = g.charlton ? Object.keys(g.charlton).map(function (k) {
+          var v = g.charlton[k];
+          return k.replace('_israel', '').toUpperCase() + ': ' + (v.live ? ('🟢 ' + (v.latencyMs || '?') + 'ms') : '🔴 תקלה');
+        }).join(' · ') : 'בבדיקה';
+        return {
+          text: '🩺 דוח בריאות AI Guardian (' + up + ' זמינות):\n• ערוצים תקינים: ' + (g.healthy || '?') + ' מתוך ' + (g.total || '?') + '\n• צ׳רלטון: ' + chSum,
+          recs: [],
+          extra: { label: '🩺 פתח דשבורד NOC מלא', fn: openNocHealthOverlay }
+        };
+      }
+      if (/(רדאר ספורט|ספורט עכשיו|איזה משחק)/i.test(q)) {
+        return { text: '⚽ פותח את רדאר הספורט החי עם כל ערוצי הספורט, לוח השידורים וזמני התגובה!', recs: [], extra: { label: '⚽ פתח רדאר ספורט AI', fn: openSportsRadarOverlay } };
       }
 
       // 1. Follow-up memory ("הפעל את הראשון", "ומה אחר כך?", "תוסיף למועדפים")
@@ -5403,7 +5427,190 @@
     spin();
   }
 
-  // C. Interactive 3D Holographic Spinning Earth Globe Explorer
+  // C0. AI NOC Health Monitor Dashboard (inspired by IPTV Health Monitor Handover Spec)
+  function openNocHealthOverlay() {
+    var ov = document.getElementById('wow-noc-overlay');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'wow-noc-overlay';
+      ov.className = 'wai-submodal';
+      document.body.appendChild(ov);
+    }
+    ov.style.display = 'flex';
+    ov.innerHTML = '<div class="wai-box wnoc-box"><div class="wai-head"><div><strong>🩺 דשבורד בריאות שידורים (NOC AI)</strong><small id="wnoc-sub">טוען נתוני ניטור...</small></div><button class="wai-icon-btn" id="wnoc-close">✕</button></div><div class="wnoc-body" id="wnoc-body"></div></div>';
+    document.getElementById('wnoc-close').onclick = function () { ov.style.display = 'none'; };
+
+    function renderNoc(g) {
+      window.ITV_GUARDIAN = g || window.ITV_GUARDIAN || {};
+      var data = window.ITV_GUARDIAN;
+      var total = data.total || (state.all || []).length;
+      var failed = data.failed || 0;
+      var healthy = data.healthy || Math.max(0, total - failed);
+      var pct = data.uptimePct || (total ? Math.round((healthy / total) * 1000) / 10 : 0);
+      var when = data.updatedAt ? new Date(data.updatedAt).toLocaleString('he-IL') : 'עכשיו';
+      var subEl = document.getElementById('wnoc-sub');
+      if (subEl) subEl.textContent = 'סריקה אוטומטית כל 4 שעות · עדכון אחרון: ' + when;
+
+      var failedMap = {};
+      (data.failedChannels || []).forEach(function (f) { failedMap[f.id] = f; });
+      var charlton = data.charlton || {};
+
+      var charltonCards = ['sport1_israel', 'sport2_israel', 'sport3_israel', 'sport4_israel'].map(function (cid, idx) {
+        var c = charlton[cid] || {};
+        var isLive = c.live !== false;
+        var st = c.state || (isLive ? 'ONLINE' : 'OFFLINE');
+        var cls = st === 'ONLINE' ? 'ok' : (st === 'DEGRADED' ? 'warn' : 'err');
+        var layers = c.layers || {};
+        return '<div class="wnoc-ch-card ' + cls + '" data-play="' + cid + '">' +
+          '<div class="wnoc-ch-top"><strong>⚽ ספורט ' + (idx + 1) + '</strong><span class="wnoc-badge ' + cls + '">' + st + '</span></div>' +
+          '<div class="wnoc-ch-meta">' + esc(c.primaryHost || 'live-cdn') + (c.latencyMs > 0 ? (' · ' + c.latencyMs + 'ms') : '') + (c.liveServers ? (' · ' + c.liveServers + ' שרתים') : '') + '</div>' +
+          '<div class="wnoc-layers">' +
+            '<span>HTTP: ' + esc(layers.connectivity || (isLive ? 'OK' : 'FAIL')) + '</span>' +
+            '<span>HLS: ' + esc(layers.hls || (isLive ? 'OK' : 'FAIL')) + '</span>' +
+            (c.resolution ? ('<span>🎬 ' + esc(c.resolution) + '</span>') : '') +
+          '</div>' +
+        '</div>';
+      }).join('');
+
+      var incidentsHtml = (data.incidents || []).slice(0, 8).map(function (inc) {
+        var stCls = inc.state === 'RESOLVED' ? 'ok' : 'err';
+        return '<div class="wnoc-inc-row"><span class="wnoc-badge ' + stCls + '">' + esc(inc.state) + '</span><strong>' + esc(inc.name || inc.id) + '</strong><small>' + esc(inc.reason || '') + '</small></div>';
+      }).join('') || '<div class="wnoc-empty">אין תקלות פתוחות כרגע 🎉</div>';
+
+      var body = document.getElementById('wnoc-body');
+      body.innerHTML =
+        '<div class="wnoc-kpis">' +
+          '<div class="wnoc-kpi"><b>' + total + '</b><span>סה״כ ערוצים</span></div>' +
+          '<div class="wnoc-kpi ok"><b>' + healthy + '</b><span>תקינים Online</span></div>' +
+          '<div class="wnoc-kpi err"><b>' + failed + '</b><span>תקלות / חסימת שרת</span></div>' +
+          '<div class="wnoc-kpi acc"><b>' + pct + '%</b><span>זמינות כוללת</span></div>' +
+        '</div>' +
+        '<div class="wnoc-bar"><i style="width:' + pct + '%"></i></div>' +
+        '<h4 class="wnoc-sec-title">⚽ ניטור צ׳רלטון ספורט 1–4 (שכבות Connectivity + HLS + Media)</h4>' +
+        '<div class="wnoc-charlton-grid">' + charltonCards + '</div>' +
+        '<div class="wnoc-toolbar">' +
+          '<input id="wnoc-search" type="search" placeholder="חיפוש ערוץ לבדיקה חיה מהדפדפן..." />' +
+          '<select id="wnoc-filter"><option value="all">כל הערוצים</option><option value="fail">תקלות בלבד</option><option value="sport">ספורט</option><option value="il">ערוצי ישראל</option></select>' +
+        '</div>' +
+        '<div class="wnoc-table" id="wnoc-table"></div>' +
+        '<h4 class="wnoc-sec-title">📋 יומן אירועים והתאוששות (Incidents)</h4>' +
+        '<div class="wnoc-incidents">' + incidentsHtml + '</div>';
+
+      Array.prototype.forEach.call(body.querySelectorAll('.wnoc-ch-card[data-play]'), function (card) {
+        card.onclick = function () {
+          var idx = indexInAll(card.getAttribute('data-play'));
+          if (idx !== -1) { ov.style.display = 'none'; openPlayer(); loadStream(state.all[idx]); }
+        };
+      });
+
+      function renderRows() {
+        var q = (document.getElementById('wnoc-search').value || '').trim().toLowerCase();
+        var flt = document.getElementById('wnoc-filter').value;
+        var list = (state.all || []).filter(function (c) {
+          if (!c || !c.url || isApp(c)) return false;
+          if (flt === 'fail' && !failedMap[c.id]) return false;
+          if (flt === 'sport' && !/(sport|ספורט|one)/i.test((c.name || '') + ' ' + (c.category || ''))) return false;
+          if (flt === 'il' && c.country !== 'IL' && c.categoryEn !== 'israel') return false;
+          if (q && ((c.name || '') + ' ' + (c.id || '')).toLowerCase().indexOf(q) === -1) return false;
+          return true;
+        }).slice(0, 40);
+
+        var tbl = document.getElementById('wnoc-table');
+        tbl.innerHTML = list.map(function (c) {
+          var f = failedMap[c.id];
+          var cls = f ? 'err' : 'ok';
+          var stTxt = f ? 'OFFLINE' : 'ONLINE';
+          var reason = f ? f.err : (c.country || 'IL');
+          return '<div class="wnoc-row" data-cid="' + esc(c.id) + '">' +
+            '<span class="wnoc-badge ' + cls + '" id="wnoc-st-' + esc(c.id) + '">' + stTxt + '</span>' +
+            '<strong class="wnoc-rname">' + esc(c.name) + '</strong>' +
+            '<small class="wnoc-rreason" id="wnoc-rs-' + esc(c.id) + '">' + esc(reason) + '</small>' +
+            '<button class="wnoc-probe-btn" data-probe="' + esc(c.id) + '">⚡ בדוק</button>' +
+            '<button class="wnoc-play-btn" data-go="' + esc(c.id) + '">▶</button>' +
+          '</div>';
+        }).join('');
+
+        Array.prototype.forEach.call(tbl.querySelectorAll('button[data-go]'), function (b) {
+          b.onclick = function () {
+            var idx = indexInAll(b.getAttribute('data-go'));
+            if (idx !== -1) { ov.style.display = 'none'; openPlayer(); loadStream(state.all[idx]); }
+          };
+        });
+        Array.prototype.forEach.call(tbl.querySelectorAll('button[data-probe]'), function (b) {
+          b.onclick = function () {
+            var cid = b.getAttribute('data-probe');
+            var idx = indexInAll(cid);
+            if (idx === -1) return;
+            var ch = state.all[idx];
+            var stEl = document.getElementById('wnoc-st-' + cid);
+            var rsEl = document.getElementById('wnoc-rs-' + cid);
+            if (stEl) { stEl.className = 'wnoc-badge warn'; stEl.textContent = 'בדיקה...'; }
+            var u = resolveTvnowUrl(ch.url, ch);
+            var t0 = performance.now();
+            fetch(u, { mode: 'cors' }).then(function (r) {
+              return r.text().then(function (txt) {
+                var ms = Math.round(performance.now() - t0);
+                var ok = r.ok && !/^\s*<(?:!doctype|html)/i.test(txt);
+                if (stEl) { stEl.className = 'wnoc-badge ' + (ok ? (ms > 2500 ? 'warn' : 'ok') : 'err'); stEl.textContent = ok ? (ms > 2500 ? 'DEGRADED' : 'ONLINE') : 'OFFLINE'; }
+                if (rsEl) rsEl.textContent = ok ? (ms + 'ms · דפדפן') : ('HTTP ' + r.status);
+              });
+            }).catch(function () {
+              if (stEl) { stEl.className = 'wnoc-badge warn'; stEl.textContent = 'CORS/PROXY'; }
+              if (rsEl) rsEl.textContent = 'דורש נגן / Proxy';
+            });
+          };
+        });
+      }
+      document.getElementById('wnoc-search').oninput = renderRows;
+      document.getElementById('wnoc-filter').onchange = renderRows;
+      renderRows();
+    }
+
+    fetch('ai-guardian-status.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(renderNoc).catch(function () { renderNoc(window.ITV_GUARDIAN || {}); });
+  }
+
+  // C0b. AI Sports Radar (Live EPG + Guardian Latency for all Sports Channels)
+  function openSportsRadarOverlay() {
+    var ov = document.getElementById('wow-sport-overlay');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'wow-sport-overlay';
+      ov.className = 'wai-submodal';
+      document.body.appendChild(ov);
+    }
+    var g = window.ITV_GUARDIAN || {};
+    var chMap = g.charlton || {};
+    var sports = (state.all || []).filter(function (c) {
+      return c && c.url && !isApp(c) && /(sport|ספורט|one|eurosport|espn|fox sports|bein)/i.test((c.name || '') + ' ' + (c.category || ''));
+    });
+    var rows = sports.slice(0, 32).map(function (c) {
+      var pi = getEpgProgramInfo(c);
+      var nowTitle = pi && pi.cur ? pi.cur[2] : 'שידור ספורט חי';
+      var nextTitle = pi && pi.next ? ('הבא: ' + formatEpgTime(pi.next[0]) + ' ' + pi.next[2]) : '';
+      var cst = chMap[c.id];
+      var badge = cst ? (cst.live ? ('🟢 ' + (cst.latencyMs || '?') + 'ms') : '🔴 תקלה') : '● LIVE';
+      return '<button class="wplan-row" data-cid="' + esc(c.id) + '">' +
+        '<div class="wplan-time"><span class="wplan-live">' + badge + '</span><span>' + esc(c.country || 'IL') + '</span></div>' +
+        '<div class="wplan-info"><strong>' + esc(c.name) + '</strong><small>' + esc(nowTitle) + (nextTitle ? ' · ' + esc(nextTitle) : '') + '</small></div>' +
+        '<span class="wplan-match">▶ צפה</span>' +
+      '</button>';
+    }).join('');
+    ov.innerHTML =
+      '<div class="wai-box wbrief-box">' +
+        '<div class="wai-head"><div><strong>⚽ רדאר ספורט AI חי</strong><small>' + sports.length + ' ערוצי ספורט · צ׳רלטון, ספורט 5, ONE ועולמי</small></div><button class="wai-icon-btn" id="wsport-close">✕</button></div>' +
+        '<div class="wplan-list">' + rows + '</div>' +
+      '</div>';
+    ov.style.display = 'flex';
+    document.getElementById('wsport-close').onclick = function () { ov.style.display = 'none'; };
+    Array.prototype.forEach.call(ov.querySelectorAll('.wplan-row[data-cid]'), function (r) {
+      r.onclick = function () {
+        var idx = indexInAll(r.getAttribute('data-cid'));
+        if (idx !== -1) { ov.style.display = 'none'; openPlayer(); loadStream(state.all[idx]); }
+      };
+    });
+  }
+
+  // C. Interactive 3D Satellite Earth Globe Explorer (WebGL NASA Texture + Day/Night + AI Guide)
   var globeAnimId = null;
   function openGlobe3dOverlay() {
     var ov = document.getElementById('wow-globe-overlay');
@@ -5447,15 +5654,107 @@
           '<button class="wglobe-spinbtn" id="wglobe-spin">⏸ עצור</button>' +
         '</div>' +
       '</div>' +
-      '<div class="wglobe-stage"><canvas id="wglobe-canvas"></canvas><div class="wglobe-ai-card" id="wglobe-ai-card"></div></div>' +
+      '<div class="wglobe-stage">' +
+        '<canvas id="wglobe-gl"></canvas>' +
+        '<canvas id="wglobe-canvas"></canvas>' +
+        '<div class="wglobe-ai-card" id="wglobe-ai-card"></div>' +
+      '</div>' +
       '<div class="wglobe-beacons" id="wglobe-beacons"></div>' +
       '<div class="wglobe-shelf" id="wglobe-shelf"></div>';
     ov.style.display = 'flex';
 
+    var glCanvas = document.getElementById('wglobe-gl');
     var canvas = document.getElementById('wglobe-canvas');
     var ctx = canvas.getContext('2d');
-    var rotLon = -35.2, rotLat = 20, autoSpin = true, selCode = 'IL';
+    var rotLon = -35.2, rotLat = 22, targetLon = null, targetLat = null;
+    var velLon = 0, velLat = 0, zoom = 1.0, autoSpin = true, selCode = 'IL';
     var dragging = false, moved = false, lastX = 0, lastY = 0, projectedBeacons = [];
+
+    // Initialize Photorealistic WebGL Satellite Earth Shader
+    var gl = null, glProg = null, glTex = null, glReady = false, texReady = false, glStart = performance.now();
+    try {
+      gl = glCanvas.getContext('webgl', { alpha: true, antialias: true }) || glCanvas.getContext('experimental-webgl');
+      if (gl) {
+        var vsSrc = 'attribute vec2 aPos; varying vec2 vUv; void main(){ vUv=aPos; gl_Position=vec4(aPos,0.0,1.0); }';
+        var fsSrc =
+          'precision highp float;' +
+          'varying vec2 vUv;' +
+          'uniform vec2 uRes; uniform float uLon; uniform float uLat; uniform float uZoom; uniform float uTime; uniform vec3 uSun; uniform sampler2D uTex; uniform float uHasTex;' +
+          'float hash(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }' +
+          'float noise(vec2 p){ vec2 i=floor(p); vec2 f=fract(p); f=f*f*(3.0-2.0*f); return mix(mix(hash(i),hash(i+vec2(1.0,0.0)),f.x),mix(hash(i+vec2(0.0,1.0)),hash(i+vec2(1.0,1.0)),f.x),f.y); }' +
+          'float fbm(vec2 p){ float v=0.0; float a=0.5; for(int i=0;i<4;i++){ v+=a*noise(p); p*=2.05; a*=0.5; } return v; }' +
+          'void main(){' +
+          '  vec2 p = vUv * vec2(uRes.x/max(1.0,uRes.y), 1.0);' +
+          '  float rad = 0.78 * uZoom;' +
+          '  float d2 = dot(p,p);' +
+          '  float r2 = rad*rad;' +
+          '  vec3 col = vec3(0.015, 0.03, 0.075);' +
+          '  float st = hash(floor(gl_FragCoord.xy*0.65));' +
+          '  if(st > 0.9965) col += vec3(0.65,0.78,1.0) * (0.4 + 0.6*sin(uTime*1.8 + st*90.0));' +
+          '  if(d2 <= r2){' +
+          '    float z = sqrt(max(0.0, r2 - d2));' +
+          '    vec3 n = normalize(vec3(p.x, p.y, z));' +
+          '    float cl = cos(uLat); float sl = sin(uLat);' +
+          '    vec3 n1 = vec3(n.x, n.y*cl + n.z*sl, -n.y*sl + n.z*cl);' +
+          '    float lat = asin(clamp(n1.y, -1.0, 1.0));' +
+          '    float lon = atan(n1.x, n1.z) - uLon;' +
+          '    vec2 uv = vec2(fract(lon/6.2831853 + 0.5), 0.5 - lat/3.1415926);' +
+          '    vec3 earthCol = uHasTex > 0.5 ? texture2D(uTex, uv).rgb : vec3(0.08, 0.25, 0.45);' +
+          '    float sunDot = dot(n1, normalize(uSun));' +
+          '    float day = smoothstep(-0.14, 0.22, sunDot);' +
+          '    float twilight = exp(-pow(sunDot*5.2, 2.0));' +
+          '    float isOcean = smoothstep(0.04, 0.14, earthCol.b - max(earthCol.r, earthCol.g)*0.82);' +
+          '    vec3 viewDir = vec3(0.0, 0.0, 1.0);' +
+          '    vec3 sunScreen = normalize(vec3(uSun.x*cos(uLon)+uSun.z*sin(uLon), uSun.y, -uSun.x*sin(uLon)+uSun.z*cos(uLon)));' +
+          '    vec3 halfV = normalize(sunScreen + viewDir);' +
+          '    float spec = pow(max(dot(n, halfV), 0.0), 42.0) * isOcean * day * 0.45;' +
+          '    float cld = smoothstep(0.48, 0.78, fbm(uv*vec2(14.0,7.0) + vec2(uTime*0.008, 0.0)));' +
+          '    vec3 dayCol = mix(earthCol, vec3(0.95,0.97,1.0), cld*0.36) * (0.28 + 0.92*max(sunDot, 0.0)) + vec3(0.9,0.95,1.0)*spec;' +
+          '    float cityNoise = smoothstep(0.56, 0.85, fbm(uv*vec2(48.0,24.0))) * (1.0 - isOcean);' +
+          '    vec3 nightCol = earthCol * vec3(0.10, 0.15, 0.28) + vec3(1.0, 0.76, 0.36) * cityNoise * 0.65;' +
+          '    col = mix(nightCol, dayCol, day) + vec3(0.95, 0.42, 0.16) * twilight * 0.14;' +
+          '    float fresnel = pow(1.0 - max(n.z, 0.0), 3.2);' +
+          '    col += vec3(0.24, 0.68, 1.0) * fresnel * (0.35 + 0.55*day);' +
+          '  } else {' +
+          '    float rim = sqrt(d2) - rad;' +
+          '    float glow = exp(-rim * 18.0) * 0.55;' +
+          '    col += vec3(0.22, 0.65, 1.0) * glow;' +
+          '  }' +
+          '  gl_FragColor = vec4(col, 1.0);' +
+          '}';
+        function compileS(type, src) {
+          var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+          return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null;
+        }
+        var vs = compileS(gl.VERTEX_SHADER, vsSrc), fs = compileS(gl.FRAGMENT_SHADER, fsSrc);
+        if (vs && fs) {
+          glProg = gl.createProgram(); gl.attachShader(glProg, vs); gl.attachShader(glProg, fs); gl.linkProgram(glProg);
+          if (gl.getProgramParameter(glProg, gl.LINK_STATUS)) {
+            gl.useProgram(glProg);
+            var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+            gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+            var loc = gl.getAttribLocation(glProg, 'aPos');
+            gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+            glTex = gl.createTexture();
+            gl.bindTexture(gl.TEXTURE_2D, glTex);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, 1, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array([14, 48, 92]));
+            var earthImg = new Image();
+            earthImg.onload = function () {
+              if (!gl || !glTex) return;
+              gl.bindTexture(gl.TEXTURE_2D, glTex);
+              gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, earthImg);
+              texReady = true;
+            };
+            earthImg.src = 'assets/earth_day.jpg';
+            glReady = true;
+          }
+        }
+      }
+    } catch (e) { glReady = false; }
 
     function updateAiCard(b, count) {
       var card = document.getElementById('wglobe-ai-card');
@@ -5472,8 +5771,9 @@
     function selectCountry(b) {
       selCode = b.code;
       autoSpin = false;
-      rotLon = -b.lon;
-      rotLat = b.lat * 0.55;
+      targetLon = -b.lon;
+      targetLat = Math.max(-55, Math.min(55, b.lat * 0.65));
+      velLon = 0; velLat = 0;
       var spBtn = document.getElementById('wglobe-spin');
       if (spBtn) spBtn.textContent = '▶ סובב';
       renderBeacons();
@@ -5513,20 +5813,26 @@
       });
     }
 
-    canvas.onmousedown = function (e) { dragging = true; moved = false; autoSpin = false; lastX = e.clientX; lastY = e.clientY; };
+    canvas.onmousedown = function (e) { dragging = true; moved = false; autoSpin = false; targetLon = null; lastX = e.clientX; lastY = e.clientY; };
     window.addEventListener('mousemove', function (e) {
       if (!dragging) return;
       if (Math.abs(e.clientX - lastX) > 3 || Math.abs(e.clientY - lastY) > 3) moved = true;
-      rotLon -= (e.clientX - lastX) * 0.4;
-      rotLat = Math.max(-65, Math.min(65, rotLat + (e.clientY - lastY) * 0.3));
+      var dx = (e.clientX - lastX) * 0.36 / zoom, dy = (e.clientY - lastY) * 0.30 / zoom;
+      rotLon -= dx;
+      rotLat = Math.max(-65, Math.min(65, rotLat + dy));
+      velLon = -dx * 0.55; velLat = dy * 0.45;
       lastX = e.clientX; lastY = e.clientY;
     });
     window.addEventListener('mouseup', function () { dragging = false; });
+    canvas.onwheel = function (e) {
+      e.preventDefault();
+      zoom = Math.max(0.76, Math.min(1.55, zoom + (e.deltaY < 0 ? 0.08 : -0.08)));
+    };
     canvas.onclick = function (e) {
       if (moved) return;
       var rect = canvas.getBoundingClientRect();
       var mx = e.clientX - rect.left, my = e.clientY - rect.top;
-      var hit = null, bestD = 26;
+      var hit = null, bestD = 28;
       for (var i = 0; i < projectedBeacons.length; i++) {
         var pb = projectedBeacons[i];
         var d = Math.hypot(mx - pb.x, my - pb.y);
@@ -5534,12 +5840,14 @@
       }
       if (hit) selectCountry(hit);
     };
-    canvas.ontouchstart = function (e) { if (e.touches[0]) { dragging = true; moved = false; autoSpin = false; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY; } };
+    canvas.ontouchstart = function (e) { if (e.touches[0]) { dragging = true; moved = false; autoSpin = false; targetLon = null; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY; } };
     canvas.ontouchmove = function (e) {
       if (!dragging || !e.touches[0]) return;
       moved = true;
-      rotLon -= (e.touches[0].clientX - lastX) * 0.4;
-      rotLat = Math.max(-65, Math.min(65, rotLat + (e.touches[0].clientY - lastY) * 0.3));
+      var dx = (e.touches[0].clientX - lastX) * 0.36 / zoom, dy = (e.touches[0].clientY - lastY) * 0.30 / zoom;
+      rotLon -= dx;
+      rotLat = Math.max(-65, Math.min(65, rotLat + dy));
+      velLon = -dx * 0.55; velLat = dy * 0.45;
       lastX = e.touches[0].clientX; lastY = e.touches[0].clientY;
     };
     canvas.ontouchend = function () { dragging = false; };
@@ -5548,18 +5856,50 @@
       if (ov.style.display === 'none') return;
       var w = canvas.clientWidth || 360, h = canvas.clientHeight || 300;
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
-      ctx.clearRect(0, 0, w, h);
-      if (autoSpin) rotLon = (rotLon + 0.32) % 360;
-      var cx = w / 2, cy = h / 2, r = Math.min(w, h) * 0.42;
+      if (glReady && (glCanvas.width !== w || glCanvas.height !== h)) { glCanvas.width = w; glCanvas.height = h; }
 
-      var grd = ctx.createRadialGradient(cx - r * 0.25, cy - r * 0.25, r * 0.1, cx, cy, r * 1.15);
-      grd.addColorStop(0, '#0f2d59');
-      grd.addColorStop(0.82, '#051024');
-      grd.addColorStop(1, 'rgba(56,189,248,0.22)');
-      ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fillStyle = grd; ctx.fill();
-      ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(56,189,248,0.65)'; ctx.stroke();
+      if (targetLon !== null) {
+        var dLon = ((targetLon - rotLon + 540) % 360) - 180;
+        var dLat = targetLat - rotLat;
+        rotLon += dLon * 0.14;
+        rotLat += dLat * 0.14;
+        if (Math.abs(dLon) < 0.25 && Math.abs(dLat) < 0.25) { rotLon = targetLon; rotLat = targetLat; targetLon = null; }
+      } else if (!dragging) {
+        if (Math.abs(velLon) > 0.02 || Math.abs(velLat) > 0.02) {
+          rotLon += velLon; rotLat = Math.max(-65, Math.min(65, rotLat + velLat));
+          velLon *= 0.92; velLat *= 0.92;
+        } else if (autoSpin) {
+          rotLon = (rotLon + 0.24) % 360;
+        }
+      }
 
       var rLat = rotLat * Math.PI / 180, rLon = rotLon * Math.PI / 180;
+      if (glReady) {
+        gl.viewport(0, 0, glCanvas.width, glCanvas.height);
+        gl.useProgram(glProg);
+        var nowD = new Date();
+        var utcH = nowD.getUTCHours() + nowD.getUTCMinutes() / 60;
+        var sunLon = (12 - utcH) * Math.PI / 12;
+        var sunLat = 0.25 * Math.sin(((nowD.getUTCMonth() * 30 + nowD.getUTCDate()) - 80) * Math.PI / 182.5);
+        gl.uniform2f(gl.getUniformLocation(glProg, 'uRes'), glCanvas.width, glCanvas.height);
+        gl.uniform1f(gl.getUniformLocation(glProg, 'uLon'), rLon);
+        gl.uniform1f(gl.getUniformLocation(glProg, 'uLat'), rLat);
+        gl.uniform1f(gl.getUniformLocation(glProg, 'uZoom'), zoom);
+        gl.uniform1f(gl.getUniformLocation(glProg, 'uTime'), (performance.now() - glStart) * 0.001);
+        gl.uniform3f(gl.getUniformLocation(glProg, 'uSun'), Math.cos(sunLat) * Math.sin(sunLon), Math.sin(sunLat), Math.cos(sunLat) * Math.cos(sunLon));
+        gl.uniform1i(gl.getUniformLocation(glProg, 'uTex'), 0);
+        gl.uniform1f(gl.getUniformLocation(glProg, 'uHasTex'), texReady ? 1.0 : 0.0);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+
+      ctx.clearRect(0, 0, w, h);
+      var cx = w / 2, cy = h / 2, r = (h / 2) * 0.78 * zoom;
+      if (!glReady) {
+        var grd = ctx.createRadialGradient(cx - r * 0.25, cy - r * 0.25, r * 0.1, cx, cy, r * 1.15);
+        grd.addColorStop(0, '#0f2d59'); grd.addColorStop(0.82, '#051024'); grd.addColorStop(1, 'rgba(56,189,248,0.22)');
+        ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fillStyle = grd; ctx.fill();
+      }
+
       function proj(la, lo) {
         var lat = la * Math.PI / 180, lon = lo * Math.PI / 180 + rLon;
         var x0 = Math.cos(lat) * Math.sin(lon), y0 = Math.sin(lat), z0 = Math.cos(lat) * Math.cos(lon);
@@ -5568,40 +5908,29 @@
         return [cx + x0 * r, cy - y1 * r, z1];
       }
 
-      ctx.strokeStyle = 'rgba(56,189,248,0.18)'; ctx.lineWidth = 1;
-      for (var la = -60; la <= 60; la += 20) {
-        ctx.beginPath();
-        for (var lo = -180; lo <= 180; lo += 10) {
-          var p = proj(la, lo);
-          if (p[2] > 0) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]);
-        }
-        ctx.stroke();
-      }
-      for (var lo2 = -180; lo2 < 180; lo2 += 20) {
-        ctx.beginPath();
-        for (var la2 = -80; la2 <= 80; la2 += 10) {
-          var p2 = proj(la2, lo2);
-          if (p2[2] > 0) ctx.lineTo(p2[0], p2[1]); else ctx.moveTo(p2[0], p2[1]);
-        }
-        ctx.stroke();
-      }
-
       projectedBeacons = [];
       ctx.font = 'bold 11px Heebo, Arial, sans-serif';
       ctx.textAlign = 'center';
+      var pulse = 0.5 + 0.5 * Math.sin(performance.now() * 0.005);
       beacons.forEach(function (b) {
         var pb = proj(b.lat, b.lon);
-        if (pb[2] > -0.05) {
+        if (pb[2] > 0.04) {
           projectedBeacons.push({ b: b, x: pb[0], y: pb[1] });
           var sel = b.code === selCode;
-          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? 17 : 10, 0, Math.PI * 2);
-          ctx.fillStyle = sel ? 'rgba(56,189,248,0.4)' : 'rgba(255,255,255,0.16)'; ctx.fill();
-          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? 7 : 4.5, 0, Math.PI * 2);
+          var alpha = Math.min(1, pb[2] * 2.2);
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? (15 + pulse * 5) : 9, 0, Math.PI * 2);
+          ctx.fillStyle = sel ? 'rgba(56,189,248,0.36)' : 'rgba(255,255,255,0.16)'; ctx.fill();
+          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? 6.5 : 4.2, 0, Math.PI * 2);
           ctx.fillStyle = b.color; ctx.fill();
-          if (pb[2] > 0.15) {
-            ctx.fillStyle = sel ? '#ffffff' : 'rgba(226,232,240,0.85)';
-            ctx.fillText(b.code, pb[0], pb[1] - (sel ? 20 : 12));
+          ctx.strokeStyle = '#fff'; ctx.lineWidth = sel ? 2 : 1; ctx.stroke();
+          if (pb[2] > 0.14) {
+            ctx.fillStyle = sel ? '#ffffff' : 'rgba(241,245,249,0.92)';
+            ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = 4;
+            ctx.fillText(b.code, pb[0], pb[1] - (sel ? 19 : 11));
           }
+          ctx.restore();
         }
       });
       globeAnimId = requestAnimationFrame(drawFrame);
