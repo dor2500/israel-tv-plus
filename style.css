@@ -4950,6 +4950,29 @@ body.phone #live-clock-badge {
 .wai-orb {
   animation: waiOrbFloat 3.4s ease-in-out infinite;
 }
+.f-ai {
+  background: linear-gradient(135deg, rgba(16,185,129,0.88), rgba(56,189,248,0.88)) !important;
+  color: #fff !important; font-weight: 800 !important; font-size: .68rem !important;
+  padding: 1px 6px !important; border-radius: 999px !important;
+}
+.wlp-plan { background: linear-gradient(135deg, rgba(14,165,233,0.38), rgba(16,185,129,0.38)) !important; border-color: rgba(56,189,248,0.65) !important; }
+.wplan-list { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; max-height: 55vh; padding: 4px 0; }
+.wplan-row {
+  display: flex; align-items: center; gap: 12px; width: 100%; text-align: right;
+  padding: 11px 14px; border-radius: 14px; cursor: pointer; color: #fff;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+  transition: transform .18s ease, background .18s ease, border-color .18s ease;
+}
+.wplan-row:hover { transform: translateX(-3px); background: rgba(56,189,248,0.14); border-color: rgba(56,189,248,0.5); }
+.wplan-time { display: flex; flex-direction: column; min-width: 82px; font-size: 0.78rem; color: #93c5fd; font-weight: 700; }
+.wplan-live { color: #f87171; font-weight: 800; font-size: 0.72rem; }
+.wplan-info { flex: 1; min-width: 0; }
+.wplan-info strong { display: block; font-size: 0.94rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wplan-info small { display: block; font-size: 0.78rem; color: #cbd5e1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wplan-match {
+  padding: 4px 9px; border-radius: 999px; font-size: 0.76rem; font-weight: 800;
+  background: rgba(16,185,129,0.25); border: 1px solid rgba(16,185,129,0.55); color: #a7f3d0;
+}
 @keyframes waiOrbFloat {
   0%, 100% { transform: translateY(0) scale(1); box-shadow: 0 0 22px rgba(56,189,248,0.55); }
   50% { transform: translateY(-2px) scale(1.06); box-shadow: 0 0 30px rgba(139,92,246,0.75); }

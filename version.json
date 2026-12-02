@@ -1,17 +1,27 @@
 {
-  "version": "4.8.104",
-  "code": 202612020759,
-  "app": 40904,
+  "version": "4.8.105",
+  "code": 202612020828,
+  "app": 40905,
   "shell": 3,
   "date": "2026-12-02",
   "notes": [
-    "✨ שדרוג UI/UX והטמעת AI בכל אזורי האפליקציה:",
-    "סרגל ה-TV והמחשב (#atv-pill + #atv-meta): כפתור גישה ישיר 🤖 AI בסרגל העליון, ותגיות הקשר חכמות של ה-AI על כרטיסיית הערוץ הממוקדת (✨ AI: ספורט חי עכשיו, ✨ AI: מהאהובים שלך, ✨ AI: בינג׳ לילה מומלץ).",
-    "חיפוש חכם מבוסס AI (atvSearch): חיפוש בטלוויזיה/Windows מזהה כעת גם ז׳אנרים, תיאורים ושמות תוכניות שמשודרות כרגע ב-EPG.",
-    "הקשר צפייה חי בנגן (קיצור A במקלדת): פתיחת ה-AI בזמן צפייה מזהה אוטומטית את הערוץ והתוכנית המשודרת כעת ומאפשרת לשאול מיד *\"ומה אחר כך?\"*.",
-    "אנדרואיד מובייל (HomeScreen): כפתור 🤖 שאל AI מהיר בשורת הפעולות המהירות במסך הבית, לצד שדרוגי תאורה, מעברי קפיץ (.wow-lp-card) ובועת AI מונפשת."
+    "🧠 מנוע AI מלא בכל רחבי האפליקציה (לא רק צ'אט!):",
+    "✨ מדד התאמה חכם (AI Match %): כל ערוץ מקבל בזמן אמת ציון התאמה אישי (75%–99%) לפי מועדפים, היסטוריית צפייה, שעת היום ושידור חי ב-EPG — מוצג על כרטיסי הבית (.f-ai) ובמסך ה-TV (#atv-meta).",
+    "📅 מתכנן הצפייה של ה-AI (openAiPlannerOverlay): בונה אוטומטית לו״ז מרתון צפייה אישי להיום והערב מתוך לוח השידורים החי.",
+    "🔊 הקראה קולית חכמה בבריף החי (SpeechSynthesis he-IL): כפתור 🔊 הקרא בריף קולי שמקריא בקול את כל מה שחם עכשיו בטלוויזיה.",
+    "🔍 חיפוש חכם + ⚡ זפזופ AI במובייל: כשחיפוש לא מוצא התאמה ישירה מוצע מעבר מיידי ל-AI, ובאנדרואיד נוסף כפתור ⚡ זפזופ AI חכם מותאם לשעת היום."
   ],
   "history": [
+    {
+      "version": "4.8.105",
+      "notes": [
+        "🧠 מנוע AI מלא בכל רחבי האפליקציה (לא רק צ'אט!):",
+        "✨ מדד התאמה חכם (AI Match %): כל ערוץ מקבל בזמן אמת ציון התאמה אישי (75%–99%) לפי מועדפים, היסטוריית צפייה, שעת היום ושידור חי ב-EPG — מוצג על כרטיסי הבית (.f-ai) ובמסך ה-TV (#atv-meta).",
+        "📅 מתכנן הצפייה של ה-AI (openAiPlannerOverlay): בונה אוטומטית לו״ז מרתון צפייה אישי להיום והערב מתוך לוח השידורים החי.",
+        "🔊 הקראה קולית חכמה בבריף החי (SpeechSynthesis he-IL): כפתור 🔊 הקרא בריף קולי שמקריא בקול את כל מה שחם עכשיו בטלוויזיה.",
+        "🔍 חיפוש חכם + ⚡ זפזופ AI במובייל: כשחיפוש לא מוצא התאמה ישירה מוצע מעבר מיידי ל-AI, ובאנדרואיד נוסף כפתור ⚡ זפזופ AI חכם מותאם לשעת היום."
+      ]
+    },
     {
       "version": "4.8.104",
       "notes": [
@@ -223,52 +233,44 @@
         "עדכון שרתים ו-4 גיבויים בלתי תלויים לערוצי ספורט צ'רלטון (1–4) ולכלל ערוצי ה-IPTV:",
         "החלפת הטוקן שפג (27UW3W9CE6C4XGYBWMTWAXNE) בשרת ראשי פעיל (ztf5jtil.zyntras.top) בתוספת 3 שרתי גיבוי עצמאיים עם טוקנים שונים (tqsxcvnh.ukminlt.fun, d875e960.megatv.fun, osoyz0xv.ottclub.xyz) למעבר אוטומטי במקרה שאחד הטוקנים יתחלף."
       ]
-    },
-    {
-      "version": "4.8.80",
-      "notes": [
-        "סידור ערוצי ניקלודיאון, ניק ג'וניור וטין ניק והסרת כפילויות:",
-        "הפרדת ערוץ ניקלודיאון ישראל HD (12240) מערוץ ניק ג'וניור ישראל HD (2337) וערוץ טין ניק ישראל HD (32148) – כל אחד עם השידור הייחודי שלו.",
-        "הסרת 23 ערוצים כפולים שהופיעו פעמיים עם אותו מקור שידור (בערוצי הילדים, סרטים, אוכל ומוזיקה) לניקוי וסדר מלא של רשימת הערוצים."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.8.104",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-android.apk"
+      "version": "4.8.105",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.105/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.8.104",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-windows-setup.exe"
+      "version": "4.8.105",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.105/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.8.104",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/com.israeltv.plus_all.ipk",
+      "version": "4.8.105",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.105/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.8.104",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-tizen-project.zip"
+      "version": "4.8.105",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.105/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.8.104",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.8.105",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.105/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.8.104",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-linux-x64.zip"
+      "version": "4.8.105",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.105/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.8.104",
-      "app": 1040904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.104/IsraelTVPlus-wearos.apk"
+      "version": "4.8.105",
+      "app": 1040905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.105/IsraelTVPlus-wearos.apk"
     }
   }
 }

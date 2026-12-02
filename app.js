@@ -1480,7 +1480,13 @@
     cards = [];
     rendered = 0;
     if (!state.list.length) {
-      el.grid.innerHTML = '<div class="grid-empty">' + (state.query ? 'לא נמצאו ערוצים לחיפוש הזה' : 'אין כאן ערוצים עדיין') + '</div>';
+      el.grid.innerHTML = '<div class="grid-empty">' +
+        (state.query
+          ? ('<div>לא נמצאו ערוצים תואמים ל-"' + esc(state.query) + '"</div><button class="wai-send-btn" id="grid-ask-ai" style="margin-top:12px;padding:10px 18px">🤖 שאל את ה-AI על "' + esc(state.query) + '"</button>')
+          : 'אין כאן ערוצים עדיין') +
+        '</div>';
+      var gai = document.getElementById('grid-ask-ai');
+      if (gai) gai.onclick = function () { openAiConciergeOverlay(); };
       updateHero(null);
       return;
     }
@@ -1508,7 +1514,9 @@
       card.className = 'card' + (isFav(ch) ? ' is-fav' : '') + (state.playing && state.playing.id === ch.id ? ' is-playing' : '') +
         (appOnly(ch) ? ' is-locked' : '');
       card.setAttribute('data-i', i);
+      var aiMatch = (!isApp(ch) && !isRadioCh(ch)) ? computeAiMatch(ch) : null;
       var flags = '<span class="f-live">● משדר</span><span class="f-fav">⭐</span>' +
+        (aiMatch && aiMatch.score >= 88 ? '<span class="f-ai">✨ ' + aiMatch.score + '%</span>' : '') +
         (foreign(ch) ? '<span>🎙️</span>' : '') + (isApp(ch) ? '<span>↗</span>' : '') +
         (isRadioCh(ch) ? '<span>📻</span>' : '') + (appOnly(ch) ? '<span>📲</span>' : '');
       card.innerHTML = '<div class="card-logo" style="background-image:' + tintOf(ch) + '"><div class="card-num">' + ch.number + '</div>' +
@@ -1654,6 +1662,32 @@
     saveSettings();
     var has = state.cats.some(function (c) { return c.id === 'RECENT'; });
     if (!has) buildCategories();
+  }
+
+  // AI Taste & Match Score Engine (0..99%)
+  function computeAiMatch(ch) {
+    if (!ch) return { score: 80, label: 'מומלץ' };
+    var score = 76;
+    var hr = new Date().getHours();
+    var hay = ((ch.category || '') + ' ' + (ch.name || '') + ' ' + (ch.id || '')).toLowerCase();
+    var reason = 'שידור מומלץ';
+    if (isFav(ch)) { score += 14; reason = 'מהאהובים שלך'; }
+    if ((state.recents || []).indexOf(ch.id) !== -1) { score += 6; if (!isFav(ch)) reason = 'צפית לאחרונה'; }
+    if (ch.country === 'IL') score += 4;
+    if (/sport|ספורט|one_|charlton/.test(hay)) {
+      score += (hr >= 16 && hr <= 23) ? 10 : 5;
+      reason = 'ספורט חי עכשיו';
+    } else if (hr >= 6 && hr <= 11 && /חדשות|news|kan11|keshet12|reshet13|now14|ילדים/.test(hay)) {
+      score += 8; reason = 'מותאם לבוקר';
+    } else if (hr >= 18 && hr <= 23 && /kan11|keshet12|reshet13|now14|סרט|סדרה|vod/.test(hay)) {
+      score += 9; reason = 'פריים-טיים הערב';
+    } else if ((hr >= 23 || hr < 6) && /סרט|movie|מוזיקה|vod|קומד/.test(hay)) {
+      score += 9; reason = 'בינג׳ לילה מומלץ';
+    }
+    var pi = (!ch.isVod && !isRadioCh(ch) && !isApp(ch)) ? getEpgProgramInfo(ch) : null;
+    if (pi && pi.cur && pi.isLive) score += 4;
+    score = Math.min(99, Math.max(75, score));
+    return { score: score, label: reason };
   }
 
   function getAiShelfTitle() {
@@ -2506,7 +2540,8 @@
         '<div class="wow-lp-head"><span>✨ חוויות מיוחדות · מעבדת העתיד וה-AI</span><b>AI Live</b></div>' +
         '<div class="wow-lp-row">' +
           '<button class="wow-lp-card wlp-ai" data-wow="ai"><strong>🤖 עוזר AI חכם</strong><small>שאל כל דבר, מה משודר והמלצות</small></button>' +
-          '<button class="wow-lp-card wlp-brief" data-wow="brief"><strong>📡 בריף AI חי</strong><small>תקציר חכם של כל מה שחם עכשיו</small></button>' +
+          '<button class="wow-lp-card wlp-brief" data-wow="brief"><strong>📡 בריף AI חי</strong><small>תקציר קולי וויזואלי של מה שחם</small></button>' +
+          '<button class="wow-lp-card wlp-plan" data-wow="planner"><strong>📅 מתכנן הצפייה AI</strong><small>לוח מרתון אישי להיום והערב</small></button>' +
           '<button class="wow-lp-card wlp-mood" data-wow="mood"><strong>🎭 מצב רוח AI</strong><small>בחר אווירה וה-AI יתאים ערוצים</small></button>' +
           '<button class="wow-lp-card wlp-zap" data-wow="zap"><strong>⚡ זפזופ AI חכם</strong><small>מעבר מיידי לערוץ שה-AI בחר לך</small></button>' +
           '<button class="wow-lp-card wlp-reels" data-wow="reels"><strong>🔥 רילס TV חי</strong><small>זפזופ אנכי בסגנון טיקטוק</small></button>' +
@@ -2521,6 +2556,7 @@
           var act = btn.getAttribute('data-wow');
           if (act === 'ai') openAiConciergeOverlay();
           else if (act === 'brief') openAiBriefOverlay();
+          else if (act === 'planner') openAiPlannerOverlay();
           else if (act === 'mood') openAiMoodOverlay();
           else if (act === 'zap') runAiSmartZap();
           else if (act === 'reels') openTvReelsOverlay();
@@ -3218,16 +3254,9 @@
     atv.flip = !atv.flip;
     if (!ch) { other.className = 'atv-meta'; target.className = 'atv-meta'; return; }
     var q = isApp(ch) ? 'אפליקציה' : isRadioCh(ch) ? 'רדיו' : (ch.badge || 'HD');
-    var hrNow = new Date().getHours();
-    var aiReason = /sport|ספורט|one_|charlton/i.test((ch.category || '') + ' ' + (ch.id || ''))
-      ? '✨ AI: ספורט חי עכשיו'
-      : isFav(ch)
-        ? '✨ AI: מהאהובים שלך'
-        : (hrNow >= 23 || hrNow < 6) && /סרט|movie|מוזיקה|vod/i.test((ch.category || '') + ' ' + (ch.name || ''))
-          ? '✨ AI: בינג׳ לילה מומלץ'
-          : (ch.country === 'IL' ? '✨ AI: שידור מומלץ עכשיו' : '');
+    var mInfo = (!isApp(ch) && !isRadioCh(ch)) ? computeAiMatch(ch) : null;
     var tags = (ch.isVod ? '' : '<span class="atv-live"><i></i>LIVE</span>') + '<span class="atv-pill-q">' + esc(q) + '</span>' +
-      (aiReason ? '<span class="atv-ai-tag">' + aiReason + '</span>' : '') +
+      (mInfo ? '<span class="atv-ai-tag">✨ AI התאמה ' + mInfo.score + '% · ' + esc(mInfo.label) + '</span>' : '') +
       '<span class="atv-tag">' + esc(splitCat(ch.category)) + '</span>' +
       (ch.countryHe ? '<span class="atv-tag">' + esc(ch.countryHe) + '</span>' : '') +
       (isFav(ch) ? '<span class="atv-tag">★ מועדף</span>' : '') +
@@ -4153,6 +4182,10 @@
     var html =
       '<div class="cmd-wall-grid">' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-ai" data-wowhub="ai"><strong>🤖 עוזר AI חכם לטלוויזיה</strong><small>שאלו מה לראות עכשיו, חיפוש חופשי והמלצות חיות</small></button>' +
+        '<button class="btn dlg-focus cmd-preset-btn wlp-brief" data-wowhub="brief"><strong>📡 בריף AI חי + קולי</strong><small>תקציר אוטומטי מהלוח החי עם הקראה קולית</small></button>' +
+        '<button class="btn dlg-focus cmd-preset-btn wlp-plan" data-wowhub="planner"><strong>📅 מתכנן הצפייה AI</strong><small>בניית לו״ז צפייה אישי להיום והערב</small></button>' +
+        '<button class="btn dlg-focus cmd-preset-btn wlp-mood" data-wowhub="mood"><strong>🎭 מצב רוח AI</strong><small>בחרו אווירה וה-AI יתאים ערוצים חיים</small></button>' +
+        '<button class="btn dlg-focus cmd-preset-btn wlp-zap" data-wowhub="zap"><strong>⚡ זפזופ AI חכם</strong><small>מעבר מיידי לערוץ שה-AI בחר לך</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-reels" data-wowhub="reels"><strong>🔥 רילס TV חי</strong><small>פיד שידורים אנכי בסגנון טיקטוק</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-wall" data-wowhub="wall"><strong>🛰️ חדר בקרה חמ״ל 2×2</strong><small>4 ערוצי חדשות / ספורט במקביל</small></button>' +
         '<button class="btn dlg-focus cmd-preset-btn wlp-globe" data-wowhub="globe"><strong>🌍 גלובוס שידורים 3D</strong><small>סובבו את כדור הארץ וצפו בשידור חי</small></button>' +
@@ -4173,6 +4206,10 @@
           var act = b.getAttribute('data-wowhub');
           closeDialog();
           if (act === 'ai') openAiConciergeOverlay();
+          else if (act === 'brief') openAiBriefOverlay();
+          else if (act === 'planner') openAiPlannerOverlay();
+          else if (act === 'mood') openAiMoodOverlay();
+          else if (act === 'zap') runAiSmartZap();
           else if (act === 'reels') openTvReelsOverlay();
           else if (act === 'wall') openCommandWallDialog();
           else if (act === 'globe') openGlobe3dOverlay();
@@ -5079,12 +5116,21 @@
         '<div class="wbrief-grid">' + cardsHtml + '</div>' +
         '<div class="wbrief-foot">' +
           '<button class="wai-send-btn" id="wbrief-zap">⚡ זפזופ AI חכם</button>' +
+          '<button class="wai-icon-btn" id="wbrief-speak">🔊 הקרא בריף קולי</button>' +
           '<button class="wai-icon-btn" id="wbrief-ask">💬 שאל את עוזר ה-AI</button>' +
         '</div>' +
       '</div>';
     ov.style.display = 'flex';
-    document.getElementById('wbrief-close').onclick = function () { ov.style.display = 'none'; };
-    ov.onclick = function (e) { if (e.target === ov) ov.style.display = 'none'; };
+    document.getElementById('wbrief-close').onclick = function () {
+      try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { }
+      ov.style.display = 'none';
+    };
+    ov.onclick = function (e) {
+      if (e.target === ov) {
+        try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (err) { }
+        ov.style.display = 'none';
+      }
+    };
     Array.prototype.forEach.call(ov.querySelectorAll('.wbrief-card'), function (btn) {
       btn.onclick = function () {
         var ch = all.find(function (c) { return c.id === btn.getAttribute('data-chid'); });
@@ -5094,6 +5140,107 @@
     });
     document.getElementById('wbrief-zap').onclick = function () { ov.style.display = 'none'; runAiSmartZap(); };
     document.getElementById('wbrief-ask').onclick = function () { ov.style.display = 'none'; openAiConciergeOverlay(); };
+    var spk = document.getElementById('wbrief-speak');
+    if (spk) {
+      spk.onclick = function () {
+        if (!window.speechSynthesis) { toast('קריינות קולית אינה נתמכת בדפדפן זה'); return; }
+        try {
+          window.speechSynthesis.cancel();
+          var parts = Array.prototype.map.call(ov.querySelectorAll('.wbrief-card'), function (b) {
+            return b.querySelector('strong').textContent + ': ' + b.querySelector('small').textContent;
+          });
+          var u = new SpeechSynthesisUtterance('בריף שידור חי מישראל טי וי פלוס. ' + parts.join('. '));
+          u.lang = 'he-IL';
+          u.rate = 1.02;
+          window.speechSynthesis.speak(u);
+          toast('🔊 מקריא את הבריף החי...');
+        } catch (e) { }
+      };
+    }
+  }
+
+  // A2b. AI Evening / Marathon Planner (builds personalized timeline from live EPG)
+  function openAiPlannerOverlay() {
+    var ov = document.getElementById('wow-plan-modal');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'wow-plan-modal';
+      ov.className = 'wai-submodal';
+      document.body.appendChild(ov);
+    }
+    function renderPlan() {
+      var nowMin = Math.floor(Date.now() / 60000);
+      var epgChs = (window.ITV_EPG && window.ITV_EPG.channels) || {};
+      var all = (state.all || []).filter(function (c) { return c && c.url && !isApp(c) && !isRadioCh(c); });
+      var ilPool = all.filter(function (c) { return c.country === 'IL' || /sport|ספורט/i.test(c.category || ''); });
+      ilPool.sort(function (a, b) { return computeAiMatch(b).score - computeAiMatch(a).score; });
+      var slots = [];
+      var usedCh = {};
+      var cursor = nowMin;
+      for (var step = 0; step < 5; step++) {
+        var picked = null, pickedProg = null;
+        for (var i = 0; i < ilPool.length; i++) {
+          var c = ilPool[i];
+          if (usedCh[c.id]) continue;
+          var arr = epgChs[c.epgId] || epgChs[c.id];
+          if (!arr || !arr.length) continue;
+          var p = arr.find(function (x) { return x[0] <= cursor && (x[0] + x[1]) > cursor; }) ||
+                  arr.find(function (x) { return x[0] >= cursor && x[0] <= cursor + 90; });
+          if (p) { picked = c; pickedProg = p; break; }
+        }
+        if (picked && pickedProg) {
+          usedCh[picked.id] = true;
+          var match = computeAiMatch(picked);
+          slots.push({
+            ch: picked,
+            title: pickedProg[2],
+            time: formatEpgTime(pickedProg[0]) + '–' + formatEpgTime(pickedProg[0] + pickedProg[1]),
+            isLive: pickedProg[0] <= nowMin && (pickedProg[0] + pickedProg[1]) > nowMin,
+            match: match.score
+          });
+          cursor = Math.max(cursor + 60, pickedProg[0] + Math.min(90, pickedProg[1]));
+        } else if (ilPool[step]) {
+          var fc = ilPool[step];
+          slots.push({ ch: fc, title: fc.desc || splitCat(fc.category || ''), time: 'שידור חי רציף', isLive: true, match: computeAiMatch(fc).score });
+        }
+      }
+      var listHtml = slots.map(function (s, idx) {
+        return '<button class="wplan-row" data-chid="' + esc(s.ch.id) + '">' +
+          '<div class="wplan-time">' + (s.isLive ? '<span class="wplan-live">● חי</span>' : '') + '<span>' + esc(s.time) + '</span></div>' +
+          '<div class="wplan-info"><strong>' + (idx + 1) + '. ' + esc(s.ch.name) + '</strong><small>' + esc(s.title) + '</small></div>' +
+          '<span class="wplan-match">✨ ' + s.match + '%</span>' +
+        '</button>';
+      }).join('');
+      ov.innerHTML =
+        '<div class="wai-box wbrief-box">' +
+          '<div class="wai-head">' +
+            '<div class="wai-title-wrap"><div class="wai-orb">📅</div><div><h3>מתכנן הצפייה של ה-AI</h3><small>לו״ז צפייה מותאם אישית לפי הטעם שלך ולוח השידורים</small></div></div>' +
+            '<button class="wslot-close" id="wplan-close">✕</button>' +
+          '</div>' +
+          '<div class="wplan-list">' + listHtml + '</div>' +
+          '<div class="wbrief-foot">' +
+            '<button class="wai-send-btn" id="wplan-start">▶ התחל צפייה בבחירה #1</button>' +
+            '<button class="wai-icon-btn" id="wplan-ask">🤖 התאם לי לו״ז בצ׳אט</button>' +
+          '</div>' +
+        '</div>';
+      ov.style.display = 'flex';
+      document.getElementById('wplan-close').onclick = function () { ov.style.display = 'none'; };
+      ov.onclick = function (e) { if (e.target === ov) ov.style.display = 'none'; };
+      Array.prototype.forEach.call(ov.querySelectorAll('.wplan-row'), function (btn) {
+        btn.onclick = function () {
+          var ch = all.find(function (c) { return c.id === btn.getAttribute('data-chid'); });
+          ov.style.display = 'none';
+          if (ch) { if (TVUI) atvWatch(ch); else openPlayer(ch); }
+        };
+      });
+      document.getElementById('wplan-start').onclick = function () {
+        ov.style.display = 'none';
+        if (slots[0] && slots[0].ch) { if (TVUI) atvWatch(slots[0].ch); else openPlayer(slots[0].ch); }
+      };
+      document.getElementById('wplan-ask').onclick = function () { ov.style.display = 'none'; openAiConciergeOverlay(); };
+    }
+    if (window.ITV_EPG) renderPlan();
+    else fetch('epg.json').then(function (r) { return r.json(); }).then(function (d) { window.ITV_EPG = d; renderPlan(); }).catch(renderPlan);
   }
 
   // A3. AI Mood / Vibe Selector
@@ -9454,196 +9601,44 @@
           Guide.playerKey(dy > 0 ? 37 : 39, false);
         } else {
           zap(dy > 0 ? (S.upNext ? 1 : -1) : (S.upNext ? -1 : 1));
-        }
-        return;
-      }
-      if (state.overlay === 'tvguide' && Guide) {
-        Guide.key(dy > 0 ? 40 : 38);
-        return;
-      }
-      if (!state.overlay && state.zone === 'atv') {
-        if (Math.abs(dx) > Math.abs(dy) || e.shiftKey) atvKey((dx || dy) > 0 ? 37 : 39);
-        else atvKey(dy > 0 ? 40 : 38);
-        return;
-      }
-    }, { passive: true });
-    window.addEventListener('keydown', onKeyDown);
-    window.addEventListener('keyup', onKeyUp);
-    el.searchInput.addEventListener('input', function () {
-      state.query = el.searchInput.value;
-      if (el.btnSearchClear) el.btnSearchClear.classList.toggle('hidden', !state.query);
-      state.gridIdx = 0;
-      filterList();
-    });
-    if (el.btnSearchClear) {
-      el.btnSearchClear.addEventListener('click', function (e) {
+    el.perrorBack.addEventListener('click', function (e) { e.stopPropagation(); closePlayer(false); });
+    if (el.drawerTabs) {
+      el.drawerTabs.addEventListener('click', function (e) {
+        var tb = e.target.closest('.drawer-tab');
+        if (!tb) return;
         e.stopPropagation();
-        el.searchInput.value = '';
-        state.query = '';
-        el.btnSearchClear.classList.add('hidden');
-        state.gridIdx = 0;
-        filterList();
-        el.searchInput.focus();
+        state.drawerTab = tb.getAttribute('data-dtab') || 'cat';
+        renderDrawerList();
       });
     }
-    if (el.hero) {
-      el.hero.addEventListener('click', function () {
-        if (!state.list.length) return;
-        if (Dub) Dub.unlockAudio();
-        playIndex(state.gridIdx);
-      });
-    }
-    window.addEventListener('keydown', function (e) {
-      if (PHONE || state.overlay || (el.player && !el.player.classList.contains('hidden'))) return;
-      var active = document.activeElement;
-      var inInput = active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA');
-      if ((e.key === '/' && !inInput) || ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K'))) {
-        e.preventDefault();
-        if (el.searchInput) { el.searchInput.focus(); el.searchInput.select(); }
-      }
-    });
-    el.searchInput.addEventListener('focus', function () { if (!state.overlay) { state.zone = 'top'; state.topIdx = topItems().indexOf(el.topSearch); markFocus(); } });
-
-    // mouse / touch / Magic Remote pointer
-    el.railList.addEventListener('click', function (e) {
-      var it = e.target.closest('.rail-item');
+    el.drawerList.addEventListener('click', function (e) {
+      var it = e.target.closest('.drawer-item');
       if (!it) return;
+      e.stopPropagation();
       var i = parseInt(it.getAttribute('data-i'), 10);
-      selectCategory(state.cats[i].id);
-      focusGrid(0);
+      playDrawerItem(i);
     });
-    el.grid.addEventListener('click', function (e) {
-      var c = e.target.closest('.card');
-      if (!c) return;
-      var i = parseInt(c.getAttribute('data-i'), 10);
-      focusGrid(i);
-      if (Dub) Dub.unlockAudio();
-      state.openFrom = PHONE ? c.querySelector('.card-logo').getBoundingClientRect() : null;
-      playIndex(i);
+    el.menuList.addEventListener('click', function (e) {
+      var it = e.target.closest('.menu-item');
+      if (it) runMenuItem(parseInt(it.getAttribute('data-i'), 10));
     });
-    el.grid.addEventListener('contextmenu', function (e) {
-      var c = e.target.closest('.card');
-      if (!c) return;
-      e.preventDefault();
-      var i = parseInt(c.getAttribute('data-i'), 10);
-      focusGrid(i);
-      if (PHONE) haptic('long');
-      channelMenu(state.list[i]);
+    el.menu.addEventListener('click', function (e) { if (e.target === el.menu) closeMenu(); });
+    el.settingsNav.addEventListener('click', function (e) {
+      var it = e.target.closest('.nav-item');
+      if (!it) return;
+      blurInputs();
+      state.setSection = parseInt(it.getAttribute('data-i'), 10);
+      state.setZone = 'nav';
+      state.setIdx = 0;
+      renderSettings();
     });
-    var lastMove = 0;
-    el.grid.addEventListener('mousemove', function (e) {
-      if (TOUCH || state.overlay) return;
-      var c = e.target.closest('.card');
-      if (!c) return;
-      var i = parseInt(c.getAttribute('data-i'), 10);
-      if (i !== state.gridIdx || state.zone !== 'grid') { state.zone = 'grid'; state.gridIdx = i; markFocusNoScroll(c); updateHero(state.list[i]); }
-    });
-    window.addEventListener('mousemove', function () {
-      var now = Date.now();
-      if (now - lastMove > 1000) resetSaver();
-      lastMove = now;
-      if (state.overlay === 'player') showOsd();
-    });
-    window.addEventListener('touchstart', resetSaver, { passive: true });
-    el.grid.addEventListener('scroll', function () {
-      if (el.grid.scrollHeight - el.grid.scrollTop - el.grid.clientHeight < 600) ensureRendered(rendered);
-    }, { passive: true });
-
-    el.btnSettings.addEventListener('click', function () { openSettings(); });
-    if (el.btnM3u) el.btnM3u.addEventListener('click', function () { openM3uDialog(); });
-    if (el.btnGdrive) el.btnGdrive.addEventListener('click', function () { openDriveRecordingsDialog(); });
-    if (el.btnMultiview) el.btnMultiview.addEventListener('click', function () { openMultiView(state.playing || (TVUI ? atvCurrent() : state.list[state.gridIdx])); });
-    if (el.btnCastTop) el.btnCastTop.addEventListener('click', function () { openCastDialog(state.playing || (TVUI ? atvCurrent() : state.list[state.gridIdx])); });
-    el.btnUpdate.addEventListener('click', showUpdateDialog);
-    el.btnGetapp.addEventListener('click', function () { showGetApp(); });
-    el.btnKidsExit.addEventListener('click', function () { askPin(function () { setSetting('kids', false); toast('יצאתם ממצב ילדים'); }); });
-    document.addEventListener('click', function (e) {
-      var cb = e.target.closest && e.target.closest('[data-color-act]');
-      if (!cb) return;
-      e.stopPropagation();
-      runAction(cb.getAttribute('data-color-act'));
-    });
-    if (el.multiview) {
-      el.multiview.addEventListener('click', function (e) {
-        var lb = e.target.closest('.mv-lbtn');
-        if (lb) { setMultiViewLayout(+lb.getAttribute('data-mv')); return; }
-        if (e.target.closest('#mv-close')) { closeMultiView(); return; }
-        var actBtn = e.target.closest('[data-mvact]');
-        if (actBtn) {
-          e.stopPropagation();
-          var cellEl = actBtn.closest('.mv-cell');
-          var ci = cellEl ? +cellEl.getAttribute('data-cell') : 0;
-          var act = actBtn.getAttribute('data-mvact');
-          if (act === 'audio') { mv.activeAudio = ci; updateMultiViewAudio(); }
-          else if (act === 'server') {
-            var cell = mv.cells[ci];
-            if (cell && cell.candidates && cell.candidates.length > 1) {
-              cell.candIdx = (cell.candIdx + 1) % cell.candidates.length;
-              toast('🔀 מסך ' + (ci + 1) + ': שרת ' + (cell.candIdx + 1) + '/' + cell.candidates.length);
-              playMultiViewCell(ci, true);
-            } else toast('אין שרתי גיבוי נוספים לערוץ זה');
-          } else if (act === 'pick') openMultiViewPicker(ci);
-          else if (act === 'full') {
-            var ch = mv.cells[ci] && mv.cells[ci].ch;
-            closeMultiView();
-            if (ch) {
-              var idx = indexInList(ch.id);
-              if (idx === -1) { selectCategory('ALL', true); idx = indexInList(ch.id); }
-              if (idx !== -1) playIndex(idx);
-            }
-          }
-          return;
-        }
-        var cNode = e.target.closest('.mv-cell');
-        if (cNode) {
-          var cIdx = +cNode.getAttribute('data-cell');
-          mv.focusIdx = cIdx;
-          mv.activeAudio = cIdx;
-          updateMultiViewAudio();
-        }
-      });
-    }
-    if (el.mvPicker) {
-      el.mvPicker.addEventListener('click', function (e) {
-        if (e.target === el.mvPicker || e.target.closest('#mv-picker-close')) { closeMultiViewPicker(); return; }
-        var catBtn = e.target.closest('[data-mvcat]');
-        if (catBtn) {
-          mv.pickerCat = catBtn.getAttribute('data-mvcat');
-          renderMultiViewPickerCats();
-          renderMultiViewPickerGrid();
-          return;
-        }
-        var card = e.target.closest('.mv-pick-card');
-        if (card) {
-          var pi = +card.getAttribute('data-picki');
-          selectMultiViewChannel(mv.pickerList[pi]);
-        }
-      });
-    }
-    if (el.mvPickerSearch) {
-      el.mvPickerSearch.addEventListener('input', function () {
-        mv.pickerQuery = el.mvPickerSearch.value;
-        renderMultiViewPickerGrid();
-      });
-    }
-    toggleClass(el.btnGetapp, 'hidden', !(PLATFORM === 'web' || PLATFORM === 'local'));
-    toggleClass(el.btnKidsExit, 'hidden', !S.kids);
-
-    el.osd.addEventListener('click', function (e) {
-      var b = e.target.closest('.obtn');
-      if (!b) return;
-      e.stopPropagation();
-      osdAction(b.getAttribute('data-act'));
-    });
-    el.player.addEventListener('click', function (e) {
-      if (e.target.closest('.obtn') || e.target.closest('.drawer') || e.target.closest('.perror-box')) return;
-      if (state.swiped && Date.now() - state.swiped < 500) return;
-      if (el.osd.classList.contains('off')) showOsd(); else el.osd.classList.add('off');
-    });
-    el.player.addEventListener('dblclick', function (e) { if (!e.target.closest('.obtn')) toggleFullscreen(); });
-    el.perrorRetry.addEventListener('click', function (e) { e.stopPropagation(); if (state.playing) loadStream(state.playing); });
-    if (el.perrorSwitch) el.perrorSwitch.addEventListener('click', function (e) { e.stopPropagation(); switchBackupServer(); });
-    el.perrorNext.addEventListener('click', function (e) { e.stopPropagation(); zap(1); });
+    el.settingsRows.addEventListener('click', function (e) {
+      var row = e.target.closest('.set-row');
+      if (!row) return;
+      state.setZone = 'rows';
+      state.setIdx = parseInt(row.getAttribute('data-i'), 10);
+      var r = rowsOf()[state.setIdx];
+      if (e.target.tagName === 'INPUT') { markFocus(); return; }
       if (r.type === 'choice') { r.step(1); if (PHONE) haptic('segment'); }
       else if (r.type === 'toggle') { r.act(); if (PHONE) haptic(r.on() ? 'on' : 'off'); }
       else if (r.type === 'action' || r.type === 'card') { if (PHONE) haptic('press'); r.act(); }

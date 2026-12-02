@@ -295,6 +295,35 @@ fun HomeScreen(
                                 fontWeight = FontWeight.ExtraBold,
                             )
                         }
+                        Row(
+                            Modifier
+                                .clip(RoundedCornerShape(18.dp))
+                                .background(Color(0xFF10B981).copy(alpha = 0.2f))
+                                .border(1.dp, Color(0xFF34D399).copy(alpha = 0.55f), RoundedCornerShape(18.dp))
+                                .clickable {
+                                    val hr = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
+                                    val aiPool = roulettePool.filter {
+                                        val hay = "${it.category} ${it.name} ${it.id}".lowercase()
+                                        when {
+                                            hr in 17..23 -> it.country == "IL" || "sport" in hay || "ספורט" in hay
+                                            hr in 6..11 -> it.country == "IL" || "חדשות" in hay || "ילדים" in hay
+                                            else -> "סרט" in hay || "מוזיקה" in hay || it.country == "IL"
+                                        }
+                                    }.ifEmpty { roulettePool }
+                                    if (aiPool.isNotEmpty()) onPlay(aiPool.random(), aiPool)
+                                }
+                                .padding(horizontal = 12.dp, vertical = 9.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(5.dp),
+                        ) {
+                            Text("⚡", fontSize = 14.sp)
+                            Text(
+                                "זפזופ AI",
+                                color = Color(0xFFA7F3D0),
+                                fontSize = 13.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                            )
+                        }
                     }
                     if (liveNowItems.isNotEmpty()) {
                         Text(
