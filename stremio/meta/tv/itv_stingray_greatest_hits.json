@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_stingray_greatest_hits",
+    "type": "tv",
+    "name": "639. Stingray Greatest Hits – קלאסיקות",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "להיטי המוזיקה הגדולים מכל הזמנים בקליפים רצופים\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+    "genres": [
+      "מוזיקה",
+      "עולמי"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "עולמי"
+  }
+}

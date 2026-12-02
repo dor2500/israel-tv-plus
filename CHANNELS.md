@@ -1,6 +1,6 @@
 # 📺 כל הערוצים – ישראל TV+
 
-נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **396** פריטים: **260** ערוצי טלוויזיה, **136** תחנות רדיו ו-**0** שירותי מנויים, מ-**13** מדינות. 386 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
+נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **403** פריטים: **267** ערוצי טלוויזיה, **136** תחנות רדיו ו-**0** שירותי מנויים, מ-**14** מדינות. 393 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
 
 **▶ צפייה:** https://dor2500.github.io/israel-tv-plus/ · **🎬 Stremio:** https://dor2500.github.io/israel-tv-plus/stremio/ · **📋 מקור כל שידור:** [SOURCES.md](SOURCES.md)
 
@@ -15,13 +15,15 @@
 - 📈 [כלכלה ועסקים (Business)](#כלכלה-ועסקים-business) – 4
 - 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 37
 - 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 3
-- 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 11
+- 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 12
 - 🎈 [ילדים מהעולם (Kids World)](#ילדים-מהעולם-kids-world) – 26
 - 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 16
 - ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 1
-- 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 11
+- 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 15
 - 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 9
+- 📺 [סרטים (Movies)](#סרטים-movies) – 1
 - 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
+- 📺 [טבע ודוקו (Documentary)](#טבע-ודוקו-documentary) – 1
 
 ## ערוצי ישראל - שידור חי
 
@@ -402,7 +404,7 @@
 
 ## ערוצי אוכל (Food Channels)
 
-🍳 11 ערוצים
+🍳 12 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -417,6 +419,7 @@
 | 620 | <img src="https://i.imgur.com/xP7Ehn8.png" width="56" alt=""> | **אוכל וקולינריה (Tastemade)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 621 | <img src="https://i.imgur.com/prMkTsZ.png" width="56" alt=""> | **מטבח המבחן (Test Kitchen)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 622 | <img src="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" width="56" alt=""> | **אוכל קוריאני (K-FOOD)** | 🇰🇷 דרום קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 636 | <img src="https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png" width="56" alt=""> | **Hell's Kitchen (גורדון רמזי)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## ילדים מהעולם (Kids World)
 
@@ -484,7 +487,7 @@
 
 ## מוזיקה (Music TV)
 
-🎵 11 ערוצים
+🎵 15 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -499,6 +502,10 @@
 | 587 | <img src="https://i.imgur.com/MyiA92q.png" width="56" alt=""> | **מוזיקה אלקטרונית (Clubbing TV)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 588 | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" width="56" alt=""> | **פסקולים מסרטים (Movie Music)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 589 | <img src="https://i.imgur.com/bLjmQTU.png" width="56" alt=""> | **מוזיקה קלאסית (Classica)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 639 |  | **Stingray Greatest Hits – קלאסיקות** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 640 |  | **Stingray 2000s – להיטי שנות ה-2000** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 641 |  | **Stingray Hit List – להיטים עכשוויים** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 642 |  | **Stingray Hip-Hop / R&B** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## לייף סטייל ובידור
 
@@ -516,6 +523,14 @@
 | 631 | <img src="https://i.imgur.com/GFTAN5Q.png" width="56" alt=""> | **ערוץ האופנה פריז (FashionTV)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 632 | <img src="https://i.imgur.com/J5YJ3r3.png" width="56" alt=""> | **עיצוב ואדריכלות (Design Network)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
+## סרטים (Movies)
+
+📺 1 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 638 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+
 ## סדרות לצפייה ישירה (VOD)
 
 📺 8 ערוצים
@@ -530,6 +545,14 @@
 | 508 | <img src="assets/logos/vod_zehu_ze.jpg" width="56" alt=""> | **זהו זה! FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 509 | <img src="assets/logos/vod_rehearsals.jpg" width="56" alt=""> | **חזרות FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 510 | <img src="assets/logos/vod_valley_of_tears.jpg" width="56" alt=""> | **שעת נעילה FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+
+## טבע ודוקו (Documentary)
+
+📺 1 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 637 |  | **NASA+ Live – חלל בשידור חי** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ---
 

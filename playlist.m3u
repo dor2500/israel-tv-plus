@@ -581,17 +581,17 @@ https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2246979/LIBCODE
 #EXTINF:-1 tvg-id="" tvg-name="היהודים באים FHD (VOD)" tvg-chno="504" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_hayehudim_baim.jpg" group-title="סדרות לצפייה ישירה",היהודים באים FHD (VOD)
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2g3g8n3j/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 #EXTINF:-1 tvg-id="" tvg-name="המפקדת FHD (VOD)" tvg-chno="505" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_hamefakedet.jpg" group-title="סדרות לצפייה ישירה",המפקדת FHD (VOD)
-https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7poovgt4/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7bm87dkj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 #EXTINF:-1 tvg-id="" tvg-name="בואו לאכול איתי FHD (VOD)" tvg-chno="506" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_bo_nechol.jpg" group-title="סדרות לצפייה ישירה",בואו לאכול איתי FHD (VOD)
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2214986/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 #EXTINF:-1 tvg-id="" tvg-name="כראמל FHD (VOD)" tvg-chno="507" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_cramel.jpg" group-title="סדרות לצפייה ישירה",כראמל FHD (VOD)
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1948788/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 #EXTINF:-1 tvg-id="" tvg-name="זהו זה! FHD (VOD)" tvg-chno="508" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_zehu_ze.jpg" group-title="סדרות לצפייה ישירה",זהו זה! FHD (VOD)
-https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194840/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2173358/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 #EXTINF:-1 tvg-id="" tvg-name="חזרות FHD (VOD)" tvg-chno="509" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_rehearsals.jpg" group-title="סדרות לצפייה ישירה",חזרות FHD (VOD)
-https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9r4v43jo/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_j54ll6qm/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 #EXTINF:-1 tvg-id="" tvg-name="שעת נעילה FHD (VOD)" tvg-chno="510" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_valley_of_tears.jpg" group-title="סדרות לצפייה ישירה",שעת נעילה FHD (VOD)
-https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_fx0k9jpy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2x78e9bg/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ 9 ישראל HD" tvg-chno="513" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ch9.png" group-title="ערוצי ישראל",ערוץ 9 ישראל HD
 https://contact.gostreaming.tv/Con-11/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ i24NEWS ערבית HD" tvg-chno="515" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_ar.png" group-title="חדשות מהעולם",ערוץ i24NEWS ערבית HD
@@ -792,3 +792,17 @@ https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="קבלה לעם (ערוץ 66) HD" tvg-chno="635" tvg-logo="" group-title="מסורת וקהילה",קבלה לעם (ערוץ 66) HD
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Hell's Kitchen (גורדון רמזי)" tvg-chno="636" tvg-logo="https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png" group-title="ערוצי אוכל",Hell's Kitchen (גורדון רמזי)
+https://jmp2.uk/plu-5d51e791b7dba3b2ae990ab2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NASA+ Live – חלל בשידור חי" tvg-chno="637" tvg-logo="" group-title="טבע ודוקו",NASA+ Live – חלל בשידור חי
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pluto Action Movies HD – סרטי אקשן" tvg-chno="638" tvg-logo="" group-title="סרטים",Pluto Action Movies HD – סרטי אקשן
+https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Greatest Hits – קלאסיקות" tvg-chno="639" tvg-logo="" group-title="מוזיקה",Stingray Greatest Hits – קלאסיקות
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray 2000s – להיטי שנות ה-2000" tvg-chno="640" tvg-logo="" group-title="מוזיקה",Stingray 2000s – להיטי שנות ה-2000
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Hit List – להיטים עכשוויים" tvg-chno="641" tvg-logo="" group-title="מוזיקה",Stingray Hit List – להיטים עכשוויים
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Hip-Hop / R&B" tvg-chno="642" tvg-logo="" group-title="מוזיקה",Stingray Hip-Hop / R&B
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8

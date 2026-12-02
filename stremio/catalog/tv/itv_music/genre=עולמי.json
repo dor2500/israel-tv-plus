@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "itv_stingray_greatest_hits",
+      "type": "tv",
+      "name": "639. Stingray Greatest Hits – קלאסיקות",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "להיטי המוזיקה הגדולים מכל הזמנים בקליפים רצופים\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+      "genres": [
+        "מוזיקה",
+        "עולמי"
+      ]
+    },
+    {
+      "id": "itv_stingray_noughties",
+      "type": "tv",
+      "name": "640. Stingray 2000s – להיטי שנות ה-2000",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "הלהיטים הגדולים של שנות ה-2000 בקליפים 24/7\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+      "genres": [
+        "מוזיקה",
+        "עולמי"
+      ]
+    },
+    {
+      "id": "itv_stingray_hit_list",
+      "type": "tv",
+      "name": "641. Stingray Hit List – להיטים עכשוויים",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "מצעד הלהיטים החמים והחדשים בעולם\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+      "genres": [
+        "מוזיקה",
+        "עולמי"
+      ]
+    },
+    {
+      "id": "itv_stingray_hiphop",
+      "type": "tv",
+      "name": "642. Stingray Hip-Hop / R&B",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "קליפים של היפ-הופ ו-R&B מסביב לשעון\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+      "genres": [
+        "מוזיקה",
+        "עולמי"
+      ]
+    }
+  ]
+}

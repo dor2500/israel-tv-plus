@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "itv_nasa_tv_plus",
+      "type": "tv",
+      "name": "637. NASA+ Live – חלל בשידור חי",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי רשמי מנאס״א — שיגורים, תחנת החלל הבינלאומית ומדע\n\n📡 מקור השידור: nasa.gov\n✅ שידור רשמי ישיר",
+      "genres": [
+        "טבע ודוקו",
+        "עולמי"
+      ]
+    }
+  ]
+}

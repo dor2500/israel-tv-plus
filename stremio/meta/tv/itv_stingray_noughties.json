@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_stingray_noughties",
+    "type": "tv",
+    "name": "640. Stingray 2000s – להיטי שנות ה-2000",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "הלהיטים הגדולים של שנות ה-2000 בקליפים 24/7\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+    "genres": [
+      "מוזיקה",
+      "עולמי"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "עולמי"
+  }
+}

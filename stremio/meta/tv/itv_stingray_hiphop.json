@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_stingray_hiphop",
+    "type": "tv",
+    "name": "642. Stingray Hip-Hop / R&B",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "קליפים של היפ-הופ ו-R&B מסביב לשעון\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+    "genres": [
+      "מוזיקה",
+      "עולמי"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "עולמי"
+  }
+}

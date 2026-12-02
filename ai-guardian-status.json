@@ -1,0 +1,61 @@
+{
+  "updatedAt": "2026-12-02T13:46:46.934095+00:00",
+  "total": 403,
+  "healthy": 399,
+  "promoted": 4,
+  "failed": 4,
+  "failedChannels": [
+    {
+      "id": "comedy_channel_freetv",
+      "name": "ערוץ הקומדיה הישראלי HD",
+      "err": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "clubbing_tv_uk",
+      "name": "מוזיקה אלקטרונית (Clubbing TV)",
+      "err": "IncompleteRead(138 bytes read)"
+    },
+    {
+      "id": "cars_tv_hd",
+      "name": "מכוניות על (Cars.TV)",
+      "err": "IncompleteRead(1667 bytes read)"
+    },
+    {
+      "id": "nasa_tv_plus",
+      "name": "NASA+ Live – חלל בשידור חי",
+      "err": "HTTP Error 404: Not Found"
+    }
+  ],
+  "charlton": {
+    "sport1_israel": {
+      "live": false,
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": -1,
+      "liveServers": 0
+    },
+    "sport2_israel": {
+      "live": false,
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": -1,
+      "liveServers": 0
+    },
+    "sport3_israel": {
+      "live": false,
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": -1,
+      "liveServers": 0
+    },
+    "sport4_israel": {
+      "live": false,
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": -1,
+      "liveServers": 0
+    }
+  },
+  "changes": [
+    "vod_hamefakedet: auto-promoted working backup (HTTP Error 404: Not Found)",
+    "vod_zehu_ze: auto-promoted working backup (HTTP Error 404: Not Found)",
+    "vod_rehearsals: auto-promoted working backup (HTTP Error 404: Not Found)",
+    "vod_valley_of_tears: auto-promoted working backup (HTTP Error 404: Not Found)"
+  ]
+}

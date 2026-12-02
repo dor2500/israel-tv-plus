@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_stingray_hit_list",
+    "type": "tv",
+    "name": "641. Stingray Hit List – להיטים עכשוויים",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "מצעד הלהיטים החמים והחדשים בעולם\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
+    "genres": [
+      "מוזיקה",
+      "עולמי"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "עולמי"
+  }
+}
