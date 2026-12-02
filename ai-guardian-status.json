@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T17:17:09.951485+00:00",
-  "total": 445,
-  "healthy": 444,
-  "promoted": 2,
-  "failed": 1,
-  "uptimePct": 99.8,
+  "updatedAt": "2026-12-02T17:30:45.808168+00:00",
+  "total": 532,
+  "healthy": 530,
+  "promoted": 0,
+  "failed": 2,
+  "uptimePct": 99.6,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
@@ -15,6 +15,11 @@
       "id": "nasa_tv_plus",
       "name": "NASA+ Live – חלל בשידור חי",
       "err": "HTTP_404"
+    },
+    {
+      "id": "world_tr_a_haber",
+      "name": "A Haber (טורקיה)",
+      "err": "HTTP_5XX"
     }
   ],
   "charlton": {
@@ -22,7 +27,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1046,
+      "latencyMs": 896,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -35,7 +40,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 985,
+      "latencyMs": 904,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -48,7 +53,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 963,
+      "latencyMs": 885,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -61,7 +66,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 928,
+      "latencyMs": 890,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -78,6 +83,13 @@
       "state": "OPEN",
       "reason": "HTTP_404",
       "openedAt": "2026-12-02T17:17:09.951485+00:00"
+    },
+    {
+      "id": "world_tr_a_haber",
+      "name": "A Haber (טורקיה)",
+      "state": "OPEN",
+      "reason": "HTTP_5XX",
+      "openedAt": "2026-12-02T17:30:45.808168+00:00"
     }
   ],
   "history": [
@@ -86,14 +98,18 @@
       "healthy": 444,
       "failed": 1,
       "uptimePct": 99.8
+    },
+    {
+      "at": "2026-12-02T17:30:45.808168+00:00",
+      "healthy": 530,
+      "failed": 2,
+      "uptimePct": 99.6
     }
   ],
   "changes": [
-    "://sport1_israel: refreshed token on 2lacasaba.site (1046ms)",
-    "://sport2_israel: refreshed token on 2lacasaba.site (985ms)",
-    "://sport3_israel: refreshed token on 2lacasaba.site (963ms)",
-    "://sport4_israel: refreshed token on 2lacasaba.site (928ms)",
-    "reshet13:// auto-promoted working backup (HTTP_404)",
-    "://reshet13_subs_il: auto-promoted working backup (HTTP_404)"
+    "://sport1_israel: refreshed token on 2lacasaba.site (896ms)",
+    "://sport2_israel: refreshed token on 2lacasaba.site (904ms)",
+    "://sport3_israel: refreshed token on 2lacasaba.site (885ms)",
+    "://sport4_israel: refreshed token on 2lacasaba.site (890ms)"
   ]
 }
