@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_br_adesso_tv",
+    "type": "tv",
+    "name": "652. Adesso TV (ברזיל)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מברזיל (Adesso TV)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "ברזיל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ברזיל"
+  }
+}

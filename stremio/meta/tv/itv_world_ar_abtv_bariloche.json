@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_ar_abtv_bariloche",
+    "type": "tv",
+    "name": "657. ABTV Bariloche (ארגנטינה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מארגנטינה (ABTV Bariloche)\n\n📡 מקור השידור: iptv-org AR Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "ארגנטינה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ארגנטינה"
+  }
+}

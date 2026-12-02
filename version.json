@@ -1,15 +1,23 @@
 {
-  "version": "4.8.106",
-  "code": 202612021404,
-  "app": 40906,
+  "version": "4.8.107",
+  "code": 202612021413,
+  "app": 40907,
   "shell": 3,
   "date": "2026-12-02",
   "notes": [
-    "🛡️ AI Channel Guardian אוטומטי כל 4 שעות + אינטגרציית סטטוס בעוזר ה-AI:",
-    "אוטומציה בענן (ai-channel-guardian.yml + tools/ai_channel_guardian.py) שסורקת כל 4 שעות את כל 403 הערוצים בדגש על צ'רלטון ספורט 1–4, מאמתת מקטעי וידאו חיים ומקדמת אוטומטית את השרת המהיר והזמין ביותר.",
-    "הצגת סטטוס הסריקה האחרונה ישירות בתוך עוזר ה-AI (*\"סטטוס\"* / *\"סריקת ערוצים\"*)."
+    "🌍 גלובוס שידורים 3D + מדריך AI עולמי + 42 ערוצים חדשים ממדינות פופולריות (445 ערוצים):",
+    "נוספו 42 ערוצים חיים ומאומתים מ-13 מדינות פופולריות (ספרד, איטליה, ברזיל, ארגנטינה, הודו, הולנד, טורקיה, אמירויות, צרפת, גרמניה, יפן, קוריאה + ישראל, ארה״ב, בריטניה, קנדה, אוסטרליה).",
+    "גלובוס 3D אינטראקטיבי משודרג (Web/TV/Windows + Android): 17 מדינות פופולריות על הכדור, לחיצה ישירה על נקודות המפה בגלובוס, תצוגת שעה מקומית וטיפ AI חי לכל מדינה, וכפתור 🎲 טוס למדינה (AI) לסיור עולמי מיידי."
   ],
   "history": [
+    {
+      "version": "4.8.107",
+      "notes": [
+        "🌍 גלובוס שידורים 3D + מדריך AI עולמי + 42 ערוצים חדשים ממדינות פופולריות (445 ערוצים):",
+        "נוספו 42 ערוצים חיים ומאומתים מ-13 מדינות פופולריות (ספרד, איטליה, ברזיל, ארגנטינה, הודו, הולנד, טורקיה, אמירויות, צרפת, גרמניה, יפן, קוריאה + ישראל, ארה״ב, בריטניה, קנדה, אוסטרליה).",
+        "גלובוס 3D אינטראקטיבי משודרג (Web/TV/Windows + Android): 17 מדינות פופולריות על הכדור, לחיצה ישירה על נקודות המפה בגלובוס, תצוגת שעה מקומית וטיפ AI חי לכל מדינה, וכפתור 🎲 טוס למדינה (AI) לסיור עולמי מיידי."
+      ]
+    },
     {
       "version": "4.8.106",
       "notes": [
@@ -223,53 +231,44 @@
         "החזרת ספורט 1, ספורט 2, ספורט 3, ספורט 4 עם שרשרת של 10 כתובות שרתים וגיבויים עצמאיים למעבר אוטומטי חלק.",
         "חתימה ובנייה מלאה של קובצי ההתקנה (Android / Android TV / Wear OS / webOS / Tizen / Kodi / Home Assistant) ופרסום ריליס רשמי ב-GitHub כדי שכל המכשירים יוכלו להתעדכן מיידית."
       ]
-    },
-    {
-      "version": "4.8.82",
-      "notes": [
-        "אייקון חדש ומודרני, שיפורי מהירות לממשק הטלוויזיה (TV UI), והוספת ערוצים חדשים:",
-        "אייקון חדש ומודרני לכל הפלטפורמות (Android, Android TV, Wear OS, webOS, Tizen, Windows, PWA).",
-        "שדרוג ביצועי ממשק הטלוויזיה (TVUI): קיצור זמני מעבר לחוויה חלקה וללא לאגים, הוספת סרגל HUD עם שעון חי ומיתוג, והגנה מתכנים של 18+.",
-        "רשימת ערוצים נקייה ו-100% פעילה (327 ערוצים): הסרת ערוצים מתים, הוספת תחנות ישראליות (הרשת הישראלית, רדיו א-שמס 101FM, רדיו נאס, Ze Rock, אלי ניסמן, גלי ישראל/כאן רשת ב'/ערוץ 14 גיבויי HLS) ו-18 ערוצי ילדים, טבע, דוקו וסרטים באיכות HD/FHD."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.8.106",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.106/IsraelTVPlus-android.apk"
+      "version": "4.8.107",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.8.106",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.106/IsraelTVPlus-windows-setup.exe"
+      "version": "4.8.107",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.8.106",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.106/com.israeltv.plus_all.ipk",
+      "version": "4.8.107",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.8.106",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.106/IsraelTVPlus-tizen-project.zip"
+      "version": "4.8.107",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.8.106",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.106/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.8.107",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.8.106",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.106/IsraelTVPlus-linux-x64.zip"
+      "version": "4.8.107",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.8.106",
-      "app": 1040906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.106/IsraelTVPlus-wearos.apk"
+      "version": "4.8.107",
+      "app": 1040907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.107/IsraelTVPlus-wearos.apk"
     }
   }
 }

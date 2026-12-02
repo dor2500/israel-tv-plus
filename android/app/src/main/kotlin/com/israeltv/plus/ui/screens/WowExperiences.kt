@@ -780,10 +780,18 @@ private val GLOBE_BEACONS = listOf(
     GlobeBeacon("GB", "בריטניה", "🇬🇧", 53.5f, -2.2f, Color(0xFF34D399)),
     GlobeBeacon("FR", "צרפת", "🇫🇷", 46.6f, 2.3f, Color(0xFFF472B6)),
     GlobeBeacon("DE", "גרמניה", "🇩🇪", 51.1f, 10.4f, Color(0xFFFBBF24)),
+    GlobeBeacon("ES", "ספרד", "🇪🇸", 40.4f, -3.7f, Color(0xFFF97316)),
+    GlobeBeacon("IT", "איטליה", "🇮🇹", 41.9f, 12.5f, Color(0xFF22C55E)),
+    GlobeBeacon("CA", "קנדה", "🇨🇦", 56.1f, -106.3f, Color(0xFFEF4444)),
+    GlobeBeacon("BR", "ברזיל", "🇧🇷", -14.2f, -51.9f, Color(0xFF84CC16)),
+    GlobeBeacon("AR", "ארגנטינה", "🇦🇷", -34.6f, -58.4f, Color(0xFF06B6D4)),
+    GlobeBeacon("AU", "אוסטרליה", "🇦🇺", -25.3f, 133.8f, Color(0xFFEAB308)),
     GlobeBeacon("JP", "יפן", "🇯🇵", 36.2f, 138.2f, Color(0xFFFB7185)),
-    GlobeBeacon("KR", "דרום קוריאה", "🇰🇷", 36.5f, 127.8f, Color(0xFF60A5FA)),
-    GlobeBeacon("CN", "סין", "🇨🇳", 35.8f, 104.2f, Color(0xFFF97316)),
-    GlobeBeacon("QA", "המזרח התיכון / עולם", "🌍", 25.3f, 51.2f, Color(0xFF2DD4BF)),
+    GlobeBeacon("KR", "קוריאה", "🇰🇷", 36.5f, 127.8f, Color(0xFF60A5FA)),
+    GlobeBeacon("IN", "הודו", "🇮🇳", 20.6f, 78.9f, Color(0xFFFB923C)),
+    GlobeBeacon("NL", "הולנד", "🇳🇱", 52.1f, 5.3f, Color(0xFF38BDF8)),
+    GlobeBeacon("TR", "טורקיה", "🇹🇷", 39.0f, 35.2f, Color(0xFFF43F5E)),
+    GlobeBeacon("AE", "אמירויות", "🇦🇪", 24.5f, 54.4f, Color(0xFF2DD4BF)),
 )
 
 /**

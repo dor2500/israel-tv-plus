@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_in_6_tv_telugu",
+      "type": "tv",
+      "name": "659. 6 TV Telugu (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (6 TV Telugu)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    },
+    {
+      "id": "itv_world_in_7s_music",
+      "type": "tv",
+      "name": "660. 7S Music (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (7S Music)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    },
+    {
+      "id": "itv_world_in_7x_music",
+      "type": "tv",
+      "name": "661. 7X Music (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (7X Music)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    },
+    {
+      "id": "itv_world_in_9_plus_news",
+      "type": "tv",
+      "name": "662. 9 Plus News (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (9 Plus News)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    }
+  ]
+}

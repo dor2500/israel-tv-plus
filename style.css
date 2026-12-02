@@ -4973,6 +4973,21 @@ body.phone #live-clock-badge {
   padding: 4px 9px; border-radius: 999px; font-size: 0.76rem; font-weight: 800;
   background: rgba(16,185,129,0.25); border: 1px solid rgba(16,185,129,0.55); color: #a7f3d0;
 }
+.wglobe-top-acts { display: flex; gap: 8px; align-items: center; }
+.wglobe-aibtn {
+  background: linear-gradient(135deg, rgba(16,185,129,0.35), rgba(56,189,248,0.35));
+  border: 1px solid rgba(56,189,248,0.65); color: #fff; border-radius: 999px;
+  padding: 7px 13px; font-size: 0.84rem; font-weight: 800; cursor: pointer;
+}
+.wglobe-stage { position: relative; }
+.wglobe-ai-card {
+  position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+  background: rgba(8,16,36,0.82); backdrop-filter: blur(12px);
+  border: 1px solid rgba(56,189,248,0.45); border-radius: 16px;
+  padding: 8px 16px; text-align: center; pointer-events: none; max-width: 90vw;
+}
+.wglobe-ai-card strong { display: block; font-size: 0.95rem; color: #fff; }
+.wglobe-ai-card small { display: block; font-size: 0.78rem; color: #bae6fd; margin-top: 2px; }
 @keyframes waiOrbFloat {
   0%, 100% { transform: translateY(0) scale(1); box-shadow: 0 0 22px rgba(56,189,248,0.55); }
   50% { transform: translateY(-2px) scale(1.06); box-shadow: 0 0 30px rgba(139,92,246,0.75); }

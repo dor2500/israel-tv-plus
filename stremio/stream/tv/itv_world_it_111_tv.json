@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "111 TV (איטליה)\n📡 iptv-org IT Verified Live\n",
+      "url": "https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

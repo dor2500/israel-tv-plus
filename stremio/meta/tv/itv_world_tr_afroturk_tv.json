@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_tr_afroturk_tv",
+    "type": "tv",
+    "name": "669. Afroturk TV (טורקיה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מטורקיה (Afroturk TV)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "טורקיה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "טורקיה"
+  }
+}

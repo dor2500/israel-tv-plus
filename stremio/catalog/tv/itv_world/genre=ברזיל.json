@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_br_maisum",
+      "type": "tv",
+      "name": "651. +MaisUm (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (+MaisUm)\n\n📡 מקור השידור: stream.ichibansys.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    },
+    {
+      "id": "itv_world_br_adesso_tv",
+      "type": "tv",
+      "name": "652. Adesso TV (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (Adesso TV)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    },
+    {
+      "id": "itv_world_br_amazon_sat",
+      "type": "tv",
+      "name": "653. Amazon Sat (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (Amazon Sat)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    },
+    {
+      "id": "itv_world_br_araruna_tv",
+      "type": "tv",
+      "name": "654. Araruna TV (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (Araruna TV)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_in_7x_music",
+    "type": "tv",
+    "name": "661. 7X Music (הודו)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מהודו (7X Music)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "הודו"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "הודו"
+  }
+}

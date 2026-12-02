@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_jp_jojg_dtv",
+    "type": "tv",
+    "name": "681. JOJG-DTV (יפן)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מיפן (JOJG-DTV)\n\n📡 מקור השידור: iptv-org JP Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "יפן"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "יפן"
+  }
+}

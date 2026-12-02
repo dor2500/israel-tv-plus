@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "Ajman TV (אמירויות)\n📡 iptv-org AE Verified Live\n",
+      "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_nl_1twente_tv",
+    "type": "tv",
+    "name": "664. 1Twente TV (הולנד)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מהולנד (1Twente TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "הולנד"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "הולנד"
+  }
+}

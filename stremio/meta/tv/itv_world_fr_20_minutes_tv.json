@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_fr_20_minutes_tv",
+    "type": "tv",
+    "name": "676. 20 Minutes TV (צרפת)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מצרפת (20 Minutes TV)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "צרפת"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "צרפת"
+  }
+}

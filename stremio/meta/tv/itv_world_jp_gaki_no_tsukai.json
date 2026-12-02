@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_jp_gaki_no_tsukai",
+    "type": "tv",
+    "name": "680. Gaki no Tsukai (יפן)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מיפן (Gaki no Tsukai)\n\n📡 מקור השידור: iptv-org JP Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "יפן"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "יפן"
+  }
+}

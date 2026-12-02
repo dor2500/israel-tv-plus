@@ -1,0 +1,40 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_fr_6ter",
+      "type": "tv",
+      "name": "675. 6ter (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מצרפת (6ter)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_20_minutes_tv",
+      "type": "tv",
+      "name": "676. 20 Minutes TV (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מצרפת (20 Minutes TV)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_ab1",
+      "type": "tv",
+      "name": "677. AB1 (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מצרפת (AB1)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "צרפת"
+      ]
+    }
+  ]
+}

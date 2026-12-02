@@ -5413,22 +5413,41 @@
       document.body.appendChild(ov);
     }
     var beacons = [
-      { code: 'IL', name: '🇮🇱 ישראל', lat: 31.8, lon: 35.2, color: '#38bdf8' },
-      { code: 'US', name: '🇺🇸 ארה״ב', lat: 39.0, lon: -98.0, color: '#a855f7' },
-      { code: 'GB', name: '🇬🇧 בריטניה', lat: 53.5, lon: -2.2, color: '#34d399' },
-      { code: 'FR', name: '🇫🇷 צרפת', lat: 46.6, lon: 2.3, color: '#f472b6' },
-      { code: 'DE', name: '🇩🇪 גרמניה', lat: 51.1, lon: 10.4, color: '#fbbf24' },
-      { code: 'JP', name: '🇯🇵 יפן', lat: 36.2, lon: 138.2, color: '#fb7185' },
-      { code: 'KR', name: '🇰🇷 קוריאה', lat: 36.5, lon: 127.8, color: '#60a5fa' },
-      { code: 'CN', name: '🇨🇳 סין', lat: 35.8, lon: 104.2, color: '#f97316' }
+      { code: 'IL', name: '🇮🇱 ישראל', lat: 31.8, lon: 35.2, color: '#38bdf8', tz: 'Asia/Jerusalem', tip: 'שידורי ישראל החיים: חדשות, ספורט 1–5 ובידור' },
+      { code: 'US', name: '🇺🇸 ארה״ב', lat: 39.0, lon: -98.0, color: '#a855f7', tz: 'America/New_York', tip: 'ערוצי חדשות, ספורט, קולנוע ו-Pluto TV אמריקאיים' },
+      { code: 'GB', name: '🇬🇧 בריטניה', lat: 53.5, lon: -2.2, color: '#34d399', tz: 'Europe/London', tip: 'שידורים חיים מבריטניה: חדשות, ספורט ובידור' },
+      { code: 'FR', name: '🇫🇷 צרפת', lat: 46.6, lon: 2.3, color: '#f472b6', tz: 'Europe/Paris', tip: 'ערוצים חיים מצרפת: חדשות, תרבות ובידור' },
+      { code: 'DE', name: '🇩🇪 גרמניה', lat: 51.1, lon: 10.4, color: '#fbbf24', tz: 'Europe/Berlin', tip: 'שידורי גרמניה: תרבות, מוזיקה ו-3sat' },
+      { code: 'ES', name: '🇪🇸 ספרד', lat: 40.4, lon: -3.7, color: '#f97316', tz: 'Europe/Madrid', tip: 'ערוצי ספרד וקטלוניה בשידור חי' },
+      { code: 'IT', name: '🇮🇹 איטליה', lat: 41.9, lon: 12.5, color: '#22c55e', tz: 'Europe/Rome', tip: 'שידורים חיים מאיטליה: בידור, מוזיקה וחדשות' },
+      { code: 'CA', name: '🇨🇦 קנדה', lat: 56.1, lon: -106.3, color: '#ef4444', tz: 'America/Toronto', tip: 'ערוצי קנדה החיים: CBC News ועוד' },
+      { code: 'BR', name: '🇧🇷 ברזיל', lat: -14.2, lon: -51.9, color: '#84cc16', tz: 'America/Sao_Paulo', tip: 'שידורים חיים מברזיל בפורטוגזית' },
+      { code: 'AR', name: '🇦🇷 ארגנטינה', lat: -34.6, lon: -58.4, color: '#06b6d4', tz: 'America/Argentina/Buenos_Aires', tip: 'חדשות ובידור חיים מארגנטינה' },
+      { code: 'AU', name: '🇦🇺 אוסטרליה', lat: -25.3, lon: 133.8, color: '#eab308', tz: 'Australia/Sydney', tip: 'שידורים חיים מאוסטרליה' },
+      { code: 'JP', name: '🇯🇵 יפן', lat: 36.2, lon: 138.2, color: '#fb7185', tz: 'Asia/Tokyo', tip: 'שידורים חיים מיפן: תרבות ובידור' },
+      { code: 'KR', name: '🇰🇷 קוריאה', lat: 36.5, lon: 127.8, color: '#60a5fa', tz: 'Asia/Seoul', tip: 'ערוצי דרום קוריאה: Arirang TV ומוזיקה' },
+      { code: 'IN', name: '🇮🇳 הודו', lat: 20.6, lon: 78.9, color: '#fb923c', tz: 'Asia/Kolkata', tip: 'מוזיקה וחדשות בשידור חי מהודו' },
+      { code: 'NL', name: '🇳🇱 הולנד', lat: 52.1, lon: 5.3, color: '#38bdf8', tz: 'Europe/Amsterdam', tip: 'ערוצי הולנד ומוזיקה בשידור חי' },
+      { code: 'TR', name: '🇹🇷 טורקיה', lat: 39.0, lon: 35.2, color: '#f43f5e', tz: 'Europe/Istanbul', tip: 'חדשות ובידור חיים מטורקיה' },
+      { code: 'AE', name: '🇦🇪 אמירויות', lat: 24.5, lon: 54.4, color: '#2dd4bf', tz: 'Asia/Dubai', tip: 'אל-ערבייה ושידורים חיים מדובאי והאמירויות' }
     ];
+    function listForCountry(code) {
+      return (state.all || []).filter(function (c) {
+        if (!c || !c.url || isApp(c)) return false;
+        if (code === 'IL') return c.country === 'IL' || c.categoryEn === 'israel';
+        return (c.country || '').toUpperCase() === code;
+      });
+    }
     ov.innerHTML =
       '<div class="wglobe-top">' +
         '<button class="wglobe-close">✕ סגירה</button>' +
-        '<div class="wglobe-titles"><h2>🌍 גלובוס שידורים 3D הולוגרפי</h2><p>גררו את כדור הארץ עם העכבר/האצבע ובחרו מדינה לצפייה חיה</p></div>' +
-        '<button class="wglobe-spinbtn" id="wglobe-spin">⏸ עצור סיבוב</button>' +
+        '<div class="wglobe-titles"><h2>🌍 גלובוס שידורים 3D + מדריך AI עולמי</h2><p>גררו את כדור הארץ, לחצו על נקודה על המפה או טוסו עם ה-AI למדינות הפופולריות בעולם</p></div>' +
+        '<div class="wglobe-top-acts">' +
+          '<button class="wglobe-aibtn" id="wglobe-fly">🎲 טוס למדינה (AI)</button>' +
+          '<button class="wglobe-spinbtn" id="wglobe-spin">⏸ עצור</button>' +
+        '</div>' +
       '</div>' +
-      '<div class="wglobe-stage"><canvas id="wglobe-canvas"></canvas></div>' +
+      '<div class="wglobe-stage"><canvas id="wglobe-canvas"></canvas><div class="wglobe-ai-card" id="wglobe-ai-card"></div></div>' +
       '<div class="wglobe-beacons" id="wglobe-beacons"></div>' +
       '<div class="wglobe-shelf" id="wglobe-shelf"></div>';
     ov.style.display = 'flex';
@@ -5436,7 +5455,19 @@
     var canvas = document.getElementById('wglobe-canvas');
     var ctx = canvas.getContext('2d');
     var rotLon = -35.2, rotLat = 20, autoSpin = true, selCode = 'IL';
-    var dragging = false, lastX = 0, lastY = 0;
+    var dragging = false, moved = false, lastX = 0, lastY = 0, projectedBeacons = [];
+
+    function updateAiCard(b, count) {
+      var card = document.getElementById('wglobe-ai-card');
+      if (!card || !b) return;
+      var localTime = '';
+      try {
+        localTime = new Intl.DateTimeFormat('he-IL', { timeZone: b.tz, hour: '2-digit', minute: '2-digit' }).format(new Date());
+      } catch (e) { }
+      card.innerHTML =
+        '<strong>' + b.name + (localTime ? ' · 🕒 ' + localTime : '') + '</strong>' +
+        '<small>✨ AI: ' + esc(b.tip) + ' (' + count + ' ערוצים חיים)</small>';
+    }
 
     function selectCountry(b) {
       selCode = b.code;
@@ -5453,7 +5484,8 @@
       var wrap = document.getElementById('wglobe-beacons');
       if (!wrap) return;
       wrap.innerHTML = beacons.map(function (b, idx) {
-        return '<button class="wglobe-pill' + (b.code === selCode ? ' on' : '') + '" data-idx="' + idx + '">' + b.name + '</button>';
+        var cnt = listForCountry(b.code).length;
+        return '<button class="wglobe-pill' + (b.code === selCode ? ' on' : '') + '" data-idx="' + idx + '">' + b.name + ' <small>(' + cnt + ')</small></button>';
       }).join('');
       Array.prototype.forEach.call(wrap.querySelectorAll('button[data-idx]'), function (btn) {
         btn.onclick = function () { selectCountry(beacons[parseInt(btn.getAttribute('data-idx'), 10)]); };
@@ -5463,12 +5495,10 @@
     function renderCountryShelf() {
       var shelf = document.getElementById('wglobe-shelf');
       if (!shelf) return;
-      var list = (state.all || []).filter(function (c) {
-        if (!c || !c.url || isApp(c)) return false;
-        if (selCode === 'IL') return c.country === 'IL' || c.categoryEn === 'israel';
-        return (c.country || '').toUpperCase() === selCode;
-      });
-      shelf.innerHTML = list.slice(0, 28).map(function (c, i) {
+      var list = listForCountry(selCode);
+      var bObj = beacons.find(function (x) { return x.code === selCode; }) || beacons[0];
+      updateAiCard(bObj, list.length);
+      shelf.innerHTML = list.slice(0, 28).map(function (c) {
         return '<button class="wglobe-ch" data-cid="' + esc(c.id) + '"><strong>' + esc(c.name) + '</strong><span>▶ שידור חי</span></button>';
       }).join('');
       Array.prototype.forEach.call(shelf.querySelectorAll('button[data-cid]'), function (btn) {
@@ -5483,17 +5513,31 @@
       });
     }
 
-    canvas.onmousedown = function (e) { dragging = true; autoSpin = false; lastX = e.clientX; lastY = e.clientY; };
+    canvas.onmousedown = function (e) { dragging = true; moved = false; autoSpin = false; lastX = e.clientX; lastY = e.clientY; };
     window.addEventListener('mousemove', function (e) {
       if (!dragging) return;
+      if (Math.abs(e.clientX - lastX) > 3 || Math.abs(e.clientY - lastY) > 3) moved = true;
       rotLon -= (e.clientX - lastX) * 0.4;
       rotLat = Math.max(-65, Math.min(65, rotLat + (e.clientY - lastY) * 0.3));
       lastX = e.clientX; lastY = e.clientY;
     });
     window.addEventListener('mouseup', function () { dragging = false; });
-    canvas.ontouchstart = function (e) { if (e.touches[0]) { dragging = true; autoSpin = false; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY; } };
+    canvas.onclick = function (e) {
+      if (moved) return;
+      var rect = canvas.getBoundingClientRect();
+      var mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      var hit = null, bestD = 26;
+      for (var i = 0; i < projectedBeacons.length; i++) {
+        var pb = projectedBeacons[i];
+        var d = Math.hypot(mx - pb.x, my - pb.y);
+        if (d < bestD) { bestD = d; hit = pb.b; }
+      }
+      if (hit) selectCountry(hit);
+    };
+    canvas.ontouchstart = function (e) { if (e.touches[0]) { dragging = true; moved = false; autoSpin = false; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY; } };
     canvas.ontouchmove = function (e) {
       if (!dragging || !e.touches[0]) return;
+      moved = true;
       rotLon -= (e.touches[0].clientX - lastX) * 0.4;
       rotLat = Math.max(-65, Math.min(65, rotLat + (e.touches[0].clientY - lastY) * 0.3));
       lastX = e.touches[0].clientX; lastY = e.touches[0].clientY;
@@ -5506,7 +5550,7 @@
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
       ctx.clearRect(0, 0, w, h);
       if (autoSpin) rotLon = (rotLon + 0.32) % 360;
-      var cx = w / 2, cy = h / 2, r = Math.min(w, h) * 0.41;
+      var cx = w / 2, cy = h / 2, r = Math.min(w, h) * 0.42;
 
       var grd = ctx.createRadialGradient(cx - r * 0.25, cy - r * 0.25, r * 0.1, cx, cy, r * 1.15);
       grd.addColorStop(0, '#0f2d59');
@@ -5542,14 +5586,22 @@
         ctx.stroke();
       }
 
+      projectedBeacons = [];
+      ctx.font = 'bold 11px Heebo, Arial, sans-serif';
+      ctx.textAlign = 'center';
       beacons.forEach(function (b) {
         var pb = proj(b.lat, b.lon);
         if (pb[2] > -0.05) {
+          projectedBeacons.push({ b: b, x: pb[0], y: pb[1] });
           var sel = b.code === selCode;
-          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? 16 : 10, 0, Math.PI * 2);
-          ctx.fillStyle = sel ? 'rgba(56,189,248,0.38)' : 'rgba(255,255,255,0.16)'; ctx.fill();
-          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? 6.5 : 4.5, 0, Math.PI * 2);
+          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? 17 : 10, 0, Math.PI * 2);
+          ctx.fillStyle = sel ? 'rgba(56,189,248,0.4)' : 'rgba(255,255,255,0.16)'; ctx.fill();
+          ctx.beginPath(); ctx.arc(pb[0], pb[1], sel ? 7 : 4.5, 0, Math.PI * 2);
           ctx.fillStyle = b.color; ctx.fill();
+          if (pb[2] > 0.15) {
+            ctx.fillStyle = sel ? '#ffffff' : 'rgba(226,232,240,0.85)';
+            ctx.fillText(b.code, pb[0], pb[1] - (sel ? 20 : 12));
+          }
         }
       });
       globeAnimId = requestAnimationFrame(drawFrame);
@@ -5562,7 +5614,11 @@
     ov.querySelector('.wglobe-close').onclick = closeGlobe;
     document.getElementById('wglobe-spin').onclick = function () {
       autoSpin = !autoSpin;
-      this.textContent = autoSpin ? '⏸ עצור סיבוב' : '▶ סובב';
+      this.textContent = autoSpin ? '⏸ עצור' : '▶ סובב';
+    };
+    document.getElementById('wglobe-fly').onclick = function () {
+      var others = beacons.filter(function (x) { return x.code !== selCode && listForCountry(x.code).length > 0; });
+      if (others.length) selectCountry(others[Math.floor(Math.random() * others.length)]);
     };
     renderBeacons();
     renderCountryShelf();

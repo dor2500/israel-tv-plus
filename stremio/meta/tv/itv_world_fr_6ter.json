@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_fr_6ter",
+    "type": "tv",
+    "name": "675. 6ter (צרפת)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מצרפת (6ter)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "צרפת"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "צרפת"
+  }
+}

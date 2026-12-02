@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_ar_5tv",
+    "type": "tv",
+    "name": "655. 5tv (ארגנטינה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מארגנטינה (5tv)\n\n📡 מקור השידור: 617c5175c970b.streamlock.net\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "ארגנטינה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ארגנטינה"
+  }
+}

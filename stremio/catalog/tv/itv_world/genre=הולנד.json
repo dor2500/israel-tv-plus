@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_nl_1almere_tv",
+      "type": "tv",
+      "name": "663. 1Almere TV (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (1Almere TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    },
+    {
+      "id": "itv_world_nl_1twente_tv",
+      "type": "tv",
+      "name": "664. 1Twente TV (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (1Twente TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    },
+    {
+      "id": "itv_world_nl_360tunebox",
+      "type": "tv",
+      "name": "665. 360TuneBox (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (360TuneBox)\n\n📡 מקור השידור: Antik Telecom (סלובקיה), נתיבי test\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    },
+    {
+      "id": "itv_world_nl_altena_tv",
+      "type": "tv",
+      "name": "666. Altena TV (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (Altena TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    }
+  ]
+}

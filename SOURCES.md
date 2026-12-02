@@ -1,6 +1,6 @@
 # מקורות – מאיפה מגיע כל ערוץ
 
-נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **403** פריטים: 267 ערוצי טלוויזיה, 136 תחנות רדיו, 0 אפליקציות/שירותים.
+נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **445** פריטים: 309 ערוצי טלוויזיה, 136 תחנות רדיו, 0 אפליקציות/שירותים.
 
 ## איך הערוצים נאספו ונבדקו
 
@@ -17,10 +17,10 @@
 
 ## ⚖️ מצב הזכויות – חשוב לדעת
 
-- **232 שידורים רשמיים** – מהשרתים של הגוף המשדר עצמו או של המפיץ שלו (כאן, 13, 14, i24NEWS, גלי צה"ל, תחנות הרדיו, DW, אל-ג'זירה...).
+- **233 שידורים רשמיים** – מהשרתים של הגוף המשדר עצמו או של המפיץ שלו (כאן, 13, 14, i24NEWS, גלי צה"ל, תחנות הרדיו, DW, אל-ג'זירה...).
 - **103 ערוצי FAST** – ערוצים חינמיים עם פרסומות שהבעלים מפיצים בעצמם (Pluto TV, BabyFirst, LEGO, Baby Shark...).
 - **0 ערוצים מהעולם** – שידורים פתוחים מהמאגר הציבורי iptv-org (ייבוא אוטומטי, `tools/import_iptv.py`): כל אחד נבדק שהוא משדר ושיש בו תמונה, ללא ערוצים שדורשים מנוי/כתובת מיוחדת. רובם מהשרתים של הערוצים עצמם, אבל הבעלים לא נבדקו אחד-אחד.
-- **66 ממסרי צד שלישי** – בעיקר `stream.mcquack.net` (0 ערוצים). אלה **אינם** השרתים של הערוצים: אתר חיצוני קולט את השידור ומפיץ אותו מחדש. בהם נמצאים גם ערוצים בתשלום (HOT, yes, viju/TV1000, ערוצי ספורט) – סביר מאוד שההפצה הזו **ללא רישיון** מבעלי הזכויות, והם עלולים להיעלם בכל רגע. ההחלטה אם להשאיר אותם היא שלך; הסקריפטים לא מוסיפים ממסרים חדשים של ערוצים בתשלום.
+- **70 ממסרי צד שלישי** – בעיקר `stream.mcquack.net` (0 ערוצים). אלה **אינם** השרתים של הערוצים: אתר חיצוני קולט את השידור ומפיץ אותו מחדש. בהם נמצאים גם ערוצים בתשלום (HOT, yes, viju/TV1000, ערוצי ספורט) – סביר מאוד שההפצה הזו **ללא רישיון** מבעלי הזכויות, והם עלולים להיעלם בכל רגע. ההחלטה אם להשאיר אותם היא שלך; הסקריפטים לא מוסיפים ממסרים חדשים של ערוצים בתשלום.
 - **שירותי המנויים** (פרטנר, סלקום, STING, yes, HOT) – אין בפרויקט שום שידור שלהם; הכרטיס רק פותח את האפליקציה/האתר הרשמי, וצפייה דורשת מנוי.
 
 > הסיווג רשמי / FAST / ממסר נקבע לפי שם השרת שממנו מגיע השידור (למשל CDN של הגוף המשדר), ולא אושר מול כל גוף משדר בנפרד.
@@ -45,7 +45,10 @@
 | `kancdn.medonecdn.net` | כאן – תאגיד השידור (CDN רשמי) | ✅ רשמי | 3 |
 | `kneset.gostreaming.tv` | ערוץ הכנסת – השידור של הכנסת (GoStreaming) | ✅ רשמי | 3 |
 | `skynewsau-live.akamaized.net` | skynewsau-live.akamaized.net | ⚠️ ממסר צד שלישי | 3 |
+| `dash3.antik.sk` | Antik Telecom (סלובקיה), נתיבי test | ⚠️ ממסר צד שלישי | 3 |
 | `edge3.uk.kab.tv` | קבלה לעם – שרת רשמי | ✅ רשמי | 3 |
+| `r.eu.cdn-redge.media` | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 3 |
+| `live.alarabiya.net` | iptv-org AE Verified Live | ✅ שידור חי | 3 |
 | `jointil.com` | jointil.com | ⚠️ ממסר צד שלישי | 3 |
 | `live.wcdn.co.il` | live.wcdn.co.il | ✅ רשמי | 2 |
 | `d15ds134q59udk.cloudfront.net` | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | 2 |
@@ -57,10 +60,10 @@
 | `636ffd31f0e12.streamlock.net` | 636ffd31f0e12.streamlock.net | ⚠️ ממסר צד שלישי | 2 |
 | `rgelive.akamaized.net` | ספורט 5 – השידור הרשמי של RGE (Akamai) | ✅ רשמי | 2 |
 | `stream-us-east-1.getpublica.com` | stream-us-east-1.getpublica.com | ⚠️ ממסר צד שלישי | 2 |
-| `dash3.antik.sk` | Antik Telecom (סלובקיה), נתיבי test | ⚠️ ממסר צד שלישי | 2 |
 | `mvg-mv-xumo.otteravision.com` | mvg-mv-xumo.otteravision.com | ⚠️ ממסר צד שלישי | 2 |
 | `a-cdn.klowdtv.com` | FAST Public CDN | ✅ FAST חינמי | 2 |
 | `bloomberg.com` | FAST Public CDN | ✅ FAST חינמי | 2 |
+| `directes-tv-int.3catdirectes.cat` | iptv-org ES Verified Live | ✅ שידור חי | 2 |
 | `radio.streamgates.net` | StreamGates – ה-CDN של התחנה | ✅ רשמי | 2 |
 | `media2.93fm.co.il` | קול חי – שרת התחנה | ✅ רשמי | 2 |
 | `icecast.live` | icecast.live | ⚠️ ממסר צד שלישי | 2 |
@@ -111,7 +114,6 @@
 | `ma.anixa.tv` | ma.anixa.tv | ⚠️ ממסר צד שלישי | 1 |
 | `stream.panet.com` | פאנט – הלא TV (רשמי) | ✅ רשמי | 1 |
 | `i24newsarabic-cdn.encoders.immergo.tv` | i24NEWS – שרת רשמי | ✅ רשמי | 1 |
-| `r.eu.cdn-redge.media` | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 1 |
 | `moonbug-rokuus.amagi.tv` | moonbug-rokuus.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
 | `stream.ads.ottera.tv` | stream.ads.ottera.tv | ⚠️ ממסר צד שלישי | 1 |
 | `amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv` | FAST Official | ✅ FAST חינמי | 1 |
@@ -155,6 +157,40 @@
 | `edge-fast3.evrideo.tv` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `ntv1.akamaized.net` | nasa.gov | ✅ רשמי | 1 |
+| `fast-tailor.3catdirectes.cat` | iptv-org ES Verified Live | ✅ שידור חי | 1 |
+| `cloud.streamingconnect.tv` | iptv-org ES Verified Live | ✅ שידור חי | 1 |
+| `streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net` | iptv-org IT Verified Live | ✅ שידור חי | 1 |
+| `load-balancer.azotosolutions.com` | iptv-org IT Verified Live | ✅ שידור חי | 1 |
+| `585b674743bbb.streamlock.net` | 70-80 TV – Wowza Streamlock | ✅ רשמי | 1 |
+| `5db313b643fd8.streamlock.net` | iptv-org IT Verified Live | ✅ שידור חי | 1 |
+| `stream.ichibansys.com` | stream.ichibansys.com | ⚠️ ממסר צד שלישי | 1 |
+| `cdn.jmvstream.com` | iptv-org BR Verified Live | ✅ שידור חי | 1 |
+| `amazonsat.brasilstream.com.br` | iptv-org BR Verified Live | ✅ שידור חי | 1 |
+| `video05.logicahost.com.br` | iptv-org BR Verified Live | ✅ שידור חי | 1 |
+| `617c5175c970b.streamlock.net` | 617c5175c970b.streamlock.net | ⚠️ ממסר צד שלישי | 1 |
+| `panel.host-live.com` | panel.host-live.com | ⚠️ ממסר צד שלישי | 1 |
+| `videostream.shockmedia.com.ar` | iptv-org AR Verified Live | ✅ שידור חי | 1 |
+| `mdstrm.com` | iptv-org AR Verified Live | ✅ שידור חי | 1 |
+| `mumbai-edge.smartplaytv.in` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
+| `cdn.pishow.tv` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
+| `7xshreeshyam.akamaized.net` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
+| `stream.ottlive.co.in` | iptv-org IN Verified Live | ✅ שידור חי | 1 |
+| `d3472rjicrodic.cloudfront.net` | iptv-org NL Verified Live | ✅ שידור חי | 1 |
+| `ms7.mx-cd.net` | iptv-org NL Verified Live | ✅ שידור חי | 1 |
+| `dnx1f4sl30ba2.cloudfront.net` | iptv-org NL Verified Live | ✅ שידור חי | 1 |
+| `hls.4utv.live` | iptv-org TR Verified Live | ✅ שידור חי | 1 |
+| `rnttwmjcin.turknet.ercdn.net` | iptv-org TR Verified Live | ✅ שידור חי | 1 |
+| `edge.socialsmart.tv` | iptv-org TR Verified Live | ✅ שידור חי | 1 |
+| `live.artidijitalmedya.com` | iptv-org TR Verified Live | ✅ שידור חי | 1 |
+| `cdn1.logichost.in` | iptv-org AE Verified Live | ✅ שידור חי | 1 |
+| `live-20minutestv.digiteka.com` | iptv-org FR Verified Live | ✅ שידור חי | 1 |
+| `dash4.antik.sk` | iptv-org DE Verified Live | ✅ שידור חי | 1 |
+| `adriaapp.b-cdn.net` | iptv-org DE Verified Live | ✅ שידור חי | 1 |
+| `hamada.gaki-no-tsukai.stream` | iptv-org JP Verified Live | ✅ שידור חי | 1 |
+| `tv-stream-test.daydreamer-json.cc` | iptv-org JP Verified Live | ✅ שידור חי | 1 |
+| `vod2.abn.co.kr` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
+| `amdlive-ch02-ctnd-com.akamaized.net` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
+| `amdlive-ch01-ctnd-com.akamaized.net` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
 | `eco-live.mediacast.co.il` | eco99fm – Mediacast (רשמי) | ✅ רשמי | 1 |
 | `102.livecdn.biz` | 102FM – LiveCDN (רשמי) | ✅ רשמי | 1 |
 | `1075.livecdn.biz` | רדיו חיפה – LiveCDN (רשמי) | ✅ רשמי | 1 |
@@ -540,6 +576,53 @@
 | # | ערוץ | שרת השידור | סוג | נמצא ב | באתר (דפדפן) |
 |---|---|---|---|---|---|
 | 638 | Pluto Action Movies HD – סרטי אקשן | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
+
+## 📺 ערוצים בינלאומיים (World TV)
+
+| # | ערוץ | שרת השידור | סוג | נמצא ב | באתר (דפדפן) |
+|---|---|---|---|---|---|
+| 643 | 3Cat Càmeres del temps (ספרד) | iptv-org ES Verified Live | ✅ שידור חי | שידור חי מאומת מספרד | ✅ |
+| 644 | 3Cat Plats bruts (ספרד) | iptv-org ES Verified Live | ✅ שידור חי | שידור חי מאומת מספרד | ✅ |
+| 645 | 3CatInfo (ספרד) | iptv-org ES Verified Live | ✅ שידור חי | שידור חי מאומת מספרד | ✅ |
+| 646 | A Nove TV (ספרד) | iptv-org ES Verified Live | ✅ שידור חי | שידור חי מאומת מספרד | ✅ |
+| 647 | 7 Gold (איטליה) | iptv-org IT Verified Live | ✅ שידור חי | שידור חי מאומת מאיטליה | ✅ |
+| 648 | 50 Canale (איטליה) | iptv-org IT Verified Live | ✅ שידור חי | שידור חי מאומת מאיטליה | ✅ |
+| 649 | 70-80 TV (איטליה) | 70-80 TV – Wowza Streamlock | ✅ רשמי | שידור חי מאומת מאיטליה | ✅ |
+| 650 | 111 TV (איטליה) | iptv-org IT Verified Live | ✅ שידור חי | שידור חי מאומת מאיטליה | ✅ |
+| 651 | +MaisUm (ברזיל) | stream.ichibansys.com | ⚠️ ממסר צד שלישי | שידור חי מאומת מברזיל | ✅ |
+| 652 | Adesso TV (ברזיל) | iptv-org BR Verified Live | ✅ שידור חי | שידור חי מאומת מברזיל | ✅ |
+| 653 | Amazon Sat (ברזיל) | iptv-org BR Verified Live | ✅ שידור חי | שידור חי מאומת מברזיל | ✅ |
+| 654 | Araruna TV (ברזיל) | iptv-org BR Verified Live | ✅ שידור חי | שידור חי מאומת מברזיל | ✅ |
+| 655 | 5tv (ארגנטינה) | 617c5175c970b.streamlock.net | ⚠️ ממסר צד שלישי | שידור חי מאומת מארגנטינה | ✅ |
+| 656 | 24/7 Canal de Noticias (ארגנטינה) | panel.host-live.com | ⚠️ ממסר צד שלישי | שידור חי מאומת מארגנטינה | ✅ |
+| 657 | ABTV Bariloche (ארגנטינה) | iptv-org AR Verified Live | ✅ שידור חי | שידור חי מאומת מארגנטינה | ✅ |
+| 658 | Aire de Santa Fe (ארגנטינה) | iptv-org AR Verified Live | ✅ שידור חי | שידור חי מאומת מארגנטינה | ✅ |
+| 659 | 6 TV Telugu (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
+| 660 | 7S Music (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
+| 661 | 7X Music (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
+| 662 | 9 Plus News (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
+| 663 | 1Almere TV (הולנד) | iptv-org NL Verified Live | ✅ שידור חי | שידור חי מאומת מהולנד | ✅ |
+| 664 | 1Twente TV (הולנד) | iptv-org NL Verified Live | ✅ שידור חי | שידור חי מאומת מהולנד | ✅ |
+| 665 | 360TuneBox (הולנד) | Antik Telecom (סלובקיה), נתיבי test | ⚠️ ממסר צד שלישי | שידור חי מאומת מהולנד | ✅ |
+| 666 | Altena TV (הולנד) | iptv-org NL Verified Live | ✅ שידור חי | שידור חי מאומת מהולנד | ✅ |
+| 667 | 4U TV (טורקיה) | iptv-org TR Verified Live | ✅ שידור חי | שידור חי מאומת מטורקיה | ✅ |
+| 668 | A Haber (טורקיה) | iptv-org TR Verified Live | ✅ שידור חי | שידור חי מאומת מטורקיה | ✅ |
+| 669 | Afroturk TV (טורקיה) | iptv-org TR Verified Live | ✅ שידור חי | שידור חי מאומת מטורקיה | ✅ |
+| 670 | Aksu TV (טורקיה) | iptv-org TR Verified Live | ✅ שידור חי | שידור חי מאומת מטורקיה | ✅ |
+| 671 | Ajman TV (אמירויות) | iptv-org AE Verified Live | ✅ שידור חי | שידור חי מאומת מאמירויות | ✅ |
+| 672 | Al Arabiya (אמירויות) | iptv-org AE Verified Live | ✅ שידור חי | שידור חי מאומת מאמירויות | ✅ |
+| 673 | Al Arabiya Business (אמירויות) | iptv-org AE Verified Live | ✅ שידור חי | שידור חי מאומת מאמירויות | ✅ |
+| 674 | Al Arabiya Programs (אמירויות) | iptv-org AE Verified Live | ✅ שידור חי | שידור חי מאומת מאמירויות | ✅ |
+| 675 | 6ter (צרפת) | iptv-org FR Verified Live | ✅ שידור חי | שידור חי מאומת מצרפת | ✅ |
+| 676 | 20 Minutes TV (צרפת) | iptv-org FR Verified Live | ✅ שידור חי | שידור חי מאומת מצרפת | ✅ |
+| 677 | AB1 (צרפת) | iptv-org FR Verified Live | ✅ שידור חי | שידור חי מאומת מצרפת | ✅ |
+| 678 | 3sat (גרמניה) | iptv-org DE Verified Live | ✅ שידור חי | שידור חי מאומת מגרמניה | ✅ |
+| 679 | Adria Music Television (גרמניה) | iptv-org DE Verified Live | ✅ שידור חי | שידור חי מאומת מגרמניה | ✅ |
+| 680 | Gaki no Tsukai (יפן) | iptv-org JP Verified Live | ✅ שידור חי | שידור חי מאומת מיפן | ✅ |
+| 681 | JOJG-DTV (יפן) | iptv-org JP Verified Live | ✅ שידור חי | שידור חי מאומת מיפן | ✅ |
+| 682 | ABN TV (קוריאה) | iptv-org KR Verified Live | ✅ שידור חי | שידור חי מאומת מקוריאה | ✅ |
+| 683 | Arirang Radio (קוריאה) | iptv-org KR Verified Live | ✅ שידור חי | שידור חי מאומת מקוריאה | ✅ |
+| 684 | Arirang TV (קוריאה) | iptv-org KR Verified Live | ✅ שידור חי | שידור חי מאומת מקוריאה | ✅ |
 
 ## 📻 רדיו
 

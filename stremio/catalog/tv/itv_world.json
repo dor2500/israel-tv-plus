@@ -1,0 +1,508 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_es_3cat_c_meres_del_temps",
+      "type": "tv",
+      "name": "643. 3Cat Càmeres del temps (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מספרד (3Cat Càmeres del temps)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_3cat_plats_bruts",
+      "type": "tv",
+      "name": "644. 3Cat Plats bruts (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מספרד (3Cat Plats bruts)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_3catinfo",
+      "type": "tv",
+      "name": "645. 3CatInfo (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מספרד (3CatInfo)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_a_nove_tv",
+      "type": "tv",
+      "name": "646. A Nove TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מספרד (A Nove TV)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_it_7_gold",
+      "type": "tv",
+      "name": "647. 7 Gold (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאיטליה (7 Gold)\n\n📡 מקור השידור: iptv-org IT Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_50_canale",
+      "type": "tv",
+      "name": "648. 50 Canale (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאיטליה (50 Canale)\n\n📡 מקור השידור: iptv-org IT Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_70_80_tv",
+      "type": "tv",
+      "name": "649. 70-80 TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאיטליה (70-80 TV)\n\n📡 מקור השידור: 70-80 TV – Wowza Streamlock\n✅ שידור רשמי ישיר",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_111_tv",
+      "type": "tv",
+      "name": "650. 111 TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאיטליה (111 TV)\n\n📡 מקור השידור: iptv-org IT Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_br_maisum",
+      "type": "tv",
+      "name": "651. +MaisUm (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (+MaisUm)\n\n📡 מקור השידור: stream.ichibansys.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    },
+    {
+      "id": "itv_world_br_adesso_tv",
+      "type": "tv",
+      "name": "652. Adesso TV (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (Adesso TV)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    },
+    {
+      "id": "itv_world_br_amazon_sat",
+      "type": "tv",
+      "name": "653. Amazon Sat (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (Amazon Sat)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    },
+    {
+      "id": "itv_world_br_araruna_tv",
+      "type": "tv",
+      "name": "654. Araruna TV (ברזיל)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מברזיל (Araruna TV)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ברזיל"
+      ]
+    },
+    {
+      "id": "itv_world_ar_5tv",
+      "type": "tv",
+      "name": "655. 5tv (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (5tv)\n\n📡 מקור השידור: 617c5175c970b.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    },
+    {
+      "id": "itv_world_ar_24_7_canal_de_noticias",
+      "type": "tv",
+      "name": "656. 24/7 Canal de Noticias (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (24/7 Canal de Noticias)\n\n📡 מקור השידור: panel.host-live.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    },
+    {
+      "id": "itv_world_ar_abtv_bariloche",
+      "type": "tv",
+      "name": "657. ABTV Bariloche (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (ABTV Bariloche)\n\n📡 מקור השידור: iptv-org AR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    },
+    {
+      "id": "itv_world_ar_aire_de_santa_fe",
+      "type": "tv",
+      "name": "658. Aire de Santa Fe (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (Aire de Santa Fe)\n\n📡 מקור השידור: iptv-org AR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    },
+    {
+      "id": "itv_world_in_6_tv_telugu",
+      "type": "tv",
+      "name": "659. 6 TV Telugu (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (6 TV Telugu)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    },
+    {
+      "id": "itv_world_in_7s_music",
+      "type": "tv",
+      "name": "660. 7S Music (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (7S Music)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    },
+    {
+      "id": "itv_world_in_7x_music",
+      "type": "tv",
+      "name": "661. 7X Music (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (7X Music)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    },
+    {
+      "id": "itv_world_in_9_plus_news",
+      "type": "tv",
+      "name": "662. 9 Plus News (הודו)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהודו (9 Plus News)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הודו"
+      ]
+    },
+    {
+      "id": "itv_world_nl_1almere_tv",
+      "type": "tv",
+      "name": "663. 1Almere TV (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (1Almere TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    },
+    {
+      "id": "itv_world_nl_1twente_tv",
+      "type": "tv",
+      "name": "664. 1Twente TV (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (1Twente TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    },
+    {
+      "id": "itv_world_nl_360tunebox",
+      "type": "tv",
+      "name": "665. 360TuneBox (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (360TuneBox)\n\n📡 מקור השידור: Antik Telecom (סלובקיה), נתיבי test\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    },
+    {
+      "id": "itv_world_nl_altena_tv",
+      "type": "tv",
+      "name": "666. Altena TV (הולנד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מהולנד (Altena TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "הולנד"
+      ]
+    },
+    {
+      "id": "itv_world_tr_4u_tv",
+      "type": "tv",
+      "name": "667. 4U TV (טורקיה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מטורקיה (4U TV)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "טורקיה"
+      ]
+    },
+    {
+      "id": "itv_world_tr_a_haber",
+      "type": "tv",
+      "name": "668. A Haber (טורקיה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מטורקיה (A Haber)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "טורקיה"
+      ]
+    },
+    {
+      "id": "itv_world_tr_afroturk_tv",
+      "type": "tv",
+      "name": "669. Afroturk TV (טורקיה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מטורקיה (Afroturk TV)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "טורקיה"
+      ]
+    },
+    {
+      "id": "itv_world_tr_aksu_tv",
+      "type": "tv",
+      "name": "670. Aksu TV (טורקיה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מטורקיה (Aksu TV)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "טורקיה"
+      ]
+    },
+    {
+      "id": "itv_world_ae_ajman_tv",
+      "type": "tv",
+      "name": "671. Ajman TV (אמירויות)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאמירויות (Ajman TV)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "אמירויות"
+      ]
+    },
+    {
+      "id": "itv_world_ae_al_arabiya",
+      "type": "tv",
+      "name": "672. Al Arabiya (אמירויות)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאמירויות (Al Arabiya)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "אמירויות"
+      ]
+    },
+    {
+      "id": "itv_world_ae_al_arabiya_business",
+      "type": "tv",
+      "name": "673. Al Arabiya Business (אמירויות)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאמירויות (Al Arabiya Business)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "אמירויות"
+      ]
+    },
+    {
+      "id": "itv_world_ae_al_arabiya_programs",
+      "type": "tv",
+      "name": "674. Al Arabiya Programs (אמירויות)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאמירויות (Al Arabiya Programs)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "אמירויות"
+      ]
+    },
+    {
+      "id": "itv_world_fr_6ter",
+      "type": "tv",
+      "name": "675. 6ter (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מצרפת (6ter)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_20_minutes_tv",
+      "type": "tv",
+      "name": "676. 20 Minutes TV (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מצרפת (20 Minutes TV)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_ab1",
+      "type": "tv",
+      "name": "677. AB1 (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מצרפת (AB1)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_de_3sat",
+      "type": "tv",
+      "name": "678. 3sat (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מגרמניה (3sat)\n\n📡 מקור השידור: iptv-org DE Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_adria_music_television",
+      "type": "tv",
+      "name": "679. Adria Music Television (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מגרמניה (Adria Music Television)\n\n📡 מקור השידור: iptv-org DE Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_jp_gaki_no_tsukai",
+      "type": "tv",
+      "name": "680. Gaki no Tsukai (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מיפן (Gaki no Tsukai)\n\n📡 מקור השידור: iptv-org JP Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_jp_jojg_dtv",
+      "type": "tv",
+      "name": "681. JOJG-DTV (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מיפן (JOJG-DTV)\n\n📡 מקור השידור: iptv-org JP Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_kr_abn_tv",
+      "type": "tv",
+      "name": "682. ABN TV (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מקוריאה (ABN TV)\n\n📡 מקור השידור: iptv-org KR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_arirang_radio",
+      "type": "tv",
+      "name": "683. Arirang Radio (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מקוריאה (Arirang Radio)\n\n📡 מקור השידור: iptv-org KR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_arirang_tv",
+      "type": "tv",
+      "name": "684. Arirang TV (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מקוריאה (Arirang TV)\n\n📡 מקור השידור: iptv-org KR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "קוריאה"
+      ]
+    }
+  ]
+}

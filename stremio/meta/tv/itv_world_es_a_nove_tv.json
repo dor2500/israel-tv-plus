@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_es_a_nove_tv",
+    "type": "tv",
+    "name": "646. A Nove TV (ספרד)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מספרד (A Nove TV)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "ספרד"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ספרד"
+  }
+}

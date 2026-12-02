@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_de_adria_music_television",
+    "type": "tv",
+    "name": "679. Adria Music Television (גרמניה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מגרמניה (Adria Music Television)\n\n📡 מקור השידור: iptv-org DE Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "גרמניה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "גרמניה"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "itv_world_ar_5tv",
+      "type": "tv",
+      "name": "655. 5tv (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (5tv)\n\n📡 מקור השידור: 617c5175c970b.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    },
+    {
+      "id": "itv_world_ar_24_7_canal_de_noticias",
+      "type": "tv",
+      "name": "656. 24/7 Canal de Noticias (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (24/7 Canal de Noticias)\n\n📡 מקור השידור: panel.host-live.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    },
+    {
+      "id": "itv_world_ar_abtv_bariloche",
+      "type": "tv",
+      "name": "657. ABTV Bariloche (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (ABTV Bariloche)\n\n📡 מקור השידור: iptv-org AR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    },
+    {
+      "id": "itv_world_ar_aire_de_santa_fe",
+      "type": "tv",
+      "name": "658. Aire de Santa Fe (ארגנטינה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מארגנטינה (Aire de Santa Fe)\n\n📡 מקור השידור: iptv-org AR Verified Live",
+      "genres": [
+        "ערוצים בינלאומיים",
+        "ארגנטינה"
+      ]
+    }
+  ]
+}

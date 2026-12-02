@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_it_50_canale",
+    "type": "tv",
+    "name": "648. 50 Canale (איטליה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאיטליה (50 Canale)\n\n📡 מקור השידור: iptv-org IT Verified Live",
+    "genres": [
+      "ערוצים בינלאומיים",
+      "איטליה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "איטליה"
+  }
+}

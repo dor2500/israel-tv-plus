@@ -806,3 +806,87 @@ https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Hip-Hop / R&B" tvg-chno="642" tvg-logo="" group-title="מוזיקה",Stingray Hip-Hop / R&B
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="3CatCameresdeltemps.es" tvg-name="3Cat Càmeres del temps (ספרד)" tvg-chno="643" tvg-logo="" group-title="ערוצים בינלאומיים",3Cat Càmeres del temps (ספרד)
+https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatPlatsbruts.es" tvg-name="3Cat Plats bruts (ספרד)" tvg-chno="644" tvg-logo="" group-title="ערוצים בינלאומיים",3Cat Plats bruts (ספרד)
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo (ספרד)" tvg-chno="645" tvg-logo="" group-title="ערוצים בינלאומיים",3CatInfo (ספרד)
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:-1 tvg-id="ANoveTV.es" tvg-name="A Nove TV (ספרד)" tvg-chno="646" tvg-logo="" group-title="ערוצים בינלאומיים",A Nove TV (ספרד)
+https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
+#EXTINF:-1 tvg-id="7Gold.it" tvg-name="7 Gold (איטליה)" tvg-chno="647" tvg-logo="" group-title="ערוצים בינלאומיים",7 Gold (איטליה)
+https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
+#EXTINF:-1 tvg-id="50Canale.it" tvg-name="50 Canale (איטליה)" tvg-chno="648" tvg-logo="" group-title="ערוצים בינלאומיים",50 Canale (איטליה)
+https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
+#EXTINF:-1 tvg-id="7080TV.it" tvg-name="70-80 TV (איטליה)" tvg-chno="649" tvg-logo="" group-title="ערוצים בינלאומיים",70-80 TV (איטליה)
+https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
+#EXTINF:-1 tvg-id="111TV.it" tvg-name="111 TV (איטליה)" tvg-chno="650" tvg-logo="" group-title="ערוצים בינלאומיים",111 TV (איטליה)
+https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
+#EXTINF:-1 tvg-id="PlusMaisUm.br" tvg-name="+MaisUm (ברזיל)" tvg-chno="651" tvg-logo="" group-title="ערוצים בינלאומיים",+MaisUm (ברזיל)
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="AdessoTV.br" tvg-name="Adesso TV (ברזיל)" tvg-chno="652" tvg-logo="" group-title="ערוצים בינלאומיים",Adesso TV (ברזיל)
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
+#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat (ברזיל)" tvg-chno="653" tvg-logo="" group-title="ערוצים בינלאומיים",Amazon Sat (ברזיל)
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="ArarunaTV.br" tvg-name="Araruna TV (ברזיל)" tvg-chno="654" tvg-logo="" group-title="ערוצים בינלאומיים",Araruna TV (ברזיל)
+https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
+#EXTINF:-1 tvg-id="5tv.ar" tvg-name="5tv (ארגנטינה)" tvg-chno="655" tvg-logo="" group-title="ערוצים בינלאומיים",5tv (ארגנטינה)
+https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="247CanaldeNoticias.ar" tvg-name="24/7 Canal de Noticias (ארגנטינה)" tvg-chno="656" tvg-logo="" group-title="ערוצים בינלאומיים",24/7 Canal de Noticias (ארגנטינה)
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+#EXTINF:-1 tvg-id="ABTVBariloche.ar" tvg-name="ABTV Bariloche (ארגנטינה)" tvg-chno="657" tvg-logo="" group-title="ערוצים בינלאומיים",ABTV Bariloche (ארגנטינה)
+https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
+#EXTINF:-1 tvg-id="AiredeSantaFe.ar" tvg-name="Aire de Santa Fe (ארגנטינה)" tvg-chno="658" tvg-logo="" group-title="ערוצים בינלאומיים",Aire de Santa Fe (ארגנטינה)
+https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
+#EXTINF:-1 tvg-id="6TVTelugu.in" tvg-name="6 TV Telugu (הודו)" tvg-chno="659" tvg-logo="" group-title="ערוצים בינלאומיים",6 TV Telugu (הודו)
+https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
+#EXTINF:-1 tvg-id="7SMusic.in" tvg-name="7S Music (הודו)" tvg-chno="660" tvg-logo="" group-title="ערוצים בינלאומיים",7S Music (הודו)
+https://cdn.pishow.tv/ott/live/1257/master.m3u8
+#EXTINF:-1 tvg-id="7XMusic.in" tvg-name="7X Music (הודו)" tvg-chno="661" tvg-logo="" group-title="ערוצים בינלאומיים",7X Music (הודו)
+https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
+#EXTINF:-1 tvg-id="9PlusNews.in" tvg-name="9 Plus News (הודו)" tvg-chno="662" tvg-logo="" group-title="ערוצים בינלאומיים",9 Plus News (הודו)
+https://stream.ottlive.co.in/9plusnews/index.m3u8
+#EXTINF:-1 tvg-id="1AlmereTV.nl" tvg-name="1Almere TV (הולנד)" tvg-chno="663" tvg-logo="" group-title="ערוצים בינלאומיים",1Almere TV (הולנד)
+https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
+#EXTINF:-1 tvg-id="1TwenteTV.nl" tvg-name="1Twente TV (הולנד)" tvg-chno="664" tvg-logo="" group-title="ערוצים בינלאומיים",1Twente TV (הולנד)
+https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8
+#EXTINF:-1 tvg-id="360TuneBox.nl" tvg-name="360TuneBox (הולנד)" tvg-chno="665" tvg-logo="" group-title="ערוצים בינלאומיים",360TuneBox (הולנד)
+https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="AltenaTV.nl" tvg-name="Altena TV (הולנד)" tvg-chno="666" tvg-logo="" group-title="ערוצים בינלאומיים",Altena TV (הולנד)
+https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8
+#EXTINF:-1 tvg-id="4UTV.tr" tvg-name="4U TV (טורקיה)" tvg-chno="667" tvg-logo="" group-title="ערוצים בינלאומיים",4U TV (טורקיה)
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A Haber (טורקיה)" tvg-chno="668" tvg-logo="" group-title="ערוצים בינלאומיים",A Haber (טורקיה)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-name="Afroturk TV (טורקיה)" tvg-chno="669" tvg-logo="" group-title="ערוצים בינלאומיים",Afroturk TV (טורקיה)
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="AksuTV.tr" tvg-name="Aksu TV (טורקיה)" tvg-chno="670" tvg-logo="" group-title="ערוצים בינלאומיים",Aksu TV (טורקיה)
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
+#EXTINF:-1 tvg-id="AjmanTV.ae" tvg-name="Ajman TV (אמירויות)" tvg-chno="671" tvg-logo="" group-title="ערוצים בינלאומיים",Ajman TV (אמירויות)
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="Alarabiya.ae" tvg-name="Al Arabiya (אמירויות)" tvg-chno="672" tvg-logo="" group-title="ערוצים בינלאומיים",Al Arabiya (אמירויות)
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlArabiyaBusiness.ae" tvg-name="Al Arabiya Business (אמירויות)" tvg-chno="673" tvg-logo="" group-title="ערוצים בינלאומיים",Al Arabiya Business (אמירויות)
+https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlArabiyaPrograms.ae" tvg-name="Al Arabiya Programs (אמירויות)" tvg-chno="674" tvg-logo="" group-title="ערוצים בינלאומיים",Al Arabiya Programs (אמירויות)
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="6ter.fr" tvg-name="6ter (צרפת)" tvg-chno="675" tvg-logo="" group-title="ערוצים בינלאומיים",6ter (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="20MinutesTV.fr" tvg-name="20 Minutes TV (צרפת)" tvg-chno="676" tvg-logo="" group-title="ערוצים בינלאומיים",20 Minutes TV (צרפת)
+https://live-20minutestv.digiteka.com/1961167769/index.m3u8
+#EXTINF:-1 tvg-id="AB1.fr" tvg-name="AB1 (צרפת)" tvg-chno="677" tvg-logo="" group-title="ערוצים בינלאומיים",AB1 (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="3sat.de" tvg-name="3sat (גרמניה)" tvg-chno="678" tvg-logo="" group-title="ערוצים בינלאומיים",3sat (גרמניה)
+https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="AdriaMusicTelevision.de" tvg-name="Adria Music Television (גרמניה)" tvg-chno="679" tvg-logo="" group-title="ערוצים בינלאומיים",Adria Music Television (גרמניה)
+https://adriaapp.b-cdn.net/1080p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gaki no Tsukai (יפן)" tvg-chno="680" tvg-logo="" group-title="ערוצים בינלאומיים",Gaki no Tsukai (יפן)
+https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="JOJG-DTV (יפן)" tvg-chno="681" tvg-logo="" group-title="ערוצים בינלאומיים",JOJG-DTV (יפן)
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="ABN.kr" tvg-name="ABN TV (קוריאה)" tvg-chno="682" tvg-logo="" group-title="ערוצים בינלאומיים",ABN TV (קוריאה)
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-name="Arirang Radio (קוריאה)" tvg-chno="683" tvg-logo="" group-title="ערוצים בינלאומיים",Arirang Radio (קוריאה)
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV (קוריאה)" tvg-chno="684" tvg-logo="" group-title="ערוצים בינלאומיים",Arirang TV (קוריאה)
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
