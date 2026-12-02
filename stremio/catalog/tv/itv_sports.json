@@ -383,18 +383,6 @@
         "ספורט",
         "עולם"
       ]
-    },
-    {
-      "id": "itv_golf_kingdom",
-      "type": "tv",
-      "name": "577. גולף עולמי (Golf Kingdom)",
-      "poster": "https://i.imgur.com/Lv53nh4.png",
-      "posterShape": "landscape",
-      "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
-      "genres": [
-        "ספורט",
-        "עולם"
-      ]
     }
   ]
 }

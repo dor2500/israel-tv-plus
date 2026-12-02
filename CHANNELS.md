@@ -1,6 +1,6 @@
 # 📺 כל הערוצים – ישראל TV+
 
-נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **406** פריטים: **270** ערוצי טלוויזיה, **136** תחנות רדיו ו-**0** שירותי מנויים, מ-**13** מדינות. 395 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
+נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **396** פריטים: **260** ערוצי טלוויזיה, **136** תחנות רדיו ו-**0** שירותי מנויים, מ-**13** מדינות. 386 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
 
 **▶ צפייה:** https://dor2500.github.io/israel-tv-plus/ · **🎬 Stremio:** https://dor2500.github.io/israel-tv-plus/stremio/ · **📋 מקור כל שידור:** [SOURCES.md](SOURCES.md)
 
@@ -10,18 +10,18 @@
 - 🧸 [ילדים ונוער (בעברית)](#ילדים-ונוער-בעברית) – 17
 - 📻 [רדיו ישראלי (Israeli Radio)](#רדיו-ישראלי-israeli-radio) – 132
 - 🕯️ [מסורת וקהילה](#מסורת-וקהילה) – 13
-- ⚽ [ספורט (Sports)](#ספורט-sports) – 33
+- ⚽ [ספורט (Sports)](#ספורט-sports) – 32
 - 📰 [חדשות מהעולם (News)](#חדשות-מהעולם-news) – 22
 - 📈 [כלכלה ועסקים (Business)](#כלכלה-ועסקים-business) – 4
-- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 38
+- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 37
 - 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 3
-- 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 12
-- 🎈 [ילדים מהעולם (Kids World)](#ילדים-מהעולם-kids-world) – 27
-- 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 17
-- ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 2
-- 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 12
-- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 10
-- 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 10
+- 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 11
+- 🎈 [ילדים מהעולם (Kids World)](#ילדים-מהעולם-kids-world) – 26
+- 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 16
+- ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 1
+- 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 11
+- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 9
+- 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
 
 ## ערוצי ישראל - שידור חי
 
@@ -269,7 +269,7 @@
 
 ## ספורט (Sports)
 
-⚽ 33 ערוצים
+⚽ 32 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -305,7 +305,6 @@
 | 574 | <img src="https://i.imgur.com/VBKoLHk.png" width="56" alt=""> | **בלטור MMA (Bellator)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 575 | <img src="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" width="56" alt=""> | **מרוצי מוטורספורט (FloRacing)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 576 | <img src="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" width="56" alt=""> | **DAZN חצים (DAZN Darts)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 577 | <img src="https://i.imgur.com/Lv53nh4.png" width="56" alt=""> | **גולף עולמי (Golf Kingdom)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## חדשות מהעולם (News)
 
@@ -349,7 +348,7 @@
 
 ## סרטים וסדרות (Movies & Series)
 
-🎬 38 ערוצים
+🎬 37 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -383,7 +382,6 @@
 | 579 | <img src="https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png" width="56" alt=""> | **קומדי סנטרל רוסט (CC Roast)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 580 | <img src="https://i.imgur.com/3N2C60N.png" width="56" alt=""> | **סטנדאפ נקי (Dry Bar Comedy)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 581 | <img src="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" width="56" alt=""> | **קומדיה בריטית (British Comedy)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 582 |  | **סרטים קלאסיים (Classic Movies)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 583 | <img src="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" width="56" alt=""> | **סרטי אקשן (50 Cent Action)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 609 | <img src="https://i.imgur.com/xLLNEfA.png" width="56" alt=""> | **זירת הפשע 24/7 (CSI)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 610 | <img src="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" width="56" alt=""> | **זירת הפשע מיאמי (CSI: Miami)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
@@ -404,7 +402,7 @@
 
 ## ערוצי אוכל (Food Channels)
 
-🍳 12 ערוצים
+🍳 11 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -415,7 +413,6 @@
 | 179 | <img src="assets/logos/food_network_eu.png" width="56" alt=""> | **Food Network International HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 180 | <img src="assets/logos/tv5monde_chefs_hd.png" width="56" alt=""> | **TV5MONDE Chefs HD – שפים וגסטרונומיה** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 181 | <img src="assets/logos/cooking_panda_hd.png" width="56" alt=""> | **Cooking Panda HD – מתכונים ובישול** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 618 | <img src="https://i.imgur.com/kcmHcSx.png" width="56" alt=""> | **ערוץ הבישול הבריטי (BBC Food)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 619 | <img src="https://i.imgur.com/4v93XUB.png" width="56" alt=""> | **השף ג׳יימי אוליבר (Jamie Oliver)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 620 | <img src="https://i.imgur.com/xP7Ehn8.png" width="56" alt=""> | **אוכל וקולינריה (Tastemade)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 621 | <img src="https://i.imgur.com/prMkTsZ.png" width="56" alt=""> | **מטבח המבחן (Test Kitchen)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
@@ -423,7 +420,7 @@
 
 ## ילדים מהעולם (Kids World)
 
-🎈 27 ערוצים
+🎈 26 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -449,7 +446,6 @@
 | 601 | <img src="https://i.imgur.com/1luzP3T.png" width="56" alt=""> | **ערוץ המצוירים (Kartoon Channel!)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 602 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" width="56" alt=""> | **מצוירים קלאסיים (MeTV Toons)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 603 | <img src="https://i.imgur.com/TKhRlrR.png" width="56" alt=""> | **סוניק הקיפוד 24/7 (Sonic TV)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 604 | <img src="https://i.imgur.com/M8X3Kvc.png" width="56" alt=""> | **נארוטו 24/7 (Naruto)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 605 | <img src="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" width="56" alt=""> | **נארוטו שיפודן 24/7 (Shippuden)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 606 | <img src="https://i.imgur.com/v0BlxCa.png" width="56" alt=""> | **ערוץ אנימה (Anime x HIDIVE)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 607 | <img src="https://i.imgur.com/M40b4YI.png" width="56" alt=""> | **אנימה רטרו קלאסית (RetroCrush)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
@@ -457,7 +453,7 @@
 
 ## טבע ודוקו (Documentary & Nature)
 
-🌍 17 ערוצים
+🌍 16 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -471,7 +467,6 @@
 | 561 | <img src="https://static.frequency.com/studio/itv/channels/1224-400x200.png" width="56" alt=""> | **חלל בשידור חי (Space Live 4K)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 562 | <img src="https://i.imgur.com/Vhv5gjN.png" width="56" alt=""> | **ספארי חי באפריקה (WildEarth)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 563 | <img src="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" width="56" alt=""> | **אווירה ורגיעה (ZenLIFE)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 564 | <img src="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" width="56" alt=""> | **טבע פראי (Love Nature)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 565 | <img src="https://i.imgur.com/D8Vuw6I.png" width="56" alt=""> | **טבע ונופים (Better Life)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 566 | <img src="https://i.imgur.com/Kt5j8Vr.png" width="56" alt=""> | **סמית׳סוניאן דוקו (Smithsonian)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 567 | <img src="https://i.imgur.com/uhunRoU.png" width="56" alt=""> | **ערוץ המדע (Pluto Science)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
@@ -481,22 +476,20 @@
 
 ## טיולים והרפתקאות (Travel)
 
-✈️ 2 ערוצים
+✈️ 1 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
 | 633 | <img src="https://i.imgur.com/QiuYWs9.png" width="56" alt=""> | **מסעות בעולם (BBC Travel)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 634 | <img src="https://i.imgur.com/8s6aRwv.png" width="56" alt=""> | **קולינריה וטיולים (Tastemade Travel)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## מוזיקה (Music TV)
 
-🎵 12 ערוצים
+🎵 11 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
 | 207 | <img src="assets/logos/radios_video.png" width="56" alt=""> | **רדיוס 100FM – אולפן וידאו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 208 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky Folk TV HD (סקיי פולק)** | 🇲🇰 מקדוניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 212 | <img src="assets/logos/music_1hd.png" width="56" alt=""> | **1HD Music Television** |  | מוזיקה | FHD | 📲 אפליקציות בלבד |
 | 366 | <img src="assets/logos/vevo_pop_live_fhd.png" width="56" alt=""> | **Vevo Pop Music Hits FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 387 | <img src="assets/logos/keshet_music.png" width="56" alt=""> | **ערוץ מוזיקה ישראלית 24/7 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 397 | <img src="assets/logos/mtv_hits.png" width="56" alt=""> | **MTV Hits & Clips HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
@@ -509,7 +502,7 @@
 
 ## לייף סטייל ובידור
 
-🍿 10 ערוצים
+🍿 9 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -520,19 +513,16 @@
 | 627 | <img src="https://i.imgur.com/lZvNXA1.png" width="56" alt=""> | **דיל או לא דיל 24/7 (Deal or No Deal)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 628 | <img src="https://i.imgur.com/CIYnLWz.png" width="56" alt=""> | **אפקט הפחד 24/7 (Fear Factor)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 629 | <img src="https://i.imgur.com/UDeCRW1.png" width="56" alt=""> | **ווייפאאוט אקסטרים (Wipeout)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 630 | <img src="https://i.imgur.com/rC0pi1D.png" width="56" alt=""> | **עיצוב הבית והגינה (BBC Home)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 631 | <img src="https://i.imgur.com/GFTAN5Q.png" width="56" alt=""> | **ערוץ האופנה פריז (FashionTV)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 632 | <img src="https://i.imgur.com/J5YJ3r3.png" width="56" alt=""> | **עיצוב ואדריכלות (Design Network)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## סדרות לצפייה ישירה (VOD)
 
-📺 10 ערוצים
+📺 8 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
 | 501 | <img src="assets/logos/vod_checkout.png" width="56" alt=""> | **קופה ראשית FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 502 | <img src="assets/logos/vod_manayek.jpg" width="56" alt=""> | **מנאייכ FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 503 | <img src="assets/logos/vod_tehran.jpg" width="56" alt=""> | **טהרן FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 504 | <img src="assets/logos/vod_hayehudim_baim.jpg" width="56" alt=""> | **היהודים באים FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 505 | <img src="assets/logos/vod_hamefakedet.jpg" width="56" alt=""> | **המפקדת FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 506 | <img src="assets/logos/vod_bo_nechol.jpg" width="56" alt=""> | **בואו לאכול איתי FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
