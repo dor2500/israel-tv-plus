@@ -1,25 +1,165 @@
 {
-  "updatedAt": "2026-12-02T17:30:45.808168+00:00",
-  "total": 532,
-  "healthy": 530,
-  "promoted": 0,
-  "failed": 2,
-  "uptimePct": 99.6,
+  "updatedAt": "2026-12-03T18:13:17.614957+00:00",
+  "total": 646,
+  "healthy": 500,
+  "promoted": 2,
+  "failed": 146,
+  "uptimePct": 77.4,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
-    "FFprobe Media"
+    "Segment Bytes"
   ],
   "failedChannels": [
     {
-      "id": "nasa_tv_plus",
-      "name": "NASA+ Live – חלל בשידור חי",
-      "err": "HTTP_404"
+      "id": "home_design_israel_hd",
+      "name": "ערוץ בית ועיצוב ישראלי HD",
+      "err": "HTTP_403"
     },
     {
-      "id": "world_tr_a_haber",
-      "name": "A Haber (טורקיה)",
-      "err": "HTTP_5XX"
+      "id": "keshet12",
+      "name": "קשת 12 FHD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "erez_nehederet_tv",
+      "name": "ערוץ ארץ נהדרת 24/7 HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "savri_maranan_tv",
+      "name": "ערוץ סברי מרנן 24/7 HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "foody_il",
+      "name": "ערוץ פודי Foody בישול ישראלי HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "viva_plus_il",
+      "name": "ערוץ ויוה איסטנבול HD (Viva Istanbul)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "viva_israel",
+      "name": "ערוץ ויוה טלנובלות HD (Viva)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "one_doco",
+      "name": "ערוץ ONE דוקו ספורט HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "arutz_hayeladim",
+      "name": "ערוץ הילדים HD (המקום האמיתי)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "logi_tv",
+      "name": "ערוץ לוגי HD (Logi)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "yalduti_tv",
+      "name": "ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "hop_pele_tv",
+      "name": "ערוץ הופ! פלא HD (Hop Pele)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "yoyo_tv",
+      "name": "ערוץ יויו HD (YoYo)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "baby_israel_tv",
+      "name": "ערוץ בייבי ישראל HD (BabyTV)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "freetv_kids_family_il",
+      "name": "ערוץ סרטי ילדים ומשפחה HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "fomo_tv",
+      "name": "ערוץ FOMO לנוער ורשת HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "yalduti_songs_tv",
+      "name": "ערוץ שירי ילדותי HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "a_plus_kids_il",
+      "name": "ערוץ A+ ילדים HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "stars_kids_il",
+      "name": "ערוץ הכוכבים לילדים ונוער HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "beautyz_il",
+      "name": "ערוץ Beautyz אופנה ויופי HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "music_il_tv",
+      "name": "ערוץ מוזיקה il HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "keshet_music",
+      "name": "ערוץ המוזיקה – קשת / FreeTV",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "dancing_stars_il",
+      "name": "ערוץ רוקדים עם כוכבים 24/7 HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "keshet12_subs_il",
+      "name": "קשת 12 – כתוביות ונגישות HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "iltv_fr",
+      "name": "ILTV ישראל בצרפתית",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "reshet13_access",
+      "name": "רשת 13 – נגיש",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "freetv_doco_il",
+      "name": "FreeTV דוקו ישראלי HD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "daystar_freetv_il",
+      "name": "Daystar TV (FreeTV ישראל)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "i24news_fr_il",
+      "name": "i24NEWS צרפתית ישראל FHD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "sport5_plus_hd",
+      "name": "ספורט 5 פלוס FHD (5PLUS)",
+      "err": "HTTP_403"
     }
   ],
   "charlton": {
@@ -27,12 +167,12 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 896,
+      "latencyMs": 1369,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
         "hls": "OK",
-        "media": "DECODE_ERROR"
+        "media": "SKIPPED"
       },
       "resolution": null
     },
@@ -40,12 +180,12 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 904,
+      "latencyMs": 1307,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
         "hls": "OK",
-        "media": "DECODE_ERROR"
+        "media": "SKIPPED"
       },
       "resolution": null
     },
@@ -53,12 +193,12 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 885,
+      "latencyMs": 1264,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
         "hls": "OK",
-        "media": "DECODE_ERROR"
+        "media": "SKIPPED"
       },
       "resolution": null
     },
@@ -66,30 +206,234 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 890,
+      "latencyMs": 1301,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
         "hls": "OK",
-        "media": "DECODE_ERROR"
+        "media": "SKIPPED"
       },
       "resolution": null
     }
   },
   "incidents": [
     {
-      "id": "nasa_tv_plus",
-      "name": "NASA+ Live – חלל בשידור חי",
+      "id": "home_design_israel_hd",
+      "name": "ערוץ בית ועיצוב ישראלי HD",
       "state": "OPEN",
-      "reason": "HTTP_404",
-      "openedAt": "2026-12-02T17:17:09.951485+00:00"
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "keshet12",
+      "name": "קשת 12 FHD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "erez_nehederet_tv",
+      "name": "ערוץ ארץ נהדרת 24/7 HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "savri_maranan_tv",
+      "name": "ערוץ סברי מרנן 24/7 HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "foody_il",
+      "name": "ערוץ פודי Foody בישול ישראלי HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "viva_plus_il",
+      "name": "ערוץ ויוה איסטנבול HD (Viva Istanbul)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "viva_israel",
+      "name": "ערוץ ויוה טלנובלות HD (Viva)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "one_doco",
+      "name": "ערוץ ONE דוקו ספורט HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "arutz_hayeladim",
+      "name": "ערוץ הילדים HD (המקום האמיתי)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "logi_tv",
+      "name": "ערוץ לוגי HD (Logi)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "yalduti_tv",
+      "name": "ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "hop_pele_tv",
+      "name": "ערוץ הופ! פלא HD (Hop Pele)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "yoyo_tv",
+      "name": "ערוץ יויו HD (YoYo)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "baby_israel_tv",
+      "name": "ערוץ בייבי ישראל HD (BabyTV)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "freetv_kids_family_il",
+      "name": "ערוץ סרטי ילדים ומשפחה HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "fomo_tv",
+      "name": "ערוץ FOMO לנוער ורשת HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "yalduti_songs_tv",
+      "name": "ערוץ שירי ילדותי HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "a_plus_kids_il",
+      "name": "ערוץ A+ ילדים HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "stars_kids_il",
+      "name": "ערוץ הכוכבים לילדים ונוער HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "beautyz_il",
+      "name": "ערוץ Beautyz אופנה ויופי HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "music_il_tv",
+      "name": "ערוץ מוזיקה il HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "keshet_music",
+      "name": "ערוץ המוזיקה – קשת / FreeTV",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "dancing_stars_il",
+      "name": "ערוץ רוקדים עם כוכבים 24/7 HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "keshet12_subs_il",
+      "name": "קשת 12 – כתוביות ונגישות HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "iltv_fr",
+      "name": "ILTV ישראל בצרפתית",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "reshet13_access",
+      "name": "רשת 13 – נגיש",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "freetv_doco_il",
+      "name": "FreeTV דוקו ישראלי HD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "daystar_freetv_il",
+      "name": "Daystar TV (FreeTV ישראל)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "i24news_fr_il",
+      "name": "i24NEWS צרפתית ישראל FHD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "sport5_plus_hd",
+      "name": "ספורט 5 פלוס FHD (5PLUS)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-03T18:13:17.614957+00:00"
     },
     {
       "id": "world_tr_a_haber",
       "name": "A Haber (טורקיה)",
-      "state": "OPEN",
+      "state": "RESOLVED",
       "reason": "HTTP_5XX",
-      "openedAt": "2026-12-02T17:30:45.808168+00:00"
+      "openedAt": "2026-12-02T17:30:45.808168+00:00",
+      "resolvedAt": "2026-12-03T18:13:17.614957+00:00"
     }
   ],
   "history": [
@@ -104,12 +448,20 @@
       "healthy": 530,
       "failed": 2,
       "uptimePct": 99.6
+    },
+    {
+      "at": "2026-12-03T18:13:17.614957+00:00",
+      "healthy": 500,
+      "failed": 146,
+      "uptimePct": 77.4
     }
   ],
   "changes": [
-    "://sport1_israel: refreshed token on 2lacasaba.site (896ms)",
-    "://sport2_israel: refreshed token on 2lacasaba.site (904ms)",
-    "://sport3_israel: refreshed token on 2lacasaba.site (885ms)",
-    "://sport4_israel: refreshed token on 2lacasaba.site (890ms)"
+    "://sport1_israel: refreshed token on 2lacasaba.site (1369ms)",
+    "://sport2_israel: refreshed token on 2lacasaba.site (1307ms)",
+    "://sport3_israel: refreshed token on 2lacasaba.site (1264ms)",
+    "://sport4_israel: refreshed token on 2lacasaba.site (1301ms)",
+    "reshet13:// auto-promoted working backup (HTTP_403)",
+    "://reshet13_subs_il: auto-promoted working backup (HTTP_403)"
   ]
 }

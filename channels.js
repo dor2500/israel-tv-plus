@@ -277,16 +277,16 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "רשת 13 שידור חי (Reshet 13 FHD)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d198ztbnlup2iq.cloudfront.net/out/v1/2d9050c90fb94df8b78d1d98306a1a65/index.m3u8",
+  "url": "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
   "logo": "assets/logos/reshet13.png",
   "badge": "FHD",
   "desc": "ערוץ רשת 13 בשידור חי FHD – חדשות 13, האח הגדול, הישרדות, הצינור ובידור ישראלי",
   "number": 13,
   "lang": "he",
   "src": {
-   "by": "d198ztbnlup2iq.cloudfront.net",
-   "kind": "restream",
-   "host": "d198ztbnlup2iq.cloudfront.net",
+   "by": "רשת 13 – AWS CloudFront",
+   "kind": "official",
+   "host": "d2xg1g9o5vns8m.cloudfront.net",
    "found": "iptv-org (Reshet13.il)",
    "web": "✅"
   },
@@ -297,11 +297,11 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet13_hevc/live.livx/playlist.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_hevc/live.livx/playlist.m3u8",
-   "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
    "https://reshet.g-mana.live/media/87f59c77-03f6-4bad-a648-897e095e7360/mainManifest.m3u8",
    "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8"
+   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
+   "https://d198ztbnlup2iq.cloudfront.net/out/v1/2d9050c90fb94df8b78d1d98306a1a65/index.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
@@ -312,11 +312,11 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet13_hevc/live.livx/playlist.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_hevc/live.livx/playlist.m3u8",
-   "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
    "https://reshet.g-mana.live/media/87f59c77-03f6-4bad-a648-897e095e7360/mainManifest.m3u8",
    "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8"
+   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
+   "https://d198ztbnlup2iq.cloudfront.net/out/v1/2d9050c90fb94df8b78d1d98306a1a65/index.m3u8"
   ],
   "iptv": "Reshet13.il",
   "backupUrls": [
@@ -697,12 +697,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport1.il",
   "hamalSlug": "yes-1",
-  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=0183a671375c7bf590c1b5b512528a2851931314&expires=1796237972",
+  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=a1797438c409e072e0d1e5d1a33990ea0d214e90&expires=1796326911",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1NzM0OTh9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1MTE5MTd9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1NzM0OTh9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1MTE5MTd9"
   ],
   "webOk": true,
   "src": {
@@ -729,12 +729,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport2.il",
   "hamalSlug": "yes-2",
-  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=c3f5d9fbeae2e6fd7b61a890a1460de376acde1b&expires=1796237977",
+  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=246cb809ae63fc4314f9c21e516506a0e33124ef&expires=1796326923",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1Nzc3OTR9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1MjQzMjd9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1Nzc3OTR9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1MjQzMjd9"
   ],
   "webOk": true,
   "src": {
@@ -761,12 +761,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport3.il",
   "hamalSlug": "yes-3",
-  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=51aa47dd08b788af6ae5c413beca98c5c1a68c16&expires=1796237987",
+  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=df5d236f8c923b8779f7326585a53dc76187de8d&expires=1796326935",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1ODc1NTF9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1MzYzNTd9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1ODc1NTF9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1MzYzNTd9"
   ],
   "webOk": true,
   "src": {
@@ -793,12 +793,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport4.il",
   "hamalSlug": "yes-4",
-  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=24e28835dc02edaa029cef245b726aee4eeea9bc&expires=1796237996",
+  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=10172093815856531858f1095ab9b8e5b1edc15f&expires=1796326945",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1OTc0OTl9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1NDY3Mjd9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYyMzI1OTc0OTl9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzMjE1NDY3Mjd9"
   ],
   "webOk": true,
   "src": {
@@ -1469,10 +1469,10 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "רשת 13 עם כתוביות מובנות (Reshet 13 Subtitles HD)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
+  "url": "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
   "fallbackUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8",
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8"
   ],
   "logo": "assets/logos/reshet13.png",
   "badge": "נגיש",
@@ -1481,15 +1481,15 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שידור חי ונגיש של ערוץ רשת 13 עם כתוביות מובנות לכבדי שמיעה",
   "number": 77,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "by": "רשת 13 – AWS CloudFront",
    "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "host": "d18b0e6mopany4.cloudfront.net",
    "found": "iptv-org (Reshet13Subs.il)",
    "web": "✅"
   },
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8",
-   "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8"
   ],
   "backupUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
