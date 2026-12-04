@@ -697,12 +697,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport1.il",
   "hamalSlug": "yes-1",
-  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=a2f2ab96b5542c74d0f08ef806c1a2a546724fb1&expires=1796384784",
+  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=21ede1d8828b017f9b06ab01a2a2b254ebc1b384&expires=1796422986",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzkzODQ2MTN9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1ODc1ODN9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzkzODQ2MTN9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1ODc1ODN9"
   ],
   "webOk": true,
   "src": {
@@ -729,12 +729,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport2.il",
   "hamalSlug": "yes-2",
-  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=1714eedb35b19cce49cb8a5330ddf27f2a321bb3&expires=1796384795",
+  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=786f5eb04c51b9713713fde120d261a6a13d1460&expires=1796422991",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzkzOTY1NzB9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1OTIyODN9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzkzOTY1NzB9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1OTIyODN9"
   ],
   "webOk": true,
   "src": {
@@ -761,12 +761,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport3.il",
   "hamalSlug": "yes-3",
-  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=4cb5bd77e4757b78a5719c21b2701df23365bdcf&expires=1796384799",
+  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=b5a94f3dcfa5298dc3cffc0f4a7b7ca172778b69&expires=1796423001",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzkzOTk5OTZ9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDIzODl9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzkzOTk5OTZ9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDIzODl9"
   ],
   "webOk": true,
   "src": {
@@ -793,12 +793,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport4.il",
   "hamalSlug": "yes-4",
-  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=6ef26e90438fe34d21d84a8d60a5b32caea65dca&expires=1796384810",
+  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=5e422bdb15c64cd0b76aa96ace7dee95bb7d3676&expires=1796423006",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzk0MTA4Mjh9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDY3NDl9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTYzNzk0MTA4Mjh9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDY3NDl9"
   ],
   "webOk": true,
   "src": {
@@ -5183,7 +5183,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "category": "רדיו ישראלי (Israeli Radio)",
   "categoryEn": "israel",
   "kind": "radio",
-  "url": "https://gb25.streamgates.net/radios-audio/100Love/icecast.audio",
+  "url": "https://gb25.streamgates.net/radios-audio/100Love/playlist.m3u8",
   "badge": "LIVE",
   "desc": "שירי אהבה ברצף",
   "lang": "music",
@@ -5197,12 +5197,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "web": "✅"
   },
   "backups": [
-   "https://gb25.streamgates.net/radios-audio/100Love/playlist.m3u8"
+   "https://gb25.streamgates.net/radios-audio/100Love/icecast.audio"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://gb25.streamgates.net/radios-audio/100Love/playlist.m3u8"
+   "https://gb25.streamgates.net/radios-audio/100Love/icecast.audio"
   ]
  },
  {

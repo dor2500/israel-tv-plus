@@ -128,7 +128,7 @@ https://gb25.streamgates.net/radios-audio/100kpop/icecast.audio
 #EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אגדות" tvg-chno="284" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_legends.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אגדות
 https://gb25.streamgates.net/radios-audio/100Legends/icecast.audio
 #EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אהבה" tvg-chno="285" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_love.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אהבה
-https://gb25.streamgates.net/radios-audio/100Love/icecast.audio
+https://gb25.streamgates.net/radios-audio/100Love/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אולדיז" tvg-chno="286" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_oldies.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אולדיז
 https://gb25.streamgates.net/radios-audio/100Oldies/icecast.audio
 #EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אימון" tvg-chno="287" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_workout.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אימון
