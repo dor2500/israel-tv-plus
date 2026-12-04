@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T18:13:17.614957+00:00",
+  "updatedAt": "2026-12-04T10:17:41.862092+00:00",
   "total": 646,
-  "healthy": 500,
-  "promoted": 2,
-  "failed": 146,
-  "uptimePct": 77.4,
+  "healthy": 497,
+  "promoted": 0,
+  "failed": 149,
+  "uptimePct": 76.9,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
@@ -167,7 +167,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1369,
+      "latencyMs": 1051,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -180,7 +180,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1307,
+      "latencyMs": 768,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -193,7 +193,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1264,
+      "latencyMs": 802,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -206,7 +206,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1301,
+      "latencyMs": 644,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -426,14 +426,6 @@
       "state": "OPEN",
       "reason": "HTTP_403",
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
-    },
-    {
-      "id": "world_tr_a_haber",
-      "name": "A Haber (טורקיה)",
-      "state": "RESOLVED",
-      "reason": "HTTP_5XX",
-      "openedAt": "2026-12-02T17:30:45.808168+00:00",
-      "resolvedAt": "2026-12-03T18:13:17.614957+00:00"
     }
   ],
   "history": [
@@ -454,14 +446,18 @@
       "healthy": 500,
       "failed": 146,
       "uptimePct": 77.4
+    },
+    {
+      "at": "2026-12-04T10:17:41.862092+00:00",
+      "healthy": 497,
+      "failed": 149,
+      "uptimePct": 76.9
     }
   ],
   "changes": [
-    "://sport1_israel: refreshed token on 2lacasaba.site (1369ms)",
-    "://sport2_israel: refreshed token on 2lacasaba.site (1307ms)",
-    "://sport3_israel: refreshed token on 2lacasaba.site (1264ms)",
-    "://sport4_israel: refreshed token on 2lacasaba.site (1301ms)",
-    "reshet13:// auto-promoted working backup (HTTP_403)",
-    "://reshet13_subs_il: auto-promoted working backup (HTTP_403)"
+    "://sport1_israel: refreshed token on 2lacasaba.site (1051ms)",
+    "://sport2_israel: refreshed token on 2lacasaba.site (768ms)",
+    "://sport3_israel: refreshed token on 2lacasaba.site (802ms)",
+    "://sport4_israel: refreshed token on 2lacasaba.site (644ms)"
   ]
 }
