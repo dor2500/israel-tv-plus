@@ -18,7 +18,7 @@ https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playli
 #EXTINF:-1 tvg-id="Keshet12.il" tvg-name="קשת 12 FHD" tvg-chno="12" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/keshet12.png" group-title="ערוצי ישראל",קשת 12 FHD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Reshet13.il" tvg-name="רשת 13 FHD" tvg-chno="13" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13.png" group-title="ערוצי ישראל",רשת 13 FHD
-https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
+https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8
 #EXTINF:-1 tvg-id="Channel14.il" tvg-name="עכשיו 14 FHD" tvg-chno="14" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/now14.png" group-title="ערוצי ישראל",עכשיו 14 FHD
 https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="i24NEWS.il" tvg-name="i24NEWS עברית HD" tvg-chno="15" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_he.png" group-title="ערוצי ישראל",i24NEWS עברית HD
@@ -44,13 +44,13 @@ https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/viva/live.livx/pla
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ מכאן 33 FHD" tvg-chno="33" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/makan33.png" group-title="ערוצי ישראל",ערוץ מכאן 33 FHD
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport1.il" tvg-name="ספורט 1 HD (Sport 1)" tvg-chno="38" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport1_israel.png" group-title="ספורט",ספורט 1 HD (Sport 1)
-https://2lacasaba.site/yessport1/index.m3u8?token=21ede1d8828b017f9b06ab01a2a2b254ebc1b384&expires=1796422986
+https://2lacasaba.site/yessport1/index.m3u8?token=4040c438dce2f22d0b9ee5318a867b60fa66ccae&expires=1796462409
 #EXTINF:-1 tvg-id="Sport2.il" tvg-name="ספורט 2 HD (Sport 2)" tvg-chno="39" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport2_israel.png" group-title="ספורט",ספורט 2 HD (Sport 2)
-https://2lacasaba.site/yessport2/index.m3u8?token=786f5eb04c51b9713713fde120d261a6a13d1460&expires=1796422991
+https://2lacasaba.site/yessport2/index.m3u8?token=f2ccf661d4840dac190c10e2fad18ec694b78794&expires=1796462419
 #EXTINF:-1 tvg-id="Sport3.il" tvg-name="ספורט 3 HD (Sport 3)" tvg-chno="40" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport3_israel.png" group-title="ספורט",ספורט 3 HD (Sport 3)
-https://2lacasaba.site/yessport3/index.m3u8?token=b5a94f3dcfa5298dc3cffc0f4a7b7ca172778b69&expires=1796423001
+https://2lacasaba.site/yessport3/index.m3u8?token=66cda085739b0d4716b878b9ab79bd67a7ec4be6&expires=1796462429
 #EXTINF:-1 tvg-id="Sport4.il" tvg-name="ספורט 4 FHD (Sport 4)" tvg-chno="41" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport4_israel.png" group-title="ספורט",ספורט 4 FHD (Sport 4)
-https://2lacasaba.site/yessport4/index.m3u8?token=5e422bdb15c64cd0b76aa96ace7dee95bb7d3676&expires=1796423006
+https://2lacasaba.site/yessport4/index.m3u8?token=ee778fc4133e56d4e4aa1246eac84ccd3ac5f1cf&expires=1796462439
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ ספורט 5 4K UHD" tvg-chno="36" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5.png" group-title="ספורט",ערוץ ספורט 5 4K UHD
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ ONE דוקו ספורט HD" tvg-chno="37" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_doco_hd.png" group-title="ספורט",ערוץ ONE דוקו ספורט HD

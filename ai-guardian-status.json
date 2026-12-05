@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T20:54:20.732695+00:00",
+  "updatedAt": "2026-12-05T07:51:30.525733+00:00",
   "total": 646,
-  "healthy": 495,
+  "healthy": 497,
   "promoted": 1,
-  "failed": 151,
-  "uptimePct": 76.6,
+  "failed": 149,
+  "uptimePct": 76.9,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
@@ -107,11 +107,6 @@
       "err": "HTTP_403"
     },
     {
-      "id": "radios_kids",
-      "name": "רדיוס 100% ילדים",
-      "err": "TIMEOUT"
-    },
-    {
       "id": "beautyz_il",
       "name": "ערוץ Beautyz אופנה ויופי HD",
       "err": "HTTP_403"
@@ -160,6 +155,11 @@
       "id": "i24news_fr_il",
       "name": "i24NEWS צרפתית ישראל FHD",
       "err": "HTTP_403"
+    },
+    {
+      "id": "sport5_plus_hd",
+      "name": "ספורט 5 פלוס FHD (5PLUS)",
+      "err": "HTTP_403"
     }
   ],
   "charlton": {
@@ -167,7 +167,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1217,
+      "latencyMs": 1179,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -180,7 +180,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1012,
+      "latencyMs": 1096,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -193,7 +193,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 987,
+      "latencyMs": 944,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -206,7 +206,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1016,
+      "latencyMs": 932,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -351,13 +351,6 @@
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
     },
     {
-      "id": "radios_kids",
-      "name": "רדיוס 100% ילדים",
-      "state": "OPEN",
-      "reason": "TIMEOUT",
-      "openedAt": "2026-12-04T20:54:20.732695+00:00"
-    },
-    {
       "id": "beautyz_il",
       "name": "ערוץ Beautyz אופנה ויופי HD",
       "state": "OPEN",
@@ -426,6 +419,21 @@
       "state": "OPEN",
       "reason": "HTTP_403",
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "sport5_plus_hd",
+      "name": "ספורט 5 פלוס FHD (5PLUS)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-05T07:51:30.525733+00:00"
+    },
+    {
+      "id": "radios_kids",
+      "name": "רדיוס 100% ילדים",
+      "state": "RESOLVED",
+      "reason": "TIMEOUT",
+      "openedAt": "2026-12-04T20:54:20.732695+00:00",
+      "resolvedAt": "2026-12-05T07:51:30.525733+00:00"
     }
   ],
   "history": [
@@ -458,13 +466,19 @@
       "healthy": 495,
       "failed": 151,
       "uptimePct": 76.6
+    },
+    {
+      "at": "2026-12-05T07:51:30.525733+00:00",
+      "healthy": 497,
+      "failed": 149,
+      "uptimePct": 76.9
     }
   ],
   "changes": [
-    "://sport1_israel: refreshed token on 2lacasaba.site (1217ms)",
-    "://sport2_israel: refreshed token on 2lacasaba.site (1012ms)",
-    "://sport3_israel: refreshed token on 2lacasaba.site (987ms)",
-    "://sport4_israel: refreshed token on 2lacasaba.site (1016ms)",
-    "://radios_love: auto-promoted working backup (TIMEOUT)"
+    "://sport1_israel: refreshed token on 2lacasaba.site (1179ms)",
+    "://sport2_israel: refreshed token on 2lacasaba.site (1096ms)",
+    "://sport3_israel: refreshed token on 2lacasaba.site (944ms)",
+    "://sport4_israel: refreshed token on 2lacasaba.site (932ms)",
+    "reshet13:// auto-promoted working backup (HTTP_404)"
   ]
 }

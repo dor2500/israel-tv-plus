@@ -277,16 +277,16 @@
     "title": "רשת 13 שידור חי (Reshet 13 FHD)",
     "category": "ערוצי ישראל - שידור חי",
     "categoryEn": "israel",
-    "url": "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
+    "url": "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
     "logo": "assets/logos/reshet13.png",
     "badge": "FHD",
     "desc": "ערוץ רשת 13 בשידור חי FHD – חדשות 13, האח הגדול, הישרדות, הצינור ובידור ישראלי",
     "number": 13,
     "lang": "he",
     "src": {
-      "by": "רשת 13 – AWS CloudFront",
-      "kind": "official",
-      "host": "d2xg1g9o5vns8m.cloudfront.net",
+      "by": "ערוץ FAST ישראלי – AWS CloudFront",
+      "kind": "fast",
+      "host": "d15ds134q59udk.cloudfront.net",
       "found": "iptv-org (Reshet13.il)",
       "web": "✅"
     },
@@ -298,10 +298,10 @@
       "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8",
       "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_hevc/live.livx/playlist.m3u8",
       "https://reshet.g-mana.live/media/87f59c77-03f6-4bad-a648-897e095e7360/mainManifest.m3u8",
-      "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
       "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
       "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
-      "https://d198ztbnlup2iq.cloudfront.net/out/v1/2d9050c90fb94df8b78d1d98306a1a65/index.m3u8"
+      "https://d198ztbnlup2iq.cloudfront.net/out/v1/2d9050c90fb94df8b78d1d98306a1a65/index.m3u8",
+      "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8"
     ],
     "country": "IL",
     "countryHe": "ישראל",
@@ -313,10 +313,10 @@
       "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_subs/live.livx/playlist.m3u8",
       "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_hevc/live.livx/playlist.m3u8",
       "https://reshet.g-mana.live/media/87f59c77-03f6-4bad-a648-897e095e7360/mainManifest.m3u8",
-      "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
       "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
       "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
-      "https://d198ztbnlup2iq.cloudfront.net/out/v1/2d9050c90fb94df8b78d1d98306a1a65/index.m3u8"
+      "https://d198ztbnlup2iq.cloudfront.net/out/v1/2d9050c90fb94df8b78d1d98306a1a65/index.m3u8",
+      "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8"
     ],
     "iptv": "Reshet13.il",
     "backupUrls": [
@@ -697,12 +697,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport1.il",
     "hamalSlug": "yes-1",
-    "url": "https://2lacasaba.site/yessport1/index.m3u8?token=21ede1d8828b017f9b06ab01a2a2b254ebc1b384&expires=1796422986",
+    "url": "https://2lacasaba.site/yessport1/index.m3u8?token=4040c438dce2f22d0b9ee5318a867b60fa66ccae&expires=1796462409",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1ODc1ODN9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMDk4MTJ9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1ODc1ODN9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMDk4MTJ9"
     ],
     "webOk": true,
     "src": {
@@ -729,12 +729,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport2.il",
     "hamalSlug": "yes-2",
-    "url": "https://2lacasaba.site/yessport2/index.m3u8?token=786f5eb04c51b9713713fde120d261a6a13d1460&expires=1796422991",
+    "url": "https://2lacasaba.site/yessport2/index.m3u8?token=f2ccf661d4840dac190c10e2fad18ec694b78794&expires=1796462419",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1OTIyODN9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMTk4ODB9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc1OTIyODN9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMTk4ODB9"
     ],
     "webOk": true,
     "src": {
@@ -761,12 +761,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport3.il",
     "hamalSlug": "yes-3",
-    "url": "https://2lacasaba.site/yessport3/index.m3u8?token=b5a94f3dcfa5298dc3cffc0f4a7b7ca172778b69&expires=1796423001",
+    "url": "https://2lacasaba.site/yessport3/index.m3u8?token=66cda085739b0d4716b878b9ab79bd67a7ec4be6&expires=1796462429",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDIzODl9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzAwODJ9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDIzODl9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzAwODJ9"
     ],
     "webOk": true,
     "src": {
@@ -793,12 +793,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport4.il",
     "hamalSlug": "yes-4",
-    "url": "https://2lacasaba.site/yessport4/index.m3u8?token=5e422bdb15c64cd0b76aa96ace7dee95bb7d3676&expires=1796423006",
+    "url": "https://2lacasaba.site/yessport4/index.m3u8?token=ee778fc4133e56d4e4aa1246eac84ccd3ac5f1cf&expires=1796462439",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDY3NDl9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzk5NjF9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0MTc2MDY3NDl9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzk5NjF9"
     ],
     "webOk": true,
     "src": {
