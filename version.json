@@ -1,19 +1,27 @@
 {
-  "version": "4.8.110",
-  "code": 202612022027,
-  "app": 40910,
+  "version": "4.9.0",
+  "code": 202612051411,
+  "app": 40900,
   "shell": 3,
-  "date": "2026-12-02",
+  "date": "2026-12-05",
   "notes": [
-    "🤖 צוות הבוטים AI (4 סוכנים אוטונומיים באפליקציה) + 114 ערוצי עולם מאומתים (646 ערוצים סה\"כ!):",
-    "צוות הבוטים AI (openAiBotsOverlay):",
-    "🛡️ בוט שומר צ׳רלטון ורשת: סריקה חיה של צ׳רלטון 1–4 ישירות מהדפדפן.",
-    "🎛️ בוט Auto-Surf DJ: זפזופ אוטומטי חכם בין ערוצי ספורט, חדשות, סרטים או ישראל כל 12 שניות.",
-    "📺 בוט גילוי ערוצים (AI Discovery): חשיפת ערוצים ישראליים שעדיין לא צפית בהם.",
-    "⏰ בוט תזכורות EPG: קביעת תזכורות לשידורים קרובים עם התראה ומעבר אוטומטי כשהתוכנית מתחילה.",
-    "נוספו 114 ערוצים חיים ומאומתים מארה״ב, בריטניה, קנדה, אוסטרליה, צרפת, גרמניה, ספרד, איטליה, יפן וקוריאה (סה״כ 646 ערוצים)."
+    "📺 עיצוב NEXT TV רשמי לטלוויזיות LG webOS ו-TV (design-next-tv כברירת מחדל):",
+    "נבנה בהשראת צילומי המסך האמיתיים מ-NEXT TV בטלוויזיית ה-LG:",
+    "סרגל צד ימני מתרחב (RTL) עם פס אדום אקטיבי (#e50914), פוקוס לבן חד והתרחבות אוטומטית בניווט.",
+    "במת Hero עליונה בשחור OLED מוחלט (3 עמודות): לוגו + מספר ערוץ מימין, \"משודר עכשיו\" + כותרת באדום + תקציר נקי (ללא גלישה לרשת!) במרכז, ותיבת תצוגה מקדימה 16:9 משמאל עם פס התקדמות אדום וזמן שנותר.",
+    "רשת ערוצים חדה באריחי #1c1c1c עם מסגרת לבנה חדה (2.5px) ומספר + שם ערוץ מתחת לכרטיס."
   ],
   "history": [
+    {
+      "version": "4.9.0",
+      "notes": [
+        "📺 עיצוב NEXT TV רשמי לטלוויזיות LG webOS ו-TV (design-next-tv כברירת מחדל):",
+        "נבנה בהשראת צילומי המסך האמיתיים מ-NEXT TV בטלוויזיית ה-LG:",
+        "סרגל צד ימני מתרחב (RTL) עם פס אדום אקטיבי (#e50914), פוקוס לבן חד והתרחבות אוטומטית בניווט.",
+        "במת Hero עליונה בשחור OLED מוחלט (3 עמודות): לוגו + מספר ערוץ מימין, \"משודר עכשיו\" + כותרת באדום + תקציר נקי (ללא גלישה לרשת!) במרכז, ותיבת תצוגה מקדימה 16:9 משמאל עם פס התקדמות אדום וזמן שנותר.",
+        "רשת ערוצים חדה באריחי #1c1c1c עם מסגרת לבנה חדה (2.5px) ומספר + שם ערוץ מתחת לכרטיס."
+      ]
+    },
     {
       "version": "4.8.110",
       "notes": [
@@ -223,60 +231,44 @@
         "הוספת מתג כניסה אוטומטית לפרופיל האחרון בהגדרות ודילוג אוטומטי על מסך \"מי צופה?\" כשקיים פרופיל יחיד.",
         "תמיכה מלאה ב-Catch-up ושמירת הקלטות ענן/שרת (Server DVR)."
       ]
-    },
-    {
-      "version": "4.8.86",
-      "notes": [
-        "תיקוני יציבות, ניווט שלט ודיבוב:",
-        "תיקון שגיאת ReferenceError בפונקציית airing בלוח השידורים (tvguide.js), תיקון זיפזופ לערוץ קודם (switchPreviousChannel) ותיקון התנגשות מקש Numpad 0 עם מקש OK.",
-        "כיבוד הגדרת זמן הצגת OSD (osdSec), שיפור זיהוי ניתוקים ומעבר אוטומטי לשרתי גיבוי (מניעת מעבר מוקדם בשידורים איטיים או בדיבוב מסונכרן), והוספת כפתור ישיר להחלפת שרת במסך השגיאה.",
-        "הקשחת מנוע הדיבוב (dub.js): מניעת דליפת זיכרון בהפסקת TTS, הבטחת שחזור עוצמת שמע מקורית בכל מצב, ניקוי משימות Worker בשגיאה, ומעבר חכם אוטומטי למנוע מקומי לאחר שגיאות חוזרות בענן.",
-        "תיקון יצירת קטלוגים כפולים וסנכרון גרסה אוטומטי ב-Stremio (tools/make_stremio.py) וב-Home Assistant (tools/make_version.py).",
-        "פיצ'רים חדשים ברמת ממיר טלוויזיה מסחרי:",
-        "תזכורות שידורים חכמות וחיפוש בלוח השידורים: חיפוש ערוצים ותוכניות ישירות מתוך ה-EPG, קפיצה מהירה (עכשיו / 21:00 / מחר), וקביעת תזכורת בלחיצת OK על תוכניות עתידיות עם קפיצה לערוץ לפני ההתחלה.",
-        "מגירת זפזופ מהיר משודרגת: טאבים מהירים במגירת הנגן למעבר בין קטגוריה נוכחית, ערוצים אחרונים ומועדפים בלי לצאת מהשידור החי.",
-        "מומלץ עבורך (Smart Recommendations): מדף המלצות אישי בטלוויזיה ובנייד על בסיס קטגוריות וערוצים נצפים (תוך כיבוד מצב ילדים).",
-        "בקרות נגן מתקדמות: בורר פסי קול (Audio Tracks), התאמת אזור בטוח (Overscan), עיצוב וסנכרון כתוביות (גודל, שקיפות רקע, הסטת זמן), ואבחון שידור ושרת חי (Diagnostics).",
-        "מנהל תקינות מקורות והצמדת שרתים: בדיקת תקינות ערוצים ורשימות M3U מתוך ההגדרות, והצמדת שרת מועדף לכל ערוץ."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.8.110",
-      "app": 40910,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-android.apk"
+      "version": "4.9.0",
+      "app": 40900,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.8.110",
-      "app": 40910,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.0",
+      "app": 40900,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.8.110",
-      "app": 40910,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/com.israeltv.plus_all.ipk",
+      "version": "4.9.0",
+      "app": 40900,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.8.110",
-      "app": 40910,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.0",
+      "app": 40900,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.8.110",
-      "app": 40910,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.0",
+      "app": 40900,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.8.110",
-      "app": 40910,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.0",
+      "app": 40900,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.8.110",
-      "app": 1040910,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.8.110/IsraelTVPlus-wearos.apk"
+      "version": "4.9.0",
+      "app": 1040900,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-wearos.apk"
     }
   }
 }

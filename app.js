@@ -77,6 +77,12 @@
   // A design replaces the whole interface: its look and colours (body.design-*, style.css) and the size of the home
   // screen's cards. pitch = card + gap, row = one shelf, in rem; vert = the tabs stand in a column.
   var DESIGNS = {
+    'next-tv': {
+      name: 'NEXT TV (קולנוע שחור + סרגל אדום)',
+      help: 'עיצוב NEXT TV: סרגל ניווט מתרחב מימין, תצוגה מקדימה 16:9 משמאל עם פס התקדמות אדום, כותרת אדומה ורשת ערוצים חדה בשחור OLED.',
+      pitch: 17.6, row: 16.5, vert: true,
+      pal: ['#e50914', '#000000', '#b91c1c', '#ffffff', '#262626', '#000000', '#121212', '#1c1c1c']
+    },
     'ambient-glow': {
       name: 'תאורה חיה - PS5 (Ambient Glow)',
       help: 'רקע OLED שחור עמוק עם תאורת סביבה דינמית בצבע הערוץ, סרגל אייקונים מתרחב מימין (RTL) וכרטיסי זכוכית עם פס התקדמות חי.',
@@ -114,7 +120,7 @@
     }
   };
   var DEFAULTS = {
-    theme: 'oled', accent: 'auto', design: 'cinematic-preview', uiScale: 1, cols: 0, hero: true, numbers: true, hints: true, perf: 'auto',
+    theme: 'oled', accent: 'auto', design: 'next-tv', uiScale: 1, cols: 0, hero: true, numbers: true, hints: true, perf: 'auto',
     startCat: 'ALL', autoplay: false, hideAppOnly: false, hiddenCats: [], hidden: [], showSource: true,
     pic: 'off', aspect: 'fit', overscan: 0, upscaleMode: 'off', sharpen: false, quality: 'max', latency: 'low', lowBandwidth: false, osdSec: 5, osdClock: true,
     retry: true, zap: 'category', upNext: true, upNextV2: true, customEpgUrl: '',
@@ -136,7 +142,11 @@
     }
     // the "interface style" of 4.8.50 only had a real counterpart for cinema
     if (s.design === undefined && s.tvStyle === 'cinema') out.design = 'cinema';
-    if (!DESIGNS[out.design]) out.design = 'classic';
+    if (!s.nextTvMigrated && (out.design === 'cinematic-preview' || !s.design)) {
+      out.design = 'next-tv';
+      out.nextTvMigrated = true;
+    }
+    if (!DESIGNS[out.design]) out.design = 'next-tv';
     // settings of the previous version
     try {
       if (s.theme === undefined && localStorage.getItem('israel_tv_theme') === 'light') out.theme = 'light';
@@ -3091,13 +3101,16 @@
       var isBentoFeat = (S.design === 'bento-grid' && r === 0 && i < 2);
       it.className = 'atv-item' + (appOnly(ch) ? ' is-locked' : '') + (ch.isVod ? ' is-vod' : '') + (isBentoFeat ? ' bento-feat' : '');
       var h = hueOf(ch.id);
+      var isNext = (S.design === 'next-tv');
       it.innerHTML = '<div class="atv-card" style="--ch-hue:' + h + '"><div class="atv-logo"><img alt=""><div class="mono hidden"></div></div>' +
-        (q ? '<span class="atv-q">' + esc(q) + '</span>' : '') + '<span class="atv-num">' + (ch.number || '') + '</span>' +
+        (q && !isNext ? '<span class="atv-q">' + esc(q) + '</span>' : '') + (!isNext ? '<span class="atv-num">' + (ch.number || '') + '</span>' : '') +
         (isBentoFeat && progTitle ? '<div class="bento-overlay"><div class="bento-title">' + esc(progTitle) + '</div>' +
           (progDesc ? '<div class="bento-desc">' + esc(progDesc) + '</div>' : '') + '</div>' : '') +
-        (progPct > 0 ? '<div class="atv-card-prog"><i style="width:' + progPct + '%"></i></div>' : '') +
-        '<i class="atv-sheen"></i></div><div class="atv-name">' + esc(ch.name) +
-        (progTitle && !isBentoFeat ? '<span class="atv-epg-sub"> · ' + esc(progTitle) + '</span>' : '') + '</div>';
+        (progPct > 0 && !isNext ? '<div class="atv-card-prog"><i style="width:' + progPct + '%"></i></div>' : '') +
+        (!isNext ? '<i class="atv-sheen"></i>' : '') + '</div>' +
+        (isNext && ch.number ? '<div class="atv-next-num">ערוץ ' + ch.number + '</div>' : '') +
+        '<div class="atv-name">' + esc(ch.name) +
+        (progTitle && !isBentoFeat && !isNext ? '<span class="atv-epg-sub"> · ' + esc(progTitle) + '</span>' : '') + '</div>';
       lazyLogo(it.querySelector('img'), it.querySelector('.mono'), ch);
       frag.appendChild(it);
       atv.items[r].push(it);
@@ -3128,11 +3141,11 @@
           return '<button class="atv-tab atv-tab-prof" data-i="' + i + '" title="מי צופה? - החלף פרופיל"><img class="atv-prof-ico" src="' + av + '" alt=""><span>' + esc(nm) + '</span></button>';
         }
         if (id === 'search' || id === 'multiview' || id === 'gdrive' || id === 'settings') {
-          if (id === 'gdrive') return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="הקלטות ענן" title="Google Drive והקלטות ענן">☁️</button>';
+          if (id === 'gdrive') return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="הקלטות ענן" title="Google Drive והקלטות ענן">☁️<span class="atv-tab-lbl">מוקלטות</span></button>';
           var ico = id === 'search' ? I('search') : id === 'multiview' ? I('multiview') : I('settings');
-          return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="' + esc(t[0]) + '" title="' + esc(t[0]) + '">' + ico + '</button>';
+          return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="' + esc(t[0]) + '" title="' + esc(t[0]) + '">' + ico + '<span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
         }
-        return '<button class="atv-tab" data-i="' + i + '">' + esc(t[0]) + '</button>';
+        return '<button class="atv-tab" data-i="' + i + '"><span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
       }).join('');
       if (tabs.length && pill.children.length > 0) {
         pill.classList.remove('hidden');
@@ -3173,6 +3186,7 @@
       toggleClass(btns[k], 'focused', onBar && k === atv.tab);
     }
     if (atv.zone !== 'pill') atv.tab = active === -1 ? 0 : active;
+    toggleClass(document.body, 'atv-rail-open', atv.zone === 'pill' && state.zone === 'atv' && !state.overlay);
   }
 
   /** Moves the camera: the shelves slide up / down, the row's track glides sideways, the rest is opacity. */
@@ -3283,11 +3297,37 @@
         '</div>';
       if (cur[3]) descText = cur[3];
     }
-    target.innerHTML = '<div class="atv-mlogo"><img alt=""><div class="mono hidden"></div></div>' +
-      '<h1 class="atv-title">' + esc(ch.name) + '</h1><div class="atv-tags">' + tags + '</div>' +
-      epgHtml +
-      (descText ? '<p class="atv-desc">' + esc(descText) + '</p>' : '') +
-      (S.showSource ? '<p class="atv-src">' + esc(sourceLine(ch)) + '</p>' : '');
+    if (S.design === 'next-tv') {
+      var curShow = (pi && pi.cur) ? pi.cur[2] : ch.name;
+      var sStr = (pi && pi.cur) ? formatEpgTime(pi.cur[0]) : '';
+      var eStr = (pi && pi.cur) ? formatEpgTime(pi.cur[0] + Math.max(1, pi.cur[1])) : '';
+      var remMin = (pi && pi.cur && pi.isLive) ? Math.max(1, (pi.cur[0] + pi.cur[1]) - pi.nowMin) : 0;
+      var nPct = (pi && pi.cur && pi.isLive) ? Math.min(100, Math.max(0, Math.round(((pi.nowMin - pi.cur[0]) / Math.max(1, pi.cur[1])) * 100))) : 35;
+      target.innerHTML =
+        '<div class="next-hero">' +
+          '<div class="next-hero-ch">' +
+            '<div class="atv-mlogo"><img alt=""><div class="mono hidden"></div></div>' +
+            '<div class="next-hero-num">' + (ch.number ? ('ערוץ ' + ch.number) : esc(q)) + '</div>' +
+          '</div>' +
+          '<div class="next-hero-info">' +
+            '<div class="next-hero-now">משודר עכשיו</div>' +
+            '<h1 class="next-hero-title">' + esc(curShow) + '</h1>' +
+            '<div class="next-hero-cat">' + esc(splitCat(ch.category)) + (mInfo ? (' · ✨ AI ' + mInfo.score + '%') : '') + '</div>' +
+            (descText ? '<p class="next-hero-desc">' + esc(descText) + '</p>' : '') +
+          '</div>' +
+          '<div class="next-hero-prev">' +
+            '<div class="next-hero-box"><span class="next-hero-live">● LIVE</span><strong>' + esc(ch.name) + '</strong></div>' +
+            '<div class="next-hero-prog"><i style="width:' + nPct + '%"></i></div>' +
+            '<div class="next-hero-times"><span>' + esc(sStr || 'עכשיו') + '</span><span>' + (remMin ? ('מסתיים בעוד ' + remMin + ' דקות') : 'שידור חי') + '</span><span>' + esc(eStr) + '</span></div>' +
+          '</div>' +
+        '</div>';
+    } else {
+      target.innerHTML = '<div class="atv-mlogo"><img alt=""><div class="mono hidden"></div></div>' +
+        '<h1 class="atv-title">' + esc(ch.name) + '</h1><div class="atv-tags">' + tags + '</div>' +
+        epgHtml +
+        (descText ? '<p class="atv-desc">' + esc(descText) + '</p>' : '') +
+        (S.showSource ? '<p class="atv-src">' + esc(sourceLine(ch)) + '</p>' : '');
+    }
     var logoImg = target.querySelector('img'), logoMono = target.querySelector('.mono');
     setLogo(logoImg, logoMono, ch);
     // the logo stands in for the name (Nuvio hero); a channel without one, or whose logo fails, shows the name instead
@@ -3302,8 +3342,8 @@
     var bd = atv.bdFlip ? $('atv-bd-b') : $('atv-bd-a'), bo = atv.bdFlip ? $('atv-bd-a') : $('atv-bd-b');
     atv.bdFlip = !atv.bdFlip;
     var h = hueOf(ch.id);
-    bd.style.background = 'radial-gradient(ellipse at 78% 30%, hsla(' + h + ',70%,42%,.62), hsla(' + h + ',70%,42%,0) 58%),' +
-      'radial-gradient(ellipse at 18% 75%, hsla(' + ((h + 50) % 360) + ',70%,34%,.5), hsla(' + ((h + 50) % 360) + ',70%,34%,0) 60%),#07070b';
+    bd.style.background = S.design === 'next-tv' ? '#000000' : ('radial-gradient(ellipse at 78% 30%, hsla(' + h + ',70%,42%,.62), hsla(' + h + ',70%,42%,0) 58%),' +
+      'radial-gradient(ellipse at 18% 75%, hsla(' + ((h + 50) % 360) + ',70%,34%,.5), hsla(' + ((h + 50) % 360) + ',70%,34%,0) 60%),#07070b');
     bd.className = 'atv-bd on';
     bo.className = 'atv-bd';
   }

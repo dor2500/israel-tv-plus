@@ -5111,3 +5111,93 @@ body.playing .wai-fab, body.kids-mode .wai-fab { display: none; }
 .wbots-rem-row small { color: #94a3b8; font-size: 0.76rem; }
 .wbots-rem-row b { color: #38bdf8; font-size: 0.76rem; }
 @media (max-width: 640px) { .wbots-grid { grid-template-columns: 1fr; } }
+
+/* ================================================================== NEXT TV Exact LG webOS Look (v4.9.0) */
+body.design-next-tv { background: #000000 !important; }
+body.design-next-tv .atv-shade { background: linear-gradient(to top, #000000 0%, rgba(0,0,0,0.86) 52%, rgba(0,0,0,0.65) 100%) !important; }
+body.design-next-tv .atv-brand { display: none; }
+body.design-next-tv .atv-pill {
+  top: 0; right: 0; bottom: 0; left: auto;
+  width: 4.4rem; height: auto; min-width: 0;
+  padding: 1.4rem .55rem;
+  flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .35rem;
+  border-radius: 0; border: 0; border-left: 1px solid rgba(255,255,255,0.08);
+  background: #000000 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  -webkit-transform: none !important; transform: none !important;
+  transition: width .18s ease; overflow-y: auto; overflow-x: hidden; z-index: 9;
+}
+body.design-next-tv.atv-rail-open .atv-pill,
+body.design-next-tv .atv-pill:hover { width: 15.5rem; padding: 1.4rem .9rem; box-shadow: -12px 0 36px rgba(0,0,0,0.85); }
+body.design-next-tv .atv-tab {
+  display: flex; align-items: center; gap: .75rem; justify-content: flex-start;
+  padding: .62rem .75rem; border-radius: 3px; font-size: .96rem; font-weight: 600;
+  color: #9ca3af; background: transparent; border: 0; white-space: nowrap; position: relative;
+}
+body.design-next-tv .atv-tab .atv-tab-lbl { opacity: 0; width: 0; overflow: hidden; transition: opacity .15s; }
+body.design-next-tv.atv-rail-open .atv-tab .atv-tab-lbl,
+body.design-next-tv .atv-pill:hover .atv-tab .atv-tab-lbl { opacity: 1; width: auto; }
+body.design-next-tv .atv-tab.on { color: #ffffff; font-weight: 800; background: rgba(255,255,255,0.05); }
+body.design-next-tv .atv-tab.on::before {
+  content: ''; position: absolute; right: 0; top: 18%; bottom: 18%; width: 3px; background: #e50914;
+}
+body.design-next-tv .atv-tab.focused { background: #ffffff !important; color: #000000 !important; font-weight: 800; }
+
+body.design-next-tv .atv-meta {
+  top: 1.5rem; right: 5.8rem; left: 2.2rem; width: auto; height: 21.5rem;
+  overflow: hidden; pointer-events: none; transition: right .18s ease;
+}
+body.design-next-tv.atv-rail-open .atv-meta,
+body.design-next-tv.atv-rail-open .atv-shelves { right: 16.5rem; }
+body.design-next-tv .next-hero {
+  display: grid; grid-template-columns: 11.5rem 1fr 27rem; gap: 1.8rem; align-items: start; height: 100%;
+}
+body.design-next-tv .next-hero-ch { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; padding-top: 1.4rem; }
+body.design-next-tv .next-hero-ch .atv-mlogo { display: block !important; width: 8.5rem; height: 5.5rem; margin: 0; }
+body.design-next-tv .next-hero-ch .atv-mlogo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+body.design-next-tv .next-hero-num { font-size: 1.25rem; font-weight: 800; color: #ffffff; }
+body.design-next-tv .next-hero-info { min-width: 0; padding-top: .4rem; }
+body.design-next-tv .next-hero-now { font-size: .95rem; font-weight: 700; color: #d1d5db; margin-bottom: .25rem; }
+body.design-next-tv .next-hero-title {
+  margin: 0; font-size: 2.35rem; font-weight: 900; color: #e50914; line-height: 1.15;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+body.design-next-tv .next-hero-cat { font-size: 1rem; color: #9ca3af; margin: .25rem 0 .6rem; font-weight: 600; }
+body.design-next-tv .next-hero-desc {
+  margin: 0; font-size: 1.08rem; line-height: 1.45; color: #e5e7eb; max-width: 44rem;
+  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+}
+body.design-next-tv .next-hero-prev { display: flex; flex-direction: column; gap: .45rem; }
+body.design-next-tv .next-hero-box {
+  position: relative; width: 27rem; height: 15.2rem; background: linear-gradient(135deg, #141414, #070707);
+  border: 1px solid rgba(255,255,255,0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem;
+}
+body.design-next-tv .next-hero-live { position: absolute; top: .6rem; left: .7rem; font-size: .78rem; font-weight: 800; color: #e50914; }
+body.design-next-tv .next-hero-box strong { font-size: 1.55rem; font-weight: 800; color: #fff; text-align: center; padding: 0 1rem; }
+body.design-next-tv .next-hero-prog { height: 4px; width: 100%; background: rgba(255,255,255,0.22); overflow: hidden; }
+body.design-next-tv .next-hero-prog i { display: block; height: 100%; background: #e50914; }
+body.design-next-tv .next-hero-times { display: flex; justify-content: space-between; font-size: .88rem; color: #d1d5db; font-weight: 600; }
+
+/* Dock live preview cleanly inside the left 16:9 box on Home! */
+body.design-next-tv.tvui.atv-live:not(.playing) #player {
+  top: 1.5rem !important; left: 2.2rem !important; right: auto !important; bottom: auto !important;
+  width: 27rem !important; height: 15.2rem !important; z-index: 4 !important;
+  border: 1px solid rgba(255,255,255,0.18);
+}
+
+body.design-next-tv .atv-shelves {
+  top: 23.8rem; right: 5.8rem; left: 1.8rem; bottom: 0; height: auto !important; transition: right .18s ease;
+}
+body.design-next-tv .atv-row-h { font-size: 1.15rem; font-weight: 800; color: #e5e7eb; margin-bottom: .65rem; }
+body.design-next-tv .atv-card {
+  width: 16.4rem; height: 9.2rem; border-radius: 2px !important;
+  background: #1c1c1c !important; border: 1px solid rgba(255,255,255,0.06) !important;
+  box-shadow: none !important;
+}
+body.design-next-tv:not(.phone) .atv-item.focused .atv-card {
+  -webkit-transform: none !important; transform: none !important;
+  border: 2.5px solid #ffffff !important; box-shadow: none !important; background: #242424 !important;
+}
+body.design-next-tv .atv-next-num { font-size: .92rem; font-weight: 800; color: #ffffff; margin-top: .45rem; text-align: center; }
+body.design-next-tv .atv-name { font-size: .88rem; color: #d1d5db; margin-top: .1rem; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.design-next-tv .atv-clock { bottom: .8rem; right: 1rem; left: auto; top: auto; font-size: .95rem; font-weight: 700; color: #e5e7eb; background: none; border: 0; padding: 0; }
+body.design-next-tv .atv-hints, body.design-next-tv .color-hints, body.design-next-tv #color-hints { display: none !important; }
