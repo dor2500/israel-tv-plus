@@ -697,12 +697,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport1.il",
   "hamalSlug": "yes-1",
-  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=4040c438dce2f22d0b9ee5318a867b60fa66ccae&expires=1796462409",
+  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=9a6a86427f6cc2c672f295f9fb03fe3f80bd2e40&expires=1796496281",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMDk4MTJ9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4ODE5NTF9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMDk4MTJ9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4ODE5NTF9"
   ],
   "webOk": true,
   "src": {
@@ -729,12 +729,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport2.il",
   "hamalSlug": "yes-2",
-  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=f2ccf661d4840dac190c10e2fad18ec694b78794&expires=1796462419",
+  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=586dd1cf0d8b0f8fef9ed60800c8055e90abaa84&expires=1796496285",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMTk4ODB9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4ODU0ODZ9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMTk4ODB9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4ODU0ODZ9"
   ],
   "webOk": true,
   "src": {
@@ -761,12 +761,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport3.il",
   "hamalSlug": "yes-3",
-  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=66cda085739b0d4716b878b9ab79bd67a7ec4be6&expires=1796462429",
+  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=3812687f3235474210fe0e0651ddfd34b9b27578&expires=1796496287",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzAwODJ9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4ODg0MDV9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzAwODJ9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4ODg0MDV9"
   ],
   "webOk": true,
   "src": {
@@ -793,12 +793,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "iptv": "Sport4.il",
   "hamalSlug": "yes-4",
-  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=ee778fc4133e56d4e4aa1246eac84ccd3ac5f1cf&expires=1796462439",
+  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=4a3d8db672292fe42088c51ad08aea11819a3981&expires=1796496290",
   "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzk5NjF9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4OTEzMTB9"
   ],
   "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0NTcwMzk5NjF9"
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY0OTA4OTEzMTB9"
   ],
   "webOk": true,
   "src": {
