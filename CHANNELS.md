@@ -21,11 +21,11 @@
 - ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 1
 - 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 15
 - 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 9
+- 📺 [סרטים (Movies)](#סרטים-movies) – 1
+- 📺 [ערוצי עולם פופולריים (World TV)](#ערוצי-עולם-פופולריים-world-tv) – 114
+- 📺 [ערוצים בינלאומיים (World TV)](#ערוצים-בינלאומיים-world-tv) – 42
 - 📺 [טבע ודוקו (Documentary)](#טבע-ודוקו-documentary) – 1
 - 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
-- 📺 [ערוצי עולם פופולריים (World TV)](#ערוצי-עולם-פופולריים-world-tv) – 114
-- 📺 [סרטים (Movies)](#סרטים-movies) – 1
-- 📺 [ערוצים בינלאומיים (World TV)](#ערוצים-בינלאומיים-world-tv) – 42
 
 ## ערוצי ישראל - שידור חי
 
@@ -612,28 +612,13 @@
 | 631 | <img src="https://i.imgur.com/GFTAN5Q.png" width="56" alt=""> | **ערוץ האופנה פריז (FashionTV)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 632 | <img src="https://i.imgur.com/J5YJ3r3.png" width="56" alt=""> | **עיצוב ואדריכלות (Design Network)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
-## טבע ודוקו (Documentary)
+## סרטים (Movies)
 
 📺 1 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 637 |  | **NASA+ Live – חלל בשידור חי** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-
-## סדרות לצפייה ישירה (VOD)
-
-📺 8 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 501 | <img src="assets/logos/vod_checkout.png" width="56" alt=""> | **קופה ראשית FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 504 | <img src="assets/logos/vod_hayehudim_baim.jpg" width="56" alt=""> | **היהודים באים FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 505 | <img src="assets/logos/vod_hamefakedet.jpg" width="56" alt=""> | **המפקדת FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 506 | <img src="assets/logos/vod_bo_nechol.jpg" width="56" alt=""> | **בואו לאכול איתי FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 507 | <img src="assets/logos/vod_cramel.jpg" width="56" alt=""> | **כראמל FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 508 | <img src="assets/logos/vod_zehu_ze.jpg" width="56" alt=""> | **זהו זה! FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 509 | <img src="assets/logos/vod_rehearsals.jpg" width="56" alt=""> | **חזרות FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 510 | <img src="assets/logos/vod_valley_of_tears.jpg" width="56" alt=""> | **שעת נעילה FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 638 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## ערוצי עולם פופולריים (World TV)
 
@@ -756,14 +741,6 @@
 | 801 |  | **Hyundai Home Shopping Plus (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 802 |  | **Korea TV (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
-## סרטים (Movies)
-
-📺 1 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 638 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-
 ## ערוצים בינלאומיים (World TV)
 
 📺 42 ערוצים
@@ -812,6 +789,29 @@
 | 682 |  | **ABN TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 | 683 |  | **Arirang Radio (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 | 684 |  | **Arirang TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
+
+## טבע ודוקו (Documentary)
+
+📺 1 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 637 |  | **NASA+ Live – חלל בשידור חי** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+
+## סדרות לצפייה ישירה (VOD)
+
+📺 8 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 501 | <img src="assets/logos/vod_checkout.png" width="56" alt=""> | **קופה ראשית FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 504 | <img src="assets/logos/vod_hayehudim_baim.jpg" width="56" alt=""> | **היהודים באים FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 505 | <img src="assets/logos/vod_hamefakedet.jpg" width="56" alt=""> | **המפקדת FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 506 | <img src="assets/logos/vod_bo_nechol.jpg" width="56" alt=""> | **בואו לאכול איתי FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 507 | <img src="assets/logos/vod_cramel.jpg" width="56" alt=""> | **כראמל FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 508 | <img src="assets/logos/vod_zehu_ze.jpg" width="56" alt=""> | **זהו זה! FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 509 | <img src="assets/logos/vod_rehearsals.jpg" width="56" alt=""> | **חזרות FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 510 | <img src="assets/logos/vod_valley_of_tears.jpg" width="56" alt=""> | **שעת נעילה FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 
 ---
 
