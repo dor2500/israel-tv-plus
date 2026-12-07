@@ -697,18 +697,14 @@
     "countryHe": "ישראל",
     "iptv": "Sport1.il",
     "hamalSlug": "yes-1",
-    "url": "https://2lacasaba.site/yessport1/index.m3u8?token=79d7c64a74aea5c7c666cb34e90a79afe47a4e0f&expires=1796602687",
-    "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTcyODg0Njh9"
-    ],
-    "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTcyODg0Njh9"
-    ],
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY2MzE0MDE1MDZ9",
+    "fallbackUrls": [],
+    "backups": [],
     "webOk": true,
     "src": {
-      "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+      "by": "chunk.tvnow247.today",
       "kind": "restream",
-      "host": "2lacasaba.site",
+      "host": "chunk.tvnow247.today",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
       "web": "✅"
     },
@@ -729,18 +725,14 @@
     "countryHe": "ישראל",
     "iptv": "Sport2.il",
     "hamalSlug": "yes-2",
-    "url": "https://2lacasaba.site/yessport2/index.m3u8?token=ea6ab08a64dc348e86360af30b6a3f7756867824&expires=1796602701",
-    "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTczMDIwMDF9"
-    ],
-    "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTczMDIwMDF9"
-    ],
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY2MzE0MDg0NDF9",
+    "fallbackUrls": [],
+    "backups": [],
     "webOk": true,
     "src": {
-      "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+      "by": "chunk.tvnow247.today",
       "kind": "restream",
-      "host": "2lacasaba.site",
+      "host": "chunk.tvnow247.today",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
       "web": "✅"
     },
@@ -761,18 +753,14 @@
     "countryHe": "ישראל",
     "iptv": "Sport3.il",
     "hamalSlug": "yes-3",
-    "url": "https://2lacasaba.site/yessport3/index.m3u8?token=d948ebe03928826702864c184c5768559c19e81e&expires=1796602713",
-    "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTczMTM5MzF9"
-    ],
-    "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTczMTM5MzF9"
-    ],
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY2MzE0MTU0NTV9",
+    "fallbackUrls": [],
+    "backups": [],
     "webOk": true,
     "src": {
-      "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+      "by": "chunk.tvnow247.today",
       "kind": "restream",
-      "host": "2lacasaba.site",
+      "host": "chunk.tvnow247.today",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
       "web": "✅"
     },
@@ -793,18 +781,14 @@
     "countryHe": "ישראל",
     "iptv": "Sport4.il",
     "hamalSlug": "yes-4",
-    "url": "https://2lacasaba.site/yessport4/index.m3u8?token=e8332ac7fa9de5c887ae58964fe32ebfc07f1e75&expires=1796602724",
-    "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTczMjUyODZ9"
-    ],
-    "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY1OTczMjUyODZ9"
-    ],
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY2MzE0MjA5OTJ9",
+    "fallbackUrls": [],
+    "backups": [],
     "webOk": true,
     "src": {
-      "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+      "by": "chunk.tvnow247.today",
       "kind": "restream",
-      "host": "2lacasaba.site",
+      "host": "chunk.tvnow247.today",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
       "web": "✅"
     },

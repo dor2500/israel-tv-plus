@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "ישראל TV+\n[FHD ראשי]",
-      "title": "ספורט 3 HD (Sport 3)\n📡 HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)\n⚠️ ממסר צד שלישי",
-      "url": "https://2lacasaba.site/yessport3/index.m3u8?token=d948ebe03928826702864c184c5768559c19e81e&expires=1796602713",
+      "title": "ספורט 3 HD (Sport 3)\n📡 chunk.tvnow247.today\n⚠️ ממסר צד שלישי",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY2MzE0MTU0NTV9",
       "behaviorHints": {
         "bingeGroup": "itv-live"
       }

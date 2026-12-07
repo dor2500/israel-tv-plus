@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T22:49:43.448635+00:00",
+  "updatedAt": "2026-12-07T08:17:53.974004+00:00",
   "total": 646,
-  "healthy": 493,
+  "healthy": 497,
   "promoted": 0,
-  "failed": 153,
-  "uptimePct": 76.3,
+  "failed": 149,
+  "uptimePct": 76.9,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
@@ -14,11 +14,6 @@
     {
       "id": "home_design_israel_hd",
       "name": "ערוץ בית ועיצוב ישראלי HD",
-      "err": "HTTP_403"
-    },
-    {
-      "id": "kan11",
-      "name": "כאן 11 FHD",
       "err": "HTTP_403"
     },
     {
@@ -132,11 +127,6 @@
       "err": "HTTP_403"
     },
     {
-      "id": "kan11_subs_il",
-      "name": "כאן 11 – כתוביות ונגישות HD",
-      "err": "HTTP_403"
-    },
-    {
       "id": "keshet12_subs_il",
       "name": "קשת 12 – כתוביות ונגישות HD",
       "err": "HTTP_403"
@@ -144,11 +134,6 @@
     {
       "id": "iltv_fr",
       "name": "ILTV ישראל בצרפתית",
-      "err": "HTTP_403"
-    },
-    {
-      "id": "kan11_subs",
-      "name": "כאן 11 – כתוביות",
       "err": "HTTP_403"
     },
     {
@@ -160,15 +145,30 @@
       "id": "freetv_doco_il",
       "name": "FreeTV דוקו ישראלי HD",
       "err": "HTTP_403"
+    },
+    {
+      "id": "daystar_freetv_il",
+      "name": "Daystar TV (FreeTV ישראל)",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "i24news_fr_il",
+      "name": "i24NEWS צרפתית ישראל FHD",
+      "err": "HTTP_403"
+    },
+    {
+      "id": "sport5_plus_hd",
+      "name": "ספורט 5 פלוס FHD (5PLUS)",
+      "err": "HTTP_403"
     }
   ],
   "charlton": {
     "sport1_israel": {
       "live": true,
-      "state": "ONLINE",
-      "primaryHost": "2lacasaba.site",
-      "latencyMs": 1306,
-      "liveServers": 2,
+      "state": "DEGRADED",
+      "primaryHost": "chunk.tvnow247.today",
+      "latencyMs": 5299,
+      "liveServers": 1,
       "layers": {
         "connectivity": "OK",
         "hls": "OK",
@@ -178,9 +178,9 @@
     },
     "sport2_israel": {
       "live": true,
-      "state": "ONLINE",
-      "primaryHost": "2lacasaba.site",
-      "latencyMs": 1453,
+      "state": "DEGRADED",
+      "primaryHost": "chunk.tvnow247.today",
+      "latencyMs": 5386,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -191,9 +191,9 @@
     },
     "sport3_israel": {
       "live": true,
-      "state": "ONLINE",
-      "primaryHost": "2lacasaba.site",
-      "latencyMs": 796,
+      "state": "DEGRADED",
+      "primaryHost": "chunk.tvnow247.today",
+      "latencyMs": 4172,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -204,9 +204,9 @@
     },
     "sport4_israel": {
       "live": true,
-      "state": "ONLINE",
-      "primaryHost": "2lacasaba.site",
-      "latencyMs": 930,
+      "state": "DEGRADED",
+      "primaryHost": "chunk.tvnow247.today",
+      "latencyMs": 5783,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -225,13 +225,6 @@
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
     },
     {
-      "id": "kan11",
-      "name": "כאן 11 FHD",
-      "state": "OPEN",
-      "reason": "HTTP_403",
-      "openedAt": "2026-12-06T22:49:43.448635+00:00"
-    },
-    {
       "id": "keshet12",
       "name": "קשת 12 FHD",
       "state": "OPEN",
@@ -386,13 +379,6 @@
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
     },
     {
-      "id": "kan11_subs_il",
-      "name": "כאן 11 – כתוביות ונגישות HD",
-      "state": "OPEN",
-      "reason": "HTTP_403",
-      "openedAt": "2026-12-06T22:49:43.448635+00:00"
-    },
-    {
       "id": "keshet12_subs_il",
       "name": "קשת 12 – כתוביות ונגישות HD",
       "state": "OPEN",
@@ -407,13 +393,6 @@
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
     },
     {
-      "id": "kan11_subs",
-      "name": "כאן 11 – כתוביות",
-      "state": "OPEN",
-      "reason": "HTTP_403",
-      "openedAt": "2026-12-06T22:49:43.448635+00:00"
-    },
-    {
       "id": "reshet13_access",
       "name": "רשת 13 – נגיש",
       "state": "OPEN",
@@ -426,6 +405,51 @@
       "state": "OPEN",
       "reason": "HTTP_403",
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
+    },
+    {
+      "id": "daystar_freetv_il",
+      "name": "Daystar TV (FreeTV ישראל)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-07T08:17:53.974004+00:00"
+    },
+    {
+      "id": "i24news_fr_il",
+      "name": "i24NEWS צרפתית ישראל FHD",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-07T08:17:53.974004+00:00"
+    },
+    {
+      "id": "sport5_plus_hd",
+      "name": "ספורט 5 פלוס FHD (5PLUS)",
+      "state": "OPEN",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-07T08:17:53.974004+00:00"
+    },
+    {
+      "id": "kan11",
+      "name": "כאן 11 FHD",
+      "state": "RESOLVED",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-06T22:49:43.448635+00:00",
+      "resolvedAt": "2026-12-07T08:17:53.974004+00:00"
+    },
+    {
+      "id": "kan11_subs_il",
+      "name": "כאן 11 – כתוביות ונגישות HD",
+      "state": "RESOLVED",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-06T22:49:43.448635+00:00",
+      "resolvedAt": "2026-12-07T08:17:53.974004+00:00"
+    },
+    {
+      "id": "kan11_subs",
+      "name": "כאן 11 – כתוביות",
+      "state": "RESOLVED",
+      "reason": "HTTP_403",
+      "openedAt": "2026-12-06T22:49:43.448635+00:00",
+      "resolvedAt": "2026-12-07T08:17:53.974004+00:00"
     }
   ],
   "history": [
@@ -488,12 +512,18 @@
       "healthy": 493,
       "failed": 153,
       "uptimePct": 76.3
+    },
+    {
+      "at": "2026-12-07T08:17:53.974004+00:00",
+      "healthy": 497,
+      "failed": 149,
+      "uptimePct": 76.9
     }
   ],
   "changes": [
-    "://sport1_israel: refreshed token on 2lacasaba.site (1306ms)",
-    "://sport2_israel: refreshed token on 2lacasaba.site (1453ms)",
-    "://sport3_israel: refreshed token on 2lacasaba.site (796ms)",
-    "://sport4_israel: refreshed token on 2lacasaba.site (930ms)"
+    "://sport1_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (5299ms)",
+    "://sport2_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (5386ms)",
+    "://sport3_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (4172ms)",
+    "://sport4_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (5783ms)"
   ]
 }
