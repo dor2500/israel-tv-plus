@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "ישראל TV+\n[FHD ראשי]",
-      "title": "ספורט 2 HD (Sport 2)\n📡 chunk.tvnow247.today\n⚠️ ממסר צד שלישי",
-      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY2MzE0MDg0NDF9",
+      "title": "ספורט 2 HD (Sport 2)\n📡 HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)\n⚠️ ממסר צד שלישי",
+      "url": "https://2lacasaba.site/yessport2/index.m3u8?token=f93c5af798eb62c537088ab225bbbd108845cf16&expires=1796700750",
       "behaviorHints": {
         "bingeGroup": "itv-live"
       }

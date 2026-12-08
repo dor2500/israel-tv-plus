@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T08:17:53.974004+00:00",
+  "updatedAt": "2026-12-08T02:03:46.897513+00:00",
   "total": 646,
-  "healthy": 497,
-  "promoted": 0,
-  "failed": 149,
-  "uptimePct": 76.9,
+  "healthy": 496,
+  "promoted": 1,
+  "failed": 150,
+  "uptimePct": 76.8,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
@@ -14,11 +14,6 @@
     {
       "id": "home_design_israel_hd",
       "name": "ערוץ בית ועיצוב ישראלי HD",
-      "err": "HTTP_403"
-    },
-    {
-      "id": "keshet12",
-      "name": "קשת 12 FHD",
       "err": "HTTP_403"
     },
     {
@@ -160,14 +155,19 @@
       "id": "sport5_plus_hd",
       "name": "ספורט 5 פלוס FHD (5PLUS)",
       "err": "HTTP_403"
+    },
+    {
+      "id": "sport5_stars_hd",
+      "name": "ספורט 5 סטארס FHD (5STARS)",
+      "err": "HTTP_403"
     }
   ],
   "charlton": {
     "sport1_israel": {
       "live": true,
-      "state": "DEGRADED",
-      "primaryHost": "chunk.tvnow247.today",
-      "latencyMs": 5299,
+      "state": "ONLINE",
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": 1154,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -178,9 +178,9 @@
     },
     "sport2_israel": {
       "live": true,
-      "state": "DEGRADED",
-      "primaryHost": "chunk.tvnow247.today",
-      "latencyMs": 5386,
+      "state": "ONLINE",
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": 954,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -191,9 +191,9 @@
     },
     "sport3_israel": {
       "live": true,
-      "state": "DEGRADED",
-      "primaryHost": "chunk.tvnow247.today",
-      "latencyMs": 4172,
+      "state": "ONLINE",
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": 940,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -204,10 +204,10 @@
     },
     "sport4_israel": {
       "live": true,
-      "state": "DEGRADED",
-      "primaryHost": "chunk.tvnow247.today",
-      "latencyMs": 5783,
-      "liveServers": 1,
+      "state": "ONLINE",
+      "primaryHost": "2lacasaba.site",
+      "latencyMs": 923,
+      "liveServers": 2,
       "layers": {
         "connectivity": "OK",
         "hls": "OK",
@@ -225,13 +225,6 @@
       "openedAt": "2026-12-03T18:13:17.614957+00:00"
     },
     {
-      "id": "keshet12",
-      "name": "קשת 12 FHD",
-      "state": "OPEN",
-      "reason": "HTTP_403",
-      "openedAt": "2026-12-03T18:13:17.614957+00:00"
-    },
-    {
       "id": "erez_nehederet_tv",
       "name": "ערוץ ארץ נהדרת 24/7 HD",
       "state": "OPEN",
@@ -428,28 +421,19 @@
       "openedAt": "2026-12-07T08:17:53.974004+00:00"
     },
     {
-      "id": "kan11",
-      "name": "כאן 11 FHD",
-      "state": "RESOLVED",
+      "id": "sport5_stars_hd",
+      "name": "ספורט 5 סטארס FHD (5STARS)",
+      "state": "OPEN",
       "reason": "HTTP_403",
-      "openedAt": "2026-12-06T22:49:43.448635+00:00",
-      "resolvedAt": "2026-12-07T08:17:53.974004+00:00"
+      "openedAt": "2026-12-08T02:03:46.897513+00:00"
     },
     {
-      "id": "kan11_subs_il",
-      "name": "כאן 11 – כתוביות ונגישות HD",
+      "id": "keshet12",
+      "name": "קשת 12 FHD",
       "state": "RESOLVED",
       "reason": "HTTP_403",
-      "openedAt": "2026-12-06T22:49:43.448635+00:00",
-      "resolvedAt": "2026-12-07T08:17:53.974004+00:00"
-    },
-    {
-      "id": "kan11_subs",
-      "name": "כאן 11 – כתוביות",
-      "state": "RESOLVED",
-      "reason": "HTTP_403",
-      "openedAt": "2026-12-06T22:49:43.448635+00:00",
-      "resolvedAt": "2026-12-07T08:17:53.974004+00:00"
+      "openedAt": "2026-12-03T18:13:17.614957+00:00",
+      "resolvedAt": "2026-12-08T02:03:46.897513+00:00"
     }
   ],
   "history": [
@@ -518,12 +502,19 @@
       "healthy": 497,
       "failed": 149,
       "uptimePct": 76.9
+    },
+    {
+      "at": "2026-12-08T02:03:46.897513+00:00",
+      "healthy": 496,
+      "failed": 150,
+      "uptimePct": 76.8
     }
   ],
   "changes": [
-    "://sport1_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (5299ms)",
-    "://sport2_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (5386ms)",
-    "://sport3_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (4172ms)",
-    "://sport4_israel: switched primary 2lacasaba.site -> chunk.tvnow247.today (5783ms)"
+    "://sport1_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (1154ms)",
+    "://sport2_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (954ms)",
+    "://sport3_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (940ms)",
+    "://sport4_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (923ms)",
+    "keshet12:// auto-promoted working backup (HTTP_403)"
   ]
 }
