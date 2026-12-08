@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T02:03:46.897513+00:00",
+  "updatedAt": "2026-12-08T15:33:00.120568+00:00",
   "total": 646,
-  "healthy": 496,
-  "promoted": 1,
-  "failed": 150,
-  "uptimePct": 76.8,
+  "healthy": 498,
+  "promoted": 0,
+  "failed": 148,
+  "uptimePct": 77.1,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
@@ -167,8 +167,8 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 1154,
-      "liveServers": 1,
+      "latencyMs": 1252,
+      "liveServers": 2,
       "layers": {
         "connectivity": "OK",
         "hls": "OK",
@@ -180,7 +180,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 954,
+      "latencyMs": 1053,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -193,7 +193,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 940,
+      "latencyMs": 1239,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -206,7 +206,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 923,
+      "latencyMs": 1231,
       "liveServers": 2,
       "layers": {
         "connectivity": "OK",
@@ -426,14 +426,6 @@
       "state": "OPEN",
       "reason": "HTTP_403",
       "openedAt": "2026-12-08T02:03:46.897513+00:00"
-    },
-    {
-      "id": "keshet12",
-      "name": "קשת 12 FHD",
-      "state": "RESOLVED",
-      "reason": "HTTP_403",
-      "openedAt": "2026-12-03T18:13:17.614957+00:00",
-      "resolvedAt": "2026-12-08T02:03:46.897513+00:00"
     }
   ],
   "history": [
@@ -508,13 +500,18 @@
       "healthy": 496,
       "failed": 150,
       "uptimePct": 76.8
+    },
+    {
+      "at": "2026-12-08T15:33:00.120568+00:00",
+      "healthy": 498,
+      "failed": 148,
+      "uptimePct": 77.1
     }
   ],
   "changes": [
-    "://sport1_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (1154ms)",
-    "://sport2_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (954ms)",
-    "://sport3_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (940ms)",
-    "://sport4_israel: switched primary chunk.tvnow247.today -> 2lacasaba.site (923ms)",
-    "keshet12:// auto-promoted working backup (HTTP_403)"
+    "://sport1_israel: refreshed token on 2lacasaba.site (1252ms)",
+    "://sport2_israel: refreshed token on 2lacasaba.site (1053ms)",
+    "://sport3_israel: refreshed token on 2lacasaba.site (1239ms)",
+    "://sport4_israel: refreshed token on 2lacasaba.site (1231ms)"
   ]
 }
