@@ -1,17 +1,23 @@
 {
-  "version": "4.9.0",
-  "code": 202612051411,
-  "app": 40900,
+  "version": "4.9.1",
+  "code": 202612121709,
+  "app": 40901,
   "shell": 3,
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "notes": [
-    "📺 עיצוב NEXT TV רשמי לטלוויזיות LG webOS ו-TV (design-next-tv כברירת מחדל):",
-    "נבנה בהשראת צילומי המסך האמיתיים מ-NEXT TV בטלוויזיית ה-LG:",
-    "סרגל צד ימני מתרחב (RTL) עם פס אדום אקטיבי (#e50914), פוקוס לבן חד והתרחבות אוטומטית בניווט.",
-    "במת Hero עליונה בשחור OLED מוחלט (3 עמודות): לוגו + מספר ערוץ מימין, \"משודר עכשיו\" + כותרת באדום + תקציר נקי (ללא גלישה לרשת!) במרכז, ותיבת תצוגה מקדימה 16:9 משמאל עם פס התקדמות אדום וזמן שנותר.",
-    "רשת ערוצים חדה באריחי #1c1c1c עם מסגרת לבנה חדה (2.5px) ומספר + שם ערוץ מתחת לכרטיס."
+    "📺 תיקון חיתוך קצוות במצב NEXT TV בטלוויזיות LG (TV Overscan & CSS Grid):",
+    "תיקון חיתוך האות הראשונה בתפריט הצד הימני (padding בטוח + ביטול הגדלה שגרמה לגלישה בקצה).",
+    "תיקון חיתוך תיבת התצוגה המקדימה 16:9 בצד שמאל (minmax(0, 1fr) + שוליים בטוחים בשני הצדדים)."
   ],
   "history": [
+    {
+      "version": "4.9.1",
+      "notes": [
+        "📺 תיקון חיתוך קצוות במצב NEXT TV בטלוויזיות LG (TV Overscan & CSS Grid):",
+        "תיקון חיתוך האות הראשונה בתפריט הצד הימני (padding בטוח + ביטול הגדלה שגרמה לגלישה בקצה).",
+        "תיקון חיתוך תיבת התצוגה המקדימה 16:9 בצד שמאל (minmax(0, 1fr) + שוליים בטוחים בשני הצדדים)."
+      ]
+    },
     {
       "version": "4.9.0",
       "notes": [
@@ -214,61 +220,44 @@
         "הוספת לקוח Stalker / Ministra Portal (MAG/MAC) גנרי ומאובטח בהגדרות (תחת רשימות M3U ו-IPTV אישיות), המאפשר לכל משתמש להזין מקומית על המכשיר את כתובת הפורטל וכתובת ה-MAC של המנוי האישי שלו.",
         "חיבור אוטומטי (handshake, טעינת קטגוריות וערוצים, ותמיכה ב-create_link ישירות בנגן המובנה), כולל רענון, הפעלה/השבתה ומחיקה — ללא שמירה או חשיפה של מנויים בקוד האפליקציה."
       ]
-    },
-    {
-      "version": "4.8.87",
-      "notes": [
-        "בדיקת תקינות מקיפה ושחזור מלא של ערוצי ספורט צ'רלטון (1–4) + שידורי ספורט ישירים:",
-        "סריקת 331 הערוצים באפליקציה והחלפת מקורות שבורים — 100% מהערוצים פעילים.",
-        "הטמעת שידורי HLS ישירים ורענון טוקנים אוטומטי מ-hamalsport.tv עבור ספורט 1, ספורט 2, ספורט 3, ספורט 4 (ראשי) וגיבויים ישירים לערוצי ספורט 5 ו-ONE – ישירות בנגן המובנה ללא דפי אינטרנט או פרסומות.",
-        "שדרוג ספריית ה-VOD הישראלית עם פוסטרים נקיים וסנכרון מדויק של מספר הפרקים בין מסך הבית למסך הפרטים.",
-        "שדרוג ממשק הנגן והאפליקציה במובייל (Android & Web Mobile):",
-        "הסרת סרגל המידע התחתון בנגן במובייל בלבד (כרטיס ערוץ, תוכנית, פס התקדמות ואפשרויות תחתונות) לטובת צפייה נקייה עם סרגל עליון מינימלי, תוך שמירה מלאה על ממשק הטלוויזיה והדסקטופ.",
-        "תיקון חפיפת סרגל הניווט הצף בתחתית כל המסכים הנגללים (FloatingBarClearance ו-padding-bottom).",
-        "ניקוי באנר ה-Hero (הסרת לוגו כפול ברקע וחיזוק שכבת ההצללה לקריאות טקסט מושלמת).",
-        "הצגת שם התוכנית המשודרת כעת (מלוח השידורים EPG) מתחת לשם הערוץ בכרטיסי המשך צפייה.",
-        "האחדת מסגרות עגולות ללוגואים במצב כהה וקיצור כותרות ארוכות בכרטיסי הערוצים.",
-        "הוספת מתג כניסה אוטומטית לפרופיל האחרון בהגדרות ודילוג אוטומטי על מסך \"מי צופה?\" כשקיים פרופיל יחיד.",
-        "תמיכה מלאה ב-Catch-up ושמירת הקלטות ענן/שרת (Server DVR)."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.0",
-      "app": 40900,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-android.apk"
+      "version": "4.9.1",
+      "app": 40901,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.0",
-      "app": 40900,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.1",
+      "app": 40901,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.0",
-      "app": 40900,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/com.israeltv.plus_all.ipk",
+      "version": "4.9.1",
+      "app": 40901,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.0",
-      "app": 40900,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.1",
+      "app": 40901,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.0",
-      "app": 40900,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.1",
+      "app": 40901,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.0",
-      "app": 40900,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.1",
+      "app": 40901,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.0",
-      "app": 1040900,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.0/IsraelTVPlus-wearos.apk"
+      "version": "4.9.1",
+      "app": 1040901,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-wearos.apk"
     }
   }
 }
