@@ -85,6 +85,29 @@ def main():
                "vendor": info.get("vendor", ""), "version": version}
     if svc_files:
         pkginfo["services"] = [svc_id]
+        # Prefer ares-package when available so webOS 26+ service ACG/client permissions are generated properly
+        import shutil, subprocess, tempfile
+        ares_pkg = shutil.which("ares-package")
+        if ares_pkg:
+            with tempfile.TemporaryDirectory() as tmp:
+                app_stg = os.path.join(tmp, "app")
+                os.makedirs(app_stg, exist_ok=True)
+                for f in files:
+                    dst = os.path.join(app_stg, f)
+                    os.makedirs(os.path.dirname(dst), exist_ok=True)
+                    with open(os.path.join(ROOT, f), "rb") as src_fh, open(dst, "wb") as dst_fh:
+                        dst_fh.write(src_fh.read())
+                if os.path.exists(os.path.join(ROOT, "epg.json")):
+                    with open(os.path.join(ROOT, "epg.json"), "rb") as fh, open(os.path.join(app_stg, "epg-snapshot.js"), "wb") as out_fh:
+                        out_fh.write(b"window.ITV_EPG=" + fh.read() + b";")
+                os.makedirs(out_dir, exist_ok=True)
+                subprocess.run([ares_pkg, app_stg, svc_src, "-o", out_dir], check=True)
+                path = os.path.join(out_dir, f"{app_id}_{version}_all.ipk")
+                latest_path = os.path.join(out_dir, f"{app_id}_all.ipk")
+                with open(path, "rb") as sf, open(latest_path, "wb") as df:
+                    df.write(sf.read())
+                print(f"{path}  {os.path.getsize(path) // 1024} KB (ares-package)")
+                return
     # the TV guide works from the first start, before the published epg.json is reachable
     epg_path = os.path.join(ROOT, "epg.json")
     if os.path.exists(epg_path):

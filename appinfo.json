@@ -1,6 +1,6 @@
 {
   "id": "com.israeltv.plus",
-  "version": "4.9.5",
+  "version": "4.9.6",
   "vendor": "Dorp",
   "type": "web",
   "main": "index.html",
@@ -12,8 +12,8 @@
   "enableDirectRendering": true,
   "supportHighResolution": true,
   "disableBackHistoryAPI": true,
-  "trustLevel": "netcast",
-  "privilegedJail": true,
+  "handlesRelaunch": true,
+  "requiredACG": [],
   "supportQuickStart": true,
   "vendorExtension": {
     "userAgent": "$browserName$/$browserVersion$ ($platformName$-$platformVersion$), _TV_O18/$firmwareVersion$ (LG, $modelName$, $networkMode$)",

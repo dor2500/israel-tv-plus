@@ -1,3 +1,8 @@
+## 4.9.6
+- **📺 אימות מלא של צ׳רלטון ספורט 1–4 על טלוויזיית LG (`1280x720` חי ב-`127.0.0.1:48123`):**
+  - הוסר `"trustLevel": "netcast"` מ-[appinfo.json](appinfo.json) והוסף `"requiredACG": []` כך ש-`PalmServiceBridge` ושירות ה-Proxy של `com.israeltv.plus.service` עולים אוטומטית על webOS 26.
+  - אומת בזמן אמת דרך DevTools על הטלוויזיה (`192.168.1.5`): `luna://com.israeltv.plus.service/start` פועל, מביא טוקן חי מ-`hamalsport.tv` ומזרים `#EXTM3U` ב-`1280x720`.
+
 ## 4.9.5
 - **📺 תיקון צ׳רלטון ספורט 1–4 בטלוויזיית LG (`webOS Luna Relay Service`) + 47 ערוצים חדשים (`612` ערוצים סה"כ!):**
   - נוסף שירות Node.js מקומי מובנה בתוך חבילת ה-IPK של LG webOS ([com.israeltv.plus.service](services/com.israeltv.plus.service/service.js)) המאזין על `127.0.0.1:48123`, מושך טוקן טרי מ-`hamalsport.tv` בזמן אמת ושולח `Referer: https://hamalsport.tv/` אוטומטית עבור `2lacasaba.site` — כך שצ׳רלטון 1–4 יעבדו ישירות על טלוויזיית LG ללא שגיאת 404.
