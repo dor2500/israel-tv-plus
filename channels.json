@@ -699,22 +699,24 @@
     "countryHe": "ישראל",
     "iptv": "Sport1.il",
     "hamalSlug": "yes-1",
-    "url": "https://2lacasaba.site/yessport1/index.m3u8?token=a7667e5908875317f84cf81ff173c7b98f93ff51&expires=1797369786",
+    "url": "https://2lacasaba.site/yessport1/index.m3u8?token=9ccf6e2f583468fa45d8b939ec7d5f822aa6fa99&expires=1797370127",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQzODY3MDZ9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3Mjc3NTh9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQzODY3MDZ9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3Mjc3NTh9"
     ],
-    "webOk": true,
+    "webOk": false,
     "src": {
       "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
       "kind": "restream",
       "host": "2lacasaba.site",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-      "web": "✅"
+      "web": "❌ רק באפליקציה (הפניה בלי CORS)"
     },
-    "tvnowId": "140"
+    "tvnowId": "140",
+    "referer": "https://hamalsport.tv/",
+    "origin": "https://hamalsport.tv"
   },
   {
     "id": "sport2_israel",
@@ -731,22 +733,24 @@
     "countryHe": "ישראל",
     "iptv": "Sport2.il",
     "hamalSlug": "yes-2",
-    "url": "https://2lacasaba.site/yessport2/index.m3u8?token=127e8d48babe62f3df5b1bedd9011908b58a2183&expires=1797369797",
+    "url": "https://2lacasaba.site/yessport2/index.m3u8?token=e181c42a9a9ef197bf56d788ef7af8004083b1b0&expires=1797370138",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQzOTgyMjB9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3MzkyNjR9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQzOTgyMjB9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3MzkyNjR9"
     ],
-    "webOk": true,
+    "webOk": false,
     "src": {
       "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
       "kind": "restream",
       "host": "2lacasaba.site",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-      "web": "✅"
+      "web": "❌ רק באפליקציה (הפניה בלי CORS)"
     },
-    "tvnowId": "141"
+    "tvnowId": "141",
+    "referer": "https://hamalsport.tv/",
+    "origin": "https://hamalsport.tv"
   },
   {
     "id": "sport3_israel",
@@ -763,22 +767,24 @@
     "countryHe": "ישראל",
     "iptv": "Sport3.il",
     "hamalSlug": "yes-3",
-    "url": "https://2lacasaba.site/yessport3/index.m3u8?token=e315a758fa3bd5b1898eccc3e74962c4006a0f7a&expires=1797369809",
+    "url": "https://2lacasaba.site/yessport3/index.m3u8?token=e5dac547d1b6e15691ee0904fd16dbff34640643&expires=1797370142",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ0MDk1Nzd9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3NDI3NjB9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ0MDk1Nzd9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3NDI3NjB9"
     ],
-    "webOk": true,
+    "webOk": false,
     "src": {
       "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
       "kind": "restream",
       "host": "2lacasaba.site",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-      "web": "✅"
+      "web": "❌ רק באפליקציה (הפניה בלי CORS)"
     },
-    "tvnowId": "142"
+    "tvnowId": "142",
+    "referer": "https://hamalsport.tv/",
+    "origin": "https://hamalsport.tv"
   },
   {
     "id": "sport4_israel",
@@ -795,22 +801,24 @@
     "countryHe": "ישראל",
     "iptv": "Sport4.il",
     "hamalSlug": "yes-4",
-    "url": "https://2lacasaba.site/yessport4/index.m3u8?token=dd95a73bd1b8f587ace7a197afa89186a1df8a76&expires=1797369821",
+    "url": "https://2lacasaba.site/yessport4/index.m3u8?token=5fa33e0e6348d036c82490f06a8627a36e619254&expires=1797370153",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ0MjIwMDh9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3NTQ0NzF9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ0MjIwMDh9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjQ3NTQ0NzF9"
     ],
-    "webOk": true,
+    "webOk": false,
     "src": {
       "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
       "kind": "restream",
       "host": "2lacasaba.site",
       "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-      "web": "✅"
+      "web": "❌ רק באפליקציה (הפניה בלי CORS)"
     },
-    "tvnowId": "143"
+    "tvnowId": "143",
+    "referer": "https://hamalsport.tv/",
+    "origin": "https://hamalsport.tv"
   },
   {
     "id": "sport_5_4k",

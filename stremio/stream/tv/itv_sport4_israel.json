@@ -3,8 +3,9 @@
     {
       "name": "ישראל TV+\n[FHD ראשי]",
       "title": "ספורט 4 FHD (Sport 4)\n📡 HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)\n⚠️ ממסר צד שלישי",
-      "url": "https://2lacasaba.site/yessport4/index.m3u8?token=dd95a73bd1b8f587ace7a197afa89186a1df8a76&expires=1797369821",
+      "url": "https://2lacasaba.site/yessport4/index.m3u8?token=5fa33e0e6348d036c82490f06a8627a36e619254&expires=1797370153",
       "behaviorHints": {
+        "notWebReady": true,
         "bingeGroup": "itv-live"
       }
     }
