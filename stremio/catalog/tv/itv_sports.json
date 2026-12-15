@@ -145,18 +145,6 @@
       ]
     },
     {
-      "id": "itv_sport5_4k_uhd",
-      "type": "tv",
-      "name": "106. ספורט 5 4K UHD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/sport5.png",
-      "posterShape": "landscape",
-      "description": "שידורי ספורט ישירים בטכנולוגיית 4K Ultra HD ו-FHD H.264 מלא: ליגת האלופות, ליגת העל בכדורגל, מכבי תל אביב ביורוליג והמשחקים המרכזיים בחדות שיא עם גיבוי FHD אוטומטי.\n\n📡 מקור השידור: osoyz0xv.ottclub.xyz\n⚠️ ממסר צד שלישי",
-      "genres": [
-        "ספורט",
-        "ישראל"
-      ]
-    },
-    {
       "id": "itv_one_1_hd",
       "type": "tv",
       "name": "107. ערוץ ONE 1 FHD",
@@ -186,7 +174,7 @@
       "name": "109. ערוץ ONE דוקו HD (ONE DOCO)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/one_doco_hd.png",
       "posterShape": "landscape",
-      "description": "ערוץ ONE DOCO – סרטים דוקומנטריים וסיפורים מרתקים מעולם הכדורגל והספורט\n\n📡 מקור השידור: osoyz0xv.ottclub.xyz\n⚠️ ממסר צד שלישי",
+      "description": "ערוץ ONE DOCO – סרטים דוקומנטריים וסיפורים מרתקים מעולם הכדורגל והספורט\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
       "genres": [
         "ספורט",
         "ישראל"
@@ -226,18 +214,6 @@
       "genres": [
         "ספורט",
         "ישראל"
-      ]
-    },
-    {
-      "id": "itv_redbull_tv_sports_fhd",
-      "type": "tv",
-      "name": "114. Red Bull TV Extreme Sports FHD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/eurosport_1_il.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הספורט והאקסטרים Red Bull TV – מרוצים, גלישה, ספורט מוטורי ואירועים חיים ב-Full HD\n\n📡 מקור השידור: Red Bull TV – Akamai (רשמי)\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ספורט",
-        "בינלאומי"
       ]
     },
     {
@@ -334,18 +310,6 @@
       "genres": [
         "ספורט",
         "אוסטרליה"
-      ]
-    },
-    {
-      "id": "itv_sport6_israel",
-      "type": "tv",
-      "name": "511. ספורט 6 HD (Sport 6)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/sport6_israel.png",
-      "posterShape": "landscape",
-      "description": "ערוץ ספורט 6 מבית צ'רלטון – שידורים חיים של טניס, פאדל, כדורגל עולמי וספורט בינלאומי ב-HD\n\n📡 מקור השידור: osoyz0xv.ottclub.xyz\n⚠️ ממסר צד שלישי",
-      "genres": [
-        "ספורט",
-        "ישראל"
       ]
     },
     {

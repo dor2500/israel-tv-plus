@@ -193,18 +193,6 @@
       ]
     },
     {
-      "id": "itv_world_in_6_tv_telugu",
-      "type": "tv",
-      "name": "659. 6 TV Telugu (הודו)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
-      "posterShape": "landscape",
-      "description": "שידור חי מהודו (6 TV Telugu)\n\n📡 מקור השידור: iptv-org IN Verified Live",
-      "genres": [
-        "ערוצים בינלאומיים",
-        "הודו"
-      ]
-    },
-    {
       "id": "itv_world_in_7s_music",
       "type": "tv",
       "name": "660. 7S Music (הודו)",
@@ -397,18 +385,6 @@
       ]
     },
     {
-      "id": "itv_world_fr_20_minutes_tv",
-      "type": "tv",
-      "name": "676. 20 Minutes TV (צרפת)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
-      "posterShape": "landscape",
-      "description": "שידור חי מצרפת (20 Minutes TV)\n\n📡 מקור השידור: iptv-org FR Verified Live",
-      "genres": [
-        "ערוצים בינלאומיים",
-        "צרפת"
-      ]
-    },
-    {
       "id": "itv_world_fr_ab1",
       "type": "tv",
       "name": "677. AB1 (צרפת)",
@@ -427,18 +403,6 @@
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מגרמניה (3sat)\n\n📡 מקור השידור: iptv-org DE Verified Live",
-      "genres": [
-        "ערוצים בינלאומיים",
-        "גרמניה"
-      ]
-    },
-    {
-      "id": "itv_world_de_adria_music_television",
-      "type": "tv",
-      "name": "679. Adria Music Television (גרמניה)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
-      "posterShape": "landscape",
-      "description": "שידור חי מגרמניה (Adria Music Television)\n\n📡 מקור השידור: iptv-org DE Verified Live",
       "genres": [
         "ערוצים בינלאומיים",
         "גרמניה"

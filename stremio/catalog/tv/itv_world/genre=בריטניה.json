@@ -49,18 +49,6 @@
       ]
     },
     {
-      "id": "itv_world_gb_bbc_news_north_america",
-      "type": "tv",
-      "name": "708. BBC News North America (בריטניה)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
-      "posterShape": "landscape",
-      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: tvsen1.aynaott.com\n⚠️ ממסר צד שלישי",
-      "genres": [
-        "ערוצי עולם פופולריים",
-        "בריטניה"
-      ]
-    },
-    {
       "id": "itv_world_gb_bbc_news_south_asia",
       "type": "tv",
       "name": "709. BBC News South Asia (בריטניה)",

@@ -107,18 +107,6 @@
         "ערוצי עולם פופולריים",
         "קנדה"
       ]
-    },
-    {
-      "id": "itv_world_ca_cp24",
-      "type": "tv",
-      "name": "723. CP24 (קנדה)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
-      "posterShape": "landscape",
-      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: tvsen6.aynaott.com\n⚠️ ממסר צד שלישי",
-      "genres": [
-        "ערוצי עולם פופולריים",
-        "קנדה"
-      ]
     }
   ]
 }

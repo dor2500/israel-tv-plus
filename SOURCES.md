@@ -1,6 +1,6 @@
 # מקורות – מאיפה מגיע כל ערוץ
 
-נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **646** פריטים: 510 ערוצי טלוויזיה, 136 תחנות רדיו, 0 אפליקציות/שירותים.
+נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **555** פריטים: 420 ערוצי טלוויזיה, 135 תחנות רדיו, 0 אפליקציות/שירותים.
 
 ## איך הערוצים נאספו ונבדקו
 
@@ -17,10 +17,10 @@
 
 ## ⚖️ מצב הזכויות – חשוב לדעת
 
-- **236 שידורים רשמיים** – מהשרתים של הגוף המשדר עצמו או של המפיץ שלו (כאן, 13, 14, i24NEWS, גלי צה"ל, תחנות הרדיו, DW, אל-ג'זירה...).
+- **235 שידורים רשמיים** – מהשרתים של הגוף המשדר עצמו או של המפיץ שלו (כאן, 13, 14, i24NEWS, גלי צה"ל, תחנות הרדיו, DW, אל-ג'זירה...).
 - **104 ערוצי FAST** – ערוצים חינמיים עם פרסומות שהבעלים מפיצים בעצמם (Pluto TV, BabyFirst, LEGO, Baby Shark...).
 - **0 ערוצים מהעולם** – שידורים פתוחים מהמאגר הציבורי iptv-org (ייבוא אוטומטי, `tools/import_iptv.py`): כל אחד נבדק שהוא משדר ושיש בו תמונה, ללא ערוצים שדורשים מנוי/כתובת מיוחדת. רובם מהשרתים של הערוצים עצמם, אבל הבעלים לא נבדקו אחד-אחד.
-- **267 ממסרי צד שלישי** – בעיקר `stream.mcquack.net` (0 ערוצים). אלה **אינם** השרתים של הערוצים: אתר חיצוני קולט את השידור ומפיץ אותו מחדש. בהם נמצאים גם ערוצים בתשלום (HOT, yes, viju/TV1000, ערוצי ספורט) – סביר מאוד שההפצה הזו **ללא רישיון** מבעלי הזכויות, והם עלולים להיעלם בכל רגע. ההחלטה אם להשאיר אותם היא שלך; הסקריפטים לא מוסיפים ממסרים חדשים של ערוצים בתשלום.
+- **181 ממסרי צד שלישי** – בעיקר `stream.mcquack.net` (0 ערוצים). אלה **אינם** השרתים של הערוצים: אתר חיצוני קולט את השידור ומפיץ אותו מחדש. בהם נמצאים גם ערוצים בתשלום (HOT, yes, viju/TV1000, ערוצי ספורט) – סביר מאוד שההפצה הזו **ללא רישיון** מבעלי הזכויות, והם עלולים להיעלם בכל רגע. ההחלטה אם להשאיר אותם היא שלך; הסקריפטים לא מוסיפים ממסרים חדשים של ערוצים בתשלום.
 - **שירותי המנויים** (פרטנר, סלקום, STING, yes, HOT) – אין בפרויקט שום שידור שלהם; הכרטיס רק פותח את האפליקציה/האתר הרשמי, וצפייה דורשת מנוי.
 
 > הסיווג רשמי / FAST / ממסר נקבע לפי שם השרת שממנו מגיע השידור (למשל CDN של הגוף המשדר), ולא אושר מול כל גוף משדר בנפרד.
@@ -29,11 +29,10 @@
 
 | שרת | מי זה | סוג | מספר |
 |---|---|---|---|
-| `osoyz0xv.ottclub.xyz` | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | 83 |
 | `gb25.streamgates.net` | StreamGates – ערוצי רדיוס 100FM | ✅ רשמי | 60 |
-| `d1zqtf09wb8nt5.cloudfront.net` | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | 53 |
+| `d1zqtf09wb8nt5.cloudfront.net` | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | 51 |
 | `jmp2.uk` | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | 41 |
-| `r.il.cdn-redge.media` | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | 25 |
+| `r.il.cdn-redge.media` | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | 28 |
 | `cdn.cybercdn.live` | CyberCDN – ה-CDN של תחנות הרדיו עצמן | ✅ רשמי | 18 |
 | `r.eu.cdn-redge.media` | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 8 |
 | `c.mjh.nz` | c.mjh.nz | ⚠️ ממסר צד שלישי | 7 |
@@ -72,7 +71,6 @@
 | `mvg-mv-xumo.otteravision.com` | mvg-mv-xumo.otteravision.com | ⚠️ ממסר צד שלישי | 2 |
 | `a-cdn.klowdtv.com` | FAST Public CDN | ✅ FAST חינמי | 2 |
 | `boing.akamaized.net` | FAST Public CDN | ✅ FAST חינמי | 2 |
-| `mumbai-edge.smartplaytv.in` | iptv-org IN Verified Live | ✅ שידור חי | 2 |
 | `cdn.pishow.tv` | iptv-org IN Verified Live | ✅ שידור חי | 2 |
 | `amdlive-ch02-ctnd-com.akamaized.net` | iptv-org KR Verified Live | ✅ שידור חי | 2 |
 | `n-5-1.eu.cdn-redge.media` | n-5-1.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 2 |
@@ -97,7 +95,6 @@
 | `i24newsfrench-cdn.encoders.immergo.tv` | i24NEWS – שרת רשמי | ✅ רשמי | 1 |
 | `cdn1.cast-tv.com` | cdn1.cast-tv.com | ⚠️ ממסר צד שלישי | 1 |
 | `ynet-live-02.ynet-pic1.yit.co.il` | ynet-live-02.ynet-pic1.yit.co.il | ✅ רשמי | 1 |
-| `rbmn-live.akamaized.net` | Red Bull TV – Akamai (רשמי) | ✅ רשמי | 1 |
 | `bonappetit-samsung.amagi.tv` | bonappetit-samsung.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
 | `e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com` | e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com | ⚠️ ממסר צד שלישי | 1 |
 | `streaming.aurora.enhanced.live` | streaming.aurora.enhanced.live | ⚠️ ממסר צד שלישי | 1 |
@@ -123,7 +120,6 @@
 | `d11k1mnrgfposz.cloudfront.net` | d11k1mnrgfposz.cloudfront.net | ⚠️ ממסר צד שלישי | 1 |
 | `amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv` | amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
 | `vodzong.mjunoon.tv` | Cartoon Network Broadcast Stream | ✅ שידור חי | 1 |
-| `s6.hopslan.com` | Disney Channel Stream | ✅ שידור חי | 1 |
 | `amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv` | amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
 | `amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv` | amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
 | `ma.anixa.tv` | ma.anixa.tv | ⚠️ ממסר צד שלישי | 1 |
@@ -170,7 +166,6 @@
 | `amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `edge-fast3.evrideo.tv` | FAST Public CDN | ✅ FAST חינמי | 1 |
 | `amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv` | FAST Public CDN | ✅ FAST חינמי | 1 |
-| `ntv1.akamaized.net` | nasa.gov | ✅ רשמי | 1 |
 | `fast-tailor.3catdirectes.cat` | iptv-org ES Verified Live | ✅ שידור חי | 1 |
 | `cloud.streamingconnect.tv` | iptv-org ES Verified Live | ✅ שידור חי | 1 |
 | `streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net` | iptv-org IT Verified Live | ✅ שידור חי | 1 |
@@ -195,9 +190,7 @@
 | `edge.socialsmart.tv` | iptv-org TR Verified Live | ✅ שידור חי | 1 |
 | `live.artidijitalmedya.com` | iptv-org TR Verified Live | ✅ שידור חי | 1 |
 | `cdn1.logichost.in` | iptv-org AE Verified Live | ✅ שידור חי | 1 |
-| `live-20minutestv.digiteka.com` | iptv-org FR Verified Live | ✅ שידור חי | 1 |
 | `dash4.antik.sk` | iptv-org DE Verified Live | ✅ שידור חי | 1 |
-| `adriaapp.b-cdn.net` | iptv-org DE Verified Live | ✅ שידור חי | 1 |
 | `hamada.gaki-no-tsukai.stream` | iptv-org JP Verified Live | ✅ שידור חי | 1 |
 | `vod2.abn.co.kr` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
 | `amdlive-ch01-ctnd-com.akamaized.net` | iptv-org KR Verified Live | ✅ שידור חי | 1 |
@@ -207,13 +200,12 @@
 | `cd198.anystream.uk` | cd198.anystream.uk | ⚠️ ממסר צד שלישי | 1 |
 | `app.ncare.live` | app.ncare.live | ⚠️ ממסר צד שלישי | 1 |
 | `stream8.cinerama.uz` | Cinerama.uz – ספק IPTV באוזבקיסטן | ⚠️ ממסר צד שלישי | 1 |
-| `tvsen1.aynaott.com` | tvsen1.aynaott.com | ⚠️ ממסר צד שלישי | 1 |
+| `mumbai-edge.smartplaytv.in` | mumbai-edge.smartplaytv.in | ⚠️ ממסר צד שלישי | 1 |
 | `live.livestreamtv.ca` | live.livestreamtv.ca | ⚠️ ממסר צד שלישי | 1 |
 | `dbcanada.sonarbanglatv.com` | dbcanada.sonarbanglatv.com | ⚠️ ממסר צד שלישי | 1 |
 | `2-fss-2.streamhoster.com` | 2-fss-2.streamhoster.com | ⚠️ ממסר צד שלישי | 1 |
 | `hls.savoir.media` | hls.savoir.media | ⚠️ ממסר צד שלישי | 1 |
 | `aka-live1050.delivery.roku.com` | aka-live1050.delivery.roku.com | ⚠️ ממסר צד שלישי | 1 |
-| `tvsen6.aynaott.com` | tvsen6.aynaott.com | ⚠️ ממסר צד שלישי | 1 |
 | `dce3793146fef017.mediapackage.us-west-2.amazonaws.com` | dce3793146fef017.mediapackage.us-west-2.amazonaws.com | ⚠️ ממסר צד שלישי | 1 |
 | `abc-news-dmd-streams-1.akamaized.net` | abc-news-dmd-streams-1.akamaized.net | ⚠️ ממסר צד שלישי | 1 |
 | `d3b73b34o7cvkq.cloudfront.net` | d3b73b34o7cvkq.cloudfront.net | ⚠️ ממסר צד שלישי | 1 |
@@ -274,7 +266,6 @@
 | `streaming.radio.co` | streaming.radio.co | ⚠️ ממסר צד שלישי | 1 |
 | `kzradio.mediacast.co.il` | רדיו הקצה – Mediacast (רשמי) | ✅ רשמי | 1 |
 | `995.livecdn.biz` | 99.5FM – LiveCDN (רשמי) | ✅ רשמי | 1 |
-| `176.9.7.145` | 176.9.7.145 | ⚠️ ממסר צד שלישי | 1 |
 | `radio.betteradio.live` | radio.betteradio.live | ⚠️ ממסר צד שלישי | 1 |
 | `ystream.live` | ystream.live | ⚠️ ממסר צד שלישי | 1 |
 | `online.star33radio.com` | online.star33radio.com | ⚠️ ממסר צד שלישי | 1 |
@@ -321,7 +312,6 @@
 | 71 | ערוץ Beautyz אופנה ויופי HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 72 | ערוץ מוזיקה il HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 73 | ערוץ המוזיקה – קשת / FreeTV | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 74 | ערוץ רוקדים עם כוכבים 24/7 HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 75 | כאן 11 – כתוביות ונגישות HD | כאן – תאגיד השידור (CDN רשמי) | ✅ רשמי | iptv-org (Kan11Subs.il) | ✅ |
 | 76 | קשת 12 – כתוביות ונגישות HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 77 | רשת 13 – כתוביות ונגישות HD | רשת 13 – AWS CloudFront | ✅ רשמי | iptv-org (Reshet13Subs.il) | ✅ |
@@ -353,25 +343,6 @@
 | 513 | ערוץ 9 ישראל HD | GoStreaming – ספק השידור של ערוץ 9 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 528 | ערוץ הקריוקי הישראלי HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 536 | הרשת הישראלית – The Israeli Network HD | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | שידור רשמי The Israeli Network | ✅ |
-| 4 | HOT בידור ישראלי HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 5 | HOT ריאל HD (HOT Real) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 8 | ערוץ השעשועונים והמשחקים HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 18 | yes דוקו HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 19 | HOT 8 מדע ודוקו HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 20 | ערוץ בית+ Home Plus HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 21 | ערוץ הבריאות HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 26 | ערוץ הבידור E! ישראל HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 28 | ערוץ הריאליטי HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 29 | ערוץ ההומור והצחוק HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 35 | HOT מיינד דוקו והעשרה HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 69 | ערוץ 98 – האזרח הוותיק HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 153 | ערוץ הקומדיות הקלאסיות HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 390 | ערוץ ההומור 2 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 399 | National Geographic WILD FHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 401 | ערוץ Beautyz אופנה ולייפסטייל HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 409 | ערוץ החיים הטובים HD (Good Life) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 27 | ערוץ אגו Ego HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 111 | ערוץ פרטנר TV – עיצוב ולייף סטייל HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
 | 687 | ערוץ 16 ישראל HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 688 | i24NEWS ערבית ישראל FHD | i24NEWS – CDN Akamai של השידור הרשמי | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 
@@ -393,21 +364,7 @@
 | 62 | ערוץ שירי ילדותי HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 63 | ערוץ A+ ילדים HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 64 | ערוץ הכוכבים לילדים ונוער HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 44 | ערוץ הופ! ילדים בעברית HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 47 | ערוץ לולי לפעוטות בעברית HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 48 | ערוץ דיסני ישראל HD (Disney Channel) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 50 | ערוץ ניקלודיאון ישראל HD (Nickelodeon) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 51 | ערוץ ניק ג'וניור ישראל HD (Nick Jr.) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 52 | ערוץ טין ניק ישראל HD (TeenNick) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 53 | ערוץ זום ZOOM ילדים ונוער HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 57 | yes קולנוע ילדים FHD (yes Movies Kids) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 58 | HOT סינמה פמילי HD (סרטי ילדים ומשפחה) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 59 | ערוץ WIZ! לילדים ונוער HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 68 | HOT באזז לילדים ונוער HD (HOT Buzz) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 384 | ערוץ הופ! פלוס HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 404 | ערוץ ג'וניור HD (Junior) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 405 | ערוץ בייבי HD (Baby Channel) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 407 | yes קולנוע ילדים HD (yes Movies Kids) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
+| 404 | ערוץ ג'וניור HD (Junior) | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
 
 ## 📺 ערוצי אוכל (Food Channels)
 
@@ -425,8 +382,7 @@
 | 621 | מטבח המבחן (Test Kitchen) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | iptv-org verified | ✅ |
 | 622 | אוכל קוריאני (K-FOOD) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | iptv-org verified | ✅ |
 | 636 | Hell's Kitchen (גורדון רמזי) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 173 | ערוץ האוכל HD (Food Network / החיים הטובים) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 174 | ערוץ פודי Foody HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
+| 174 | ערוץ פודי Foody HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
 
 ## 📺 סרטים וסדרות (Movies & Series)
 
@@ -469,46 +425,6 @@
 | 612 | דוקטור הו קלאסי (Doctor Who) | FAST Public CDN | ✅ FAST חינמי | iptv-org verified | ✅ |
 | 613 | שרלוק הולמס 24/7 (Sherlock) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | iptv-org verified | ✅ |
 | 614 | דרמות בריטיות (BBC Drama) | FAST Public CDN | ✅ FAST חינמי | iptv-org verified | ✅ |
-| 115 | HOT 3 ערוץ הדגל FHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 116 | HOT HBO סדרות פרימיום HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 117 | HOT סינמה 1 FHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 118 | HOT סינמה 2 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 119 | HOT סינמה 3 FHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 120 | HOT סינמה 4 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 121 | HOT סינמה 5 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 122 | HOT קולנוע ישראלי HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 123 | HOT קולנוע רומנטי HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 124 | HOT דרמה HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 125 | HOT זון HD (HOT Zone) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 126 | HOT קומדי HD (HOT Comedy) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 127 | yes קולנוע ישראלי HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 128 | yes קולנוע אקשן FHD (yes Movies Action) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 129 | yes קולנוע דרמה FHD (yes Movies Drama) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 130 | yes קולנוע קומדיה FHD (yes Movies Comedy) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 131 | yes TV אקשן HD (yes TV Action) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 132 | yes TV דרמה HD (yes TV Drama) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 133 | yes TV קומדיה HD (yes TV Comedy) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 134 | ערוץ ויוה פרימיום HD (Viva Premium) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 135 | הערוץ הים תיכוני HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 136 | הערוץ הים תיכוני+ HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 137 | ערוץ הדרמות הטורקיות+ FHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 138 | ערוץ הדרמות הטורקיות 2 FHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 139 | ערוץ הדרמות הטורקיות 3 FHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 141 | ערוץ הסרטים הים תיכוני 2 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 142 | ערוץ האקשן העולמי 1 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 143 | ערוץ האקשן העולמי 2 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 144 | ערוץ הדרמות הספרדיות 1 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 145 | ערוץ הדרמות הספרדיות 2 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 146 | ערוץ הדרמות ההודיות 1 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 147 | ערוץ הדרמות ההודיות 2 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 148 | ערוץ בוליווד סרטים הודיים HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 149 | ערוץ בוליווד קלאסי HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 150 | ערוץ בולישואו Bollyshow HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 151 | ערוץ ZEE TV ישראל HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 152 | ערוץ GTV דרמות וקולנוע HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 154 | ערוץ האהבה והרומנטיקה HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 512 | ערוץ הסרטים הים תיכוני 1 HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 537 | ערוץ הדרמות הטורקיות פלוס HD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
 
 ## 📺 ספורט (Sports)
 
@@ -531,7 +447,6 @@
 | 110 | ערוץ ONE Edge HD (אדג' ספורט) | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 112 | Sky Racing 1 HD (סקיי רייסינג ספורט) | 636ffd31f0e12.streamlock.net | ⚠️ ממסר צד שלישי | שידור רשמי Sky | ✅ |
 | 113 | ספורט 5 – שידור חי | ספורט 5 – השידור הרשמי של RGE (Akamai) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 114 | Red Bull TV Extreme Sports FHD | Red Bull TV – Akamai (רשמי) | ✅ רשמי | סריקת רשת v4.6.0 | ✅ |
 | 364 | beIN SPORTS XTRA FHD | bein-xtra-bein.amagi.tv | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 365 | PGA Tour Golf Live FHD | d11k1mnrgfposz.cloudfront.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 367 | CBS Sports HQ FHD | dai.google.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
@@ -546,9 +461,7 @@
 | 574 | בלטור MMA (Bellator) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | verified | ✅ |
 | 575 | מרוצי מוטורספורט (FloRacing) | FAST Public CDN | ✅ FAST חינמי | verified | ✅ |
 | 576 | DAZN חצים (DAZN Darts) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | verified | ✅ |
-| 511 | ספורט 6 HD (Sport 6) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 106 | ספורט 5 4K UHD | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 109 | ערוץ ONE דוקו HD (ONE DOCO) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
+| 109 | ערוץ ONE דוקו HD (ONE DOCO) | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
 | 685 | ספורט 5 מקס HD (5MAX) | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 686 | ערוץ ONE Edge אקסטרים HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 
@@ -578,7 +491,6 @@
 | 188 | DW News English HD | DW – Akamai (רשמי) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 189 | BFM TV HD (France) | live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com | ⚠️ ממסר צד שלישי | iptv-org (BFMTV.fr) | ✅ |
 | 190 | BFM Tech & Co HD | BFM – SFR (רשמי) | ✅ רשמי | iptv-org (BFMTechCo.fr) | ✅ |
-| 191 | France 24 (FreeTV ישראל) | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 192 | BBC News World FHD | vs-hls-push-ww-live.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 193 | CNN International HD | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 195 | FOX LiveNOW News HD | cdn-uw2-prod.tsv2.amagi.tv | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
@@ -613,10 +525,6 @@
 | 568 | דוקו עולמי (DocuBay) | FAST Public CDN | ✅ FAST חינמי | verified | ✅ |
 | 569 | דוקומנטרי+ (Documentary+) | FAST Public CDN | ✅ FAST חינמי | verified | ✅ |
 | 570 | טיולים בעולם (INTRAVEL) | FAST Public CDN | ✅ FAST חינמי | verified | ✅ |
-| 202 | נשיונל ג'יאוגרפיק ישראל HD (Nat Geo) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 203 | נשיונל ג'יאוגרפיק וויילד FHD (Nat Geo Wild) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 204 | ערוץ דיסקברי ישראל FHD (Discovery) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
-| 205 | ערוץ ההיסטוריה ישראל FHD (History) | osoyz0xv.ottclub.xyz | ⚠️ ממסר צד שלישי | שידור ישראלי חי מאומת | ❌ רק באפליקציה (הפניה בלי CORS) |
 
 ## 📺 מוזיקה (Music TV)
 
@@ -649,7 +557,6 @@
 | 362 | ערוץ לגו Lego Channel HD | LEGO Channel – AWS CloudFront FAST | ✅ FAST חינמי | iptv-org (LegoChannel.us) | ✅ |
 | 363 | דאק טי וי ducktv HD | Antik Telecom (סלובקיה), נתיבי test | ⚠️ ממסר צד שלישי | iptv-org (ducktv.sk) | ✅ |
 | 368 | Cartoon Network HD (קארטון נטוורק) | Cartoon Network Broadcast Stream | ✅ שידור חי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 370 | Disney Channel Global HD | Disney Channel Stream | ✅ שידור חי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 371 | Crunchyroll Anime HD | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 372 | PBS Kids HD | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 539 | Moonbug Kids HD (קוקומלון ומונבאג קידס) | moonbug-rokuus.amagi.tv | ⚠️ ממסר צד שלישי | שידור FAST רשמי Moonbug Kids | ✅ |
@@ -727,12 +634,6 @@
 |---|---|---|---|---|---|
 | 633 | מסעות בעולם (BBC Travel) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | iptv-org verified | ✅ |
 
-## 📺 טבע ודוקו (Documentary)
-
-| # | ערוץ | שרת השידור | סוג | נמצא ב | באתר (דפדפן) |
-|---|---|---|---|---|---|
-| 637 | NASA+ Live – חלל בשידור חי | nasa.gov | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
-
 ## 📺 סרטים (Movies)
 
 | # | ערוץ | שרת השידור | סוג | נמצא ב | באתר (דפדפן) |
@@ -759,7 +660,6 @@
 | 656 | 24/7 Canal de Noticias (ארגנטינה) | panel.host-live.com | ⚠️ ממסר צד שלישי | שידור חי מאומת מארגנטינה | ✅ |
 | 657 | ABTV Bariloche (ארגנטינה) | iptv-org AR Verified Live | ✅ שידור חי | שידור חי מאומת מארגנטינה | ✅ |
 | 658 | Aire de Santa Fe (ארגנטינה) | iptv-org AR Verified Live | ✅ שידור חי | שידור חי מאומת מארגנטינה | ✅ |
-| 659 | 6 TV Telugu (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
 | 660 | 7S Music (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
 | 661 | 7X Music (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
 | 662 | 9 Plus News (הודו) | iptv-org IN Verified Live | ✅ שידור חי | שידור חי מאומת מהודו | ✅ |
@@ -776,10 +676,8 @@
 | 673 | Al Arabiya Business (אמירויות) | iptv-org AE Verified Live | ✅ שידור חי | שידור חי מאומת מאמירויות | ✅ |
 | 674 | Al Arabiya Programs (אמירויות) | iptv-org AE Verified Live | ✅ שידור חי | שידור חי מאומת מאמירויות | ✅ |
 | 675 | 6ter (צרפת) | iptv-org FR Verified Live | ✅ שידור חי | שידור חי מאומת מצרפת | ✅ |
-| 676 | 20 Minutes TV (צרפת) | iptv-org FR Verified Live | ✅ שידור חי | שידור חי מאומת מצרפת | ✅ |
 | 677 | AB1 (צרפת) | iptv-org FR Verified Live | ✅ שידור חי | שידור חי מאומת מצרפת | ✅ |
 | 678 | 3sat (גרמניה) | iptv-org DE Verified Live | ✅ שידור חי | שידור חי מאומת מגרמניה | ✅ |
-| 679 | Adria Music Television (גרמניה) | iptv-org DE Verified Live | ✅ שידור חי | שידור חי מאומת מגרמניה | ✅ |
 | 680 | Gaki no Tsukai (יפן) | iptv-org JP Verified Live | ✅ שידור חי | שידור חי מאומת מיפן | ✅ |
 | 681 | JOJG-DTV (יפן) | iptv-org JP Verified Live | ✅ שידור חי | שידור חי מאומת מיפן | ✅ |
 | 682 | ABN TV (קוריאה) | iptv-org KR Verified Live | ✅ שידור חי | שידור חי מאומת מקוריאה | ✅ |
@@ -809,7 +707,6 @@
 | 705 | Ahlulbayt TV (בריטניה) | cd198.anystream.uk | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 706 | ATN Bangla UK (בריטניה) | app.ncare.live | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 707 | BBC News Europe (בריטניה) | Cinerama.uz – ספק IPTV באוזבקיסטן | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 708 | BBC News North America (בריטניה) | tvsen1.aynaott.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 709 | BBC News South Asia (בריטניה) | mumbai-edge.smartplaytv.in | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 710 | BBC News UK HD (בריטניה) | n-5-1.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 711 | BBC One (בריטניה) | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
@@ -824,7 +721,6 @@
 | 720 | CityNews Edmonton (קנדה) | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 721 | CityNews Toronto (קנדה) | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 722 | CityNews Vancouver (קנדה) | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 723 | CP24 (קנדה) | tvsen6.aynaott.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 724 | 10 Bold Adelaide (אוסטרליה) | dce3793146fef017.mediapackage.us-west-2.amazonaws.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 725 | ABC Entertains (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 726 | ABC Kids (אוסטרליה) | c.mjh.nz | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
@@ -952,7 +848,6 @@
 | 256 | רדיו הקצה KZ | רדיו הקצה – Mediacast (רשמי) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 257 | רדיו ספורט 5 | ספורט 5 – השידור הרשמי של RGE (Akamai) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 258 | 99.5FM רדיו | 99.5FM – LiveCDN (רשמי) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 259 | AvivMedia טראנס | 176.9.7.145 | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ❌ רק באפליקציה (HTTP) |
 | 260 | Israeli Voice Radio | icecast.live | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 262 | TIMBR רדיו | radio.betteradio.live | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 263 | Up2Dance רדיו | icecast.live | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |

@@ -85,8 +85,6 @@ https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
 https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="99.5FM רדיו" tvg-chno="258" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_995.png" group-title="רדיו ישראלי" radio="true",99.5FM רדיו
 https://995.livecdn.biz/995fm
-#EXTINF:-1 tvg-id="" tvg-name="AvivMedia טראנס" tvg-chno="259" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/aviv_media.png" group-title="רדיו ישראלי" radio="true",AvivMedia טראנס
-http://176.9.7.145:8127/stream
 #EXTINF:-1 tvg-id="" tvg-name="Israeli Voice Radio" tvg-chno="260" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/israeli_voice.png" group-title="רדיו ישראלי" radio="true",Israeli Voice Radio
 https://icecast.live/ivr
 #EXTINF:-1 tvg-id="" tvg-name="TIMBR רדיו" tvg-chno="262" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/timbr_radio.png" group-title="רדיו ישראלי" radio="true",TIMBR רדיו

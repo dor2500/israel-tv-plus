@@ -1,15 +1,27 @@
 {
-  "version": "4.9.2",
-  "code": 202612151955,
-  "app": 40902,
+  "version": "4.9.3",
+  "code": 202612152005,
+  "app": 40903,
   "shell": 3,
   "date": "2026-12-15",
   "notes": [
-    "⚽ עדכון טוקנים ושרתי צ׳רלטון ספורט 1–4 + תיקון Referer בפרוקסי:",
-    "רועננו כל 4 הטוקנים החיים של צ׳רלטון ספורט 1–4 (2lacasaba.site, תגובה ~850–970ms) ב-channels.json, channels.js, הפלייליסטים ו-stremio/.",
-    "עודכן [relay/worker.js](relay/worker.js) לשליחת Referer: https://hamalsport.tv/ אוטומטית עבור 2lacasaba.site / hamalsport.tv (שבלעדיו השרת מחזיר 404), ועודכן [ai_channel_guardian.py](tools/ai_channel_guardian.py)."
+    "🧹 ביקורת מלאה על כל הערוצים + 100% זמינות מאומתת (555 ערוצים חיים):",
+    "בוצעה בדיקה עמוקה על כל 646 הערוצים כולל אימות מקטעי וידאו חיים (HTTP 200 + #EXTM3U + סגמנט וידאו).",
+    "תוקנו והועברו לגיבוי חי (cdn-redge.media): ערוץ ג'וניור HD, ערוץ ONE דוקו HD ו-ערוץ פודי Foody HD.",
+    "הוסרו 91 ערוצים שבורים ללא שרת חלופי פעיל (שרתי ottrast שהחזירו 401 Unauthorized ו-9 ערוצים שבורים נוספים עם 404/403/DNS).",
+    "סונכרן ai-guardian-status.json וכל הפלייליסטים עם 555/555 ערוצים פעילים (100%)."
   ],
   "history": [
+    {
+      "version": "4.9.3",
+      "notes": [
+        "🧹 ביקורת מלאה על כל הערוצים + 100% זמינות מאומתת (555 ערוצים חיים):",
+        "בוצעה בדיקה עמוקה על כל 646 הערוצים כולל אימות מקטעי וידאו חיים (HTTP 200 + #EXTM3U + סגמנט וידאו).",
+        "תוקנו והועברו לגיבוי חי (cdn-redge.media): ערוץ ג'וניור HD, ערוץ ONE דוקו HD ו-ערוץ פודי Foody HD.",
+        "הוסרו 91 ערוצים שבורים ללא שרת חלופי פעיל (שרתי ottrast שהחזירו 401 Unauthorized ו-9 ערוצים שבורים נוספים עם 404/403/DNS).",
+        "סונכרן ai-guardian-status.json וכל הפלייליסטים עם 555/555 ערוצים פעילים (100%)."
+      ]
+    },
     {
       "version": "4.9.2",
       "notes": [
@@ -212,52 +224,44 @@
         "שעון חי צף על גבי הטלוויזיה (🕒 Live TV Clock): שעון פינתי עדין ושקוף על גבי שידור במסך מלא (במובייל ובטלוויזיה/ווב, כולל קיצור מקש C).",
         "מצב לילה לשמע וצילום מסך מהשידור (Web/TV/Desktop): קומפרסור שמע אוטומטי (DynamicsCompressorNode) לאיזון פרסומות רועשות ודיבור שקט בלילה + צילום מסך מיידי (📸) מהשידור החי."
       ]
-    },
-    {
-      "version": "4.8.89",
-      "notes": [
-        "מרכז פלטפורמות ושירותי VOD ישראליים ובינלאומיים מלא (במובייל, בטלוויזיה ובדסקטופ):",
-        "הוספת 51 שירותי ופורטלי VOD ישירות ללשונית ה-VOD באפליקציית האנדרואיד ([VodScreen.kt](android/app/src/main/kotlin/com/israeltv/plus/ui/screens/VodScreen.kt)) ובמדף ה-VOD בגרסת Web/TV/Desktop ([app.js](app.js)).",
-        "סינון לפי קטגוריות (הכל / חינם / OTT ישראלי / ילדים ונוער / קולנוע ודוקו / מורשת ומשפחה / ספורט / בינלאומי), תגי חינם/מנוי ופתיחה ישירה באפליקציה הרשמית או בדפדפן."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.2",
-      "app": 40902,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-android.apk"
+      "version": "4.9.3",
+      "app": 40903,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.2",
-      "app": 40902,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.3",
+      "app": 40903,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.2",
-      "app": 40902,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/com.israeltv.plus_all.ipk",
+      "version": "4.9.3",
+      "app": 40903,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.2",
-      "app": 40902,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.3",
+      "app": 40903,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.2",
-      "app": 40902,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.3",
+      "app": 40903,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.2",
-      "app": 40902,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.3",
+      "app": 40903,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.2",
-      "app": 1040902,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-wearos.apk"
+      "version": "4.9.3",
+      "app": 1040903,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-wearos.apk"
     }
   }
 }
