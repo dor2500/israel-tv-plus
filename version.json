@@ -1,15 +1,23 @@
 {
-  "version": "4.9.4",
-  "code": 202612152023,
-  "app": 40904,
+  "version": "4.9.5",
+  "code": 202612152037,
+  "app": 40905,
   "shell": 3,
   "date": "2026-12-15",
   "notes": [
-    "🇮🇱 +10 ערוצים ישראליים חדשים ומאומתים (565 ערוצים סה\"כ) + דוח מקורות מפורט (CHANNEL_SOURCES_REPORT.md):",
-    "נוספו 10 ערוצים ישראליים חיים ומאומתים (6 ערוצי סרטים ייעודיים מ-FreeTV CDN: אקשן, קומדיה, דרמה, משפחה, רומנטיקה, מתח; וכן Feel Good, 10 Stars, ואמוס טלנובלות ו-פטפונה TV).",
-    "נוצר [CHANNEL_SOURCES_REPORT.md](CHANNEL_SOURCES_REPORT.md) עם פירוט מלא של כל 565 הערוצים: שרת מארח, כמות גיבויים ואיך כל ערוץ נמצא ואומת."
+    "📺 תיקון צ׳רלטון ספורט 1–4 בטלוויזיית LG (webOS Luna Relay Service) + 47 ערוצים חדשים (612 ערוצים סה\"כ!):",
+    "נוסף שירות Node.js מקומי מובנה בתוך חבילת ה-IPK של LG webOS ([com.israeltv.plus.service](services/com.israeltv.plus.service/service.js)) המאזין על 127.0.0.1:48123, מושך טוקן טרי מ-hamalsport.tv בזמן אמת ושולח Referer: https://hamalsport.tv/ אוטומטית עבור 2lacasaba.site — כך שצ׳רלטון 1–4 יעבדו ישירות על טלוויזיית LG ללא שגיאת 404.",
+    "נוספו 47 ערוצים חיים ומאומתים נוספים מארה״ב, בריטניה, קנדה, אוסטרליה, צרפת, גרמניה, ספרד ואיטליה (סה״כ 612 ערוצים)."
   ],
   "history": [
+    {
+      "version": "4.9.5",
+      "notes": [
+        "📺 תיקון צ׳רלטון ספורט 1–4 בטלוויזיית LG (webOS Luna Relay Service) + 47 ערוצים חדשים (612 ערוצים סה\"כ!):",
+        "נוסף שירות Node.js מקומי מובנה בתוך חבילת ה-IPK של LG webOS ([com.israeltv.plus.service](services/com.israeltv.plus.service/service.js)) המאזין על 127.0.0.1:48123, מושך טוקן טרי מ-hamalsport.tv בזמן אמת ושולח Referer: https://hamalsport.tv/ אוטומטית עבור 2lacasaba.site — כך שצ׳רלטון 1–4 יעבדו ישירות על טלוויזיית LG ללא שגיאת 404.",
+        "נוספו 47 ערוצים חיים ומאומתים נוספים מארה״ב, בריטניה, קנדה, אוסטרליה, צרפת, גרמניה, ספרד ואיטליה (סה״כ 612 ערוצים)."
+      ]
+    },
     {
       "version": "4.9.4",
       "notes": [
@@ -210,54 +218,44 @@
         "📺 46 ערוצי לייב חדשים ומאומתים (חצינו את רף 405 הערוצים!): כולל *ערוץ קולנוע ישראלי ובורקס 24/7 HD*, ערוצי חדשות וכלכלה (*ABC News Live, CBS News 24/7, Al Jazeera English, NHK World, Bloomberg TV+, Bloomberg Originals, Bloomberg Europe*), ילדים ואנימה (*LEGO Kids TV, Garfield, Cartoonito HD, Kartoon Channel!, MeTV Toons, Sonic TV, Naruto, Naruto Shippuden, Anime x HIDIVE, RetroCrush*), סדרות וקומדיה (*CSI, CSI: Miami, CSI: NY, Doctor Who Classic, Sherlock, BBC Drama, iCarly, Cartman 24/7*), אוכל ולייפסטייל (*BBC Food, Jamie Oliver, Tastemade, America's Test Kitchen, K-FOOD, Top Gear, Motorvision FHD, Cars.TV, Wipeout, Fear Factor, Deal or No Deal, BBC Home & Garden, BBC Travel, FashionTV Paris*).",
         "🔄 סנכרון מלא של channels.js, CHANNELS.md ופלייליסטים: כל 405 הערוצים ו-55 סדרות ה-VOD מסונכרנים במלואם בין Android Mobile, Android TV, LG webOS, Samsung Tizen, Windows, Kodi, Stremio ו-Home Assistant."
       ]
-    },
-    {
-      "version": "4.8.91",
-      "notes": [
-        "📺 מצב טלוויזיה רטרו שנות ה-90 (90s CRT Mode): הופך כל שידור חי לטלוויזיית CRT נוסטלגית עם קווי סריקה (Scanlines), וינייטת זרחן חמה ותג CH / PAL ירוק זוהר (במובייל ובטלוויזיה/ווב).",
-        "📰 פס מבזקי חדשות ישראלי חי על גבי כל ערוץ (Breaking News Ticker): צפו בספורט, סרט או סדרה וקבלו מבזקי חדשות בזמן אמת (Ynet RSS) רצים בפס חי בחלק העליון של המסך (קיצור מקש N בטלוויזיה/ווב + תפריט ✨ במובייל).",
-        "🎧 מיקסר צלילי רקע ואווירה פרוצדורלי (Ambient Soundscape Mixer): ייצור בזמן אמת של צלילי גשם עדין (🌧️), גלי ים (🌊) או חלל עמוק (🌌) מעורבבים ישירות מתחת לשידור (ללא קבצי שמע חיצוניים — Web Audio API בווב + מנוע סינתזה AudioTrack במובייל).",
-        "📊 מד דופק שידור חי (Live Telemetry HUD): תצוגת נתונים טכניים בזמן אמת בסגנון טייס: רזולוציה חיה, קצב נתונים (Mbps), קצב פריימים (FPS) ומד באפר חי (קיצור מקש I בטלוויזיה/ווב + תפריט ✨ במובייל).",
-        "🤫 מצב בוס / השתקת מסך מיידית (Stealth Boss Mode): בלחיצה אחת או מקש B — השתקה מיידית ומעבר למסך שעון מינימליסטי כהה, וחזרה מיידית לשידור בלחיצה."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.4",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-android.apk"
+      "version": "4.9.5",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.5/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.4",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.5",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.5/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.4",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/com.israeltv.plus_all.ipk",
+      "version": "4.9.5",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.5/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.4",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.5",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.5/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.4",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.5",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.5/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.4",
-      "app": 40904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.5",
+      "app": 40905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.5/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.4",
-      "app": 1040904,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-wearos.apk"
+      "version": "4.9.5",
+      "app": 1040905,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.5/IsraelTVPlus-wearos.apk"
     }
   }
 }

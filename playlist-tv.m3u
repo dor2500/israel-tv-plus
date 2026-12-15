@@ -860,3 +860,97 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.l
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ פטפונה TV (Patefona)" tvg-chno="812" tvg-logo="" group-title="מוזיקה",ערוץ פטפונה TV (Patefona)
 https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Access 4 PAC (ארה״ב)" tvg-chno="813" tvg-logo="" group-title="ערוצי עולם פופולריים",Access 4 PAC (ארה״ב)
+https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Access 19 (ארה״ב)" tvg-chno="814" tvg-logo="" group-title="ערוצי עולם פופולריים",Access 19 (ארה״ב)
+https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Access Nashua (ארה״ב)" tvg-chno="815" tvg-logo="" group-title="ערוצי עולם פופולריים",Access Nashua (ארה״ב)
+https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AccessVision Channel 16 (ארה״ב)" tvg-chno="816" tvg-logo="" group-title="ערוצי עולם פופולריים",AccessVision Channel 16 (ארה״ב)
+https://livestream.telvue.com/accvision1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AccessVision Channel 17 (ארה״ב)" tvg-chno="817" tvg-logo="" group-title="ערוצי עולם פופולריים",AccessVision Channel 17 (ארה״ב)
+https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ace TV (ארה״ב)" tvg-chno="818" tvg-logo="" group-title="ערוצי עולם פופולריים",Ace TV (ארה״ב)
+https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ACTV (ארה״ב)" tvg-chno="819" tvg-logo="" group-title="ערוצי עולם פופולריים",ACTV (ארה״ב)
+https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AfroLandTV (ארה״ב)" tvg-chno="820" tvg-logo="" group-title="ערוצי עולם פופולריים",AfroLandTV (ארה״ב)
+https://alt-al.otteravision.com/alt/al/al.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AFTV (ארה״ב)" tvg-chno="821" tvg-logo="" group-title="ערוצי עולם פופולריים",AFTV (ארה״ב)
+https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Akaku 53 (ארה״ב)" tvg-chno="822" tvg-logo="" group-title="ערוצי עולם פופולריים",Akaku 53 (ארה״ב)
+https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch1/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Afrobeats (בריטניה)" tvg-chno="823" tvg-logo="" group-title="ערוצי עולם פופולריים",Afrobeats (בריטניה)
+https://stream.ecable.tv/afrobeats/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC First Romania (בריטניה)" tvg-chno="824" tvg-logo="" group-title="ערוצי עולם פופולריים",BBC First Romania (בריטניה)
+https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brit Asia TV (בריטניה)" tvg-chno="825" tvg-logo="" group-title="ערוצי עולם פופולריים",Brit Asia TV (בריטניה)
+https://hls.autopo.st/hls/britasiatv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canaf54 TV (בריטניה)" tvg-chno="826" tvg-logo="" group-title="ערוצי עולם פופולריים",Canaf54 TV (בריטניה)
+https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Amazing Discoveries TV (קנדה)" tvg-chno="827" tvg-logo="" group-title="ערוצי עולם פופולריים",Amazing Discoveries TV (קנדה)
+https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DesheBideshe TV (קנדה)" tvg-chno="828" tvg-logo="" group-title="ערוצי עולם פופולריים",DesheBideshe TV (קנדה)
+https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Doyel TV (קנדה)" tvg-chno="829" tvg-logo="" group-title="ערוצי עולם פופולריים",Doyel TV (קנדה)
+https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Erfan Halgheh TV (קנדה)" tvg-chno="830" tvg-logo="" group-title="ערוצי עולם פופולריים",Erfan Halgheh TV (קנדה)
+https://hls.erfanhalgheh.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV Plus (אוסטרליה)" tvg-chno="831" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV Plus (אוסטרליה)
+https://c.mjh.nz/abc-tv-plus.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV TAS (אוסטרליה)" tvg-chno="832" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV TAS (אוסטרליה)
+https://c.mjh.nz/abc-tas.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC TV WA (אוסטרליה)" tvg-chno="833" tvg-logo="" group-title="ערוצי עולם פופולריים",ABC TV WA (אוסטרליה)
+https://c.mjh.nz/abc-wa.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bloomberg TV Australia (אוסטרליה)" tvg-chno="834" tvg-logo="" group-title="ערוצי עולם פופולריים",Bloomberg TV Australia (אוסטרליה)
+https://bloomberg.com/media-manifest/streams/aus.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="C31 Melbourne (אוסטרליה)" tvg-chno="835" tvg-logo="" group-title="ערוצי עולם פופולריים",C31 Melbourne (אוסטרליה)
+https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Channel 44 (אוסטרליה)" tvg-chno="836" tvg-logo="" group-title="ערוצי עולם פופולריים",Channel 44 (אוסטרליה)
+https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="C Star (צרפת)" tvg-chno="837" tvg-logo="" group-title="ערוצי עולם פופולריים",C Star (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Caillou (צרפת)" tvg-chno="838" tvg-logo="" group-title="ערוצי עולם פופולריים",Caillou (צרפת)
+https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cannes Lérins TV (צרפת)" tvg-chno="839" tvg-logo="" group-title="ערוצי עולם פופולריים",Cannes Lérins TV (צרפת)
+https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Chasse & Peche (צרפת)" tvg-chno="840" tvg-logo="" group-title="ערוצי עולם פופולריים",Chasse & Peche (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CNews (צרפת)" tvg-chno="841" tvg-logo="" group-title="ערוצי עולם פופולריים",CNews (צרפת)
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CNEWS PRIME (צרפת)" tvg-chno="842" tvg-logo="" group-title="ערוצי עולם פופולריים",CNEWS PRIME (צרפת)
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Comedy Central (צרפת)" tvg-chno="843" tvg-logo="" group-title="ערוצי עולם פופולריים",Comedy Central (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Comedy Central HD (צרפת)" tvg-chno="844" tvg-logo="" group-title="ערוצי עולם פופולריים",Comedy Central HD (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Crime District (צרפת)" tvg-chno="845" tvg-logo="" group-title="ערוצי עולם פופולריים",Crime District (צרפת)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bibel TV Musik (גרמניה)" tvg-chno="846" tvg-logo="" group-title="ערוצי עולם פופולריים",Bibel TV Musik (גרמניה)
+https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BLK Regional TV (גרמניה)" tvg-chno="847" tvg-logo="" group-title="ערוצי עולם פופולריים",BLK Regional TV (גרמניה)
+https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BR Fernsehen Nord (גרמניה)" tvg-chno="848" tvg-logo="" group-title="ערוצי עולם פופולריים",BR Fernsehen Nord (גרמניה)
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Almeria 24h TV (ספרד)" tvg-chno="849" tvg-logo="" group-title="ערוצי עולם פופולריים",Almeria 24h TV (ספרד)
+https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Afortunadas TV (ספרד)" tvg-chno="850" tvg-logo="" group-title="ערוצי עולם פופולריים",Afortunadas TV (ספרד)
+https://cloudvideo.servers10.com:8081/8108/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ahora TV Tenerife (ספרד)" tvg-chno="851" tvg-logo="" group-title="ערוצי עולם פופולריים",Ahora TV Tenerife (ספרד)
+https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 4 Tenerife (ספרד)" tvg-chno="852" tvg-logo="" group-title="ערוצי עולם פופולריים",Canal 4 Tenerife (ספרד)
+https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 24 Horas Canarias (ספרד)" tvg-chno="853" tvg-logo="" group-title="ערוצי עולם פופולריים",Canal 24 Horas Canarias (ספרד)
+https://rtvelivestream.rtve.es/rtvesec/can/24h_can_main_dvr.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 24 Horas Catalunya (ספרד)" tvg-chno="854" tvg-logo="" group-title="ערוצי עולם פופולריים",Canal 24 Horas Catalunya (ספרד)
+https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CafeTV24 (איטליה)" tvg-chno="855" tvg-logo="" group-title="ערוצי עולם פופולריים",CafeTV24 (איטליה)
+https://srvx1.selftv.video/cafe/live/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Calabria TV (איטליה)" tvg-chno="856" tvg-logo="" group-title="ערוצי עולם פופולריים",Calabria TV (איטליה)
+https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Camera dei Deputati (איטליה)" tvg-chno="857" tvg-logo="" group-title="ערוצי עולם פופולריים",Camera dei Deputati (איטליה)
+https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canale 5 HD (איטליה)" tvg-chno="858" tvg-logo="" group-title="ערוצי עולם פופולריים",Canale 5 HD (איטליה)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Casa Italia 53 (איטליה)" tvg-chno="859" tvg-logo="" group-title="ערוצי עולם פופולריים",Casa Italia 53 (איטליה)
+https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8

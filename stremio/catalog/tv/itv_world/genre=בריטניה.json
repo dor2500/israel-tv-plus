@@ -107,6 +107,54 @@
         "ערוצי עולם פופולריים",
         "בריטניה"
       ]
+    },
+    {
+      "id": "itv_world_gb_afrobeats",
+      "type": "tv",
+      "name": "823. Afrobeats (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: stream.ecable.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_first_romania",
+      "type": "tv",
+      "name": "824. BBC First Romania (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: rundle.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_brit_asia_tv",
+      "type": "tv",
+      "name": "825. Brit Asia TV (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: hls.autopo.st\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_canaf54_tv",
+      "type": "tv",
+      "name": "826. Canaf54 TV (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: 5caf24a595d94.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
     }
   ]
 }

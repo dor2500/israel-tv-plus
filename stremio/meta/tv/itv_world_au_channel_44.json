@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_au_channel_44",
+    "type": "tv",
+    "name": "836. Channel 44 (אוסטרליה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: d1k6kax80wecy5.cloudfront.net\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "אוסטרליה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "אוסטרליה"
+  }
+}

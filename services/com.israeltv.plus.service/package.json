@@ -1,0 +1,6 @@
+{
+  "name": "com.israeltv.plus.service",
+  "version": "1.0.0",
+  "description": "Local HLS Header-Relay & Charlton Token Service for Israel TV+",
+  "main": "service.js"
+}

@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "Casa Italia 53 (איטליה)\n📡 ovp-live.akamaized.net\n⚠️ ממסר צד שלישי",
+      "url": "https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

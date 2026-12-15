@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "Cannes Lérins TV (צרפת)\n📡 vdo2.pro-fhi.net\n⚠️ ממסר צד שלישי",
+      "url": "https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

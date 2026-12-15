@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "BR Fernsehen Nord (גרמניה)\n📡 mcdn.br.de\n⚠️ ממסר צד שלישי",
+      "url": "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "com.israeltv.plus.service",
+  "description": "Local HLS Header-Relay & Charlton Token Service",
+  "services": [
+    {
+      "name": "com.israeltv.plus.service"
+    }
+  ]
+}

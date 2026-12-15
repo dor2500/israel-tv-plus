@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_world_gb_canaf54_tv",
+    "type": "tv",
+    "name": "826. Canaf54 TV (בריטניה)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: 5caf24a595d94.streamlock.net\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ערוצי עולם פופולריים",
+      "בריטניה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "בריטניה"
+  }
+}

@@ -4294,6 +4294,21 @@
   }
 
   // Dynamic Charlton / HamalSport direct HLS token resolver (90-min tokens refreshed live)
+  var webosRelayUrl = '';
+  (function initWebosRelay() {
+    if (PLATFORM !== 'webos' || typeof PalmServiceBridge === 'undefined') return;
+    try {
+      var br = new PalmServiceBridge();
+      br.onservicecallback = function (msg) {
+        try {
+          var res = JSON.parse(msg || '{}');
+          if (res && res.returnValue && res.port) webosRelayUrl = 'http://127.0.0.1:' + res.port;
+        } catch (e) { }
+      };
+      br.call('luna://com.israeltv.plus.service/start', '{}');
+    } catch (e) { }
+  })();
+
   var hamalTokenCache = {};
   function resolveHamalUrl(ch, rawUrl, okCb, errCb) {
     var slug = ch && ch.hamalSlug;
@@ -4302,6 +4317,30 @@
     if (cached && (Date.now() - cached.ts < 20 * 60 * 1000)) {
       okCb(cached.url);
       return;
+    }
+    if (PLATFORM === 'webos') {
+      var relayBase = webosRelayUrl || 'http://127.0.0.1:48123';
+      try {
+        var rx = new XMLHttpRequest();
+        rx.open('GET', relayBase + '/charlton?slug=' + encodeURIComponent(slug), true);
+        rx.timeout = 8000;
+        rx.onload = function () {
+          try {
+            var rj = JSON.parse(rx.responseText || '{}');
+            if (rj && rj.ok && rj.url) {
+              hamalTokenCache[slug] = { url: rj.url, ts: Date.now() };
+              okCb(rj.url);
+              return;
+            }
+          } catch (e) { }
+          okCb(rawUrl ? (relayBase + '/hls?u=' + encodeURIComponent(rawUrl)) : rawUrl);
+        };
+        rx.onerror = rx.ontimeout = function () {
+          okCb(rawUrl ? (relayBase + '/hls?u=' + encodeURIComponent(rawUrl)) : rawUrl);
+        };
+        rx.send();
+        return;
+      } catch (e) { }
     }
     var fallback = function () {
       if (rawUrl) okCb(rawUrl.replace('mono.css', 'index.m3u8'));

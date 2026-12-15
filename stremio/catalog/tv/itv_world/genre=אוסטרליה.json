@@ -107,6 +107,78 @@
         "ערוצי עולם פופולריים",
         "אוסטרליה"
       ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_plus",
+      "type": "tv",
+      "name": "831. ABC TV Plus (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_tas",
+      "type": "tv",
+      "name": "832. ABC TV TAS (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_wa",
+      "type": "tv",
+      "name": "833. ABC TV WA (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_bloomberg_tv_australia",
+      "type": "tv",
+      "name": "834. Bloomberg TV Australia (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: bloomberg.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_c31_melbourne",
+      "type": "tv",
+      "name": "835. C31 Melbourne (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: d1k6kax80wecy5.cloudfront.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_channel_44",
+      "type": "tv",
+      "name": "836. Channel 44 (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: d1k6kax80wecy5.cloudfront.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
     }
   ]
 }

@@ -60,8 +60,17 @@ def main():
 
     app_dir = f"usr/palm/applications/{app_id}/"
     pkg_dir = f"usr/palm/packages/{app_id}/"
+    svc_id = f"{app_id}.service"
+    svc_src = os.path.join(ROOT, "services", svc_id)
+    svc_dir = f"usr/palm/services/{svc_id}/"
+    svc_files = []
+    if os.path.isdir(svc_src):
+        for n in sorted(os.listdir(svc_src)):
+            if os.path.isfile(os.path.join(svc_src, n)):
+                svc_files.append(n)
     dirs = set()
-    for p in [app_dir + f for f in files] + [pkg_dir + "packageinfo.json"]:
+    all_targets = [app_dir + f for f in files] + [pkg_dir + "packageinfo.json"] + [svc_dir + n for n in svc_files]
+    for p in all_targets:
         parts = p.split("/")[:-1]
         for i in range(1, len(parts) + 1):
             dirs.add("/".join(parts[:i]) + "/")
@@ -69,8 +78,13 @@ def main():
     for f in files:
         with open(os.path.join(ROOT, f), "rb") as fh:
             entries.append((app_dir + f, fh.read()))
+    for n in svc_files:
+        with open(os.path.join(svc_src, n), "rb") as fh:
+            entries.append((svc_dir + n, fh.read()))
     pkginfo = {"app": app_id, "id": app_id, "loc_name": info.get("title", app_id), "package_format_version": 2,
                "vendor": info.get("vendor", ""), "version": version}
+    if svc_files:
+        pkginfo["services"] = [svc_id]
     # the TV guide works from the first start, before the published epg.json is reachable
     epg_path = os.path.join(ROOT, "epg.json")
     if os.path.exists(epg_path):

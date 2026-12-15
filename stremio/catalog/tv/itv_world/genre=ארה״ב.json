@@ -179,6 +179,126 @@
         "ערוצי עולם פופולריים",
         "ארה״ב"
       ]
+    },
+    {
+      "id": "itv_world_us_access_4_pac",
+      "type": "tv",
+      "name": "813. Access 4 PAC (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: reflect-channel18vod-springfield-il-us.cablecast.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_access_19",
+      "type": "tv",
+      "name": "814. Access 19 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: reflect-montgomerycommunitymedia.cablecast.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_access_nashua",
+      "type": "tv",
+      "name": "815. Access Nashua (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_accessvision_channel_16",
+      "type": "tv",
+      "name": "816. AccessVision Channel 16 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_accessvision_channel_17",
+      "type": "tv",
+      "name": "817. AccessVision Channel 17 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_ace_tv",
+      "type": "tv",
+      "name": "818. Ace TV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: c.streamhoster.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_actv",
+      "type": "tv",
+      "name": "819. ACTV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: castus-vod-dev.s3.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_afrolandtv",
+      "type": "tv",
+      "name": "820. AfroLandTV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: alt-al.otteravision.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_aftv",
+      "type": "tv",
+      "name": "821. AFTV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_akaku_53",
+      "type": "tv",
+      "name": "822. Akaku 53 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: castus-vod-dev.s3.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
     }
   ]
 }
