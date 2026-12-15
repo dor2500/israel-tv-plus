@@ -1,3 +1,8 @@
+## 4.9.2
+- **⚽ עדכון טוקנים ושרתי צ׳רלטון ספורט 1–4 + תיקון `Referer` בפרוקסי:**
+  - רועננו כל 4 הטוקנים החיים של **צ׳רלטון ספורט 1–4** (`2lacasaba.site`, תגובה `~850–970ms`) ב-`channels.json`, `channels.js`, הפלייליסטים ו-`stremio/`.
+  - עודכן [relay/worker.js](relay/worker.js) לשליחת `Referer: https://hamalsport.tv/` אוטומטית עבור `2lacasaba.site` / `hamalsport.tv` (שבלעדיו השרת מחזיר `404`), ועודכן [ai_channel_guardian.py](tools/ai_channel_guardian.py).
+
 ## 4.9.1
 - **📺 תיקון חיתוך קצוות במצב NEXT TV בטלוויזיות LG (TV Overscan & CSS Grid):**
   - תיקון חיתוך האות הראשונה בתפריט הצד הימני (`padding` בטוח + ביטול הגדלה שגרמה לגלישה בקצה).

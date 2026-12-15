@@ -1,15 +1,23 @@
 {
-  "version": "4.9.1",
-  "code": 202612121709,
-  "app": 40901,
+  "version": "4.9.2",
+  "code": 202612151955,
+  "app": 40902,
   "shell": 3,
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "notes": [
-    "📺 תיקון חיתוך קצוות במצב NEXT TV בטלוויזיות LG (TV Overscan & CSS Grid):",
-    "תיקון חיתוך האות הראשונה בתפריט הצד הימני (padding בטוח + ביטול הגדלה שגרמה לגלישה בקצה).",
-    "תיקון חיתוך תיבת התצוגה המקדימה 16:9 בצד שמאל (minmax(0, 1fr) + שוליים בטוחים בשני הצדדים)."
+    "⚽ עדכון טוקנים ושרתי צ׳רלטון ספורט 1–4 + תיקון Referer בפרוקסי:",
+    "רועננו כל 4 הטוקנים החיים של צ׳רלטון ספורט 1–4 (2lacasaba.site, תגובה ~850–970ms) ב-channels.json, channels.js, הפלייליסטים ו-stremio/.",
+    "עודכן [relay/worker.js](relay/worker.js) לשליחת Referer: https://hamalsport.tv/ אוטומטית עבור 2lacasaba.site / hamalsport.tv (שבלעדיו השרת מחזיר 404), ועודכן [ai_channel_guardian.py](tools/ai_channel_guardian.py)."
   ],
   "history": [
+    {
+      "version": "4.9.2",
+      "notes": [
+        "⚽ עדכון טוקנים ושרתי צ׳רלטון ספורט 1–4 + תיקון Referer בפרוקסי:",
+        "רועננו כל 4 הטוקנים החיים של צ׳רלטון ספורט 1–4 (2lacasaba.site, תגובה ~850–970ms) ב-channels.json, channels.js, הפלייליסטים ו-stremio/.",
+        "עודכן [relay/worker.js](relay/worker.js) לשליחת Referer: https://hamalsport.tv/ אוטומטית עבור 2lacasaba.site / hamalsport.tv (שבלעדיו השרת מחזיר 404), ועודכן [ai_channel_guardian.py](tools/ai_channel_guardian.py)."
+      ]
+    },
     {
       "version": "4.9.1",
       "notes": [
@@ -212,52 +220,44 @@
         "הוספת 51 שירותי ופורטלי VOD ישירות ללשונית ה-VOD באפליקציית האנדרואיד ([VodScreen.kt](android/app/src/main/kotlin/com/israeltv/plus/ui/screens/VodScreen.kt)) ובמדף ה-VOD בגרסת Web/TV/Desktop ([app.js](app.js)).",
         "סינון לפי קטגוריות (הכל / חינם / OTT ישראלי / ילדים ונוער / קולנוע ודוקו / מורשת ומשפחה / ספורט / בינלאומי), תגי חינם/מנוי ופתיחה ישירה באפליקציה הרשמית או בדפדפן."
       ]
-    },
-    {
-      "version": "4.8.88",
-      "notes": [
-        "תמיכה מובנית בפורטלי Stalker / MAC (IPTV אישי) באנדרואיד, טלוויזיות ודסקטופ:",
-        "הוספת לקוח Stalker / Ministra Portal (MAG/MAC) גנרי ומאובטח בהגדרות (תחת רשימות M3U ו-IPTV אישיות), המאפשר לכל משתמש להזין מקומית על המכשיר את כתובת הפורטל וכתובת ה-MAC של המנוי האישי שלו.",
-        "חיבור אוטומטי (handshake, טעינת קטגוריות וערוצים, ותמיכה ב-create_link ישירות בנגן המובנה), כולל רענון, הפעלה/השבתה ומחיקה — ללא שמירה או חשיפה של מנויים בקוד האפליקציה."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.1",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-android.apk"
+      "version": "4.9.2",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.1",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.2",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.1",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/com.israeltv.plus_all.ipk",
+      "version": "4.9.2",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.1",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.2",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.1",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.2",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.1",
-      "app": 40901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.2",
+      "app": 40902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.1",
-      "app": 1040901,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.1/IsraelTVPlus-wearos.apk"
+      "version": "4.9.2",
+      "app": 1040902,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.2/IsraelTVPlus-wearos.apk"
     }
   }
 }

@@ -300,7 +300,11 @@ def scan_charlton(channels, iptv_map, changes):
                 ch["fallbackUrls"] = list(new_backups)
                 ch["hamalSlug"] = slug
                 ch["tvnowId"] = tv_id
-                if "2lacasaba" not in new_primary:
+                if "2lacasaba" in new_primary:
+                    ch["webOk"] = False
+                    ch["referer"] = "https://hamalsport.tv/"
+                    ch["origin"] = "https://hamalsport.tv"
+                else:
                     ch["webOk"] = True
                 if old_host != new_host:
                     changes.append(f"{cid}: switched primary {old_host} -> {new_host} ({best_ms}ms)")

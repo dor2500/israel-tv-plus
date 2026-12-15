@@ -103,6 +103,9 @@ function upstreamHeadersFor(url, req) {
   } else if (host.includes('now14') || host.includes('ch14')) {
     headers.Origin = 'https://www.now14.co.il';
     headers.Referer = 'https://www.now14.co.il/';
+  } else if (host.includes('2lacasaba') || host.includes('hamalsport')) {
+    headers.Origin = 'https://hamalsport.tv';
+    headers.Referer = 'https://hamalsport.tv/';
   }
   return headers;
 }
