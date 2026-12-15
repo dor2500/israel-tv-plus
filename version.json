@@ -1,15 +1,21 @@
 {
-  "version": "4.9.6",
-  "code": 202612152048,
-  "app": 40906,
+  "version": "4.9.7",
+  "code": 202612152054,
+  "app": 40907,
   "shell": 3,
   "date": "2026-12-15",
   "notes": [
-    "📺 אימות מלא של צ׳רלטון ספורט 1–4 על טלוויזיית LG (1280x720 חי ב-127.0.0.1:48123):",
-    "הוסר \"trustLevel\": \"netcast\" מ-[appinfo.json](appinfo.json) והוסף \"requiredACG\": [] כך ש-PalmServiceBridge ושירות ה-Proxy של com.israeltv.plus.service עולים אוטומטית על webOS 26.",
-    "אומת בזמן אמת דרך DevTools על הטלוויזיה (192.168.1.5): luna://com.israeltv.plus.service/start פועל, מביא טוקן חי מ-hamalsport.tv ומזרים #EXTM3U ב-1280x720."
+    "📺 שמירת שירות ה-Proxy של LG webOS חי ברצף (subscribe: true + Keepalive):",
+    "תיקון שגורם ל-webOS לא לסגור את com.israeltv.plus.service אחרי 5 שניות של חוסר פעילות: האפליקציה מחזיקה מנוי פתוח (subscribe: true) עם Heartbeat כל 15 שניות והדלקה אוטומטית מחדש במקרה צורך, כך שצ׳רלטון ספורט 1–4 מנגנים ברצף על הטלוויזיה."
   ],
   "history": [
+    {
+      "version": "4.9.7",
+      "notes": [
+        "📺 שמירת שירות ה-Proxy של LG webOS חי ברצף (subscribe: true + Keepalive):",
+        "תיקון שגורם ל-webOS לא לסגור את com.israeltv.plus.service אחרי 5 שניות של חוסר פעילות: האפליקציה מחזיקה מנוי פתוח (subscribe: true) עם Heartbeat כל 15 שניות והדלקה אוטומטית מחדש במקרה צורך, כך שצ׳רלטון ספורט 1–4 מנגנים ברצף על הטלוויזיה."
+      ]
+    },
     {
       "version": "4.9.6",
       "notes": [
@@ -210,52 +216,44 @@
       "notes": [
         "🚀 משגר \"חוויות מיוחדות · מעבדת העתיד\" ישירות במסך הבית ובסרגל ה-TV: 4 מצבי חוויה אינטראקטיביים במסך מלא שלא קיימים באף אפליקציית טלוויזיה רגילה (במובייל Android Compose ובטלוויזיה/ווב/דסקטופ):"
       ]
-    },
-    {
-      "version": "4.8.93",
-      "notes": [
-        "⚽ תיקון מלא לערוצי ספורט 1–4 (צ׳רלטון): הוחלפו כל שרתי הגיבוי השבורים בשרתי שידור חיים ומאומתים (osoyz0xv.ottclub.xyz כשרת ראשי מהיר בפורמט MPEG-TS תקני + גיבוי 2lacasaba), תוקן באג חילוץ הקישורים ב-Channels.kt ותוקנה העברת כותרות Referer/Origin לשרתי הווידאו ב-PlayerScreen.kt.",
-        "🇮🇱 נוספו 84 ערוצי טלוויזיה ישראליים חיים ומאומתים (סה״כ 489 ערוצים!): כולל ערוצי *HOT 3, HOT HBO, HOT סינמה 1–5, HOT קולנוע ישראלי, HOT דרמה, HOT זון, HOT קומדי, HOT בידור ישראלי, HOT 8*, ערוצי *yes קולנוע ישראלי, yes TV דרמה/אקשן, yes קולנוע אקשן/קומדיה/דרמה/ילדים, yes דוקו*, ערוצי ספורט (*ספורט 6 HD*), ערוצי ילדים בעברית (*הופ!, הופ! פלוס, לולי, דיסני ישראל, ניקלודיאון, ניק ג׳וניור, טין ניק, זום ZOOM, WIZ!*), וערוצי לייפסטייל ודוקו ישראליים (*החיים הטובים, בית+, ערוץ האוכל, ערוץ הבריאות, E! ישראל, דיסקברי, נשיונל ג׳יאוגרפיק, ההיסטוריה, הים תיכוני, ויוה פרימיום, i24NEWS*).",
-        "✨ 5 אופציות מיוחדות חדשות בנגן (במובייל ובטלוויזיה/ווב):"
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.6",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.6/IsraelTVPlus-android.apk"
+      "version": "4.9.7",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.6",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.6/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.7",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.6",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.6/com.israeltv.plus_all.ipk",
+      "version": "4.9.7",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.6",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.6/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.7",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.6",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.6/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.7",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.6",
-      "app": 40906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.6/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.7",
+      "app": 40907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.6",
-      "app": 1040906,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.6/IsraelTVPlus-wearos.apk"
+      "version": "4.9.7",
+      "app": 1040907,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-wearos.apk"
     }
   }
 }

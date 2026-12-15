@@ -1,3 +1,7 @@
+## 4.9.7
+- **📺 שמירת שירות ה-Proxy של LG webOS חי ברצף (`subscribe: true` + Keepalive):**
+  - תיקון שגורם ל-webOS לא לסגור את `com.israeltv.plus.service` אחרי 5 שניות של חוסר פעילות: האפליקציה מחזיקה מנוי פתוח (`subscribe: true`) עם Heartbeat כל 15 שניות והדלקה אוטומטית מחדש במקרה צורך, כך שצ׳רלטון ספורט 1–4 מנגנים ברצף על הטלוויזיה.
+
 ## 4.9.6
 - **📺 אימות מלא של צ׳רלטון ספורט 1–4 על טלוויזיית LG (`1280x720` חי ב-`127.0.0.1:48123`):**
   - הוסר `"trustLevel": "netcast"` מ-[appinfo.json](appinfo.json) והוסף `"requiredACG": []` כך ש-`PalmServiceBridge` ושירות ה-Proxy של `com.israeltv.plus.service` עולים אוטומטית על webOS 26.

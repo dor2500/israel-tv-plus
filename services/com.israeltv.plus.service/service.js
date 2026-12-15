@@ -128,13 +128,21 @@ function startProxy() {
   return PORT;
 }
 
+var subTimer = null;
 service.register('start', function (message) {
   try {
     var port = startProxy();
-    message.respond({ returnValue: true, port: port });
+    message.respond({ returnValue: true, port: port, subscribed: !!message.isSubscription });
+    if (message.isSubscription && !subTimer) {
+      subTimer = setInterval(function () {
+        try { message.respond({ returnValue: true, port: port, alive: true }); } catch (e) { }
+      }, 15000);
+    }
   } catch (e) {
     message.respond({ returnValue: false, errorText: String(e) });
   }
+}, function () {
+  if (subTimer) { clearInterval(subTimer); subTimer = null; }
 });
 
 service.register('ping', function (message) {

@@ -4295,19 +4295,26 @@
 
   // Dynamic Charlton / HamalSport direct HLS token resolver (90-min tokens refreshed live)
   var webosRelayUrl = '';
-  (function initWebosRelay() {
-    if (PLATFORM !== 'webos' || typeof PalmServiceBridge === 'undefined') return;
+  var webosRelayBridge = null;
+  function ensureWebosRelay(cb) {
+    if (PLATFORM !== 'webos' || typeof PalmServiceBridge === 'undefined') { if (cb) cb(''); return; }
     try {
-      var br = new PalmServiceBridge();
-      br.onservicecallback = function (msg) {
+      webosRelayBridge = new PalmServiceBridge();
+      var done = false;
+      webosRelayBridge.onservicecallback = function (msg) {
         try {
           var res = JSON.parse(msg || '{}');
-          if (res && res.returnValue && res.port) webosRelayUrl = 'http://127.0.0.1:' + res.port;
+          if (res && res.returnValue && res.port) {
+            webosRelayUrl = 'http://127.0.0.1:' + res.port;
+            if (!done && cb) { done = true; cb(webosRelayUrl); }
+          }
         } catch (e) { }
       };
-      br.call('luna://com.israeltv.plus.service/start', '{}');
-    } catch (e) { }
-  })();
+      webosRelayBridge.call('luna://com.israeltv.plus.service/start', '{"subscribe":true}');
+      if (cb) setTimeout(function () { if (!done) { done = true; cb(webosRelayUrl || 'http://127.0.0.1:48123'); } }, 2500);
+    } catch (e) { if (cb) cb(''); }
+  }
+  ensureWebosRelay();
 
   var hamalTokenCache = {};
   function resolveHamalUrl(ch, rawUrl, okCb, errCb) {
@@ -4319,28 +4326,35 @@
       return;
     }
     if (PLATFORM === 'webos') {
-      var relayBase = webosRelayUrl || 'http://127.0.0.1:48123';
-      try {
-        var rx = new XMLHttpRequest();
-        rx.open('GET', relayBase + '/charlton?slug=' + encodeURIComponent(slug), true);
-        rx.timeout = 8000;
-        rx.onload = function () {
-          try {
-            var rj = JSON.parse(rx.responseText || '{}');
-            if (rj && rj.ok && rj.url) {
-              hamalTokenCache[slug] = { url: rj.url, ts: Date.now() };
-              okCb(rj.url);
-              return;
-            }
-          } catch (e) { }
+      var fetchViaRelay = function (relayBase) {
+        try {
+          var rx = new XMLHttpRequest();
+          rx.open('GET', relayBase + '/charlton?slug=' + encodeURIComponent(slug), true);
+          rx.timeout = 8000;
+          rx.onload = function () {
+            try {
+              var rj = JSON.parse(rx.responseText || '{}');
+              if (rj && rj.ok && rj.url) {
+                hamalTokenCache[slug] = { url: rj.url, ts: Date.now() };
+                okCb(rj.url);
+                return;
+              }
+            } catch (e) { }
+            okCb(rawUrl ? (relayBase + '/hls?u=' + encodeURIComponent(rawUrl)) : rawUrl);
+          };
+          rx.onerror = rx.ontimeout = function () {
+            ensureWebosRelay(function (b2) {
+              okCb(rawUrl ? ((b2 || relayBase) + '/hls?u=' + encodeURIComponent(rawUrl)) : rawUrl);
+            });
+          };
+          rx.send();
+        } catch (e) {
           okCb(rawUrl ? (relayBase + '/hls?u=' + encodeURIComponent(rawUrl)) : rawUrl);
-        };
-        rx.onerror = rx.ontimeout = function () {
-          okCb(rawUrl ? (relayBase + '/hls?u=' + encodeURIComponent(rawUrl)) : rawUrl);
-        };
-        rx.send();
-        return;
-      } catch (e) { }
+        }
+      };
+      if (webosRelayUrl) fetchViaRelay(webosRelayUrl);
+      else ensureWebosRelay(function (b) { fetchViaRelay(b || 'http://127.0.0.1:48123'); });
+      return;
     }
     var fallback = function () {
       if (rawUrl) okCb(rawUrl.replace('mono.css', 'index.m3u8'));
