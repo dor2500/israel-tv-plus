@@ -152,9 +152,20 @@ def with_ticket(url, auth):
     return url + ("&" if "?" in url else "?") + unquote(found.group(1))
 
 
-def answers(url):
+def stream_headers(url, ch=None):
+    headers = {"User-Agent": USER_AGENT}
+    ref = (ch or {}).get("referer", "")
+    if not ref and ("2lacasaba" in url.lower() or "hamalsport" in url.lower() or "hepbettv" in url.lower()):
+        ref = "https://hamalsport.tv/"
+    if ref:
+        headers["Referer"] = ref
+        headers["Origin"] = (ch or {}).get("origin") or ref.rstrip("/")
+    return headers
+
+
+def answers(url, ch=None):
     try:
-        with urlopen(Request(url, headers={"User-Agent": USER_AGENT}), timeout=PROBE_TIMEOUT) as r:
+        with urlopen(Request(url, headers=stream_headers(url, ch)), timeout=PROBE_TIMEOUT) as r:
             r.read(1)
         return True
     except HTTPError as e:
@@ -176,7 +187,7 @@ def resolve(ch):
             playable = with_ticket(url, ch.get("auth", ""))
         except (OSError, ValueError):
             continue
-        if answers(playable):
+        if answers(playable, ch):
             return playable
     return None
 
@@ -188,7 +199,8 @@ def play(channels, channel_id):
         xbmcgui.Dialog().notification("ישראל TV+", "שידור לא זמין", xbmcgui.NOTIFICATION_WARNING)
         xbmcplugin.setResolvedUrl(HANDLE, False, xbmcgui.ListItem())
         return
-    li = xbmcgui.ListItem(ch.get("name", ""), path=url + "|User-Agent=" + quote(USER_AGENT))
+    hdr_str = "&".join("%s=%s" % (k, quote(v, safe="")) for k, v in stream_headers(url, ch).items())
+    li = xbmcgui.ListItem(ch.get("name", ""), path=url + "|" + hdr_str)
     if ".m3u8" in url.lower():
         li.setMimeType("application/vnd.apple.mpegurl")
         li.setContentLookup(False)

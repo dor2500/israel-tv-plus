@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-15T20:05:37.897517+00:00",
-  "total": 555,
-  "healthy": 550,
+  "updatedAt": "2026-12-15T21:59:17.515416+00:00",
+  "total": 612,
+  "healthy": 608,
   "promoted": 0,
-  "failed": 5,
-  "uptimePct": 99.1,
+  "failed": 4,
+  "uptimePct": 99.3,
   "probeLayers": [
     "Connectivity (DNS/TLS/HTTP)",
     "HLS Continuity & Anti-HTML",
@@ -12,29 +12,24 @@
   ],
   "failedChannels": [
     {
-      "id": "nicktoons_pluto_hd",
-      "name": "NickToons Pluto TV HD (ניקטונס)",
-      "err": "TIMEOUT"
+      "id": "clubbing_tv_uk",
+      "name": "מוזיקה אלקטרונית (Clubbing TV)",
+      "err": "IncompleteRead(138 bytes read)"
     },
     {
-      "id": "pluto_70s_cinema",
-      "name": "70s Cinema (קולנוע שנות ה-70)",
-      "err": "TIMEOUT"
+      "id": "cars_tv_hd",
+      "name": "מכוניות על (Cars.TV)",
+      "err": "IncompleteRead(141 bytes read)"
     },
     {
-      "id": "pluto_anime_movies",
-      "name": "סרטי אנימה (Pluto Anime Movies)",
-      "err": "TIMEOUT"
+      "id": "world_au_abc_tv_act",
+      "name": "ABC TV ACT (אוסטרליה)",
+      "err": "IncompleteRead(59638 bytes read)"
     },
     {
-      "id": "csi_ny_247",
-      "name": "זירת הפשע ניו יורק (CSI: NY)",
-      "err": "TIMEOUT"
-    },
-    {
-      "id": "world_fr_africa_24_sport",
-      "name": "Africa 24 Sport (צרפת)",
-      "err": "TIMEOUT"
+      "id": "world_au_abc_tv_vic",
+      "name": "ABC TV VIC (אוסטרליה)",
+      "err": "IncompleteRead(59638 bytes read)"
     }
   ],
   "charlton": {
@@ -42,7 +37,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 901,
+      "latencyMs": 918,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -55,7 +50,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 914,
+      "latencyMs": 873,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -68,7 +63,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 932,
+      "latencyMs": 876,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -81,7 +76,7 @@
       "live": true,
       "state": "ONLINE",
       "primaryHost": "2lacasaba.site",
-      "latencyMs": 860,
+      "latencyMs": 830,
       "liveServers": 1,
       "layers": {
         "connectivity": "OK",
@@ -93,279 +88,72 @@
   },
   "incidents": [
     {
+      "id": "clubbing_tv_uk",
+      "name": "מוזיקה אלקטרונית (Clubbing TV)",
+      "state": "OPEN",
+      "reason": "IncompleteRead(138 bytes read)",
+      "openedAt": "2026-12-15T21:59:17.515416+00:00"
+    },
+    {
+      "id": "cars_tv_hd",
+      "name": "מכוניות על (Cars.TV)",
+      "state": "OPEN",
+      "reason": "IncompleteRead(141 bytes read)",
+      "openedAt": "2026-12-15T21:59:17.515416+00:00"
+    },
+    {
+      "id": "world_au_abc_tv_act",
+      "name": "ABC TV ACT (אוסטרליה)",
+      "state": "OPEN",
+      "reason": "IncompleteRead(59638 bytes read)",
+      "openedAt": "2026-12-15T21:59:17.515416+00:00"
+    },
+    {
+      "id": "world_au_abc_tv_vic",
+      "name": "ABC TV VIC (אוסטרליה)",
+      "state": "OPEN",
+      "reason": "IncompleteRead(59638 bytes read)",
+      "openedAt": "2026-12-15T21:59:17.515416+00:00"
+    },
+    {
       "id": "nicktoons_pluto_hd",
       "name": "NickToons Pluto TV HD (ניקטונס)",
-      "state": "OPEN",
+      "state": "RESOLVED",
       "reason": "TIMEOUT",
-      "openedAt": "2026-12-15T20:05:37.897517+00:00"
+      "openedAt": "2026-12-15T20:05:37.897517+00:00",
+      "resolvedAt": "2026-12-15T21:59:17.515416+00:00"
     },
     {
       "id": "pluto_70s_cinema",
       "name": "70s Cinema (קולנוע שנות ה-70)",
-      "state": "OPEN",
+      "state": "RESOLVED",
       "reason": "TIMEOUT",
-      "openedAt": "2026-12-15T20:05:37.897517+00:00"
+      "openedAt": "2026-12-15T20:05:37.897517+00:00",
+      "resolvedAt": "2026-12-15T21:59:17.515416+00:00"
     },
     {
       "id": "pluto_anime_movies",
       "name": "סרטי אנימה (Pluto Anime Movies)",
-      "state": "OPEN",
+      "state": "RESOLVED",
       "reason": "TIMEOUT",
-      "openedAt": "2026-12-15T20:05:37.897517+00:00"
+      "openedAt": "2026-12-15T20:05:37.897517+00:00",
+      "resolvedAt": "2026-12-15T21:59:17.515416+00:00"
     },
     {
       "id": "csi_ny_247",
       "name": "זירת הפשע ניו יורק (CSI: NY)",
-      "state": "OPEN",
+      "state": "RESOLVED",
       "reason": "TIMEOUT",
-      "openedAt": "2026-12-15T20:05:37.897517+00:00"
+      "openedAt": "2026-12-15T20:05:37.897517+00:00",
+      "resolvedAt": "2026-12-15T21:59:17.515416+00:00"
     },
     {
       "id": "world_fr_africa_24_sport",
       "name": "Africa 24 Sport (צרפת)",
-      "state": "OPEN",
-      "reason": "TIMEOUT",
-      "openedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "dancing_stars_il",
-      "name": "ערוץ רוקדים עם כוכבים 24/7 HD",
-      "state": "RESOLVED",
-      "reason": "INVALID_PLAYLIST",
-      "openedAt": "2026-12-03T18:13:17.614957+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "redbull_tv_sports_fhd",
-      "name": "Red Bull TV Extreme Sports FHD",
-      "state": "RESOLVED",
-      "reason": "HTTP_404",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "cooking_panda_hd",
-      "name": "Cooking Panda HD – מתכונים ובישול",
-      "state": "RESOLVED",
-      "reason": "INVALID_PLAYLIST_HTTP_200",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "aviv_media",
-      "name": "AvivMedia טראנס",
       "state": "RESOLVED",
       "reason": "TIMEOUT",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "disney_channel_global",
-      "name": "Disney Channel Global HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 441: status code 441",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "nasa_tv_plus",
-      "name": "NASA+ Live – חלל בשידור חי",
-      "state": "RESOLVED",
-      "reason": "HTTP_404",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "world_in_6_tv_telugu",
-      "name": "6 TV Telugu (הודו)",
-      "state": "RESOLVED",
-      "reason": "HTTP_404",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "world_fr_20_minutes_tv",
-      "name": "20 Minutes TV (צרפת)",
-      "state": "RESOLVED",
-      "reason": "DNS_ERROR",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "world_de_adria_music_television",
-      "name": "Adria Music Television (גרמניה)",
-      "state": "RESOLVED",
-      "reason": "HTTP_403",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "hot_bidur",
-      "name": "HOT בידור ישראלי HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "hot_reality",
-      "name": "HOT ריאל HD (HOT Real)",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "gameshow_channel_il",
-      "name": "ערוץ השעשועונים והמשחקים HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "yes_docu",
-      "name": "yes דוקו HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "hot_8",
-      "name": "HOT 8 מדע ודוקו HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "home_plus_il",
-      "name": "ערוץ בית+ Home Plus HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "health_channel_il",
-      "name": "ערוץ הבריאות HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "e_entertainment_il",
-      "name": "ערוץ הבידור E! ישראל HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "cbs_reality_il",
-      "name": "ערוץ הריאליטי HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "humor_channel_il",
-      "name": "ערוץ ההומור והצחוק HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "hot_mind",
-      "name": "HOT מיינד דוקו והעשרה HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "hop_kids_israel",
-      "name": "ערוץ הופ! ילדים בעברית HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "luli_tv_il",
-      "name": "ערוץ לולי לפעוטות בעברית HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "disney_channel_il",
-      "name": "ערוץ דיסני ישראל HD (Disney Channel)",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "nickelodeon_il",
-      "name": "ערוץ ניקלודיאון ישראל HD (Nickelodeon)",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "nick_jr_il",
-      "name": "ערוץ ניק ג'וניור ישראל HD (Nick Jr.)",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "teennick_il",
-      "name": "ערוץ טין ניק ישראל HD (TeenNick)",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "zoom_kids",
-      "name": "ערוץ זום ZOOM ילדים ונוער HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "yes_movies_kids_il",
-      "name": "yes קולנוע ילדים FHD (yes Movies Kids)",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "hot_cinema_family_il",
-      "name": "HOT סינמה פמילי HD (סרטי ילדים ומשפחה)",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
-    },
-    {
-      "id": "wiz_kids_il",
-      "name": "ערוץ WIZ! לילדים ונוער HD",
-      "state": "RESOLVED",
-      "reason": "HTTP Error 401: Unauthorized",
-      "openedAt": "2026-12-15T19:54:29.331686+00:00",
-      "resolvedAt": "2026-12-15T20:05:37.897517+00:00"
+      "openedAt": "2026-12-15T20:05:37.897517+00:00",
+      "resolvedAt": "2026-12-15T21:59:17.515416+00:00"
     }
   ],
   "history": [
@@ -458,12 +246,18 @@
       "healthy": 550,
       "failed": 5,
       "uptimePct": 99.1
+    },
+    {
+      "at": "2026-12-15T21:59:17.515416+00:00",
+      "healthy": 608,
+      "failed": 4,
+      "uptimePct": 99.3
     }
   ],
   "changes": [
-    "://sport1_israel: refreshed token on 2lacasaba.site (901ms)",
-    "://sport2_israel: refreshed token on 2lacasaba.site (914ms)",
-    "://sport3_israel: refreshed token on 2lacasaba.site (932ms)",
-    "://sport4_israel: refreshed token on 2lacasaba.site (860ms)"
+    "://sport1_israel: refreshed token on 2lacasaba.site (918ms)",
+    "://sport2_israel: refreshed token on 2lacasaba.site (873ms)",
+    "://sport3_israel: refreshed token on 2lacasaba.site (876ms)",
+    "://sport4_israel: refreshed token on 2lacasaba.site (830ms)"
   ]
 }

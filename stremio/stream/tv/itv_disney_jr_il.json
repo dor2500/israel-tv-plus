@@ -5,8 +5,8 @@
       "title": "ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)\n📡 88.212.15.50\n⚠️ ממסר צד שלישי",
       "url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8",
       "behaviorHints": {
-        "notWebReady": true,
-        "bingeGroup": "itv-live"
+        "bingeGroup": "itv-live",
+        "notWebReady": true
       }
     }
   ]

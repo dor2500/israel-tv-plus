@@ -699,12 +699,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport1.il",
     "hamalSlug": "yes-1",
-    "url": "https://2lacasaba.site/yessport1/index.m3u8?token=23c7537bc36974ac7e8130aab973e0b154e46756&expires=1797370431",
+    "url": "https://2lacasaba.site/yessport1/index.m3u8?token=a3e626b772bc92d4cd6366899cf3feef538d8520&expires=1797377276",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwMzI0ODl9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4Nzc0NjN9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwMzI0ODl9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4Nzc0NjN9"
     ],
     "webOk": false,
     "src": {
@@ -733,12 +733,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport2.il",
     "hamalSlug": "yes-2",
-    "url": "https://2lacasaba.site/yessport2/index.m3u8?token=59b98d590a936de6e4873c1aa93d1ea45debb121&expires=1797370443",
+    "url": "https://2lacasaba.site/yessport2/index.m3u8?token=3719dd15d952518edef15b655231973f3ca6d1b2&expires=1797377288",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwNDM5MTZ9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4ODkyMDV9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwNDM5MTZ9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4ODkyMDV9"
     ],
     "webOk": false,
     "src": {
@@ -767,12 +767,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport3.il",
     "hamalSlug": "yes-3",
-    "url": "https://2lacasaba.site/yessport3/index.m3u8?token=d4b6d7d93c7ca8234d1b2727ff3a1e89ac517bce&expires=1797370454",
+    "url": "https://2lacasaba.site/yessport3/index.m3u8?token=bab605aabd6136bd1044f2ac83acb9db7ce7f055&expires=1797377299",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwNTUzNjN9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDA0NDF9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwNTUzNjN9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDA0NDF9"
     ],
     "webOk": false,
     "src": {
@@ -801,12 +801,12 @@
     "countryHe": "ישראל",
     "iptv": "Sport4.il",
     "hamalSlug": "yes-4",
-    "url": "https://2lacasaba.site/yessport4/index.m3u8?token=23c153c13219ac28d4bbec22c82f8bde6e46954d&expires=1797370466",
+    "url": "https://2lacasaba.site/yessport4/index.m3u8?token=eb34ebcc97a29d59d55d97605c5934d29999f11f&expires=1797377304",
     "fallbackUrls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwNjY4MzR9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDU0NDF9"
     ],
     "backups": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNjUwNjY4MzR9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDU0NDF9"
     ],
     "webOk": false,
     "src": {

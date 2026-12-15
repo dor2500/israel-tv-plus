@@ -1,14 +1,25 @@
 {
-  "version": "4.9.7",
-  "code": 202612152054,
-  "app": 40907,
+  "version": "4.9.8",
+  "code": 202612152159,
+  "app": 40908,
   "shell": 3,
   "date": "2026-12-15",
   "notes": [
-    "📺 שמירת שירות ה-Proxy של LG webOS חי ברצף (subscribe: true + Keepalive):",
-    "תיקון שגורם ל-webOS לא לסגור את com.israeltv.plus.service אחרי 5 שניות של חוסר פעילות: האפליקציה מחזיקה מנוי פתוח (subscribe: true) עם Heartbeat כל 15 שניות והדלקה אוטומטית מחדש במקרה צורך, כך שצ׳רלטון ספורט 1–4 מנגנים ברצף על הטלוויזיה."
+    "🌐 התאמת שרת צ׳רלטון (2lacasaba.site + Referer: https://hamalsport.tv/) לכל הפלטפורמות:",
+    "Kodi (plugin.video.israeltvplus): הוספת כותרות Referer ו-Origin של hamalsport.tv הן בשלב בדיקת הזמינות (answers) והן בשלב הניגון (|User-Agent=...&Referer=...&Origin=...), כדי שערוצי צ׳רלטון 1–4 יעבדו גם ב-Kodi.",
+    "Stremio (tools/make_stremio.py): הוספת proxyHeaders.request (Referer + Origin) ו-notWebReady: true לערוצים הדורשים הפניה (כגון צ׳רלטון ספורט 1–4), כך שיפעלו תקין באפליקציית Stremio במחשב ובטלפון.",
+    "סנכרון ואימות מלא: סנכרון טוקנים חיים מ-hamalsport.tv ובניית כל חבילות ההפצה (Windows, Android, Android TV, Wear OS, LG webOS IPK, Samsung Tizen, Kodi, Stremio, Linux, macOS)."
   ],
   "history": [
+    {
+      "version": "4.9.8",
+      "notes": [
+        "🌐 התאמת שרת צ׳רלטון (2lacasaba.site + Referer: https://hamalsport.tv/) לכל הפלטפורמות:",
+        "Kodi (plugin.video.israeltvplus): הוספת כותרות Referer ו-Origin של hamalsport.tv הן בשלב בדיקת הזמינות (answers) והן בשלב הניגון (|User-Agent=...&Referer=...&Origin=...), כדי שערוצי צ׳רלטון 1–4 יעבדו גם ב-Kodi.",
+        "Stremio (tools/make_stremio.py): הוספת proxyHeaders.request (Referer + Origin) ו-notWebReady: true לערוצים הדורשים הפניה (כגון צ׳רלטון ספורט 1–4), כך שיפעלו תקין באפליקציית Stremio במחשב ובטלפון.",
+        "סנכרון ואימות מלא: סנכרון טוקנים חיים מ-hamalsport.tv ובניית כל חבילות ההפצה (Windows, Android, Android TV, Wear OS, LG webOS IPK, Samsung Tizen, Kodi, Stremio, Linux, macOS)."
+      ]
+    },
     {
       "version": "4.9.7",
       "notes": [
@@ -210,50 +221,44 @@
         "📳 נענע לזפזופ (Shake-to-Zap במובייל): שימוש בחיישן התאוצה (Accelerometer) של הטלפון — נענעו את המכשיר בזמן צפייה למעבר מיידי לערוץ מפתיע עם פידבק רטט!",
         "🛡️ בקרת איכות וליטוש מקצה לקצה: נוסף מנגנון Failover אוטומטי לשרתי גיבוי והעברת כותרות צ׳רלטון גם בתוך פיד הרילס וקיר החמ״ל 2×2, תוקנה תמיכת שלט טלוויזיה מלאה (BACK/חיצים/OK) בכל מסכי החוויות, וסונכרן משגר החוויות גם לממשק Nuvio."
       ]
-    },
-    {
-      "version": "4.8.94",
-      "notes": [
-        "🚀 משגר \"חוויות מיוחדות · מעבדת העתיד\" ישירות במסך הבית ובסרגל ה-TV: 4 מצבי חוויה אינטראקטיביים במסך מלא שלא קיימים באף אפליקציית טלוויזיה רגילה (במובייל Android Compose ובטלוויזיה/ווב/דסקטופ):"
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.7",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-android.apk"
+      "version": "4.9.8",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.7",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.8",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.7",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/com.israeltv.plus_all.ipk",
+      "version": "4.9.8",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.7",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.8",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.7",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.8",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.7",
-      "app": 40907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.8",
+      "app": 40908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.7",
-      "app": 1040907,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.7/IsraelTVPlus-wearos.apk"
+      "version": "4.9.8",
+      "app": 1040908,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-wearos.apk"
     }
   }
 }

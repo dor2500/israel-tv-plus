@@ -171,11 +171,22 @@ def main():
             else:
                 title = f"{c['name']}\n📡 {src.get('by', '')}\n{KIND.get(src.get('kind'), '')}"
                 http = c["url"].startswith("http:")
+                hints = {"bingeGroup": "itv-live"}
+                if http or c.get("webOk") is False or c.get("referer"):
+                    hints["notWebReady"] = True
+                if c.get("referer"):
+                    ref = c["referer"]
+                    hints["proxyHeaders"] = {
+                        "request": {
+                            "Referer": ref,
+                            "Origin": c.get("origin") or ref.rstrip("/"),
+                        }
+                    }
                 streams.append({
                     "name": "ישראל TV+\n[FHD ראשי]",
                     "title": title,
                     "url": c["url"],
-                    "behaviorHints": {"notWebReady": True, "bingeGroup": "itv-live"} if http or c.get("webOk") is False else {"bingeGroup": "itv-live"}
+                    "behaviorHints": hints,
                 })
                 # Backup server stream
                 if c.get("subsUrl"):

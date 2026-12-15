@@ -1,3 +1,9 @@
+## 4.9.8
+- **🌐 התאמת שרת צ׳רלטון (`2lacasaba.site` + `Referer: https://hamalsport.tv/`) לכל הפלטפורמות:**
+  - **Kodi (`plugin.video.israeltvplus`):** הוספת כותרות `Referer` ו-`Origin` של `hamalsport.tv` הן בשלב בדיקת הזמינות (`answers`) והן בשלב הניגון (`|User-Agent=...&Referer=...&Origin=...`), כדי שערוצי צ׳רלטון 1–4 יעבדו גם ב-Kodi.
+  - **Stremio (`tools/make_stremio.py`):** הוספת `proxyHeaders.request` (`Referer` + `Origin`) ו-`notWebReady: true` לערוצים הדורשים הפניה (כגון צ׳רלטון ספורט 1–4), כך שיפעלו תקין באפליקציית Stremio במחשב ובטלפון.
+  - **סנכרון ואימות מלא:** סנכרון טוקנים חיים מ-`hamalsport.tv` ובניית כל חבילות ההפצה (Windows, Android, Android TV, Wear OS, LG webOS IPK, Samsung Tizen, Kodi, Stremio, Linux, macOS).
+
 ## 4.9.7
 - **📺 שמירת שירות ה-Proxy של LG webOS חי ברצף (`subscribe: true` + Keepalive):**
   - תיקון שגורם ל-webOS לא לסגור את `com.israeltv.plus.service` אחרי 5 שניות של חוסר פעילות: האפליקציה מחזיקה מנוי פתוח (`subscribe: true`) עם Heartbeat כל 15 שניות והדלקה אוטומטית מחדש במקרה צורך, כך שצ׳רלטון ספורט 1–4 מנגנים ברצף על הטלוויזיה.
