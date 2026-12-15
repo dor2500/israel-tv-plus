@@ -179,6 +179,18 @@
         "מוזיקה",
         "עולמי"
       ]
+    },
+    {
+      "id": "itv_patefona_tv_il",
+      "type": "tv",
+      "name": "812. ערוץ פטפונה TV (Patefona)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "ערוץ מוזיקה ותרבות מישראל בשידור חי.\n\n📡 מקור השידור: tv.patefona.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "מוזיקה",
+        "ישראל"
+      ]
     }
   ]
 }

@@ -239,6 +239,114 @@
         "סרטים וסדרות",
         "ישראל"
       ]
+    },
+    {
+      "id": "itv_freetv_feel_good_il",
+      "type": "tv",
+      "name": "803. ערוץ סרטי Feel Good HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי קולנוע קלילים ומעודדים 24/7 ב-FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_freetv_movies_10_il",
+      "type": "tv",
+      "name": "804. ערוץ סרטי 10 Stars HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי קולנוע מובילים בערוץ 10 Stars של FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_freetv_movies_action_il",
+      "type": "tv",
+      "name": "805. ערוץ סרטי אקשן FreeTV HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי פעולה ואקשן ללא הפסקה בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_freetv_movies_comedy_il",
+      "type": "tv",
+      "name": "806. ערוץ סרטי קומדיה FreeTV HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי קומדיה וצחוק 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_freetv_movies_drama_il",
+      "type": "tv",
+      "name": "807. ערוץ סרטי דרמה FreeTV HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי דרמה מרגשים ואיכותיים 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_freetv_movies_family_il",
+      "type": "tv",
+      "name": "808. ערוץ סרטי משפחה FreeTV HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי משפחה והרפתקאות לכל הגילאים בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_freetv_movies_romance_il",
+      "type": "tv",
+      "name": "809. ערוץ סרטי רומנטיקה FreeTV HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי אהבה ורומנטיקה 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_freetv_movies_thriller_il",
+      "type": "tv",
+      "name": "810. ערוץ סרטי מתח FreeTV HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "סרטי מתח ומסתורין 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_vamos_telenovelas_il",
+      "type": "tv",
+      "name": "811. ערוץ ואמוס טלנובלות HD (Vamos)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הטלנובלות והדרמות הלטיניות ואמוס בשידור חי.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
     }
   ]
 }

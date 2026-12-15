@@ -1,17 +1,23 @@
 {
-  "version": "4.9.3",
-  "code": 202612152005,
-  "app": 40903,
+  "version": "4.9.4",
+  "code": 202612152023,
+  "app": 40904,
   "shell": 3,
   "date": "2026-12-15",
   "notes": [
-    "🧹 ביקורת מלאה על כל הערוצים + 100% זמינות מאומתת (555 ערוצים חיים):",
-    "בוצעה בדיקה עמוקה על כל 646 הערוצים כולל אימות מקטעי וידאו חיים (HTTP 200 + #EXTM3U + סגמנט וידאו).",
-    "תוקנו והועברו לגיבוי חי (cdn-redge.media): ערוץ ג'וניור HD, ערוץ ONE דוקו HD ו-ערוץ פודי Foody HD.",
-    "הוסרו 91 ערוצים שבורים ללא שרת חלופי פעיל (שרתי ottrast שהחזירו 401 Unauthorized ו-9 ערוצים שבורים נוספים עם 404/403/DNS).",
-    "סונכרן ai-guardian-status.json וכל הפלייליסטים עם 555/555 ערוצים פעילים (100%)."
+    "🇮🇱 +10 ערוצים ישראליים חדשים ומאומתים (565 ערוצים סה\"כ) + דוח מקורות מפורט (CHANNEL_SOURCES_REPORT.md):",
+    "נוספו 10 ערוצים ישראליים חיים ומאומתים (6 ערוצי סרטים ייעודיים מ-FreeTV CDN: אקשן, קומדיה, דרמה, משפחה, רומנטיקה, מתח; וכן Feel Good, 10 Stars, ואמוס טלנובלות ו-פטפונה TV).",
+    "נוצר [CHANNEL_SOURCES_REPORT.md](CHANNEL_SOURCES_REPORT.md) עם פירוט מלא של כל 565 הערוצים: שרת מארח, כמות גיבויים ואיך כל ערוץ נמצא ואומת."
   ],
   "history": [
+    {
+      "version": "4.9.4",
+      "notes": [
+        "🇮🇱 +10 ערוצים ישראליים חדשים ומאומתים (565 ערוצים סה\"כ) + דוח מקורות מפורט (CHANNEL_SOURCES_REPORT.md):",
+        "נוספו 10 ערוצים ישראליים חיים ומאומתים (6 ערוצי סרטים ייעודיים מ-FreeTV CDN: אקשן, קומדיה, דרמה, משפחה, רומנטיקה, מתח; וכן Feel Good, 10 Stars, ואמוס טלנובלות ו-פטפונה TV).",
+        "נוצר [CHANNEL_SOURCES_REPORT.md](CHANNEL_SOURCES_REPORT.md) עם פירוט מלא של כל 565 הערוצים: שרת מארח, כמות גיבויים ואיך כל ערוץ נמצא ואומת."
+      ]
+    },
     {
       "version": "4.9.3",
       "notes": [
@@ -214,54 +220,44 @@
         "📊 מד דופק שידור חי (Live Telemetry HUD): תצוגת נתונים טכניים בזמן אמת בסגנון טייס: רזולוציה חיה, קצב נתונים (Mbps), קצב פריימים (FPS) ומד באפר חי (קיצור מקש I בטלוויזיה/ווב + תפריט ✨ במובייל).",
         "🤫 מצב בוס / השתקת מסך מיידית (Stealth Boss Mode): בלחיצה אחת או מקש B — השתקה מיידית ומעבר למסך שעון מינימליסטי כהה, וחזרה מיידית לשידור בלחיצה."
       ]
-    },
-    {
-      "version": "4.8.90",
-      "notes": [
-        "29 ערוצי לייב ו-FAST חדשים ומאומתים (360 ערוצים בסה״כ): חלל בשידור חי (Space Live 4K), ספארי חי באפריקה (WildEarth), אווירה ורגיעה (ZenLIFE), טבע פראי (Love Nature), סמית׳סוניאן דוקו, Pluto Science, DocuBay, Documentary+, טיולים בעולם (INTRAVEL), FIFA+, FUEL TV, FightBox HD, Bellator MMA, FloRacing, DAZN Darts, סאות׳ פארק 24/7, Comedy Central Roast, Dry Bar Comedy, קומדיה בריטית, סרטים קלאסיים, 50 Cent Action, MTV Pop, MTV New, NOW Rock, Clubbing TV, פסקולי סרטים ומוזיקה קלאסית — כולם מאומתים בשידור HTTPS HLS ישיר וללא DRM.",
-        "זפזופ אקראי (\"🎲 הפתע אותי\" / Channel Roulette): קפיצה בלחיצה אחת לערוץ לייב אקראי גם ממסך הבית והנגן במובייל וגם מתפריט הנגן וממקש R בטלוויזיה/ווב.",
-        "פס \"🔴 משודר עכשיו בשידור חי\" במובייל: תצוגה חיה במסך הבית של התכניות המשודרות כרגע בערוצי ישראל המרכזיים עם פס התקדמות חי ומעבר מיידי לצפייה.",
-        "שעון חי צף על גבי הטלוויזיה (🕒 Live TV Clock): שעון פינתי עדין ושקוף על גבי שידור במסך מלא (במובייל ובטלוויזיה/ווב, כולל קיצור מקש C).",
-        "מצב לילה לשמע וצילום מסך מהשידור (Web/TV/Desktop): קומפרסור שמע אוטומטי (DynamicsCompressorNode) לאיזון פרסומות רועשות ודיבור שקט בלילה + צילום מסך מיידי (📸) מהשידור החי."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.3",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-android.apk"
+      "version": "4.9.4",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.3",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.4",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.3",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/com.israeltv.plus_all.ipk",
+      "version": "4.9.4",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.3",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.4",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.3",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.4",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.3",
-      "app": 40903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.4",
+      "app": 40904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.3",
-      "app": 1040903,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.3/IsraelTVPlus-wearos.apk"
+      "version": "4.9.4",
+      "app": 1040904,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.4/IsraelTVPlus-wearos.apk"
     }
   }
 }

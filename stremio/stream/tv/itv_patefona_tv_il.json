@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "ערוץ פטפונה TV (Patefona)\n📡 tv.patefona.com\n⚠️ ממסר צד שלישי",
+      "url": "https://tv.patefona.com/tv/live.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_freetv_movies_romance_il",
+    "type": "tv",
+    "name": "809. ערוץ סרטי רומנטיקה FreeTV HD",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "סרטי אהבה ורומנטיקה 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+    "genres": [
+      "סרטים וסדרות",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

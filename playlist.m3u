@@ -1110,3 +1110,23 @@ https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Korea TV (קוריאה)" tvg-chno="802" tvg-logo="" group-title="ערוצי עולם פופולריים",Korea TV (קוריאה)
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי Feel Good HD" tvg-chno="803" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי Feel Good HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי 10 Stars HD" tvg-chno="804" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי 10 Stars HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי אקשן FreeTV HD" tvg-chno="805" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי אקשן FreeTV HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי קומדיה FreeTV HD" tvg-chno="806" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי קומדיה FreeTV HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי דרמה FreeTV HD" tvg-chno="807" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי דרמה FreeTV HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי משפחה FreeTV HD" tvg-chno="808" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי משפחה FreeTV HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי רומנטיקה FreeTV HD" tvg-chno="809" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי רומנטיקה FreeTV HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ סרטי מתח FreeTV HD" tvg-chno="810" tvg-logo="" group-title="סרטים וסדרות",ערוץ סרטי מתח FreeTV HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ ואמוס טלנובלות HD (Vamos)" tvg-chno="811" tvg-logo="" group-title="סרטים וסדרות",ערוץ ואמוס טלנובלות HD (Vamos)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ פטפונה TV (Patefona)" tvg-chno="812" tvg-logo="" group-title="מוזיקה",ערוץ פטפונה TV (Patefona)
+https://tv.patefona.com/tv/live.m3u8

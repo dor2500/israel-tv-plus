@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_vamos_telenovelas_il",
+    "type": "tv",
+    "name": "811. ערוץ ואמוס טלנובלות HD (Vamos)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "ערוץ הטלנובלות והדרמות הלטיניות ואמוס בשידור חי.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+    "genres": [
+      "סרטים וסדרות",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}
