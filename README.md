@@ -176,3 +176,7 @@ tools/                בנייה ובדיקות
 | חבילות | `tools/build_apk.ps1` · `tools/build_windows.ps1` · `python -I tools/build_ipk.py` · `python -I tools/build_desktop.py` · `tools/build_tizen.ps1` |
 
 קבצי האפליקציה שנכנסים לכל החבילות מפורטים ב-`tools/webfiles.txt`. האתר (GitHub Pages) מתפרסם מענף `master` – כל מיזוג מגיע אוטומטית גם לאפליקציות המותקנות.
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
