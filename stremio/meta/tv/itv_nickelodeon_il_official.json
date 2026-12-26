@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_nickelodeon_il_official",
+    "type": "tv",
+    "name": "80. ניקלודיאון ישראל (רשמי)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nickelodeon_2023_logo.svg",
+    "posterShape": "landscape",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nickelodeon_2023_logo.svg",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nickelodeon_2023_logo.svg",
+    "description": "ערוץ ניקלודיאון ישראל – נפתח ב-NEXT TV / באתר הרשמי nick.co.il\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "אפליקציה",
+    "country": "ישראל"
+  }
+}

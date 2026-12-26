@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_hop_il_official",
+    "type": "tv",
+    "name": "77. ערוץ הופ! (רשמי)",
+    "poster": "https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg",
+    "posterShape": "landscape",
+    "logo": "https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg",
+    "background": "https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg",
+    "description": "ערוץ הופ! לגיל הרך – נפתח ב-NEXT TV / בפורטל הפרקים המלאים hop.co.il\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "אפליקציה",
+    "country": "ישראל"
+  }
+}

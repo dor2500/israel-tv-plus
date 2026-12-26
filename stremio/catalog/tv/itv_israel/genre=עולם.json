@@ -3,7 +3,7 @@
     {
       "id": "itv_space_live_4k",
       "type": "tv",
-      "name": "343. חלל בשידור חי (Space Live 4K)",
+      "name": "352. חלל בשידור חי (Space Live 4K)",
       "poster": "https://static.frequency.com/studio/itv/channels/1224-400x200.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_wildearth_safari",
       "type": "tv",
-      "name": "344. ספארי חי באפריקה (WildEarth)",
+      "name": "353. ספארי חי באפריקה (WildEarth)",
       "poster": "https://i.imgur.com/Vhv5gjN.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_zenlife_ambient",
       "type": "tv",
-      "name": "345. אווירה ורגיעה (ZenLIFE)",
+      "name": "354. אווירה ורגיעה (ZenLIFE)",
       "poster": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_better_life_nature",
       "type": "tv",
-      "name": "346. טבע ונופים (Better Life)",
+      "name": "355. טבע ונופים (Better Life)",
       "poster": "https://i.imgur.com/D8Vuw6I.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_smithsonian_selects",
       "type": "tv",
-      "name": "347. סמית׳סוניאן דוקו (Smithsonian)",
+      "name": "356. סמית׳סוניאן דוקו (Smithsonian)",
       "poster": "https://i.imgur.com/Kt5j8Vr.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_pluto_science",
       "type": "tv",
-      "name": "348. ערוץ המדע (Pluto Science)",
+      "name": "357. ערוץ המדע (Pluto Science)",
       "poster": "https://i.imgur.com/uhunRoU.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_docubay_tv",
       "type": "tv",
-      "name": "349. דוקו עולמי (DocuBay)",
+      "name": "358. דוקו עולמי (DocuBay)",
       "poster": "https://i.imgur.com/OGyeLLR.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_documentary_plus",
       "type": "tv",
-      "name": "350. דוקומנטרי+ (Documentary+)",
+      "name": "359. דוקומנטרי+ (Documentary+)",
       "poster": "https://i.imgur.com/x57klfS.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_intravel_fast",
       "type": "tv",
-      "name": "351. טיולים בעולם (INTRAVEL)",
+      "name": "360. טיולים בעולם (INTRAVEL)",
       "poster": "https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",

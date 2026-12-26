@@ -2958,6 +2958,10 @@
     var VOD_PORTALS = [
       { id: 'vp_kanbox', name: 'כאן BOX / כאן 11 VOD', badge: 'חינם', desc: 'קופה ראשית, מנאייכ, טהרן, המפקדת, היהודים באים ודוקו', url: 'https://www.kan.org.il/lobby/kan-box/' },
       { id: 'vp_kankids', name: 'כאן חינוכית VOD', badge: 'חינם', desc: 'כראמל, ילדי בית העץ, האחיין שלי בנץ ושקשוקה', url: 'https://www.kankids.org.il' },
+      { id: 'vp_hop', name: 'ערוץ הופ! VOD (פרקים ושירים)', badge: 'רשמי', desc: 'סמי הכבאי, מטוסי על, יובל המבולבל ותכני הגיל הרך', url: 'https://hop.co.il' },
+      { id: 'vp_nick_il', name: 'ניקלודיאון ישראל (Nick IL)', badge: 'רשמי', desc: 'בובספוג, הרעשנים, קטעים ופרקים באתר הרשמי', url: 'https://www.nick.co.il' },
+      { id: 'vp_zoom_il', name: 'ערוץ ZOOM / ZOOM TOON', badge: 'רשמי', desc: 'סופר סטרייקה, סדרות אנימציה ונוער באתר הרשמי', url: 'https://www.zoomtv.co.il' },
+      { id: 'vp_luli_il', name: 'ערוץ לולי לפעוטות', badge: 'רשמי', desc: 'שירים ראשונים, משחקים ותכנים לפעוטות', url: 'https://www.luli.tv' },
       { id: 'vp_12plus', name: '12+ (Mako VOD)', badge: 'חינם', desc: 'ארץ נהדרת, סברי מרנן, צומת מילר ודרמות קשת', url: 'https://www.mako.co.il/mako-vod' },
       { id: 'vp_13plus', name: '13+ (רשת 13 VOD)', badge: 'חינם', desc: 'האח הגדול, הישרדות, שנות ה-80/90 והמקור', url: 'https://13tv.co.il' },
       { id: 'vp_now14', name: 'עכשיו 14 VOD', badge: 'חינם', desc: 'הפטריוטים, מהדורות ותוכניות אולפן', url: 'https://www.now14.co.il' },
@@ -9488,12 +9492,6 @@
           dubChoice('delay', 'משך השהיית וידאו', [[6, '6 שניות'], [8, '8 שניות'], [10, '10 שניות'], [12, '12 שניות'], [15, '15 שניות'], [20, '20 שניות']])
         ]).concat([
           action('בדיקת שמע וקול', function () { Dub.unlockAudio(); Dub.testVoice(); }),
-          sep('מתקדם · מנוע תרגום ומפתחות API'),
-          dubChoice('engine', 'מנוע תרגום', (Dub.NO_LOCAL ? [] : [['local', 'ללא מפתח API – זיהוי דיבור מקומי במכשיר']]).concat([
-            ['gemini', 'Google Gemini (מפתח חינמי, דיוק מקסימלי)'], ['openai', 'OpenAI (דיבוב מתקדם)']]),
-            Dub.NO_LOCAL ? 'בטלוויזיה הדיבוב פועל דרך Google Gemini לצורך דיוק מרבי וביצועים מהירים'
-              : 'ללא מפתח הדיבוב פועל מקומית; עם מפתח Gemini התרגום מדויק ומזהה דוברים'),
-          action('חיבור מפתח מהטלפון (סריקת QR)', function () { pairKey(); }, 'הזנת מפתח API בקלות באמצעות סריקת קוד QR מהטלפון הנייד'),
           dubText('geminiKey', 'מפתח Gemini API', 'מפתח חינמי: aistudio.google.com/apikey (נשמר מקומית בלבד)', 'AIza...'),
           dubText('openaiKey', 'מפתח OpenAI API', 'נשמר מקומית במכשיר בלבד', 'sk-...')
         ]) : [info('דיבוב', 'אינו זמין במכשיר זה')]
@@ -10129,6 +10127,23 @@
   }
 
   function openServiceApp(ch) {
+    if (PLATFORM === 'webos') {
+      var targetUrl = ch.site || ch.url;
+      if (ch.webos) {
+        toast('📺 פותח את ' + ch.name + '...');
+        luna('luna://com.webos.applicationManager/launch', { id: ch.webos }, function (r) {
+          if (!r || r.returnValue === false) {
+            luna('luna://com.webos.applicationManager/launch', { id: 'com.webos.app.browser', params: { target: targetUrl } });
+          }
+        });
+        return;
+      }
+      if (targetUrl) {
+        toast('🌐 פותח את ' + ch.name + ' בדפדפן הטלוויזיה...');
+        luna('luna://com.webos.applicationManager/launch', { id: 'com.webos.app.browser', params: { target: targetUrl } });
+        return;
+      }
+    }
     if (PLATFORM === 'android' && window.AndroidApp && window.AndroidApp.openApp) {
       window.AndroidApp.openApp(ch.androidTv || '', ch.android || '', ch.site || ch.url);
       toast('📲 פותח את ' + ch.name + '...');
@@ -10248,291 +10263,576 @@
   }
   window.__itvBack = desktopBack;
 
-  function setupInput() {
-    setupGuide();
-    // mouse Back button (XButton1 = button 3): our own back, and the browser / WebView2 history navigation is cancelled
-    var mouseBackAt = 0;
-    function onMouseBack(e) {
-      if (e.button !== 3) return;
-      if (e.preventDefault) e.preventDefault();
-      if (e.stopPropagation) e.stopPropagation();
-      var now = Date.now();
-      if (now - mouseBackAt < 250) return; // mouseup and auxclick of the same press
-      mouseBackAt = now;
-      desktopBack();
-    }
-    window.addEventListener('mouseup', onMouseBack, true);
-    window.addEventListener('auxclick', onMouseBack, true);
-    window.addEventListener('mousedown', function (e) { if (e.button === 3 || e.button === 4) e.preventDefault(); }, true);
-    var wheelGlobalAt = 0;
-    window.addEventListener('wheel', function (e) {
-      var now = Date.now();
-      if (now - wheelGlobalAt < 160) return;
-      wheelGlobalAt = now;
-      var dy = e.deltaY, dx = e.deltaX;
-      if (Math.abs(dy) < 5 && Math.abs(dx) < 5) return;
-
-      if (state.overlay === 'player') {
-        if (Guide && !el.osd.classList.contains('off')) {
-          Guide.playerKey(dy > 0 ? 37 : 39, false);
-        } else {
-          zap(dy > 0 ? (S.upNext ? 1 : -1) : (S.upNext ? -1 : 1));
-        }
-        return;
-      }
-      if (state.overlay === 'tvguide' && Guide) {
-        Guide.key(dy > 0 ? 40 : 38);
-        return;
-      }
-      if (!state.overlay && state.zone === 'atv') {
-        if (Math.abs(dx) > Math.abs(dy) || e.shiftKey) atvKey((dx || dy) > 0 ? 37 : 39);
-        else atvKey(dy > 0 ? 40 : 38);
-        return;
-      }
-    }, { passive: true });
-    window.addEventListener('keydown', onKeyDown);
-    window.addEventListener('keyup', onKeyUp);
-    el.searchInput.addEventListener('input', function () {
-      state.query = el.searchInput.value;
-      if (el.btnSearchClear) el.btnSearchClear.classList.toggle('hidden', !state.query);
-      state.gridIdx = 0;
-      filterList();
-    });
-    if (el.btnSearchClear) {
-      el.btnSearchClear.addEventListener('click', function (e) {
-        e.stopPropagation();
-        el.searchInput.value = '';
-        state.query = '';
-        el.btnSearchClear.classList.add('hidden');
-        state.gridIdx = 0;
-        filterList();
-        el.searchInput.focus();
-      });
-    }
-    if (el.hero) {
-      el.hero.addEventListener('click', function () {
-        if (!state.list.length) return;
-        if (Dub) Dub.unlockAudio();
-        playIndex(state.gridIdx);
-      });
-    }
-    window.addEventListener('keydown', function (e) {
-      if (PHONE || state.overlay || (el.player && !el.player.classList.contains('hidden'))) return;
-      var active = document.activeElement;
-      var inInput = active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA');
-      if ((e.key === '/' && !inInput) || ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K'))) {
-        e.preventDefault();
-        if (el.searchInput) { el.searchInput.focus(); el.searchInput.select(); }
-      }
-    });
-    el.searchInput.addEventListener('focus', function () { if (!state.overlay) { state.zone = 'top'; state.topIdx = topItems().indexOf(el.topSearch); markFocus(); } });
-
-    // mouse / touch / Magic Remote pointer
-    el.railList.addEventListener('click', function (e) {
-      var it = e.target.closest('.rail-item');
-      if (!it) return;
-      var i = parseInt(it.getAttribute('data-i'), 10);
-      selectCategory(state.cats[i].id);
-      focusGrid(0);
-    });
-    el.grid.addEventListener('click', function (e) {
-      var c = e.target.closest('.card');
-      if (!c) return;
-      var i = parseInt(c.getAttribute('data-i'), 10);
-      focusGrid(i);
-      if (Dub) Dub.unlockAudio();
-      state.openFrom = PHONE ? c.querySelector('.card-logo').getBoundingClientRect() : null;
-      playIndex(i);
-    });
-    el.grid.addEventListener('contextmenu', function (e) {
-      var c = e.target.closest('.card');
-      if (!c) return;
-      e.preventDefault();
-      var i = parseInt(c.getAttribute('data-i'), 10);
-      focusGrid(i);
-      if (PHONE) haptic('long');
-      channelMenu(state.list[i]);
-    });
-    var lastMove = 0;
-    el.grid.addEventListener('mousemove', function (e) {
-      if (TOUCH || state.overlay) return;
-      var c = e.target.closest('.card');
-      if (!c) return;
-      var i = parseInt(c.getAttribute('data-i'), 10);
-      if (i !== state.gridIdx || state.zone !== 'grid') { state.zone = 'grid'; state.gridIdx = i; markFocusNoScroll(c); updateHero(state.list[i]); }
-    });
-    window.addEventListener('mousemove', function () {
-      var now = Date.now();
-      if (now - lastMove > 1000) resetSaver();
-      lastMove = now;
-      if (state.overlay === 'player') showOsd();
-    });
-    window.addEventListener('touchstart', resetSaver, { passive: true });
-    el.grid.addEventListener('scroll', function () {
-      if (el.grid.scrollHeight - el.grid.scrollTop - el.grid.clientHeight < 600) ensureRendered(rendered);
-    }, { passive: true });
-
-    el.btnSettings.addEventListener('click', function () { openSettings(); });
-    if (el.btnM3u) el.btnM3u.addEventListener('click', function () { openM3uDialog(); });
-    if (el.btnGdrive) el.btnGdrive.addEventListener('click', function () { openDriveRecordingsDialog(); });
-    if (el.btnMultiview) el.btnMultiview.addEventListener('click', function () { openMultiView(state.playing || (TVUI ? atvCurrent() : state.list[state.gridIdx])); });
-    if (el.btnCastTop) el.btnCastTop.addEventListener('click', function () { openCastDialog(state.playing || (TVUI ? atvCurrent() : state.list[state.gridIdx])); });
-    el.btnUpdate.addEventListener('click', showUpdateDialog);
-    el.btnGetapp.addEventListener('click', function () { showGetApp(); });
-    el.btnKidsExit.addEventListener('click', function () { askPin(function () { setSetting('kids', false); toast('יצאתם ממצב ילדים'); }); });
-    document.addEventListener('click', function (e) {
-      var cb = e.target.closest && e.target.closest('[data-color-act]');
-      if (!cb) return;
-      e.stopPropagation();
-      runAction(cb.getAttribute('data-color-act'));
-    });
-    if (el.multiview) {
-      el.multiview.addEventListener('click', function (e) {
-        var lb = e.target.closest('.mv-lbtn');
-        if (lb) { setMultiViewLayout(+lb.getAttribute('data-mv')); return; }
-        if (e.target.closest('#mv-close')) { closeMultiView(); return; }
-        var actBtn = e.target.closest('[data-mvact]');
-        if (actBtn) {
-          e.stopPropagation();
-          var cellEl = actBtn.closest('.mv-cell');
-          var ci = cellEl ? +cellEl.getAttribute('data-cell') : 0;
-          var act = actBtn.getAttribute('data-mvact');
-          if (act === 'audio') { mv.activeAudio = ci; updateMultiViewAudio(); }
-          else if (act === 'server') {
-            var cell = mv.cells[ci];
-            if (cell && cell.candidates && cell.candidates.length > 1) {
-              cell.candIdx = (cell.candIdx + 1) % cell.candidates.length;
-              toast('🔀 מסך ' + (ci + 1) + ': שרת ' + (cell.candIdx + 1) + '/' + cell.candidates.length);
-              playMultiViewCell(ci, true);
-            } else toast('אין שרתי גיבוי נוספים לערוץ זה');
-          } else if (act === 'pick') openMultiViewPicker(ci);
-          else if (act === 'full') {
-            var ch = mv.cells[ci] && mv.cells[ci].ch;
-            closeMultiView();
-            if (ch) {
-              var idx = indexInList(ch.id);
-              if (idx === -1) { selectCategory('ALL', true); idx = indexInList(ch.id); }
-              if (idx !== -1) playIndex(idx);
-            }
-          }
-          return;
-        }
-        var cNode = e.target.closest('.mv-cell');
-        if (cNode) {
-          var cIdx = +cNode.getAttribute('data-cell');
-          mv.focusIdx = cIdx;
-          mv.activeAudio = cIdx;
-          updateMultiViewAudio();
-        }
-      });
-    }
-    if (el.mvPicker) {
-      el.mvPicker.addEventListener('click', function (e) {
-        if (e.target === el.mvPicker || e.target.closest('#mv-picker-close')) { closeMultiViewPicker(); return; }
-        var catBtn = e.target.closest('[data-mvcat]');
-        if (catBtn) {
-          mv.pickerCat = catBtn.getAttribute('data-mvcat');
-          renderMultiViewPickerCats();
-          renderMultiViewPickerGrid();
-          return;
-        }
-        var card = e.target.closest('.mv-pick-card');
-        if (card) {
-          var pi = +card.getAttribute('data-picki');
-          selectMultiViewChannel(mv.pickerList[pi]);
-        }
-      });
-    }
-    if (el.mvPickerSearch) {
-      el.mvPickerSearch.addEventListener('input', function () {
-        mv.pickerQuery = el.mvPickerSearch.value;
-        renderMultiViewPickerGrid();
-      });
-    }
-    toggleClass(el.btnGetapp, 'hidden', !(PLATFORM === 'web' || PLATFORM === 'local'));
-    toggleClass(el.btnKidsExit, 'hidden', !S.kids);
-
-    el.osd.addEventListener('click', function (e) {
-      var b = e.target.closest('.obtn');
-      if (!b) return;
-      e.stopPropagation();
-      osdAction(b.getAttribute('data-act'));
-    });
-    el.player.addEventListener('click', function (e) {
-      if (e.target.closest('.obtn') || e.target.closest('.drawer') || e.target.closest('.perror-box')) return;
-      if (state.swiped && Date.now() - state.swiped < 500) return;
-      if (el.osd.classList.contains('off')) showOsd(); else el.osd.classList.add('off');
-    });
-    el.player.addEventListener('dblclick', function (e) { if (!e.target.closest('.obtn')) toggleFullscreen(); });
-    el.perrorRetry.addEventListener('click', function (e) { e.stopPropagation(); if (state.playing) loadStream(state.playing); });
-    if (el.perrorSwitch) el.perrorSwitch.addEventListener('click', function (e) { e.stopPropagation(); switchBackupServer(); });
-    el.perrorNext.addEventListener('click', function (e) { e.stopPropagation(); zap(1); });
-    el.perrorBack.addEventListener('click', function (e) { e.stopPropagation(); closePlayer(false); });
-    if (el.drawerTabs) {
-      el.drawerTabs.addEventListener('click', function (e) {
-        var tb = e.target.closest('.drawer-tab');
-        if (!tb) return;
-        e.stopPropagation();
-        state.drawerTab = tb.getAttribute('data-dtab') || 'cat';
-        renderDrawerList();
-      });
-    }
-    el.drawerList.addEventListener('click', function (e) {
-      var it = e.target.closest('.drawer-item');
-      if (!it) return;
-      e.stopPropagation();
-      var i = parseInt(it.getAttribute('data-i'), 10);
-      playDrawerItem(i);
-    });
-    el.menuList.addEventListener('click', function (e) {
-      var it = e.target.closest('.menu-item');
-      if (it) runMenuItem(parseInt(it.getAttribute('data-i'), 10));
-    });
-    el.menu.addEventListener('click', function (e) { if (e.target === el.menu) closeMenu(); });
-    el.settingsNav.addEventListener('click', function (e) {
-      var it = e.target.closest('.nav-item');
-      if (!it) return;
-      blurInputs();
-      state.setSection = parseInt(it.getAttribute('data-i'), 10);
-      state.setZone = 'nav';
-      state.setIdx = 0;
-      renderSettings();
-    });
-    el.settingsRows.addEventListener('click', function (e) {
-      var row = e.target.closest('.set-row');
-      if (!row) return;
-      state.setZone = 'rows';
-      state.setIdx = parseInt(row.getAttribute('data-i'), 10);
-      var r = rowsOf()[state.setIdx];
-      if (e.target.tagName === 'INPUT') { markFocus(); return; }
-      if (r.type === 'choice') { r.step(1); if (PHONE) haptic('segment'); }
-      else if (r.type === 'toggle') { r.act(); if (PHONE) haptic(r.on() ? 'on' : 'off'); }
-      else if (r.type === 'action' || r.type === 'card') { if (PHONE) haptic('press'); r.act(); }
-      if (state.overlay === 'settings') renderSettings();
-    });
-    el.settingsRows.addEventListener('change', function (e) {
-      if (e.target.tagName !== 'INPUT') return;
-      var row = e.target.closest('.set-row');
-      var r = rowsOf()[parseInt(row.getAttribute('data-i'), 10)];
-      if (r && r.set) { r.set(e.target.value); toast('נשמר'); }
-    });
-    el.settings.addEventListener('click', function (e) { if (e.target === el.settings) closeSettings(); });
-    var setClose = $('btn-settings-close');
-    if (setClose) setClose.addEventListener('click', function () { closeSettings(); });
-    el.dialogActions.addEventListener('click', function (e) {
-      var b = e.target.closest('.btn');
-      if (!b) return;
-      var nodes = dialogButtons();
-      pressDialog(nodes.indexOf(b));
-    });
-    el.dialog.addEventListener('click', function (e) { if (e.target === el.dialog) closeDialog(); });
-    [el.video, el.radioAudio].forEach(function (m) {
-      m.addEventListener('play', updatePlayIcon);
-      m.addEventListener('pause', updatePlayIcon);
-    });
-    renderHints();
-  }
-
+  function setupInput() {
+
+    setupGuide();
+
+    // mouse Back button (XButton1 = button 3): our own back, and the browser / WebView2 history navigation is cancelled
+
+    var mouseBackAt = 0;
+
+    function onMouseBack(e) {
+
+      if (e.button !== 3) return;
+
+      if (e.preventDefault) e.preventDefault();
+
+      if (e.stopPropagation) e.stopPropagation();
+
+      var now = Date.now();
+
+      if (now - mouseBackAt < 250) return; // mouseup and auxclick of the same press
+
+      mouseBackAt = now;
+
+      desktopBack();
+
+    }
+
+    window.addEventListener('mouseup', onMouseBack, true);
+
+    window.addEventListener('auxclick', onMouseBack, true);
+
+    window.addEventListener('mousedown', function (e) { if (e.button === 3 || e.button === 4) e.preventDefault(); }, true);
+
+    var wheelGlobalAt = 0;
+
+    window.addEventListener('wheel', function (e) {
+
+      var now = Date.now();
+
+      if (now - wheelGlobalAt < 160) return;
+
+      wheelGlobalAt = now;
+
+      var dy = e.deltaY, dx = e.deltaX;
+
+      if (Math.abs(dy) < 5 && Math.abs(dx) < 5) return;
+
+
+
+      if (state.overlay === 'player') {
+
+        if (Guide && !el.osd.classList.contains('off')) {
+
+          Guide.playerKey(dy > 0 ? 37 : 39, false);
+
+        } else {
+
+          zap(dy > 0 ? (S.upNext ? 1 : -1) : (S.upNext ? -1 : 1));
+
+        }
+
+        return;
+
+      }
+
+      if (state.overlay === 'tvguide' && Guide) {
+
+        Guide.key(dy > 0 ? 40 : 38);
+
+        return;
+
+      }
+
+      if (!state.overlay && state.zone === 'atv') {
+
+        if (Math.abs(dx) > Math.abs(dy) || e.shiftKey) atvKey((dx || dy) > 0 ? 37 : 39);
+
+        else atvKey(dy > 0 ? 40 : 38);
+
+        return;
+
+      }
+
+    }, { passive: true });
+
+    window.addEventListener('keydown', onKeyDown);
+
+    window.addEventListener('keyup', onKeyUp);
+
+    el.searchInput.addEventListener('input', function () {
+
+      state.query = el.searchInput.value;
+
+      if (el.btnSearchClear) el.btnSearchClear.classList.toggle('hidden', !state.query);
+
+      state.gridIdx = 0;
+
+      filterList();
+
+    });
+
+    if (el.btnSearchClear) {
+
+      el.btnSearchClear.addEventListener('click', function (e) {
+
+        e.stopPropagation();
+
+        el.searchInput.value = '';
+
+        state.query = '';
+
+        el.btnSearchClear.classList.add('hidden');
+
+        state.gridIdx = 0;
+
+        filterList();
+
+        el.searchInput.focus();
+
+      });
+
+    }
+
+    if (el.hero) {
+
+      el.hero.addEventListener('click', function () {
+
+        if (!state.list.length) return;
+
+        if (Dub) Dub.unlockAudio();
+
+        playIndex(state.gridIdx);
+
+      });
+
+    }
+
+    window.addEventListener('keydown', function (e) {
+
+      if (PHONE || state.overlay || (el.player && !el.player.classList.contains('hidden'))) return;
+
+      var active = document.activeElement;
+
+      var inInput = active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA');
+
+      if ((e.key === '/' && !inInput) || ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K'))) {
+
+        e.preventDefault();
+
+        if (el.searchInput) { el.searchInput.focus(); el.searchInput.select(); }
+
+      }
+
+    });
+
+    el.searchInput.addEventListener('focus', function () { if (!state.overlay) { state.zone = 'top'; state.topIdx = topItems().indexOf(el.topSearch); markFocus(); } });
+
+
+
+    // mouse / touch / Magic Remote pointer
+
+    el.railList.addEventListener('click', function (e) {
+
+      var it = e.target.closest('.rail-item');
+
+      if (!it) return;
+
+      var i = parseInt(it.getAttribute('data-i'), 10);
+
+      selectCategory(state.cats[i].id);
+
+      focusGrid(0);
+
+    });
+
+    el.grid.addEventListener('click', function (e) {
+
+      var c = e.target.closest('.card');
+
+      if (!c) return;
+
+      var i = parseInt(c.getAttribute('data-i'), 10);
+
+      focusGrid(i);
+
+      if (Dub) Dub.unlockAudio();
+
+      state.openFrom = PHONE ? c.querySelector('.card-logo').getBoundingClientRect() : null;
+
+      playIndex(i);
+
+    });
+
+    el.grid.addEventListener('contextmenu', function (e) {
+
+      var c = e.target.closest('.card');
+
+      if (!c) return;
+
+      e.preventDefault();
+
+      var i = parseInt(c.getAttribute('data-i'), 10);
+
+      focusGrid(i);
+
+      if (PHONE) haptic('long');
+
+      channelMenu(state.list[i]);
+
+    });
+
+    var lastMove = 0;
+
+    el.grid.addEventListener('mousemove', function (e) {
+
+      if (TOUCH || state.overlay) return;
+
+      var c = e.target.closest('.card');
+
+      if (!c) return;
+
+      var i = parseInt(c.getAttribute('data-i'), 10);
+
+      if (i !== state.gridIdx || state.zone !== 'grid') { state.zone = 'grid'; state.gridIdx = i; markFocusNoScroll(c); updateHero(state.list[i]); }
+
+    });
+
+    window.addEventListener('mousemove', function () {
+
+      var now = Date.now();
+
+      if (now - lastMove > 1000) resetSaver();
+
+      lastMove = now;
+
+      if (state.overlay === 'player') showOsd();
+
+    });
+
+    window.addEventListener('touchstart', resetSaver, { passive: true });
+
+    el.grid.addEventListener('scroll', function () {
+
+      if (el.grid.scrollHeight - el.grid.scrollTop - el.grid.clientHeight < 600) ensureRendered(rendered);
+
+    }, { passive: true });
+
+
+
+    el.btnSettings.addEventListener('click', function () { openSettings(); });
+
+    if (el.btnM3u) el.btnM3u.addEventListener('click', function () { openM3uDialog(); });
+
+    if (el.btnGdrive) el.btnGdrive.addEventListener('click', function () { openDriveRecordingsDialog(); });
+
+    if (el.btnMultiview) el.btnMultiview.addEventListener('click', function () { openMultiView(state.playing || (TVUI ? atvCurrent() : state.list[state.gridIdx])); });
+
+    if (el.btnCastTop) el.btnCastTop.addEventListener('click', function () { openCastDialog(state.playing || (TVUI ? atvCurrent() : state.list[state.gridIdx])); });
+
+    el.btnUpdate.addEventListener('click', showUpdateDialog);
+
+    el.btnGetapp.addEventListener('click', function () { showGetApp(); });
+
+    el.btnKidsExit.addEventListener('click', function () { askPin(function () { setSetting('kids', false); toast('יצאתם ממצב ילדים'); }); });
+
+    document.addEventListener('click', function (e) {
+
+      var cb = e.target.closest && e.target.closest('[data-color-act]');
+
+      if (!cb) return;
+
+      e.stopPropagation();
+
+      runAction(cb.getAttribute('data-color-act'));
+
+    });
+
+    if (el.multiview) {
+
+      el.multiview.addEventListener('click', function (e) {
+
+        var lb = e.target.closest('.mv-lbtn');
+
+        if (lb) { setMultiViewLayout(+lb.getAttribute('data-mv')); return; }
+
+        if (e.target.closest('#mv-close')) { closeMultiView(); return; }
+
+        var actBtn = e.target.closest('[data-mvact]');
+
+        if (actBtn) {
+
+          e.stopPropagation();
+
+          var cellEl = actBtn.closest('.mv-cell');
+
+          var ci = cellEl ? +cellEl.getAttribute('data-cell') : 0;
+
+          var act = actBtn.getAttribute('data-mvact');
+
+          if (act === 'audio') { mv.activeAudio = ci; updateMultiViewAudio(); }
+
+          else if (act === 'server') {
+
+            var cell = mv.cells[ci];
+
+            if (cell && cell.candidates && cell.candidates.length > 1) {
+
+              cell.candIdx = (cell.candIdx + 1) % cell.candidates.length;
+
+              toast('🔀 מסך ' + (ci + 1) + ': שרת ' + (cell.candIdx + 1) + '/' + cell.candidates.length);
+
+              playMultiViewCell(ci, true);
+
+            } else toast('אין שרתי גיבוי נוספים לערוץ זה');
+
+          } else if (act === 'pick') openMultiViewPicker(ci);
+
+          else if (act === 'full') {
+
+            var ch = mv.cells[ci] && mv.cells[ci].ch;
+
+            closeMultiView();
+
+            if (ch) {
+
+              var idx = indexInList(ch.id);
+
+              if (idx === -1) { selectCategory('ALL', true); idx = indexInList(ch.id); }
+
+              if (idx !== -1) playIndex(idx);
+
+            }
+
+          }
+
+          return;
+
+        }
+
+        var cNode = e.target.closest('.mv-cell');
+
+        if (cNode) {
+
+          var cIdx = +cNode.getAttribute('data-cell');
+
+          mv.focusIdx = cIdx;
+
+          mv.activeAudio = cIdx;
+
+          updateMultiViewAudio();
+
+        }
+
+      });
+
+    }
+
+    if (el.mvPicker) {
+
+      el.mvPicker.addEventListener('click', function (e) {
+
+        if (e.target === el.mvPicker || e.target.closest('#mv-picker-close')) { closeMultiViewPicker(); return; }
+
+        var catBtn = e.target.closest('[data-mvcat]');
+
+        if (catBtn) {
+
+          mv.pickerCat = catBtn.getAttribute('data-mvcat');
+
+          renderMultiViewPickerCats();
+
+          renderMultiViewPickerGrid();
+
+          return;
+
+        }
+
+        var card = e.target.closest('.mv-pick-card');
+
+        if (card) {
+
+          var pi = +card.getAttribute('data-picki');
+
+          selectMultiViewChannel(mv.pickerList[pi]);
+
+        }
+
+      });
+
+    }
+
+    if (el.mvPickerSearch) {
+
+      el.mvPickerSearch.addEventListener('input', function () {
+
+        mv.pickerQuery = el.mvPickerSearch.value;
+
+        renderMultiViewPickerGrid();
+
+      });
+
+    }
+
+    toggleClass(el.btnGetapp, 'hidden', !(PLATFORM === 'web' || PLATFORM === 'local'));
+
+    toggleClass(el.btnKidsExit, 'hidden', !S.kids);
+
+
+
+    el.osd.addEventListener('click', function (e) {
+
+      var b = e.target.closest('.obtn');
+
+      if (!b) return;
+
+      e.stopPropagation();
+
+      osdAction(b.getAttribute('data-act'));
+
+    });
+
+    el.player.addEventListener('click', function (e) {
+
+      if (e.target.closest('.obtn') || e.target.closest('.drawer') || e.target.closest('.perror-box')) return;
+
+      if (state.swiped && Date.now() - state.swiped < 500) return;
+
+      if (el.osd.classList.contains('off')) showOsd(); else el.osd.classList.add('off');
+
+    });
+
+    el.player.addEventListener('dblclick', function (e) { if (!e.target.closest('.obtn')) toggleFullscreen(); });
+
+    el.perrorRetry.addEventListener('click', function (e) { e.stopPropagation(); if (state.playing) loadStream(state.playing); });
+
+    if (el.perrorSwitch) el.perrorSwitch.addEventListener('click', function (e) { e.stopPropagation(); switchBackupServer(); });
+
+    el.perrorNext.addEventListener('click', function (e) { e.stopPropagation(); zap(1); });
+
+    el.perrorBack.addEventListener('click', function (e) { e.stopPropagation(); closePlayer(false); });
+
+    if (el.drawerTabs) {
+
+      el.drawerTabs.addEventListener('click', function (e) {
+
+        var tb = e.target.closest('.drawer-tab');
+
+        if (!tb) return;
+
+        e.stopPropagation();
+
+        state.drawerTab = tb.getAttribute('data-dtab') || 'cat';
+
+        renderDrawerList();
+
+      });
+
+    }
+
+    el.drawerList.addEventListener('click', function (e) {
+
+      var it = e.target.closest('.drawer-item');
+
+      if (!it) return;
+
+      e.stopPropagation();
+
+      var i = parseInt(it.getAttribute('data-i'), 10);
+
+      playDrawerItem(i);
+
+    });
+
+    el.menuList.addEventListener('click', function (e) {
+
+      var it = e.target.closest('.menu-item');
+
+      if (it) runMenuItem(parseInt(it.getAttribute('data-i'), 10));
+
+    });
+
+    el.menu.addEventListener('click', function (e) { if (e.target === el.menu) closeMenu(); });
+
+    el.settingsNav.addEventListener('click', function (e) {
+
+      var it = e.target.closest('.nav-item');
+
+      if (!it) return;
+
+      blurInputs();
+
+      state.setSection = parseInt(it.getAttribute('data-i'), 10);
+
+      state.setZone = 'nav';
+
+      state.setIdx = 0;
+
+      renderSettings();
+
+    });
+
+    el.settingsRows.addEventListener('click', function (e) {
+
+      var row = e.target.closest('.set-row');
+
+      if (!row) return;
+
+      state.setZone = 'rows';
+
+      state.setIdx = parseInt(row.getAttribute('data-i'), 10);
+
+      var r = rowsOf()[state.setIdx];
+
+      if (e.target.tagName === 'INPUT') { markFocus(); return; }
+
+      if (r.type === 'choice') { r.step(1); if (PHONE) haptic('segment'); }
+
+      else if (r.type === 'toggle') { r.act(); if (PHONE) haptic(r.on() ? 'on' : 'off'); }
+
+      else if (r.type === 'action' || r.type === 'card') { if (PHONE) haptic('press'); r.act(); }
+
+      if (state.overlay === 'settings') renderSettings();
+
+    });
+
+    el.settingsRows.addEventListener('change', function (e) {
+
+      if (e.target.tagName !== 'INPUT') return;
+
+      var row = e.target.closest('.set-row');
+
+      var r = rowsOf()[parseInt(row.getAttribute('data-i'), 10)];
+
+      if (r && r.set) { r.set(e.target.value); toast('נשמר'); }
+
+    });
+
+    el.settings.addEventListener('click', function (e) { if (e.target === el.settings) closeSettings(); });
+
+    var setClose = $('btn-settings-close');
+
+    if (setClose) setClose.addEventListener('click', function () { closeSettings(); });
+
+    el.dialogActions.addEventListener('click', function (e) {
+
+      var b = e.target.closest('.btn');
+
+      if (!b) return;
+
+      var nodes = dialogButtons();
+
+      pressDialog(nodes.indexOf(b));
+
+    });
+
+    el.dialog.addEventListener('click', function (e) { if (e.target === el.dialog) closeDialog(); });
+
+    [el.video, el.radioAudio].forEach(function (m) {
+
+      m.addEventListener('play', updatePlayIcon);
+
+      m.addEventListener('pause', updatePlayIcon);
+
+    });
+
+    renderHints();
+
+  }
+
+
+
   function markFocusNoScroll(node) {
     var old = document.querySelectorAll('.focused');
     for (var i = 0; i < old.length; i++) old[i].classList.remove('focused');

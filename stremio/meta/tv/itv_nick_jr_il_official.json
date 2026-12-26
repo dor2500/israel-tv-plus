@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_nick_jr_il_official",
+    "type": "tv",
+    "name": "82. ניק גוניור ישראל (רשמי)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg",
+    "posterShape": "landscape",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg",
+    "description": "ערוץ ניק גוניור ישראל – נפתח ב-NEXT TV / באתר הרשמי\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "אפליקציה",
+    "country": "ישראל"
+  }
+}

@@ -15,7 +15,7 @@
     {
       "id": "itv_foody_tv",
       "type": "tv",
-      "name": "122. ערוץ פודי Foody HD",
+      "name": "131. ערוץ פודי Foody HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/foody_tv.png",
       "posterShape": "landscape",
       "description": "ערוץ פודי (Foody) – מיטב השפים, המתכונים ותוכניות הבישול והאפייה מישראל\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -27,7 +27,7 @@
     {
       "id": "itv_keshet_food",
       "type": "tv",
-      "name": "123. ערוץ האוכל והבישול – קשת / FreeTV",
+      "name": "132. ערוץ האוכל והבישול – קשת / FreeTV",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_food.png",
       "posterShape": "landscape",
       "description": "ערוץ האוכל והבישול של קשת ו-FreeTV 24/7 – מתכונים, שפים מובילים ומאסטר שף\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -39,7 +39,7 @@
     {
       "id": "itv_bon_appetit_hd",
       "type": "tv",
-      "name": "124. Bon Appétit HD – ערוץ הבישול בון אפטיט",
+      "name": "133. Bon Appétit HD – ערוץ הבישול בון אפטיט",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bon_appetit_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ הקולינריה והשפים הבינלאומי Bon Appétit בשידור חי 24/7\n\n📡 מקור השידור: bonappetit-samsung.amagi.tv\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_gusto_tv_hd",
       "type": "tv",
-      "name": "125. Gusto TV FHD – ערוץ האוכל העולמי גוסטו",
+      "name": "134. Gusto TV FHD – ערוץ האוכל העולמי גוסטו",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/gusto_tv_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ האוכל הבינלאומי המוביל Gusto TV – מתכונים, בישול עולמי, אפייה ואירוח ב-FHD\n\n📡 מקור השידור: e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_food_network_eu",
       "type": "tv",
-      "name": "126. Food Network International HD",
+      "name": "135. Food Network International HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/food_network_eu.png",
       "posterShape": "landscape",
       "description": "ערוץ Food Network הבינלאומי – תחרויות בישול, קונדיטוריה ומסעדות\n\n📡 מקור השידור: streaming.aurora.enhanced.live\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_tv5monde_chefs_hd",
       "type": "tv",
-      "name": "127. TV5MONDE Chefs HD – שפים וגסטרונומיה",
+      "name": "136. TV5MONDE Chefs HD – שפים וגסטרונומיה",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/tv5monde_chefs_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ השפים, הקונדיטוריה והגסטרונומיה הצרפתית והעולמית TV5MONDE Chefs\n\n📡 מקור השידור: tvf-tv5ch.otteravision.com\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_cooking_panda_hd",
       "type": "tv",
-      "name": "128. Cooking Panda HD – מתכונים ובישול",
+      "name": "137. Cooking Panda HD – מתכונים ובישול",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/cooking_panda_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ הבישול Cooking Panda – מתכונים יצירתיים, מנות מהירות וטיפים למטבח 24/7\n\n📡 מקור השידור: stream-us-east-1.getpublica.com\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_jamie_oliver_tv",
       "type": "tv",
-      "name": "396. השף ג׳יימי אוליבר (Jamie Oliver)",
+      "name": "405. השף ג׳יימי אוליבר (Jamie Oliver)",
       "poster": "https://i.imgur.com/4v93XUB.png",
       "posterShape": "landscape",
       "description": "השף ג׳יימי אוליבר (Jamie Oliver) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_tastemade_food",
       "type": "tv",
-      "name": "397. אוכל וקולינריה (Tastemade)",
+      "name": "406. אוכל וקולינריה (Tastemade)",
       "poster": "https://i.imgur.com/xP7Ehn8.png",
       "posterShape": "landscape",
       "description": "אוכל וקולינריה (Tastemade) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_americas_test_kitchen",
       "type": "tv",
-      "name": "398. מטבח המבחן (Test Kitchen)",
+      "name": "407. מטבח המבחן (Test Kitchen)",
       "poster": "https://i.imgur.com/prMkTsZ.png",
       "posterShape": "landscape",
       "description": "מטבח המבחן (Test Kitchen) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_pluto_kfood",
       "type": "tv",
-      "name": "399. אוכל קוריאני (K-FOOD)",
+      "name": "408. אוכל קוריאני (K-FOOD)",
       "poster": "https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "אוכל קוריאני (K-FOOD) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_hellskitchen_tv",
       "type": "tv",
-      "name": "411. Hell's Kitchen (גורדון רמזי)",
+      "name": "420. Hell's Kitchen (גורדון רמזי)",
       "poster": "https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "ערוץ השף גורדון רמזי — אתגרי בישול ומסעדנות מסביב לשעון 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",

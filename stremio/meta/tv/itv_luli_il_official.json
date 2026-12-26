@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_luli_il_official",
+    "type": "tv",
+    "name": "76. HOT לולי (רשמי)",
+    "poster": "https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png",
+    "posterShape": "landscape",
+    "logo": "https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png",
+    "background": "https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png",
+    "description": "ערוץ לולי לפעוטות – נפתח ב-NEXT TV / בפורטל הרשמי luli.tv\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "אפליקציה",
+    "country": "ישראל"
+  }
+}

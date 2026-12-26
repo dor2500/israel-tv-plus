@@ -1,18 +1,23 @@
 {
-  "version": "4.10.1",
-  "code": 202612260910,
-  "app": 41001,
+  "version": "4.10.2",
+  "code": 202612260929,
+  "app": 41002,
   "shell": 3,
   "date": "2026-12-26",
   "notes": [
-    "📺 התאמה מדויקת ברמת הפיקסל לממשק NEXT TV (com.nexttv.lg):",
-    "סרגל צד מונוכרומטי נקי: אייקוני SVG דקים בלבן/אפור, לוגו N / ישראל TV+ למעלה, סימון לבן נקי ללא בועות מיותרות, ושעון קבוע בתחתית הימנית (bottom: 1rem; right: 2rem).",
-    "אזור Hero קולנועי: רקע אווירתי מדורג מאחורי הכותרת והתצוגה המקדימה, כותרת תוכנית אדומה מודגשת (#e50914) בדיוק כמו ב-NEXT TV, ופס התקדמות אדום צמוד לתחתית חלון השידור החי.",
-    "כרטיסי ערוצים נקיים: כרטיסי #1c1c1c חדים עם לוגו במרכז, מסגרת פוקוס לבנה (2.5px solid #ffffff), ומתחת לכרטיס ערוץ X בלבן ושם הערוץ באפור נקי, ללא עומס תגיות.",
-    "🧸 +10 ערוצי ילדים חיים ומאומתים (618 ערוצים סה״כ):",
-    "נוספו: דורה וחברים 24/7, קלאסיקות ניק שנות ה-90, ניק רטרו לילדים 2, מועדון ניק ג׳וניור, ילדים לנצח, מועדון סרטי הילדים, האפי קידס HD, קרטון קרטונס HD, אפיק קידס HD ו-קידספליקס HD."
+    "🧸 הוספת ערוצי הילדים הישראליים הרשמיים ופורטלי VOD (ZOOM TOON, ZOOM, ניקלודיאון ישראל, טין ניק, ניק ג׳וניור, הופ!, לולי, באזז HOT, דיסני ישראל):",
+    "נוספו כרטיסי ערוצים רשמיים (kind: \"app\") במספור המדויק של NEXT TV (73 באזז HOT, 74 ZOOM TOON, 75 ZOOM, 76 לולי, 77 הופ!, 79 דיסני, 80 ניקלודיאון, 81 טין ניק, 82 ניק ג׳וניור) לצד פורטלי ה-VOD הרשמיים שלהם (hop.co.il, nick.co.il, zoomtv.co.il, luli.tv).",
+    "בלחיצה בטלוויזיית LG webOS נפתחת ישירות האפליקציה הרשמית המותקנת (com.nexttv.lg / דפדפן הטלוויזיה), ובמחשב/טלפון נפתח הפורטל הרשמי (ללא שימוש במקורות פיראטיים)."
   ],
   "history": [
+    {
+      "version": "4.10.2",
+      "notes": [
+        "🧸 הוספת ערוצי הילדים הישראליים הרשמיים ופורטלי VOD (ZOOM TOON, ZOOM, ניקלודיאון ישראל, טין ניק, ניק ג׳וניור, הופ!, לולי, באזז HOT, דיסני ישראל):",
+        "נוספו כרטיסי ערוצים רשמיים (kind: \"app\") במספור המדויק של NEXT TV (73 באזז HOT, 74 ZOOM TOON, 75 ZOOM, 76 לולי, 77 הופ!, 79 דיסני, 80 ניקלודיאון, 81 טין ניק, 82 ניק ג׳וניור) לצד פורטלי ה-VOD הרשמיים שלהם (hop.co.il, nick.co.il, zoomtv.co.il, luli.tv).",
+        "בלחיצה בטלוויזיית LG webOS נפתחת ישירות האפליקציה הרשמית המותקנת (com.nexttv.lg / דפדפן הטלוויזיה), ובמחשב/טלפון נפתח הפורטל הרשמי (ללא שימוש במקורות פיראטיים)."
+      ]
+    },
     {
       "version": "4.10.1",
       "notes": [
@@ -222,50 +227,44 @@
       "notes": [
         "⚽ שדרוג כפול לערוצי צ'רלטון (ספורט 1, 2, 3, 4) – 2 שרתי שידור חיים בלתי תלויים (TVNow247 + HamalSport):"
       ]
-    },
-    {
-      "version": "4.8.98",
-      "notes": [
-        "⚽ תיקון שלם מקצה לקצה לניגון ערוצי ספורט 1–4 (צ׳רלטון) ב-Windows, Android Mobile ו-Android TV:"
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.10.1",
-      "app": 41001,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.1/IsraelTVPlus-android.apk"
+      "version": "4.10.2",
+      "app": 41002,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.10.1",
-      "app": 41001,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.1/IsraelTVPlus-windows-setup.exe"
+      "version": "4.10.2",
+      "app": 41002,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.10.1",
-      "app": 41001,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.1/com.israeltv.plus_all.ipk",
+      "version": "4.10.2",
+      "app": 41002,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.10.1",
-      "app": 41001,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.1/IsraelTVPlus-tizen-project.zip"
+      "version": "4.10.2",
+      "app": 41002,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.10.1",
-      "app": 41001,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.1/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.10.2",
+      "app": 41002,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.10.1",
-      "app": 41001,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.1/IsraelTVPlus-linux-x64.zip"
+      "version": "4.10.2",
+      "app": 41002,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.10.1",
-      "app": 1041001,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.1/IsraelTVPlus-wearos.apk"
+      "version": "4.10.2",
+      "app": 1041002,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-wearos.apk"
     }
   }
 }

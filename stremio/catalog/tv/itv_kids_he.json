@@ -49,9 +49,69 @@
       ]
     },
     {
+      "id": "itv_hot_buzz_official",
+      "type": "tv",
+      "name": "73. ערוץ באזז HOT (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/he/9/9b/HOT_Buzz_logo.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הנוער והרשת באזז HOT – נפתח באפליקציית NEXT TV / באתר הרשמי\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_zoom_toon_official",
+      "type": "tv",
+      "name": "74. ZOOM TOON (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg",
+      "posterShape": "landscape",
+      "description": "ערוץ האנימציה ZOOM TOON – נפתח ב-NEXT TV / באתר הרשמי של ZOOM\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_zoom_official",
+      "type": "tv",
+      "name": "75. ערוץ ZOOM (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg",
+      "posterShape": "landscape",
+      "description": "ערוץ הילדים והנוער ZOOM – נפתח ב-NEXT TV / באתר הרשמי של ZOOM\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_luli_il_official",
+      "type": "tv",
+      "name": "76. HOT לולי (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png",
+      "posterShape": "landscape",
+      "description": "ערוץ לולי לפעוטות – נפתח ב-NEXT TV / בפורטל הרשמי luli.tv\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hop_il_official",
+      "type": "tv",
+      "name": "77. ערוץ הופ! (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg",
+      "posterShape": "landscape",
+      "description": "ערוץ הופ! לגיל הרך – נפתח ב-NEXT TV / בפורטל הפרקים המלאים hop.co.il\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
       "id": "itv_disney_jr_il",
       "type": "tv",
-      "name": "73. ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)",
+      "name": "78. ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney_junior.png",
       "posterShape": "landscape",
       "description": "ערוץ דיסני ג'וניור ישראל – שידור חי ישיר 24/7 ללא לופים\n\n📡 מקור השידור: 88.212.15.50\n⚠️ ממסר צד שלישי",
@@ -61,9 +121,57 @@
       ]
     },
     {
+      "id": "itv_disney_il_official",
+      "type": "tv",
+      "name": "79. ערוץ דיסני ישראל (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "posterShape": "landscape",
+      "description": "ערוץ דיסני ישראל – נפתח באפליקציה הרשמית / באתר דיסני ישראל\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_nickelodeon_il_official",
+      "type": "tv",
+      "name": "80. ניקלודיאון ישראל (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nickelodeon_2023_logo.svg",
+      "posterShape": "landscape",
+      "description": "ערוץ ניקלודיאון ישראל – נפתח ב-NEXT TV / באתר הרשמי nick.co.il\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_teennick_il_official",
+      "type": "tv",
+      "name": "81. טין ניק ישראל (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg",
+      "posterShape": "landscape",
+      "description": "ערוץ טין ניק ישראל – נפתח ב-NEXT TV / באתר הרשמי\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_nick_jr_il_official",
+      "type": "tv",
+      "name": "82. ניק גוניור ישראל (רשמי)",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg",
+      "posterShape": "landscape",
+      "description": "ערוץ ניק גוניור ישראל – נפתח ב-NEXT TV / באתר הרשמי\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+      "genres": [
+        "ילדים ונוער",
+        "ישראל"
+      ]
+    },
+    {
       "id": "itv_junior_tv",
       "type": "tv",
-      "name": "74. ערוץ ג'וניור HD (Junior)",
+      "name": "83. ערוץ ג'וניור HD (Junior)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/junior.png",
       "posterShape": "landscape",
       "description": "ערוץ ג'וניור – קלאסיקות הילדים האהובות, סדרות הרפתקאות ואנימציה בדיבוב לעברית\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -75,7 +183,7 @@
     {
       "id": "itv_yalduti_tv",
       "type": "tv",
-      "name": "75. ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
+      "name": "84. ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yalduti_tv.png",
       "posterShape": "landscape",
       "description": "ערוץ שירי וסדרות ילדות ישראלית מבית FreeTV – קלאסיקות, שירי ילדות ישראלית, תוכניות אהובות וסדרות 24/7 ללא הפסקה.\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -87,7 +195,7 @@
     {
       "id": "itv_yoyo_tv",
       "type": "tv",
-      "name": "76. ערוץ יויו HD (YoYo)",
+      "name": "85. ערוץ יויו HD (YoYo)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yoyo_tv.png",
       "posterShape": "landscape",
       "description": "ערוץ יויו – תוכניות ילדים, כוכבי ילדים ישראלים, שירים ואנימציה צבעונית\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -99,7 +207,7 @@
     {
       "id": "itv_baby_israel_tv",
       "type": "tv",
-      "name": "77. ערוץ בייבי ישראל HD (BabyTV)",
+      "name": "86. ערוץ בייבי ישראל HD (BabyTV)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/baby_tv_he.png",
       "posterShape": "landscape",
       "description": "ערוץ בייבי ישראל – תוכניות התפתחות, שירים, צורות וצבעים לתינוקות ופעוטות בעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -111,7 +219,7 @@
     {
       "id": "itv_fomo_tv",
       "type": "tv",
-      "name": "78. ערוץ FOMO לנוער ורשת HD",
+      "name": "87. ערוץ FOMO לנוער ורשת HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/fomo_tv.png",
       "posterShape": "landscape",
       "description": "ערוץ FOMO – סדרות נוער, יוצרי תוכן ישראלים, ולוגים ואתגרים\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -123,7 +231,7 @@
     {
       "id": "itv_a_plus_kids_il",
       "type": "tv",
-      "name": "79. ערוץ A+ ילדים HD",
+      "name": "88. ערוץ A+ ילדים HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/a_plus_kids_il.png",
       "posterShape": "landscape",
       "description": "ערוץ A+ – סדרות אנימציה, הרפתקאות ותוכניות העשרה לילדים בעברית\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -135,7 +243,7 @@
     {
       "id": "itv_stars_kids_il",
       "type": "tv",
-      "name": "80. ערוץ הכוכבים לילדים ונוער HD",
+      "name": "89. ערוץ הכוכבים לילדים ונוער HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/stars_kids_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הכוכבים – מיטב כוכבי הילדים של ישראל, מופעים, הצגות וסדרות מקור\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -147,7 +255,7 @@
     {
       "id": "itv_yalduti_songs_tv",
       "type": "tv",
-      "name": "81. ערוץ שירי ילדותי HD",
+      "name": "91. ערוץ שירי ילדותי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yalduti_songs_tv.png",
       "posterShape": "landscape",
       "description": "ערוץ שירי ילדותי – שירים וקליפים אהובים לקטנטנים ולילדים בעברית מסביב לשעון\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -159,7 +267,7 @@
     {
       "id": "itv_freetv_kids_family_il",
       "type": "tv",
-      "name": "82. ערוץ סרטי ילדים ומשפחה HD",
+      "name": "92. ערוץ סרטי ילדים ומשפחה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_kids_family_il.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי ילדים, אנימציה ומשפחה 24/7 מדובב לעברית – מיטב סרטי הילדים והקולנוע לכל המשפחה\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -171,7 +279,7 @@
     {
       "id": "itv_radios_disney",
       "type": "tv",
-      "name": "100. רדיוס 100% שירי דיסני",
+      "name": "109. רדיוס 100% שירי דיסני",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radios_disney.png",
       "posterShape": "landscape",
       "description": "שירים מסרטי דיסני\n\n📡 מקור השידור: StreamGates – ערוצי רדיוס 100FM\n✅ שידור רשמי ישיר",
@@ -183,7 +291,7 @@
     {
       "id": "itv_radios_kids",
       "type": "tv",
-      "name": "101. רדיוס 100% ילדים",
+      "name": "110. רדיוס 100% ילדים",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radios_kids.png",
       "posterShape": "landscape",
       "description": "שירי ילדים ברצף\n\n📡 מקור השידור: StreamGates – ערוצי רדיוס 100FM\n✅ שידור רשמי ישיר",
@@ -195,7 +303,7 @@
     {
       "id": "itv_radios_stars",
       "type": "tv",
-      "name": "102. רדיוס 100% ערוץ הכוכבים",
+      "name": "111. רדיוס 100% ערוץ הכוכבים",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radios_stars.png",
       "posterShape": "landscape",
       "description": "שירי ילדים וכוכבי ילדים\n\n📡 מקור השידור: StreamGates – ערוצי רדיוס 100FM\n✅ שידור רשמי ישיר",

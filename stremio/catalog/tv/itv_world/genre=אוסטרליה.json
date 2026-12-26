@@ -3,7 +3,7 @@
     {
       "id": "itv_world_au_10_bold_adelaide",
       "type": "tv",
-      "name": "491. 10 Bold Adelaide (אוסטרליה)",
+      "name": "500. 10 Bold Adelaide (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: dce3793146fef017.mediapackage.us-west-2.amazonaws.com\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_au_abc_entertains",
       "type": "tv",
-      "name": "492. ABC Entertains (אוסטרליה)",
+      "name": "501. ABC Entertains (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_au_abc_kids",
       "type": "tv",
-      "name": "493. ABC Kids (אוסטרליה)",
+      "name": "502. ABC Kids (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_au_abc_news",
       "type": "tv",
-      "name": "494. ABC News (אוסטרליה)",
+      "name": "503. ABC News (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: abc-news-dmd-streams-1.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_au_abc_tv_act",
       "type": "tv",
-      "name": "495. ABC TV ACT (אוסטרליה)",
+      "name": "504. ABC TV ACT (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_au_abc_tv_nsw",
       "type": "tv",
-      "name": "496. ABC TV NSW (אוסטרליה)",
+      "name": "505. ABC TV NSW (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_au_abc_tv_qld",
       "type": "tv",
-      "name": "497. ABC TV QLD (אוסטרליה)",
+      "name": "506. ABC TV QLD (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_world_au_abc_tv_sa",
       "type": "tv",
-      "name": "498. ABC TV SA (אוסטרליה)",
+      "name": "507. ABC TV SA (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_world_au_abc_tv_vic",
       "type": "tv",
-      "name": "499. ABC TV VIC (אוסטרליה)",
+      "name": "508. ABC TV VIC (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_world_au_abc_tv_plus",
       "type": "tv",
-      "name": "598. ABC TV Plus (אוסטרליה)",
+      "name": "607. ABC TV Plus (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_world_au_abc_tv_tas",
       "type": "tv",
-      "name": "599. ABC TV TAS (אוסטרליה)",
+      "name": "608. ABC TV TAS (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_world_au_abc_tv_wa",
       "type": "tv",
-      "name": "600. ABC TV WA (אוסטרליה)",
+      "name": "609. ABC TV WA (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_world_au_bloomberg_tv_australia",
       "type": "tv",
-      "name": "601. Bloomberg TV Australia (אוסטרליה)",
+      "name": "610. Bloomberg TV Australia (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: bloomberg.com\n⚠️ ממסר צד שלישי",
@@ -159,7 +159,7 @@
     {
       "id": "itv_world_au_c31_melbourne",
       "type": "tv",
-      "name": "602. C31 Melbourne (אוסטרליה)",
+      "name": "611. C31 Melbourne (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: d1k6kax80wecy5.cloudfront.net\n⚠️ ממסר צד שלישי",
@@ -171,7 +171,7 @@
     {
       "id": "itv_world_au_channel_44",
       "type": "tv",
-      "name": "603. Channel 44 (אוסטרליה)",
+      "name": "612. Channel 44 (אוסטרליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: d1k6kax80wecy5.cloudfront.net\n⚠️ ממסר צד שלישי",

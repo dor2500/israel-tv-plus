@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_teennick_il_official",
+    "type": "tv",
+    "name": "81. טין ניק ישראל (רשמי)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg",
+    "posterShape": "landscape",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg",
+    "description": "ערוץ טין ניק ישראל – נפתח ב-NEXT TV / באתר הרשמי\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "אפליקציה",
+    "country": "ישראל"
+  }
+}

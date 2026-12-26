@@ -3,7 +3,7 @@
     {
       "id": "itv_dora_tv_pluto",
       "type": "tv",
-      "name": "86. דורה וחברים 24/7 (Dora TV)",
+      "name": "100. דורה וחברים 24/7 (Dora TV)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "דורה והחברים בהרפתקאות לילדים 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_kids_90s_pluto",
       "type": "tv",
-      "name": "87. קלאסיקות ניק שנות ה-90 (90s Kids)",
+      "name": "101. קלאסיקות ניק שנות ה-90 (90s Kids)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סדרות הילדים הקלאסיות של ניקלודיאון משנות ה-90\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_kids_90s_2_pluto",
       "type": "tv",
-      "name": "88. ניק רטרו לילדים 2 (90s Kids 2)",
+      "name": "102. ניק רטרו לילדים 2 (90s Kids 2)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "קלאסיקות אנימציה ונוער משנות ה-90\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_nick_jr_club_pluto",
       "type": "tv",
-      "name": "89. מועדון ניק גוניור (Nick Jr. Club)",
+      "name": "103. מועדון ניק גוניור (Nick Jr. Club)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "תוכניות לגיל הרך מבית ניק גוניור 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_forever_kids_pluto",
       "type": "tv",
-      "name": "609. ילדים לנצח (Forever Kids)",
+      "name": "619. ילדים לנצח (Forever Kids)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סדרות אנימציה אהובות לילדים 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_kids_movie_club_pluto",
       "type": "tv",
-      "name": "610. מועדון סרטי הילדים (Kids Movie Club)",
+      "name": "621. מועדון סרטי הילדים (Kids Movie Club)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי ילדים ומשפחה מסביב לשעון\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_happykids_hd",
       "type": "tv",
-      "name": "611. האפי קידס HD (HappyKids)",
+      "name": "623. האפי קידס HD (HappyKids)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סדרות, שירים ותוכניות לילדים באיכות HD\n\n📡 מקור השידור: dil9xdvretp0f.cloudfront.net\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_cartoon_cartoons_hd",
       "type": "tv",
-      "name": "612. קרטון קרטונס HD (Cartoon Cartoons)",
+      "name": "625. קרטון קרטונס HD (Cartoon Cartoons)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סדרות מצוירות קלאסיות מבית Cartoon Network\n\n📡 מקור השידור: cartooncartoons.thatsoretro.com\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_epic_kids_digital",
       "type": "tv",
-      "name": "613. אפיק קידס HD (Epic Kids)",
+      "name": "627. אפיק קידס HD (Epic Kids)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סדרות אנימציה ובידור לילדים באיכות Full HD\n\n📡 מקור השידור: cc-t8lqe1o99pszu.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_kidsflix_hd",
       "type": "tv",
-      "name": "614. קידספליקס HD (KidsFlix)",
+      "name": "629. קידספליקס HD (KidsFlix)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטים ותוכניות אנימציה לילדים ונוער\n\n📡 מקור השידור: stream-us-east-1.getpublica.com\n⚠️ ממסר צד שלישי",

@@ -3,7 +3,7 @@
     {
       "id": "itv_nickelodeon_pluto_hd",
       "type": "tv",
-      "name": "83. Nickelodeon Pluto TV HD (ניקלודיאון עולמי)",
+      "name": "93. Nickelodeon Pluto TV HD (ניקלודיאון עולמי)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ ניקלודיאון Pluto TV – בובספוג, אוואטר, סדרות אנימציה ונוער 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_nick_jr_pluto_hd",
       "type": "tv",
-      "name": "84. Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)",
+      "name": "94. Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ Nick Jr. Pluto TV – מפרץ ההרפתקאות, דורה, בייבי שארק ועוד לגיל הרך\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_nicktoons_pluto_hd",
       "type": "tv",
-      "name": "85. NickToons Pluto TV HD (ניקטונס)",
+      "name": "95. NickToons Pluto TV HD (ניקטונס)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ NickToons Pluto TV – סדרות האנימציה האהובות של ניקלודיאון 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_moonbug_kids_hd",
       "type": "tv",
-      "name": "324. Moonbug Kids HD (קוקומלון ומונבאג קידס)",
+      "name": "333. Moonbug Kids HD (קוקומלון ומונבאג קידס)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ Moonbug Kids הרשמי – CoComelon, Blippi, Little Baby Bum ועוד לפעוטות וילדים\n\n📡 מקור השידור: moonbug-rokuus.amagi.tv\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_peppa_pig_tv",
       "type": "tv",
-      "name": "325. Peppa Pig TV (פפה פיג 24/7)",
+      "name": "334. Peppa Pig TV (פפה פיג 24/7)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ פפה פיג 24/7 – פרקים מלאים ברצף לפעוטות וילדים\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_smurf_tv",
       "type": "tv",
-      "name": "326. Smurf TV (הדרדסים 24/7)",
+      "name": "335. Smurf TV (הדרדסים 24/7)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ הדרדסים הרשמי 24/7 – כל פרקי הדרדסים הקלאסיים ברצף\n\n📡 מקור השידור: stream.ads.ottera.tv\n⚠️ ממסר צד שלישי",

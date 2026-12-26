@@ -3,7 +3,7 @@
     {
       "id": "itv_radios_video",
       "type": "tv",
-      "name": "146. רדיוס 100FM – אולפן וידאו HD",
+      "name": "155. רדיוס 100FM – אולפן וידאו HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radios_video.png",
       "posterShape": "landscape",
       "description": "האולפן של רדיוס 100FM בשידור וידאו חי מהאולפן\n\n📡 מקור השידור: CyberCDN – ה-CDN של תחנות הרדיו עצמן\n✅ שידור רשמי ישיר",
@@ -15,7 +15,7 @@
     {
       "id": "itv_sky_folk_tv",
       "type": "tv",
-      "name": "147. Sky Folk TV HD (סקיי פולק)",
+      "name": "156. Sky Folk TV HD (סקיי פולק)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png",
       "posterShape": "landscape",
       "description": "ערוץ שידורי המוזיקה והתרבות הבינלאומי של סקיי ב-HD\n\n📡 מקור השידור: Sky Folk Live\n✅ שידור רשמי ישיר",
@@ -27,7 +27,7 @@
     {
       "id": "itv_vevo_pop_live_fhd",
       "type": "tv",
-      "name": "289. Vevo Pop Music Hits FHD",
+      "name": "298. Vevo Pop Music Hits FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/vevo_pop_live_fhd.png",
       "posterShape": "landscape",
       "description": "קליפים ולהיטי פופ עולמיים מבית Vevo ב-Full HD.\n\n📡 מקור השידור: amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_keshet_music_il",
       "type": "tv",
-      "name": "303. ערוץ מוזיקה ישראלית 24/7 HD",
+      "name": "312. ערוץ מוזיקה ישראלית 24/7 HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_music.png",
       "posterShape": "landscape",
       "description": "להיטי מוזיקה ישראלית מכל הזמנים, קליפים והופעות חיות 24 שעות ביממה.\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -51,7 +51,7 @@
     {
       "id": "itv_mtv_clips_hd",
       "type": "tv",
-      "name": "304. MTV Hits & Clips HD",
+      "name": "313. MTV Hits & Clips HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mtv_hits.png",
       "posterShape": "landscape",
       "description": "ערוץ MTV להיטים וקליפים ברצף 24 שעות ביממה.\n\n📡 מקור השידור: ma.anixa.tv\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_mtv_biggest_pop",
       "type": "tv",
-      "name": "363. MTV להיטי פופ (MTV Pop)",
+      "name": "372. MTV להיטי פופ (MTV Pop)",
       "poster": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_mtv_spankin_new",
       "type": "tv",
-      "name": "364. MTV שירים חדשים (MTV New)",
+      "name": "373. MTV שירים חדשים (MTV New)",
       "poster": "https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_now_rock_tv",
       "type": "tv",
-      "name": "365. ערוץ הרוק (NOW Rock)",
+      "name": "374. ערוץ הרוק (NOW Rock)",
       "poster": "https://i.imgur.com/GuM4GnX.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_clubbing_tv_uk",
       "type": "tv",
-      "name": "366. מוזיקה אלקטרונית (Clubbing TV)",
+      "name": "375. מוזיקה אלקטרונית (Clubbing TV)",
       "poster": "https://i.imgur.com/MyiA92q.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_stingray_movie_music",
       "type": "tv",
-      "name": "367. פסקולים מסרטים (Movie Music)",
+      "name": "376. פסקולים מסרטים (Movie Music)",
       "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_classica_music",
       "type": "tv",
-      "name": "368. מוזיקה קלאסית (Classica)",
+      "name": "377. מוזיקה קלאסית (Classica)",
       "poster": "https://i.imgur.com/bLjmQTU.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_stingray_greatest_hits",
       "type": "tv",
-      "name": "413. Stingray Greatest Hits – קלאסיקות",
+      "name": "422. Stingray Greatest Hits – קלאסיקות",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "להיטי המוזיקה הגדולים מכל הזמנים בקליפים רצופים\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_stingray_noughties",
       "type": "tv",
-      "name": "414. Stingray 2000s – להיטי שנות ה-2000",
+      "name": "423. Stingray 2000s – להיטי שנות ה-2000",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "הלהיטים הגדולים של שנות ה-2000 בקליפים 24/7\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
@@ -159,7 +159,7 @@
     {
       "id": "itv_stingray_hit_list",
       "type": "tv",
-      "name": "415. Stingray Hit List – להיטים עכשוויים",
+      "name": "424. Stingray Hit List – להיטים עכשוויים",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "מצעד הלהיטים החמים והחדשים בעולם\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
@@ -171,7 +171,7 @@
     {
       "id": "itv_stingray_hiphop",
       "type": "tv",
-      "name": "416. Stingray Hip-Hop / R&B",
+      "name": "425. Stingray Hip-Hop / R&B",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "קליפים של היפ-הופ ו-R&B מסביב לשעון\n\n📡 מקור השידור: stingray.com\n✅ ערוץ FAST רשמי",
@@ -183,7 +183,7 @@
     {
       "id": "itv_patefona_tv_il",
       "type": "tv",
-      "name": "579. ערוץ פטפונה TV (Patefona)",
+      "name": "588. ערוץ פטפונה TV (Patefona)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ מוזיקה ותרבות מישראל בשידור חי.\n\n📡 מקור השידור: tv.patefona.com\n⚠️ ממסר צד שלישי",

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_disney_il_official",
+    "type": "tv",
+    "name": "79. ערוץ דיסני ישראל (רשמי)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "posterShape": "landscape",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "description": "ערוץ דיסני ישראל – נפתח באפליקציה הרשמית / באתר דיסני ישראל\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "אפליקציה",
+    "country": "ישראל"
+  }
+}

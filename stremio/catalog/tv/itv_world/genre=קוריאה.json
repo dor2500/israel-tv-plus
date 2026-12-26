@@ -3,7 +3,7 @@
     {
       "id": "itv_world_kr_abn_tv",
       "type": "tv",
-      "name": "453. ABN TV (קוריאה)",
+      "name": "462. ABN TV (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מקוריאה (ABN TV)\n\n📡 מקור השידור: iptv-org KR Verified Live",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_kr_arirang_radio",
       "type": "tv",
-      "name": "454. Arirang Radio (קוריאה)",
+      "name": "463. Arirang Radio (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מקוריאה (Arirang Radio)\n\n📡 מקור השידור: iptv-org KR Verified Live",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_kr_arirang_tv",
       "type": "tv",
-      "name": "455. Arirang TV (קוריאה)",
+      "name": "464. Arirang TV (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מקוריאה (Arirang TV)\n\n📡 מקור השידור: iptv-org KR Verified Live",
