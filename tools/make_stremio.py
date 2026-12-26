@@ -46,6 +46,43 @@ CAT_ORDER = [
     "מנויים ואפליקציות (TV Apps)"
 ]
 
+# Explicit unique catalog ids per category. Deriving the id from the first
+# channel's categoryEn collided (israel x3, movies x2, world x2), which made
+# Stremio/Nuvio show duplicated catalogs and overwrote catalog files.
+CAT_IDS = {
+    "ערוצי ישראל - שידור חי": "itv_israel",
+    "ילדים ונוער (בעברית)": "itv_kids_he",
+    "רדיו ישראלי (Israeli Radio)": "itv_radio",
+    "מסורת וקהילה": "itv_heritage",
+    "ספורט (Sports)": "itv_sports",
+    "חדשות מהעולם (News)": "itv_news",
+    "כלכלה ועסקים (Business)": "itv_business",
+    "סרטים וסדרות (Movies & Series)": "itv_movies",
+    "קומדיה (Comedy)": "itv_comedy",
+    "ערוצי אוכל (Food Channels)": "itv_food",
+    "ילדים מהעולם (Kids World)": "itv_kids_world",
+    "טבע ודוקו (Documentary & Nature)": "itv_nature",
+    "טיולים והרפתקאות (Travel)": "itv_travel",
+    "מדע ולמידה (Science)": "itv_science",
+    "מוזיקה (Music TV)": "itv_music",
+    "לייף סטייל ובידור": "itv_lifestyle",
+    "דת ומסורת": "itv_religion",
+    "דת ואמונה (Religion)": "itv_faith",
+    "ערוצים בינלאומיים (World)": "itv_world",
+    "מנויים ואפליקציות (TV Apps)": "itv_apps",
+}
+
+def catalog_id(cat, chans, used):
+    cid = CAT_IDS.get(cat)
+    if not cid:
+        base = re.sub(r"[^a-z0-9]+", "_", ((next((c for c in chans if c["category"] == cat), {})).get("categoryEn") or "cat").lower()).strip("_")
+        cid = "itv_" + base
+    orig, n = cid, 2
+    while cid in used:
+        cid = f"{orig}_{n}"; n += 1
+    used.add(cid)
+    return cid
+
 
 def flag(cc):
     cc = {"UK": "GB"}.get(cc or "", cc or "")
@@ -104,6 +141,7 @@ def main():
     with open(os.path.join(ROOT, "VERSION"), encoding="utf-8") as vf:
         app_version = vf.read().strip()
 
+    _used_ids = set()
     manifest = {
         "id": "org.israeltvplus.addon",
         "version": app_version,
@@ -117,7 +155,7 @@ def main():
         "catalogs": [
             {
                 "type": "tv",
-                "id": "itv_" + re.sub(r"[^a-z0-9]+", "_", ((next((c for c in chans if c["category"] == cat), {})).get("categoryEn") or "cat").lower()).strip("_"),
+                "id": catalog_id(cat, chans, _used_ids),
                 "name": short_cat(cat),
                 "extra": [{"name": "genre", "options": sorted(countries[cat])}] if len(countries[cat]) > 1 else []
             }

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dor2500.github.io/israel-tv-plus/sitemap.xml
