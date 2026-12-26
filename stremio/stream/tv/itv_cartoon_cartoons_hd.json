@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "קרטון קרטונס HD (Cartoon Cartoons)\n📡 cartooncartoons.thatsoretro.com\n⚠️ ממסר צד שלישי",
+      "url": "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_nick_jr_club_pluto",
+    "type": "tv",
+    "name": "89. מועדון ניק גוניור (Nick Jr. Club)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/icon.png",
+    "description": "תוכניות לגיל הרך מבית ניק גוניור 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
+    "genres": [
+      "ילדים ונוער",
+      "עולמי"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "עולמי"
+  }
+}

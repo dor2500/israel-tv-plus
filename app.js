@@ -3111,17 +3111,20 @@
       it.className = 'atv-item' + (appOnly(ch) ? ' is-locked' : '') + (ch.isVod ? ' is-vod' : '') + (isBentoFeat ? ' bento-feat' : '');
       var h = hueOf(ch.id);
       var isNext = (S.design === 'next-tv');
-      var progLabel = progTitle ? esc(progTitle) : (ch.badge || 'LIVE');
-      it.innerHTML = '<div class="atv-card" style="--ch-hue:' + h + '"><div class="atv-logo"><img alt=""><div class="mono hidden"></div></div>' +
-        (q && !isNext ? '<span class="atv-q">' + esc(q) + '</span>' : '') + (!isNext ? '<span class="atv-num">' + (ch.number || '') + '</span>' : '') +
-        (isNext && ch.number ? '<span class="atv-next-badge">' + ch.number + '</span>' : '') +
-        (isNext && !ch.isVod && !isRadioCh(ch) && !isApp(ch) ? '<span class="atv-next-live"><i></i>LIVE</span>' : '') +
-        (isBentoFeat && progTitle ? '<div class="bento-overlay"><div class="bento-title">' + esc(progTitle) + '</div>' +
-          (progDesc ? '<div class="bento-desc">' + esc(progDesc) + '</div>' : '') + '</div>' : '') +
-        (progPct > 0 ? '<div class="atv-card-prog"><i style="width:' + progPct + '%"></i></div>' : '') +
-        (!isNext ? '<i class="atv-sheen"></i>' : '') + '</div>' +
-        '<div class="atv-name">' + (isNext && ch.number ? ('<span class="atv-next-n">' + ch.number + '</span> ') : '') + esc(ch.name) + '</div>' +
-        (isNext ? '<div class="atv-next-prog">' + progLabel + '</div>' : (progTitle && !isBentoFeat ? '<div class="atv-name"><span class="atv-epg-sub">' + esc(progTitle) + '</span></div>' : ''));
+      if (isNext) {
+        it.innerHTML = '<div class="atv-card" style="--ch-hue:' + h + '"><div class="atv-logo"><img alt=""><div class="mono hidden"></div></div></div>' +
+          (ch.number ? '<div class="atv-next-num">ערוץ ' + ch.number + '</div>' : '') +
+          '<div class="atv-name">' + esc(ch.name) + '</div>';
+      } else {
+        it.innerHTML = '<div class="atv-card" style="--ch-hue:' + h + '"><div class="atv-logo"><img alt=""><div class="mono hidden"></div></div>' +
+          (q ? '<span class="atv-q">' + esc(q) + '</span>' : '') + '<span class="atv-num">' + (ch.number || '') + '</span>' +
+          (isBentoFeat && progTitle ? '<div class="bento-overlay"><div class="bento-title">' + esc(progTitle) + '</div>' +
+            (progDesc ? '<div class="bento-desc">' + esc(progDesc) + '</div>' : '') + '</div>' : '') +
+          (progPct > 0 ? '<div class="atv-card-prog"><i style="width:' + progPct + '%"></i></div>' : '') +
+          '<i class="atv-sheen"></i></div>' +
+          '<div class="atv-name">' + esc(ch.name) +
+          (progTitle && !isBentoFeat ? '<span class="atv-epg-sub"> · ' + esc(progTitle) + '</span>' : '') + '</div>';
+      }
       lazyLogo(it.querySelector('img'), it.querySelector('.mono'), ch);
       frag.appendChild(it);
       atv.items[r].push(it);
@@ -3146,12 +3149,21 @@
       }
       if (S.kids) tabs = tabs.filter(function (t) { return t[1] !== 'settings'; }).concat([['יציאה ממצב ילדים', 'kids-exit']]);
       atv.tabs = tabs;
+      var svgIco = function (p) { return '<svg class="atv-next-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg>'; };
       var NEXT_ICONS = {
-        all_channels: '📺', top: '🔥', broadcast: '🇮🇱', sports: '⚽', movies: '🎬',
-        vod: '🎞️', kids: '🧸', radio: '📻', m3u: '📂', mine: '⭐', guide: '📅',
-        wow_hub: '✨', ai_chat: '🤖', 'kids-exit': '🚪'
+        search: svgIco('<circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/>'),
+        top: svgIco('<rect x="2" y="5" width="20" height="14" rx="2"/><polyline points="7,12 10,9 14,14 17,11"/>'),
+        broadcast: svgIco('<rect x="2" y="5" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/>'),
+        sports: svgIco('<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/>'),
+        movies: svgIco('<rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="4" x2="7" y2="20"/><line x1="17" y1="4" x2="17" y2="20"/>'),
+        vod: svgIco('<polygon points="6,4 20,12 6,20"/>'),
+        kids: svgIco('<circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1"/><circle cx="15" cy="10" r="1"/><path d="M8.5 14.5c1 1.5 6 1.5 7 0"/>'),
+        guide: svgIco('<rect x="3" y="5" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/>'),
+        mine: svgIco('<path d="M12 20.5s-7.5-4.7-7.5-10a4.3 4.3 0 0 1 7.5-2.8A4.3 4.3 0 0 1 19.5 10.5c0 5.3-7.5 10-7.5 10z"/>'),
+        settings: svgIco('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>')
       };
-      pill.innerHTML = tabs.map(function (t, i) {
+      var brandHtml = S.design === 'next-tv' ? '<div class="atv-next-brand"><span class="n-short">N</span><span class="n-full">ישראל TV+</span></div>' : '';
+      pill.innerHTML = brandHtml + tabs.map(function (t, i) {
         var id = t[1];
         if (id === 'profiles') {
           var p = null;
@@ -3160,13 +3172,15 @@
           var nm = p ? p.name : 'פרופיל';
           return '<button class="atv-tab atv-tab-prof" data-i="' + i + '" title="מי צופה? - החלף פרופיל"><img class="atv-prof-ico" src="' + av + '" alt=""><span class="atv-tab-lbl">' + esc(nm) + '</span></button>';
         }
+        if (S.design === 'next-tv' && NEXT_ICONS[id]) {
+          return '<button class="atv-tab' + (id === 'settings' ? ' atv-tab-set' : '') + '" data-i="' + i + '" aria-label="' + esc(t[0]) + '">' + NEXT_ICONS[id] + '<span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
+        }
         if (id === 'search' || id === 'multiview' || id === 'gdrive' || id === 'settings') {
           if (id === 'gdrive') return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="הקלטות ענן" title="Google Drive והקלטות ענן">☁️<span class="atv-tab-lbl">מוקלטות</span></button>';
           var ico = id === 'search' ? I('search') : id === 'multiview' ? I('multiview') : I('settings');
           return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="' + esc(t[0]) + '" title="' + esc(t[0]) + '">' + ico + '<span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
         }
-        var nIco = NEXT_ICONS[id] ? '<span class="atv-next-ico">' + NEXT_ICONS[id] + '</span>' : '';
-        return '<button class="atv-tab" data-i="' + i + '">' + nIco + '<span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
+        return '<button class="atv-tab" data-i="' + i + '"><span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
       }).join('');
       if (tabs.length && pill.children.length > 0) {
         pill.classList.remove('hidden');
@@ -3363,7 +3377,9 @@
     var bd = atv.bdFlip ? $('atv-bd-b') : $('atv-bd-a'), bo = atv.bdFlip ? $('atv-bd-a') : $('atv-bd-b');
     atv.bdFlip = !atv.bdFlip;
     var h = hueOf(ch.id);
-    bd.style.background = S.design === 'next-tv' ? '#000000' : ('radial-gradient(ellipse at 78% 30%, hsla(' + h + ',70%,42%,.62), hsla(' + h + ',70%,42%,0) 58%),' +
+    bd.style.background = S.design === 'next-tv'
+      ? ('radial-gradient(ellipse 68% 58% at 24% 22%, hsla(' + h + ',58%,26%,.52), rgba(0,0,0,0) 68%), #000000')
+      : ('radial-gradient(ellipse at 78% 30%, hsla(' + h + ',70%,42%,.62), hsla(' + h + ',70%,42%,0) 58%),' +
       'radial-gradient(ellipse at 18% 75%, hsla(' + ((h + 50) % 360) + ',70%,34%,.5), hsla(' + ((h + 50) % 360) + ',70%,34%,0) 60%),#07070b');
     bd.className = 'atv-bd on';
     bo.className = 'atv-bd';

@@ -2060,6 +2060,110 @@
     }
   },
   {
+    "id": "dora_tv_pluto",
+    "number": 86,
+    "name": "דורה וחברים 24/7 (Dora TV)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8",
+    "logo": "",
+    "desc": "דורה והחברים בהרפתקאות לילדים 24/7",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+      "kind": "fast",
+      "host": "jmp2.uk",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
+    "id": "kids_90s_pluto",
+    "number": 87,
+    "name": "קלאסיקות ניק שנות ה-90 (90s Kids)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8",
+    "logo": "",
+    "desc": "סדרות הילדים הקלאסיות של ניקלודיאון משנות ה-90",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+      "kind": "fast",
+      "host": "jmp2.uk",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
+    "id": "kids_90s_2_pluto",
+    "number": 88,
+    "name": "ניק רטרו לילדים 2 (90s Kids 2)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8",
+    "logo": "",
+    "desc": "קלאסיקות אנימציה ונוער משנות ה-90",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+      "kind": "fast",
+      "host": "jmp2.uk",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
+    "id": "nick_jr_club_pluto",
+    "number": 89,
+    "name": "מועדון ניק גוניור (Nick Jr. Club)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8",
+    "logo": "",
+    "desc": "תוכניות לגיל הרך מבית ניק גוניור 24/7",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+      "kind": "fast",
+      "host": "jmp2.uk",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
     "id": "kotel_live_il",
     "name": "הכותל המערבי – שידור חי 24/7 HD",
     "title": "הכותל המערבי HD",
@@ -15245,6 +15349,32 @@
     }
   },
   {
+    "id": "forever_kids_pluto",
+    "number": 609,
+    "name": "ילדים לנצח (Forever Kids)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8",
+    "logo": "",
+    "desc": "סדרות אנימציה אהובות לילדים 24/7",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+      "kind": "fast",
+      "host": "jmp2.uk",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
     "id": "world_fr_comedy_central",
     "name": "Comedy Central (צרפת)",
     "title": "Comedy Central",
@@ -15263,6 +15393,32 @@
       "by": "r.eu.cdn-redge.media",
       "kind": "restream",
       "host": "r.eu.cdn-redge.media",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
+    "id": "kids_movie_club_pluto",
+    "number": 610,
+    "name": "מועדון סרטי הילדים (Kids Movie Club)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8",
+    "logo": "",
+    "desc": "סרטי ילדים ומשפחה מסביב לשעון",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+      "kind": "fast",
+      "host": "jmp2.uk",
       "found": "רשימה ידנית (גרסה קודמת)",
       "web": "✅"
     }
@@ -15291,6 +15447,32 @@
     }
   },
   {
+    "id": "happykids_hd",
+    "number": 611,
+    "name": "האפי קידס HD (HappyKids)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://dil9xdvretp0f.cloudfront.net/index.m3u8",
+    "logo": "",
+    "desc": "סדרות, שירים ותוכניות לילדים באיכות HD",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "dil9xdvretp0f.cloudfront.net",
+      "kind": "restream",
+      "host": "dil9xdvretp0f.cloudfront.net",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
     "id": "world_fr_crime_district",
     "name": "Crime District (צרפת)",
     "title": "Crime District",
@@ -15309,6 +15491,32 @@
       "by": "r.eu.cdn-redge.media",
       "kind": "restream",
       "host": "r.eu.cdn-redge.media",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
+    "id": "cartoon_cartoons_hd",
+    "number": 612,
+    "name": "קרטון קרטונס HD (Cartoon Cartoons)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8",
+    "logo": "",
+    "desc": "סדרות מצוירות קלאסיות מבית Cartoon Network",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "cartooncartoons.thatsoretro.com",
+      "kind": "restream",
+      "host": "cartooncartoons.thatsoretro.com",
       "found": "רשימה ידנית (גרסה קודמת)",
       "web": "✅"
     }
@@ -15337,6 +15545,32 @@
     }
   },
   {
+    "id": "epic_kids_digital",
+    "number": 613,
+    "name": "אפיק קידס HD (Epic Kids)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
+    "logo": "",
+    "desc": "סדרות אנימציה ובידור לילדים באיכות Full HD",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "cc-t8lqe1o99pszu.akamaized.net",
+      "kind": "restream",
+      "host": "cc-t8lqe1o99pszu.akamaized.net",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
     "id": "world_de_blk_regional_tv",
     "name": "BLK Regional TV (גרמניה)",
     "title": "BLK Regional TV",
@@ -15355,6 +15589,32 @@
       "by": "58bd5b7a98e04.streamlock.net",
       "kind": "restream",
       "host": "58bd5b7a98e04.streamlock.net",
+      "found": "רשימה ידנית (גרסה קודמת)",
+      "web": "✅"
+    }
+  },
+  {
+    "id": "kidsflix_hd",
+    "number": 614,
+    "name": "קידספליקס HD (KidsFlix)",
+    "category": "ילדים ונוער (מהעולם)",
+    "categoryEn": "kids",
+    "country": "US",
+    "countryHe": "עולמי",
+    "lang": "en",
+    "quality": "HD",
+    "badge": "HD",
+    "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50",
+    "logo": "",
+    "desc": "סרטים ותוכניות אנימציה לילדים ונוער",
+    "source": {
+      "kind": "fast",
+      "by": "Pluto / FAST"
+    },
+    "src": {
+      "by": "stream-us-east-1.getpublica.com",
+      "kind": "restream",
+      "host": "stream-us-east-1.getpublica.com",
       "found": "רשימה ידנית (גרסה קודמת)",
       "web": "✅"
     }
