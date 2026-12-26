@@ -142,9 +142,10 @@
     }
     // the "interface style" of 4.8.50 only had a real counterpart for cinema
     if (s.design === undefined && s.tvStyle === 'cinema') out.design = 'cinema';
-    if (!s.nextTvMigrated && (out.design === 'cinematic-preview' || !s.design)) {
+    if (!s.nextTv4100Migrated) {
       out.design = 'next-tv';
       out.nextTvMigrated = true;
+      out.nextTv4100Migrated = true;
     }
     if (!DESIGNS[out.design]) out.design = 'next-tv';
     // settings of the previous version
@@ -3110,15 +3111,17 @@
       it.className = 'atv-item' + (appOnly(ch) ? ' is-locked' : '') + (ch.isVod ? ' is-vod' : '') + (isBentoFeat ? ' bento-feat' : '');
       var h = hueOf(ch.id);
       var isNext = (S.design === 'next-tv');
+      var progLabel = progTitle ? esc(progTitle) : (ch.badge || 'LIVE');
       it.innerHTML = '<div class="atv-card" style="--ch-hue:' + h + '"><div class="atv-logo"><img alt=""><div class="mono hidden"></div></div>' +
         (q && !isNext ? '<span class="atv-q">' + esc(q) + '</span>' : '') + (!isNext ? '<span class="atv-num">' + (ch.number || '') + '</span>' : '') +
+        (isNext && ch.number ? '<span class="atv-next-badge">' + ch.number + '</span>' : '') +
+        (isNext && !ch.isVod && !isRadioCh(ch) && !isApp(ch) ? '<span class="atv-next-live"><i></i>LIVE</span>' : '') +
         (isBentoFeat && progTitle ? '<div class="bento-overlay"><div class="bento-title">' + esc(progTitle) + '</div>' +
           (progDesc ? '<div class="bento-desc">' + esc(progDesc) + '</div>' : '') + '</div>' : '') +
-        (progPct > 0 && !isNext ? '<div class="atv-card-prog"><i style="width:' + progPct + '%"></i></div>' : '') +
+        (progPct > 0 ? '<div class="atv-card-prog"><i style="width:' + progPct + '%"></i></div>' : '') +
         (!isNext ? '<i class="atv-sheen"></i>' : '') + '</div>' +
-        (isNext && ch.number ? '<div class="atv-next-num">ערוץ ' + ch.number + '</div>' : '') +
-        '<div class="atv-name">' + esc(ch.name) +
-        (progTitle && !isBentoFeat && !isNext ? '<span class="atv-epg-sub"> · ' + esc(progTitle) + '</span>' : '') + '</div>';
+        '<div class="atv-name">' + (isNext && ch.number ? ('<span class="atv-next-n">' + ch.number + '</span> ') : '') + esc(ch.name) + '</div>' +
+        (isNext ? '<div class="atv-next-prog">' + progLabel + '</div>' : (progTitle && !isBentoFeat ? '<div class="atv-name"><span class="atv-epg-sub">' + esc(progTitle) + '</span></div>' : ''));
       lazyLogo(it.querySelector('img'), it.querySelector('.mono'), ch);
       frag.appendChild(it);
       atv.items[r].push(it);
@@ -3137,8 +3140,17 @@
       if (!tabs || !tabs.length) {
         tabs = [['מי צופה?', 'profiles'], ['כל הערוצים', 'all_channels'], ['צפייה כעת', 'top'], ['סדרות VOD', 'vod'], ['מדריך שידורים', 'guide'], ['חיפוש', 'search'], ['הגדרות', 'settings']];
       }
+      if (S.design === 'next-tv') {
+        var nextAllow = { profiles: 1, search: 1, top: 1, broadcast: 1, sports: 1, movies: 1, vod: 1, kids: 1, guide: 1, mine: 1, settings: 1, 'kids-exit': 1 };
+        tabs = tabs.filter(function (t) { return !!nextAllow[t[1]]; });
+      }
       if (S.kids) tabs = tabs.filter(function (t) { return t[1] !== 'settings'; }).concat([['יציאה ממצב ילדים', 'kids-exit']]);
       atv.tabs = tabs;
+      var NEXT_ICONS = {
+        all_channels: '📺', top: '🔥', broadcast: '🇮🇱', sports: '⚽', movies: '🎬',
+        vod: '🎞️', kids: '🧸', radio: '📻', m3u: '📂', mine: '⭐', guide: '📅',
+        wow_hub: '✨', ai_chat: '🤖', 'kids-exit': '🚪'
+      };
       pill.innerHTML = tabs.map(function (t, i) {
         var id = t[1];
         if (id === 'profiles') {
@@ -3146,14 +3158,15 @@
           try { p = getActiveTvProfile(); } catch (pe) { }
           var av = p ? avatarUrl(p.avatar || '1f60e') : avatarUrl('1f60e');
           var nm = p ? p.name : 'פרופיל';
-          return '<button class="atv-tab atv-tab-prof" data-i="' + i + '" title="מי צופה? - החלף פרופיל"><img class="atv-prof-ico" src="' + av + '" alt=""><span>' + esc(nm) + '</span></button>';
+          return '<button class="atv-tab atv-tab-prof" data-i="' + i + '" title="מי צופה? - החלף פרופיל"><img class="atv-prof-ico" src="' + av + '" alt=""><span class="atv-tab-lbl">' + esc(nm) + '</span></button>';
         }
         if (id === 'search' || id === 'multiview' || id === 'gdrive' || id === 'settings') {
           if (id === 'gdrive') return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="הקלטות ענן" title="Google Drive והקלטות ענן">☁️<span class="atv-tab-lbl">מוקלטות</span></button>';
           var ico = id === 'search' ? I('search') : id === 'multiview' ? I('multiview') : I('settings');
           return '<button class="atv-tab ico-only" data-i="' + i + '" aria-label="' + esc(t[0]) + '" title="' + esc(t[0]) + '">' + ico + '<span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
         }
-        return '<button class="atv-tab" data-i="' + i + '"><span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
+        var nIco = NEXT_ICONS[id] ? '<span class="atv-next-ico">' + NEXT_ICONS[id] + '</span>' : '';
+        return '<button class="atv-tab" data-i="' + i + '">' + nIco + '<span class="atv-tab-lbl">' + esc(t[0]) + '</span></button>';
       }).join('');
       if (tabs.length && pill.children.length > 0) {
         pill.classList.remove('hidden');

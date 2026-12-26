@@ -1,18 +1,25 @@
 {
-  "version": "4.9.9",
-  "code": 202612260856,
-  "app": 40909,
+  "version": "4.10.0",
+  "code": 202612260904,
+  "app": 41000,
   "shell": 3,
   "date": "2026-12-26",
   "notes": [
-    "📺 תיקון חלון התצוגה המקדימה החיה במצב NEXT TV (z-index: 36 + הפעלה מיידית):",
-    "תוקן באג ה-CSS ב-[style.css](style.css) שגרם לנגן התצוגה המקדימה (#player) להישאר מוסתר מאחורי שכבת ה-.atv (z-index: 35) במצב NEXT TV — מעתה השידור החי של הערוץ המסומן מתנגן מיידית בתוך חלון ה-16:9 שבפינה השמאלית העליונה (כמו ב-NEXT TV המקורי), עם השהיית פתיחה קצרה של 650ms ומעבר חלק למסך מלא בלחיצת OK.",
-    "הצגת התוכנית הבאה (הבאה ב-HH:MM: ...) בכותרת הראשית של NEXT TV במקום תגיות מיותרות.",
-    "🔢 סדר ומספור ערוצים ישראליים בדיוק כמו NEXT TV + ניקוי כפילויות:",
-    "סידור מחדש ב-[channel_numbers.py](tools/channel_numbers.py) ו-[app.js](app.js): ערוצי הברודקאסט המרכזיים ראשונים (11 כאן 11, 12 קשת 12, 13 רשת 13, 14 עכשיו 14, 15 i24NEWS, 16 ערוץ 16), ערוצי הספורט במספור המוכר (50 ONE, 51–54 ספורט 1–4, 55–59 ספורט 5 / 5PLUS / 4K / 5LIVE / 5GOLD, 60–64 ONE 2 / 5STARS / 5MAX / ONE DOCO / ONE EDGE), ערוצי הילדים (70–85) וערוץ הכנסת ב-99.",
-    "הוסרו 4 ערוצים כפולים זהים (608 ערוצים חיים ומאומתים)."
+    "📺 שדרוג עיצוב NEXT TV המלא לטלוויזיית LG (Safe-Area, אייקונים בסרגל, כרטיסים חיים ווידאו חי):",
+    "תיקון חיתוך בקצוות המסך (TV Safe-Area): תוקן חיתוך הטקסט בסרגל הצדדי הימני (padding-right: 2.6rem) וחיתוך חלון התצוגה המקדימה השמאלי (left: 4.5rem) כך ששום אלמנט לא נחתך בשולי הטלוויזיה.",
+    "סרגל צד נקי בסגנון NEXT TV עם אייקונים: סרגל ממוקד עם אייקון ברור לכל קטגוריה (כולל במצב סגור), פוקוס אדום #e50914 והסרת עומס מיותר מהסרגל הראשי.",
+    "כרטיסי ערוצים חיים: כל כרטיס מציג כעת את שם התוכנית המשודרת כעת, פס התקדמות אדום חי בתחתית הכרטיס, מספר הערוץ ונקודת LIVE עדינה, עם מסגרת אדומה והגדלה חלקה בפוקוס."
   ],
   "history": [
+    {
+      "version": "4.10.0",
+      "notes": [
+        "📺 שדרוג עיצוב NEXT TV המלא לטלוויזיית LG (Safe-Area, אייקונים בסרגל, כרטיסים חיים ווידאו חי):",
+        "תיקון חיתוך בקצוות המסך (TV Safe-Area): תוקן חיתוך הטקסט בסרגל הצדדי הימני (padding-right: 2.6rem) וחיתוך חלון התצוגה המקדימה השמאלי (left: 4.5rem) כך ששום אלמנט לא נחתך בשולי הטלוויזיה.",
+        "סרגל צד נקי בסגנון NEXT TV עם אייקונים: סרגל ממוקד עם אייקון ברור לכל קטגוריה (כולל במצב סגור), פוקוס אדום #e50914 והסרת עומס מיותר מהסרגל הראשי.",
+        "כרטיסי ערוצים חיים: כל כרטיס מציג כעת את שם התוכנית המשודרת כעת, פס התקדמות אדום חי בתחתית הכרטיס, מספר הערוץ ונקודת LIVE עדינה, עם מסגרת אדומה והגדלה חלקה בפוקוס."
+      ]
+    },
     {
       "version": "4.9.9",
       "notes": [
@@ -215,54 +222,44 @@
         "⚽ החזרת ערוצי הספורט של צ׳רלטון (*ספורט 1 HD, ספורט 2 HD, ספורט 3 HD, ספורט 4 FHD*) לשידור חי מלא: הטמעת מנוע חילוץ טוקנים דינמי בזמן אמת (resolveHamalUrl כל 20 דקות מול טוקני 90-דקות מתחלפים) והזרקת כותרות Referer ו-Origin ברמת ה-Native WebView / Media3 בכל הפלטפורמות (*Windows WebView2*, *Android TV*, *Android Mobile*, מצב פיצול מסך, חמ״ל 2×2 ורילס TV) — כולל תבנית חדשה 🏆 חמ״ל צ׳רלטון (ספורט 1–4 במקביל) בחדר הבקרה 2×2.",
         "🖥️ תיקון תצוגה מלא במסכי Windows Desktop וטלוויזיה חכמה (TV UI):"
       ]
-    },
-    {
-      "version": "4.8.96",
-      "notes": [
-        "🧹 הוסרו 87 ערוצים שהשרתים שלהם הפסיקו לשדר (נשארו 402 ערוצים עובדים): ערוצי הספורט של צ׳רלטון (*ספורט 1, 2, 3, 4, 6*), ערוצי *HOT* ו-*yes*, ערוצי ילדים ועוד, שכולם רצו דרך שרתים לא רשמיים (ottclub, ottrast, 2lacasaba, mcquack). כל הקישורים שלהם, כולל הגיבויים, החזירו שגיאה, ובאפליקציה הם הופיעו כמסך שחור. *ספורט 5* על כל ערוציו ו-*ONE* ממשיכים לעבוד מהשידור הרשמי.",
-        "⚽ קיר 2×2 \"חמ״ל ספורט\" ו\"קיר סרטים\" מציגים עכשיו ערוצים שעובדים (ספורט 5, 5PLUS, ONE 1, ONE 2 / ערוצי הסרטים של FreeTV וקשת), במקום ערוצים אקראיים.",
-        "🚗 Android Auto ומערכות מולטימדיה ברכב (AAOS): האפליקציה מופיעה במרכז המדיה של הרכב, ומסך הבית שלה כבר לא נשאר ריק.",
-        "📺 נגן הטלוויזיה/מחשב: \"לשידור החי\" מופיע רק כשצופים בשידור חוזר, ליד \"אפשרויות\" (קודם הופיע תמיד, מעל השעון); החיצים ‹ › חזרו ונעלמים כשאין תכנית קודמת או הבאה.",
-        "🏠 Home Assistant: כרטיס הערוצים ורשימת הערוצים עודכנו לקישורים שעובדים."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.9",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-android.apk"
+      "version": "4.10.0",
+      "app": 41000,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.0/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.9",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-windows-setup.exe"
+      "version": "4.10.0",
+      "app": 41000,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.0/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.9",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/com.israeltv.plus_all.ipk",
+      "version": "4.10.0",
+      "app": 41000,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.0/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.9",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-tizen-project.zip"
+      "version": "4.10.0",
+      "app": 41000,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.0/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.9",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.10.0",
+      "app": 41000,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.0/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.9",
-      "app": 40909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-linux-x64.zip"
+      "version": "4.10.0",
+      "app": 41000,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.0/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.9",
-      "app": 1040909,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-wearos.apk"
+      "version": "4.10.0",
+      "app": 1041000,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.0/IsraelTVPlus-wearos.apk"
     }
   }
 }

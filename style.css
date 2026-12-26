@@ -5118,43 +5118,44 @@ body.design-next-tv .atv-shade { background: linear-gradient(to top, #000000 0%,
 body.design-next-tv .atv-brand { display: none; }
 body.design-next-tv .atv-pill {
   top: 0; right: 0; bottom: 0; left: auto;
-  width: 4.8rem; height: auto; min-width: 0; box-sizing: border-box;
-  padding: 1.8rem 1rem 1.8rem .6rem;
-  flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .32rem;
+  width: 6.2rem; height: auto; min-width: 0; box-sizing: border-box;
+  padding: 2.2rem 2.2rem 2rem .7rem;
+  flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .42rem;
   border-radius: 0; border: 0; border-left: 1px solid rgba(255,255,255,0.08);
-  background: #000000 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  background: #08080a !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
   -webkit-transform: none !important; transform: none !important;
   transition: width .18s ease; overflow-y: auto; overflow-x: hidden; z-index: 9;
 }
 body.design-next-tv.atv-rail-open .atv-pill,
-body.design-next-tv .atv-pill:hover { width: 17.5rem; padding: 1.8rem 1.8rem 1.8rem 1rem; box-shadow: -12px 0 36px rgba(0,0,0,0.85); }
+body.design-next-tv .atv-pill:hover { width: 19rem; padding: 2.2rem 2.6rem 2rem 1.2rem; box-shadow: -14px 0 40px rgba(0,0,0,0.9); }
 body.design-next-tv .atv-tab {
-  display: flex; align-items: center; gap: .7rem; justify-content: flex-start; text-align: right;
+  display: flex; align-items: center; gap: .75rem; justify-content: flex-start; text-align: right;
   width: 100%; box-sizing: border-box; margin: 0;
-  padding: .58rem .95rem; border-radius: 3px; font-size: .96rem; font-weight: 600;
-  color: #9ca3af; background: transparent; border: 0; white-space: nowrap; position: relative;
+  padding: .68rem .95rem; border-radius: 6px; font-size: 1.05rem; font-weight: 600;
+  color: #a1a1aa; background: transparent; border: 0; white-space: nowrap; position: relative;
   -webkit-transform: none !important; transform: none !important;
 }
+body.design-next-tv .atv-next-ico { font-size: 1.2rem; width: 1.5rem; text-align: center; flex-shrink: 0; }
 body.design-next-tv .atv-tab .atv-tab-lbl { opacity: 0; width: 0; overflow: hidden; transition: opacity .15s; }
 body.design-next-tv.atv-rail-open .atv-tab .atv-tab-lbl,
 body.design-next-tv .atv-pill:hover .atv-tab .atv-tab-lbl { opacity: 1; width: auto; overflow: visible; }
-body.design-next-tv .atv-tab.on { color: #ffffff; font-weight: 800; background: rgba(255,255,255,0.06); }
+body.design-next-tv .atv-tab.on { color: #ffffff; font-weight: 800; background: rgba(255,255,255,0.08); }
 body.design-next-tv .atv-tab.on::before {
-  content: ''; position: absolute; right: 0; top: 18%; bottom: 18%; width: 3px; background: #e50914;
+  content: ''; position: absolute; right: 0; top: 18%; bottom: 18%; width: 3.5px; border-radius: 2px; background: #e50914;
 }
 body.design-next-tv .atv-tab.focused {
-  background: #ffffff !important; color: #000000 !important; font-weight: 800;
-  -webkit-transform: none !important; transform: none !important; box-shadow: none !important;
+  background: #e50914 !important; color: #ffffff !important; font-weight: 800;
+  -webkit-transform: none !important; transform: none !important; box-shadow: 0 4px 16px rgba(229,9,20,0.45) !important;
 }
 
 body.design-next-tv .atv-meta {
-  top: 1.8rem; right: 6rem; left: 3.2rem; width: auto !important; max-width: none; height: 21rem;
+  top: 2rem; right: 7.4rem; left: 4.5rem; width: auto !important; max-width: none; height: 20.8rem;
   box-sizing: border-box; overflow: hidden; pointer-events: none; transition: right .18s ease;
 }
 body.design-next-tv.atv-rail-open .atv-meta,
-body.design-next-tv.atv-rail-open .atv-shelves { right: 18.5rem; }
+body.design-next-tv.atv-rail-open .atv-shelves { right: 20.5rem; }
 body.design-next-tv .next-hero {
-  display: grid; grid-template-columns: 10.5rem minmax(0, 1fr) 24rem; gap: 1.4rem;
+  display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 23.5rem; gap: 1.4rem;
   align-items: start; width: 100%; max-width: 100%; height: 100%; box-sizing: border-box;
 }
 body.design-next-tv .next-hero-ch { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; padding-top: 1.4rem; min-width: 0; }
@@ -5164,46 +5165,59 @@ body.design-next-tv .next-hero-num { font-size: 1.25rem; font-weight: 800; color
 body.design-next-tv .next-hero-info { min-width: 0; overflow: hidden; padding-top: .4rem; }
 body.design-next-tv .next-hero-now { font-size: .95rem; font-weight: 700; color: #d1d5db; margin-bottom: .25rem; }
 body.design-next-tv .next-hero-title {
-  margin: 0; font-size: 2.2rem; font-weight: 900; color: #e50914; line-height: 1.15;
+  margin: 0; font-size: 2.15rem; font-weight: 900; color: #ffffff; line-height: 1.15;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;
 }
-body.design-next-tv .next-hero-cat { font-size: 1rem; color: #9ca3af; margin: .25rem 0 .6rem; font-weight: 600; }
+body.design-next-tv .next-hero-cat { font-size: 1rem; color: #9ca3af; margin: .3rem 0 .6rem; font-weight: 600; }
 body.design-next-tv .next-hero-desc {
-  margin: 0; font-size: 1.05rem; line-height: 1.45; color: #e5e7eb; max-width: 100%;
+  margin: 0; font-size: 1.05rem; line-height: 1.45; color: #d1d5db; max-width: 100%;
   display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
 }
-body.design-next-tv .next-hero-prev { display: flex; flex-direction: column; gap: .45rem; width: 100%; max-width: 24rem; min-width: 0; }
+body.design-next-tv .next-hero-prev { display: flex; flex-direction: column; gap: .45rem; width: 100%; max-width: 23.5rem; min-width: 0; }
 body.design-next-tv .next-hero-box {
-  position: relative; width: 100%; height: 13.5rem; background: linear-gradient(135deg, #141414, #070707); box-sizing: border-box;
-  border: 1px solid rgba(255,255,255,0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem;
+  position: relative; width: 100%; height: 13.2rem; background: linear-gradient(135deg, #16161a, #0a0a0c); box-sizing: border-box;
+  border: 1px solid rgba(255,255,255,0.14); border-radius: 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem; overflow: hidden;
 }
 body.design-next-tv .next-hero-live { position: absolute; top: .6rem; left: .7rem; font-size: .78rem; font-weight: 800; color: #e50914; }
 body.design-next-tv .next-hero-box strong { font-size: 1.45rem; font-weight: 800; color: #fff; text-align: center; padding: 0 1rem; }
-body.design-next-tv .next-hero-prog { height: 4px; width: 100%; background: rgba(255,255,255,0.22); overflow: hidden; }
+body.design-next-tv .next-hero-prog { height: 4px; width: 100%; background: rgba(255,255,255,0.22); border-radius: 2px; overflow: hidden; }
 body.design-next-tv .next-hero-prog i { display: block; height: 100%; background: #e50914; }
 body.design-next-tv .next-hero-times { display: flex; justify-content: space-between; font-size: .85rem; color: #d1d5db; font-weight: 600; }
 
 /* Dock live preview cleanly inside the left 16:9 box on Home (above .atv z-index: 35)! */
 body.design-next-tv.tvui.atv-live:not(.player-open) #player {
-  top: 1.8rem !important; left: 3.2rem !important; right: auto !important; bottom: auto !important;
-  width: 24rem !important; height: 13.5rem !important; z-index: 36 !important;
-  border: 1px solid rgba(255,255,255,0.22);
+  top: 2rem !important; left: 4.5rem !important; right: auto !important; bottom: auto !important;
+  width: 23.5rem !important; height: 13.2rem !important; z-index: 36 !important;
+  border-radius: 6px; border: 1px solid rgba(255,255,255,0.22); overflow: hidden;
 }
 
 body.design-next-tv .atv-shelves {
-  top: 23.8rem; right: 6rem; left: 3.2rem; bottom: 0; height: auto !important; transition: right .18s ease;
+  top: 23.6rem; right: 7.4rem; left: 4.5rem; bottom: 0; height: auto !important; transition: right .18s ease;
 }
-body.design-next-tv .atv-row-h { font-size: 1.15rem; font-weight: 800; color: #e5e7eb; margin-bottom: .65rem; }
+body.design-next-tv .atv-row-h { font-size: 1.2rem; font-weight: 800; color: #f3f4f6; margin-bottom: .65rem; }
 body.design-next-tv .atv-card {
-  width: 16.4rem; height: 9.2rem; border-radius: 2px !important;
-  background: #1c1c1c !important; border: 1px solid rgba(255,255,255,0.06) !important;
-  box-shadow: none !important;
+  width: 16.4rem; height: 9.2rem; border-radius: 6px !important; position: relative; overflow: hidden;
+  background: linear-gradient(155deg, #1b1b20 0%, #101014 100%) !important; border: 1px solid rgba(255,255,255,0.08) !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45) !important;
 }
 body.design-next-tv:not(.phone) .atv-item.focused .atv-card {
-  -webkit-transform: none !important; transform: none !important;
-  border: 2.5px solid #ffffff !important; box-shadow: none !important; background: #242424 !important;
+  -webkit-transform: scale3d(1.05, 1.05, 1) !important; transform: scale3d(1.05, 1.05, 1) !important;
+  border: 2.5px solid #e50914 !important; box-shadow: 0 0 0 2px rgba(229,9,20,0.35), 0 12px 28px rgba(0,0,0,0.85) !important;
+  background: linear-gradient(155deg, #25252c 0%, #16161b 100%) !important;
 }
-body.design-next-tv .atv-next-num { font-size: .92rem; font-weight: 800; color: #ffffff; margin-top: .45rem; text-align: center; }
-body.design-next-tv .atv-name { font-size: .88rem; color: #d1d5db; margin-top: .1rem; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-body.design-next-tv .atv-clock { bottom: .8rem; right: 1rem; left: auto; top: auto; font-size: .95rem; font-weight: 700; color: #e5e7eb; background: none; border: 0; padding: 0; }
+body.design-next-tv .atv-next-badge {
+  position: absolute; top: .45rem; right: .55rem; font-size: .78rem; font-weight: 800;
+  color: #e5e7eb; background: rgba(0,0,0,0.55); padding: .1rem .45rem; border-radius: 4px;
+}
+body.design-next-tv .atv-next-live {
+  position: absolute; top: .45rem; left: .55rem; font-size: .68rem; font-weight: 800;
+  color: #fca5a5; display: flex; align-items: center; gap: .25rem; letter-spacing: .04em;
+}
+body.design-next-tv .atv-next-live i { width: 5px; height: 5px; border-radius: 50%; background: #e50914; display: inline-block; }
+body.design-next-tv .atv-card-prog { bottom: 0; left: 0; right: 0; height: 3px; border-radius: 0; background: rgba(255,255,255,0.14); }
+body.design-next-tv .atv-card-prog i { background: #e50914; border-radius: 0; }
+body.design-next-tv .atv-name { font-size: .92rem; font-weight: 700; color: #f3f4f6; margin-top: .45rem; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.design-next-tv .atv-next-n { color: #e50914; font-weight: 900; margin-left: .2rem; }
+body.design-next-tv .atv-next-prog { font-size: .8rem; color: #9ca3af; margin-top: .1rem; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.design-next-tv .atv-clock { bottom: 1rem; right: 2.2rem; left: auto; top: auto; font-size: .95rem; font-weight: 700; color: #e5e7eb; background: none; border: 0; padding: 0; }
 body.design-next-tv .atv-hints, body.design-next-tv .color-hints, body.design-next-tv #color-hints { display: none !important; }
