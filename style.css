@@ -5221,4 +5221,229 @@ body.design-next-tv .atv-clock {
   top: auto !important; left: auto !important; bottom: 1rem !important; right: 2rem !important;
   font-size: .92rem; font-weight: 700; color: #d4d4d8; background: none; border: 0; padding: 0; z-index: 16 !important;
 }
+
+/* ================================================================== Windows XP Luna Blue Look (design-win-xp) */
+html:has(body.design-win-xp) { background: #245edb; }
+body.design-win-xp,
+body.design-win-xp:not(.phone),
+body.design-win-xp.light:not(.phone) {
+  --radius: 6px;
+  --accent: #0054e3;
+  --accent2: #3c9d28;
+  --on-accent: #ffffff;
+  --focus: #ff9900;
+  --focus-bg: #d6dff7;
+  --bg: #ece9d8;
+  --bg2: #d6dff7;
+  --surface: #f5f4ea;
+  --surface2: #ffffff;
+  --text: #0a246a;
+  --text2: #1f3366;
+  --muted: #4a5568;
+  --dim: #6b7280;
+  --line: #7f9db9;
+  --line2: #0054e3;
+  font-family: Tahoma, 'Heebo', 'Segoe UI', Arial, sans-serif;
+  background: #3a6ea5;
+}
+/* Iconic Windows XP Bliss sky + clouds + rolling green Sonoma hills */
+body.design-win-xp .atv-stage,
+body.design-win-xp .app {
+  background:
+    radial-gradient(ellipse 32% 14% at 24% 26%, rgba(255,255,255,0.82) 0%, rgba(255,255,255,0) 75%),
+    radial-gradient(ellipse 38% 16% at 68% 20%, rgba(255,255,255,0.72) 0%, rgba(255,255,255,0) 78%),
+    radial-gradient(ellipse 95% 48% at 22% 102%, #3a9616 0%, #4cb022 58%, rgba(76,176,34,0) 60%),
+    radial-gradient(ellipse 110% 52% at 78% 106%, #2b7a0e 0%, #43a11c 56%, rgba(67,161,28,0) 58%),
+    linear-gradient(180deg, #1b5cd6 0%, #4c97ee 38%, #9bd0ff 58%, #58b928 60%, #2f8212 100%) !important;
+}
+body.design-win-xp .atv { background: none !important; color: #0a246a; }
+body.design-win-xp .atv-shade,
+body.design-win-xp .atv-bd,
+body.design-win-xp .atv-brand,
+body.design-win-xp .atv-colors,
+body.design-win-xp #color-hints { display: none !important; }
+
+/* Bottom Windows XP Luna Blue Taskbar + Green Start ("התחל") Button + System Tray Clock */
+body.design-win-xp .atv-pill {
+  top: auto !important; bottom: 0 !important; right: 0 !important; left: 0 !important;
+  width: 100% !important; max-width: none !important; height: 3.45rem !important;
+  padding: 0 0 0 6.8rem !important; border-radius: 0 !important;
+  border: 0 !important; border-top: 1px solid #66a7ff !important;
+  background: linear-gradient(180deg, #3168d5 0%, #4993e6 9%, #245edb 18%, #1941a5 88%, #123285 100%) !important;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.35) !important;
+  -webkit-transform: none !important; transform: none !important;
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  display: flex; align-items: center; justify-content: flex-start; gap: .3rem; z-index: 40 !important;
+}
+body.design-win-xp .xp-start-badge {
+  display: flex; align-items: center; gap: .45rem; height: 100%;
+  padding: 0 1.35rem 0 1.55rem; margin-left: .45rem; flex-shrink: 0;
+  border-radius: 0 14px 14px 0;
+  background: linear-gradient(180deg, #64c848 0%, #3fa22b 16%, #2f8b1d 84%, #1e6210 100%);
+  border-left: 1px solid #1b540f; box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 2px 0 6px rgba(0,0,0,0.3);
+  color: #ffffff; font-size: 1.28rem; font-weight: 900; font-style: italic;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.55);
+}
+body.design-win-xp .xp-flag { width: 1.45rem; height: 1.45rem; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4)); }
+body.design-win-xp .atv-tab {
+  height: 2.55rem; padding: 0 .9rem; margin: 0; border-radius: 3px !important;
+  font-size: 1.02rem; font-weight: 700; color: #ffffff !important;
+  background: linear-gradient(180deg, #4b8df8 0%, #397df0 50%, #2b68d8 100%) !important;
+  border: 1px solid #153c8f !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.32) !important;
+  -webkit-transform: none !important; transform: none !important;
+}
+body.design-win-xp .atv-tab.on {
+  background: linear-gradient(180deg, #1a4399 0%, #1f50b5 100%) !important;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.45) !important;
+}
+body.design-win-xp .atv-tab.focused {
+  background: linear-gradient(180deg, #ffb347 0%, #f07e13 55%, #d46506 100%) !important;
+  border-color: #ffffff !important; color: #ffffff !important;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75), inset 0 1px 0 rgba(255,255,255,0.5) !important;
+}
+body.design-win-xp .atv-clock {
+  top: auto !important; right: auto !important; bottom: 0 !important; left: 0 !important;
+  height: 3.45rem !important; width: 6.4rem !important; padding: 0 !important;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 0 !important; border: 0 !important; border-right: 1px solid #0d66b5 !important;
+  background: linear-gradient(180deg, #1693ec 0%, #0f81d8 50%, #0c6fc0 100%) !important;
+  box-shadow: inset 1px 1px 2px rgba(0,0,0,0.25) !important;
+  color: #ffffff !important; font-size: 1.08rem !important; font-weight: 700 !important;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4) !important; z-index: 41 !important;
+}
+
+/* Windows Media Player 9 / Luna Window for Live Preview (Top-Left) */
+body.design-win-xp.tvui:not(.player-open) #player {
+  top: 1.6rem !important; left: 3rem !important; right: auto !important; bottom: auto !important;
+  width: 31rem !important; height: 17.45rem !important; z-index: 36 !important;
+  border: 3px solid #0054e3 !important; border-top-width: 1.7rem !important;
+  border-radius: 8px 8px 3px 3px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.38) !important; background: #000 !important;
+}
+
+/* Windows XP Luna Explorer Window for Focused Channel Info (Top-Right) */
+body.design-win-xp .atv-meta {
+  top: 1.6rem !important; right: 3rem !important; left: 35.6rem !important;
+  width: auto !important; max-width: none !important; height: 17.45rem !important;
+  padding: 2.6rem 1.4rem 1rem !important; box-sizing: border-box; overflow: hidden;
+  background: linear-gradient(180deg, #ffffff 0%, #ece9d8 100%);
+  border: 3px solid #0054e3; border-radius: 8px 8px 4px 4px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.32); color: #0a246a;
+}
+body.design-win-xp .atv-meta::before {
+  content: 'ישראל TV+ — פרטי שידור חי (Windows XP Media Center)';
+  position: absolute; top: 0; left: 0; right: 0; height: 2rem;
+  padding: 0 .85rem; line-height: 2rem; font-size: .92rem; font-weight: 800; color: #ffffff;
+  background: linear-gradient(180deg, #0997ff 0%, #0053ee 18%, #0050ee 82%, #0641b8 100%);
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.55);
+}
+body.design-win-xp .atv-meta::after {
+  content: '✕'; position: absolute; top: .22rem; left: .35rem;
+  width: 1.5rem; height: 1.5rem; line-height: 1.42rem; text-align: center;
+  border-radius: 3px; border: 1px solid rgba(255,255,255,0.85);
+  background: linear-gradient(180deg, #f1705a 0%, #d9381e 55%, #b5220b 100%);
+  color: #ffffff; font-size: .88rem; font-weight: 900;
+}
+body.design-win-xp .atv-mlogo { width: 9rem; height: 3.4rem; background: #162647; border: 1px solid #7f9db9; border-radius: 4px; padding: .25rem .5rem; margin-bottom: .35rem; }
+body.design-win-xp .atv-mlogo::before { display: none; }
+body.design-win-xp .atv-meta.has-logo .atv-title,
+body.design-win-xp .atv-title { display: block !important; font-size: 1.65rem !important; font-weight: 800; color: #0a246a !important; text-shadow: none !important; margin: 0 0 .3rem !important; }
+body.design-win-xp .atv-tag { color: #1f3366 !important; font-weight: 700; }
+body.design-win-xp .atv-pill-q { color: #0054e3 !important; border-color: #0054e3 !important; background: #d6dff7 !important; }
+body.design-win-xp span.atv-live { background: #3c9d28 !important; color: #ffffff !important; border-color: #2a751b !important; }
+body.design-win-xp .atv-epg-box { background: #d6dff7 !important; border: 1px solid #7f9db9 !important; border-radius: 4px !important; padding: .45rem .75rem !important; margin: .35rem 0 !important; }
+body.design-win-xp .atv-epg-title, body.design-win-xp .atv-epg-time { color: #0a246a !important; }
+body.design-win-xp .atv-epg-bar { background: #ffffff !important; border: 1px solid #7f9db9; }
+body.design-win-xp .atv-epg-bar i { background: linear-gradient(90deg, #28a745, #5dd85d) !important; }
+body.design-win-xp .atv-desc { font-size: 1rem !important; color: #222222 !important; text-shadow: none !important; -webkit-line-clamp: 2; }
+body.design-win-xp .atv-src { display: none; }
+
+/* Shelves & Luna Mini-Window Channel Cards */
+body.design-win-xp .atv-shelves { top: 20.2rem !important; bottom: 3.7rem !important; right: 3rem !important; left: 3rem !important; height: auto !important; }
+body.design-win-xp .atv-row.below { opacity: .95; }
+body.design-win-xp .atv-row-h,
+body.design-win-xp .atv-row-title {
+  color: #ffffff !important; font-weight: 800 !important;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.75), 0 0 2px rgba(0,40,120,0.85) !important;
+}
+body.design-win-xp .atv-card,
+body.design-win-xp .card-logo {
+  border-radius: 7px 7px 3px 3px !important; position: relative; overflow: hidden;
+  border: 2px solid #0054e3 !important;
+  background: linear-gradient(160deg, #1b2f59 0%, #0e1a33 100%) !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.32) !important;
+  padding-top: 1.35rem !important; box-sizing: border-box;
+}
+body.design-win-xp .atv-card::before,
+body.design-win-xp .card-logo::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1.35rem; z-index: 2;
+  background: linear-gradient(180deg, #0997ff 0%, #0053ee 22%, #0050ee 82%, #0641b8 100%);
+  border-bottom: 1px solid #04328c;
+}
+body.design-win-xp .atv-num,
+body.design-win-xp .card-num {
+  top: .08rem !important; right: .45rem !important; z-index: 3 !important;
+  color: #ffffff !important; font-size: .82rem !important; font-weight: 800 !important;
+  background: none !important; border: 0 !important; padding: 0 !important;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.6) !important;
+}
+body.design-win-xp .atv-q { top: .12rem !important; left: .4rem !important; z-index: 3 !important; font-size: .68rem !important; padding: 0 .35rem !important; background: #e0432f !important; border: 1px solid rgba(255,255,255,0.8) !important; border-radius: 2px !important; }
+body.design-win-xp .atv-sheen { display: none; }
+body.design-win-xp:not(.phone) .atv-item.focused .atv-card,
+body.design-win-xp:not(.phone) .card.focused .card-logo {
+  -webkit-transform: translateY(-3px) scale3d(1.04, 1.04, 1) !important;
+  transform: translateY(-3px) scale3d(1.04, 1.04, 1) !important;
+  border: 3px solid #ff9900 !important;
+  box-shadow: 0 0 0 2px #ffffff, 0 10px 24px rgba(0,0,0,0.5) !important;
+}
+body.design-win-xp .atv-name,
+body.design-win-xp .card-name {
+  color: #ffffff !important; font-weight: 800 !important;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9) !important;
+}
+body.design-win-xp .atv-epg-sub,
+body.design-win-xp .card-meta { color: #e2f0ff !important; text-shadow: 0 1px 2px rgba(0,0,0,0.85); }
+
+/* Desktop/Phone Topbar, Rail, Settings & Dialogs in Windows XP Luna (#ECE9D8 + Royal Blue) */
+body.design-win-xp .topbar {
+  background: linear-gradient(180deg, #0997ff 0%, #0053ee 18%, #0050ee 84%, #0641b8 100%) !important;
+  border-bottom: 2px solid #003399 !important; color: #ffffff !important;
+}
+body.design-win-xp .rail {
+  background: linear-gradient(180deg, #7ba2e7 0%, #6375d6 100%) !important;
+  border-left: 1px solid #003399 !important;
+}
+body.design-win-xp .nav-item {
+  background: #d6dff7 !important; color: #0a246a !important;
+  border: 1px solid #ffffff !important; border-radius: 4px !important; margin-bottom: .28rem; font-weight: 700;
+}
+body.design-win-xp .nav-item.active,
+body.design-win-xp .nav-item.focused {
+  background: linear-gradient(180deg, #316ac5 0%, #1d4da0 100%) !important;
+  color: #ffffff !important; border-color: #ff9900 !important;
+}
+body.design-win-xp .dialog-box,
+body.design-win-xp .menu-box,
+body.design-win-xp .settings .settings-box {
+  background: #ece9d8 !important; color: #0a246a !important;
+  border: 3px solid #0054e3 !important; border-radius: 8px 8px 4px 4px !important;
+  box-shadow: 0 12px 36px rgba(0,0,0,0.45) !important;
+}
+body.design-win-xp .settings .sr-label,
+body.design-win-xp .settings-title,
+body.design-win-xp #settings-h { color: #0a246a !important; font-weight: 800; }
+body.design-win-xp .settings .sr-help,
+body.design-win-xp .settings .v { color: #334155 !important; }
+body.design-win-xp .set-row,
+body.design-win-xp .set-group .set-row,
+body.design-win-xp .btn {
+  background: linear-gradient(180deg, #ffffff 0%, #ece9d8 100%) !important;
+  color: #0a246a !important; border: 1px solid #003c74 !important; border-radius: 3px !important;
+}
+body.design-win-xp .set-row.focused,
+body.design-win-xp .btn.focused,
+body.design-win-xp .btn:hover {
+  border: 2px solid #e68b2c !important; box-shadow: inset 0 0 0 1px #ffc73c !important;
+}
 body.design-next-tv .atv-hints, body.design-next-tv .color-hints, body.design-next-tv #color-hints { display: none !important; }

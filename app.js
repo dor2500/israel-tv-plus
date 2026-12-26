@@ -117,6 +117,12 @@
     paper: {
       name: 'מגזין', help: 'מסך בהיר כמו עיתון: נייר, דיו שחור, קווים דקים וכותרות גדולות.', pitch: 17.5, row: 16.5, light: true,
       pal: ['#b3261e', '#ffffff', '#7a1410', '#1a1a1a', '#efe6d4', '#f6f0e3', '#ece4d2', '#fffdf7']
+    },
+    'win-xp': {
+      name: 'Windows XP (לונה כחול + שורת התחל)',
+      help: 'עיצוב Windows XP הקלאסי בעברית: גבעות ירוקות ושמיים כחולים (Bliss), חלונות Luna עם פס כותרת כחול וכפתור X אדום, כפתור "התחל" ירוק ושורת משימות בתחתית.',
+      pitch: 17.5, row: 16.5, light: true,
+      pal: ['#0054e3', '#ffffff', '#3c9d28', '#0a246a', '#d6dff7', '#ece9d8', '#f5f4ea', '#ffffff']
     }
   };
   var DEFAULTS = {
@@ -3166,7 +3172,10 @@
         mine: svgIco('<path d="M12 20.5s-7.5-4.7-7.5-10a4.3 4.3 0 0 1 7.5-2.8A4.3 4.3 0 0 1 19.5 10.5c0 5.3-7.5 10-7.5 10z"/>'),
         settings: svgIco('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>')
       };
-      var brandHtml = S.design === 'next-tv' ? '<div class="atv-next-brand"><span class="n-short">N</span><span class="n-full">ישראל TV+</span></div>' : '';
+      var xpFlag = '<svg class="xp-flag" viewBox="0 0 20 20"><path fill="#f25022" d="M2 3c3-1 5 0 7 1v6c-2-1-4-2-7-1z"/><path fill="#7fba00" d="M11 4c3 1 5 0 7-1v6c-2 1-4 2-7 1z"/><path fill="#00a4ef" d="M2 11c3-1 5 0 7 1v6c-2-1-4-2-7-1z"/><path fill="#ffb900" d="M11 12c3 1 5 0 7-1v6c-2 1-4 2-7 1z"/></svg>';
+      var brandHtml = S.design === 'next-tv'
+        ? '<div class="atv-next-brand"><span class="n-short">N</span><span class="n-full">ישראל TV+</span></div>'
+        : (S.design === 'win-xp' ? '<div class="xp-start-badge">' + xpFlag + '<span>התחל</span></div>' : '');
       pill.innerHTML = brandHtml + tabs.map(function (t, i) {
         var id = t[1];
         if (id === 'profiles') {
@@ -3217,7 +3226,7 @@
       if ((atv.search && t === 'search') || (!atv.search && row && t === row.id)) { active = i; break; }
     }
     if (active === -1 && !atv.search && atv.row === 0) active = 0;
-    var btns = $('atv-pill').children;
+    var btns = $('atv-pill').querySelectorAll('.atv-tab');
     for (var k = 0; k < btns.length; k++) {
       var onBar = atv.zone === 'pill' && state.zone === 'atv' && !state.overlay;
       // on the bar the focused tab itself wears the white pill; elsewhere the active one does
@@ -3291,7 +3300,7 @@
     else if (atvRowIndex(t) !== -1) { atv.row = atvRowIndex(t); atvLayout(); state.list = atv.rows[atv.row].list; }
     atvMark();
     atvPillState();
-    var btns = $('atv-pill').children;
+    var btns = $('atv-pill').querySelectorAll('.atv-tab');
     for (var k = 0; k < btns.length; k++) toggleClass(btns[k], 'focused', k === atv.tab);
     if (btns[atv.tab] && btns[atv.tab].scrollIntoView) { try { btns[atv.tab].scrollIntoView({ inline: 'nearest', block: 'nearest' }); } catch (e) { } }
     atvSettle(atvCurrent());
@@ -3381,7 +3390,9 @@
     var bd = atv.bdFlip ? $('atv-bd-b') : $('atv-bd-a'), bo = atv.bdFlip ? $('atv-bd-a') : $('atv-bd-b');
     atv.bdFlip = !atv.bdFlip;
     var h = hueOf(ch.id);
-    bd.style.background = S.design === 'next-tv'
+    bd.style.background = S.design === 'win-xp'
+      ? 'transparent'
+      : S.design === 'next-tv'
       ? ('radial-gradient(ellipse 68% 58% at 24% 22%, hsla(' + h + ',58%,26%,.52), rgba(0,0,0,0) 68%), #000000')
       : ('radial-gradient(ellipse at 78% 30%, hsla(' + h + ',70%,42%,.62), hsla(' + h + ',70%,42%,0) 58%),' +
       'radial-gradient(ellipse at 18% 75%, hsla(' + ((h + 50) % 360) + ',70%,34%,.5), hsla(' + ((h + 50) % 360) + ',70%,34%,0) 60%),#07070b');

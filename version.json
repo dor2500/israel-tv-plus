@@ -1,15 +1,27 @@
 {
-  "version": "4.10.2",
-  "code": 202612260929,
-  "app": 41002,
+  "version": "4.11.0",
+  "code": 202612261505,
+  "app": 41100,
   "shell": 3,
   "date": "2026-12-26",
   "notes": [
-    "🧸 הוספת ערוצי הילדים הישראליים הרשמיים ופורטלי VOD (ZOOM TOON, ZOOM, ניקלודיאון ישראל, טין ניק, ניק ג׳וניור, הופ!, לולי, באזז HOT, דיסני ישראל):",
-    "נוספו כרטיסי ערוצים רשמיים (kind: \"app\") במספור המדויק של NEXT TV (73 באזז HOT, 74 ZOOM TOON, 75 ZOOM, 76 לולי, 77 הופ!, 79 דיסני, 80 ניקלודיאון, 81 טין ניק, 82 ניק ג׳וניור) לצד פורטלי ה-VOD הרשמיים שלהם (hop.co.il, nick.co.il, zoomtv.co.il, luli.tv).",
-    "בלחיצה בטלוויזיית LG webOS נפתחת ישירות האפליקציה הרשמית המותקנת (com.nexttv.lg / דפדפן הטלוויזיה), ובמחשב/טלפון נפתח הפורטל הרשמי (ללא שימוש במקורות פיראטיים)."
+    "🪟 עיצוב Windows XP Luna Blue קלאסי (win-xp) זמין בהגדרות העיצוב:",
+    "רקע Bliss האייקוני (גבעות ירוקות, שמיים כחולים ועננים), שורת משימות כחולה בתחתית עם כפתור \"התחל\" ירוק תלת-ממדי וסמל Windows XP ב-4 צבעים, ושעון במגש המערכת התכלת בשמאל.",
+    "חלון שידור חי ופרטי ערוץ בסגנון חלון Luna (#ECE9D8) עם פס כותרת כחול מבריק וכפתור סגירה אדום ✕, וכרטיסי ערוצים בעיצוב מיני-חלונות XP עם פוקוס כתום-זהוב (#ff9900).",
+    "🇮🇱 +14 ערוצי ילדים ונוער ישראליים אמיתיים בניגון חי וישיר בתוך האפליקציה (641 פריטים סה״כ):",
+    "נוספו 14 ערוצי שידור ישירים בעברית משרתי ה-HLS הרשמיים של כאן חינוכית (r.il.cdn-redge.media) שמנגנים ישירות בתוך הנגן בטלוויזיה, באנדרואיד ובמחשב: כראמל HD, לבד בבית HD, האחיין שלי בנץ HD, מקיף מילאנו HD, בני מצווה HD, הבאר HD, מי פה הבוס? HD, השמרטפים HD, בלוגה בלוז HD, שוסטר ושוסטר HD, קייטנה של החיים HD, האולפן שלי בנץ HD, המתחם ה-25 HD ו-אתגר היצירה HD."
   ],
   "history": [
+    {
+      "version": "4.11.0",
+      "notes": [
+        "🪟 עיצוב Windows XP Luna Blue קלאסי (win-xp) זמין בהגדרות העיצוב:",
+        "רקע Bliss האייקוני (גבעות ירוקות, שמיים כחולים ועננים), שורת משימות כחולה בתחתית עם כפתור \"התחל\" ירוק תלת-ממדי וסמל Windows XP ב-4 צבעים, ושעון במגש המערכת התכלת בשמאל.",
+        "חלון שידור חי ופרטי ערוץ בסגנון חלון Luna (#ECE9D8) עם פס כותרת כחול מבריק וכפתור סגירה אדום ✕, וכרטיסי ערוצים בעיצוב מיני-חלונות XP עם פוקוס כתום-זהוב (#ff9900).",
+        "🇮🇱 +14 ערוצי ילדים ונוער ישראליים אמיתיים בניגון חי וישיר בתוך האפליקציה (641 פריטים סה״כ):",
+        "נוספו 14 ערוצי שידור ישירים בעברית משרתי ה-HLS הרשמיים של כאן חינוכית (r.il.cdn-redge.media) שמנגנים ישירות בתוך הנגן בטלוויזיה, באנדרואיד ובמחשב: כראמל HD, לבד בבית HD, האחיין שלי בנץ HD, מקיף מילאנו HD, בני מצווה HD, הבאר HD, מי פה הבוס? HD, השמרטפים HD, בלוגה בלוז HD, שוסטר ושוסטר HD, קייטנה של החיים HD, האולפן שלי בנץ HD, המתחם ה-25 HD ו-אתגר היצירה HD."
+      ]
+    },
     {
       "version": "4.10.2",
       "notes": [
@@ -221,50 +233,44 @@
       "notes": [
         "⚽ תיקון טעינה וייצוב ניגון בספורט 2 וספורט 4 (צ'רלטון): הגדלת manifestLoadingTimeOut / levelLoadingTimeOut (10s) ו-stallWait (12s) והתאמת באפר TARGETDURATION: 10 עבור שרתי tvnow247.today ו-2lacasaba.site כדי שטעינת המניפסט והמקטעים לא תיפול על Timeout לפני תחילת השידור."
       ]
-    },
-    {
-      "version": "4.8.99",
-      "notes": [
-        "⚽ שדרוג כפול לערוצי צ'רלטון (ספורט 1, 2, 3, 4) – 2 שרתי שידור חיים בלתי תלויים (TVNow247 + HamalSport):"
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.10.2",
-      "app": 41002,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-android.apk"
+      "version": "4.11.0",
+      "app": 41100,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.10.2",
-      "app": 41002,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-windows-setup.exe"
+      "version": "4.11.0",
+      "app": 41100,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.10.2",
-      "app": 41002,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/com.israeltv.plus_all.ipk",
+      "version": "4.11.0",
+      "app": 41100,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.10.2",
-      "app": 41002,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-tizen-project.zip"
+      "version": "4.11.0",
+      "app": 41100,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.10.2",
-      "app": 41002,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.11.0",
+      "app": 41100,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.10.2",
-      "app": 41002,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-linux-x64.zip"
+      "version": "4.11.0",
+      "app": 41100,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.10.2",
-      "app": 1041002,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.10.2/IsraelTVPlus-wearos.apk"
+      "version": "4.11.0",
+      "app": 1041100,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-wearos.apk"
     }
   }
 }

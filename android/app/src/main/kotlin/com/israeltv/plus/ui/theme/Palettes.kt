@@ -44,6 +44,7 @@ private val NuvioSeeds = mapOf(
 /** Curated "Premium Streaming" highly saturated shades (Netflix Crimson, Apple Azure, Hulu Mint, Vibrant Amber). */
 val StreamingPalettes: List<PaletteOption> = listOf(
     PaletteOption("crimson", Color(0xFFE31837), PaletteStyle.Vibrant, wallpaper = false),
+    PaletteOption("win_xp",  Color(0xFF0054E3), PaletteStyle.Vibrant, wallpaper = false),
     PaletteOption("azure",   Color(0xFF0A7AF5), PaletteStyle.Vibrant, wallpaper = false),
     PaletteOption("mint",    Color(0xFF10B981), PaletteStyle.Vibrant, wallpaper = false),
     PaletteOption("amber",   Color(0xFFF59E0B), PaletteStyle.Vibrant, wallpaper = false),
@@ -51,6 +52,7 @@ val StreamingPalettes: List<PaletteOption> = listOf(
 
 private val StreamingSeeds = mapOf(
     "crimson" to Color(0xFFE31837),
+    "win_xp"  to Color(0xFF0054E3),
     "azure"   to Color(0xFF0A7AF5),
     "mint"    to Color(0xFF10B981),
     "amber"   to Color(0xFFF59E0B),
