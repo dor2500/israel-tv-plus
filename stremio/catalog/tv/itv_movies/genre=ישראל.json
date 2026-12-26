@@ -27,7 +27,7 @@
     {
       "id": "itv_savri_maranan",
       "type": "tv",
-      "name": "156. סברי מרנן 24/7 – קשת / FreeTV",
+      "name": "105. סברי מרנן 24/7 – קשת / FreeTV",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet12.png",
       "posterShape": "landscape",
       "description": "כל העונות והפרקים של סברי מרנן ברצף 24/7 – ערוץ חינמי של קשת ו-FreeTV\n\n📡 מקור השידור: קשת – ה-CDN של mako (עם הרשאת צפייה של mako)\n✅ שידור רשמי ישיר",
@@ -39,7 +39,7 @@
     {
       "id": "itv_keshet_drama",
       "type": "tv",
-      "name": "157. ערוץ הדרמה – קשת / FreeTV",
+      "name": "106. ערוץ הדרמה – קשת / FreeTV",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_drama.png",
       "posterShape": "landscape",
       "description": "דרמות וסדרות ישראליות של קשת 24/7 – ערוץ חינמי של קשת ו-FreeTV\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -51,7 +51,7 @@
     {
       "id": "itv_keshet_comedy",
       "type": "tv",
-      "name": "158. ערוץ הקומדיה – קשת / FreeTV",
+      "name": "107. ערוץ הקומדיה – קשת / FreeTV",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_comedy.png",
       "posterShape": "landscape",
       "description": "קומדיות ישראליות של קשת 24/7 – ערוץ חינמי של קשת ו-FreeTV\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -63,7 +63,7 @@
     {
       "id": "itv_freetv_israeli_movies",
       "type": "tv",
-      "name": "159. FreeTV סרטים ישראלי HD",
+      "name": "108. FreeTV סרטים ישראלי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_israeli_movies.png",
       "posterShape": "landscape",
       "description": "ערוץ הסרטים הישראליים של FreeTV – קלאסיקות קולנוע ישראלי, קומדיות ודרמות 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -75,7 +75,7 @@
     {
       "id": "itv_freetv_movies_action",
       "type": "tv",
-      "name": "160. FreeTV סרטים פעולה HD",
+      "name": "109. FreeTV סרטים פעולה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_action.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי הפעולה והאקשן של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -87,7 +87,7 @@
     {
       "id": "itv_freetv_movies_comedy",
       "type": "tv",
-      "name": "161. FreeTV סרטים קומדיה HD",
+      "name": "110. FreeTV סרטים קומדיה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_comedy.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי הקומדיה של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -99,7 +99,7 @@
     {
       "id": "itv_freetv_movies_drama",
       "type": "tv",
-      "name": "162. FreeTV סרטים דרמה HD",
+      "name": "111. FreeTV סרטים דרמה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_drama.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי הדרמה של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -111,7 +111,7 @@
     {
       "id": "itv_freetv_movies_thriller",
       "type": "tv",
-      "name": "163. FreeTV סרטים מתח HD",
+      "name": "112. FreeTV סרטים מתח HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_thriller.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי המתח והמסתורין של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -123,7 +123,7 @@
     {
       "id": "itv_freetv_movies_horror",
       "type": "tv",
-      "name": "164. FreeTV סרטים אימה HD",
+      "name": "113. FreeTV סרטים אימה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_horror.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי האימה של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -135,7 +135,7 @@
     {
       "id": "itv_freetv_movies_romance",
       "type": "tv",
-      "name": "165. FreeTV סרטים רומנטי HD",
+      "name": "114. FreeTV סרטים רומנטי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_romance.png",
       "posterShape": "landscape",
       "description": "ערוץ הסרטים הרומנטיים של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -147,7 +147,7 @@
     {
       "id": "itv_freetv_movies_feelgood",
       "type": "tv",
-      "name": "166. FreeTV סרטים פיל גוד HD",
+      "name": "115. FreeTV סרטים פיל גוד HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_feelgood.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי Feel Good מחממי לב של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -159,7 +159,7 @@
     {
       "id": "itv_freetv_movies_family",
       "type": "tv",
-      "name": "167. FreeTV סרטים משפחה HD",
+      "name": "116. FreeTV סרטים משפחה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_family.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי המשפחה וההרפתקאות של FreeTV לכל המשפחה\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -171,7 +171,7 @@
     {
       "id": "itv_freetv_movies_10stars",
       "type": "tv",
-      "name": "168. FreeTV 10 Stars סרטים HD",
+      "name": "117. FreeTV 10 Stars סרטים HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_10stars.png",
       "posterShape": "landscape",
       "description": "ערוץ 10 כוכבים – סרטי קולנוע שוברי קופות בהזרמת FHD נקייה\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -183,7 +183,7 @@
     {
       "id": "itv_freetv_series_comedy2",
       "type": "tv",
-      "name": "169. FreeTV סדרות קומדיה 2 HD",
+      "name": "118. FreeTV סדרות קומדיה 2 HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_series_comedy2.png",
       "posterShape": "landscape",
       "description": "ערוץ הקומדיה הנוסף של FreeTV – קומדיות אהובות 24 שעות ביממה\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -195,7 +195,7 @@
     {
       "id": "itv_daily_drama_il",
       "type": "tv",
-      "name": "170. ערוץ הדרמות היומיות HD",
+      "name": "119. ערוץ הדרמות היומיות HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/daily_drama_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הדרמות היומיות (Daily Drama) – סדרות דרמה וטלנובלות אהובות ברצף\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -207,7 +207,7 @@
     {
       "id": "itv_vamos_telenovela_il",
       "type": "tv",
-      "name": "171. ערוץ וואמוס HD (Vamos)",
+      "name": "120. ערוץ וואמוס HD (Vamos)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/vamos_telenovela_il.png",
       "posterShape": "landscape",
       "description": "ערוץ וואמוס (Vamos) – דרמות ספרדיות ולטיניות עם תרגום לעברית\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -219,7 +219,7 @@
     {
       "id": "itv_freetv_global_il",
       "type": "tv",
-      "name": "172. FreeTV גלובל סדרות HD",
+      "name": "121. FreeTV גלובל סדרות HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_global_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הסדרות הבינלאומיות של FreeTV עם תרגום לעברית\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -231,7 +231,7 @@
     {
       "id": "itv_partner_reality_il",
       "type": "tv",
-      "name": "531. ערוץ הריאליטי הישראלי HD",
+      "name": "318. ערוץ הריאליטי הישראלי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/partner_reality_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הריאליטי הישראלי – כל תוכניות הריאליטי המובילות, התחרויות והדרמות ברצף שידורים HD\n\n📡 מקור השידור: ערוץ FAST ישראלי – AWS CloudFront\n✅ ערוץ FAST רשמי",
@@ -243,7 +243,7 @@
     {
       "id": "itv_freetv_feel_good_il",
       "type": "tv",
-      "name": "803. ערוץ סרטי Feel Good HD",
+      "name": "570. ערוץ סרטי Feel Good HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי קולנוע קלילים ומעודדים 24/7 ב-FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -255,7 +255,7 @@
     {
       "id": "itv_freetv_movies_10_il",
       "type": "tv",
-      "name": "804. ערוץ סרטי 10 Stars HD",
+      "name": "571. ערוץ סרטי 10 Stars HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי קולנוע מובילים בערוץ 10 Stars של FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -267,7 +267,7 @@
     {
       "id": "itv_freetv_movies_action_il",
       "type": "tv",
-      "name": "805. ערוץ סרטי אקשן FreeTV HD",
+      "name": "572. ערוץ סרטי אקשן FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי פעולה ואקשן ללא הפסקה בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -279,7 +279,7 @@
     {
       "id": "itv_freetv_movies_comedy_il",
       "type": "tv",
-      "name": "806. ערוץ סרטי קומדיה FreeTV HD",
+      "name": "573. ערוץ סרטי קומדיה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי קומדיה וצחוק 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -291,7 +291,7 @@
     {
       "id": "itv_freetv_movies_drama_il",
       "type": "tv",
-      "name": "807. ערוץ סרטי דרמה FreeTV HD",
+      "name": "574. ערוץ סרטי דרמה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי דרמה מרגשים ואיכותיים 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -303,7 +303,7 @@
     {
       "id": "itv_freetv_movies_family_il",
       "type": "tv",
-      "name": "808. ערוץ סרטי משפחה FreeTV HD",
+      "name": "575. ערוץ סרטי משפחה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי משפחה והרפתקאות לכל הגילאים בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -315,7 +315,7 @@
     {
       "id": "itv_freetv_movies_romance_il",
       "type": "tv",
-      "name": "809. ערוץ סרטי רומנטיקה FreeTV HD",
+      "name": "576. ערוץ סרטי רומנטיקה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי אהבה ורומנטיקה 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -327,7 +327,7 @@
     {
       "id": "itv_freetv_movies_thriller_il",
       "type": "tv",
-      "name": "810. ערוץ סרטי מתח FreeTV HD",
+      "name": "577. ערוץ סרטי מתח FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי מתח ומסתורין 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -339,7 +339,7 @@
     {
       "id": "itv_vamos_telenovelas_il",
       "type": "tv",
-      "name": "811. ערוץ ואמוס טלנובלות HD (Vamos)",
+      "name": "578. ערוץ ואמוס טלנובלות HD (Vamos)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ הטלנובלות והדרמות הלטיניות ואמוס בשידור חי.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",

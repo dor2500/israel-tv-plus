@@ -5183,11 +5183,11 @@ body.design-next-tv .next-hero-prog { height: 4px; width: 100%; background: rgba
 body.design-next-tv .next-hero-prog i { display: block; height: 100%; background: #e50914; }
 body.design-next-tv .next-hero-times { display: flex; justify-content: space-between; font-size: .85rem; color: #d1d5db; font-weight: 600; }
 
-/* Dock live preview cleanly inside the left 16:9 box on Home! */
-body.design-next-tv.tvui.atv-live:not(.playing) #player {
+/* Dock live preview cleanly inside the left 16:9 box on Home (above .atv z-index: 35)! */
+body.design-next-tv.tvui.atv-live:not(.player-open) #player {
   top: 1.8rem !important; left: 3.2rem !important; right: auto !important; bottom: auto !important;
-  width: 24rem !important; height: 13.5rem !important; z-index: 4 !important;
-  border: 1px solid rgba(255,255,255,0.18);
+  width: 24rem !important; height: 13.5rem !important; z-index: 36 !important;
+  border: 1px solid rgba(255,255,255,0.22);
 }
 
 body.design-next-tv .atv-shelves {

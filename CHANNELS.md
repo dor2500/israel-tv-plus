@@ -1,16 +1,16 @@
 # 📺 כל הערוצים – ישראל TV+
 
-נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **612** פריטים: **477** ערוצי טלוויזיה, **135** תחנות רדיו ו-**0** שירותי מנויים, מ-**21** מדינות. 596 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
+נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **608** פריטים: **473** ערוצי טלוויזיה, **135** תחנות רדיו ו-**0** שירותי מנויים, מ-**21** מדינות. 594 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
 
 **▶ צפייה:** https://dor2500.github.io/israel-tv-plus/ · **🎬 Stremio:** https://dor2500.github.io/israel-tv-plus/stremio/ · **📋 מקור כל שידור:** [SOURCES.md](SOURCES.md)
 
 ## תוכן
 
 - 🇮🇱 [ערוצי ישראל - שידור חי](#ערוצי-ישראל---שידור-חי) – 55
-- 🧸 [ילדים ונוער (בעברית)](#ילדים-ונוער-בעברית) – 18
+- 🧸 [ילדים ונוער (בעברית)](#ילדים-ונוער-בעברית) – 17
 - 📻 [רדיו ישראלי (Israeli Radio)](#רדיו-ישראלי-israeli-radio) – 131
 - 🕯️ [מסורת וקהילה](#מסורת-וקהילה) – 13
-- ⚽ [ספורט (Sports)](#ספורט-sports) – 34
+- ⚽ [ספורט (Sports)](#ספורט-sports) – 31
 - 📰 [חדשות מהעולם (News)](#חדשות-מהעולם-news) – 21
 - 📈 [כלכלה ועסקים (Business)](#כלכלה-ועסקים-business) – 4
 - 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 46
@@ -21,10 +21,10 @@
 - ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 1
 - 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 16
 - 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 9
-- 📺 [ערוצים בינלאומיים (World TV)](#ערוצים-בינלאומיים-world-tv) – 39
-- 📺 [ערוצי עולם פופולריים (World TV)](#ערוצי-עולם-פופולריים-world-tv) – 159
-- 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
 - 📺 [סרטים (Movies)](#סרטים-movies) – 1
+- 📺 [ערוצי עולם פופולריים (World TV)](#ערוצי-עולם-פופולריים-world-tv) – 159
+- 📺 [ערוצים בינלאומיים (World TV)](#ערוצים-בינלאומיים-world-tv) – 39
+- 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
 
 ## ערוצי ישראל - שידור חי
 
@@ -32,11 +32,6 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 1 | <img src="assets/logos/walla_news_il.png" width="56" alt=""> | **וואלה!+ חדשות – שידור חי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 2 | <img src="assets/logos/ynet_live.png" width="56" alt=""> | **ynet Live** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 3 | <img src="assets/logos/walla_yes_il.png" width="56" alt=""> | **וואלה!+ yes תרבות ובידור HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 6 | <img src="assets/logos/reshet13_comedy_il.png" width="56" alt=""> | **רשת 13 קומדיה ובידור HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 7 | <img src="assets/logos/partner.png" width="56" alt=""> | **ערוץ בית ועיצוב ישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 | 9 | <img src="assets/logos/ch9.png" width="56" alt=""> | **ערוץ 9 הישראלי FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 | 10 | <img src="assets/logos/calcala10.png" width="56" alt=""> | **ערוץ כלכלה 10 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 11 | <img src="assets/logos/kan11.png" width="56" alt=""> | **כאן 11 FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
@@ -45,73 +40,77 @@
 | 14 | <img src="assets/logos/now14.png" width="56" alt=""> | **עכשיו 14 FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 | 15 | <img src="assets/logos/i24news_he.png" width="56" alt=""> | **i24NEWS עברית HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 16 | <img src="assets/logos/channel16.png" width="56" alt=""> | **ערוץ חדשות 16 HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 17 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **ערוץ ארץ נהדרת 24/7 HD** | 🇮🇱 ישראל | עברית | HD 24/7 | 🌐 אתר + 📲 אפליקציות |
-| 22 | <img src="assets/logos/travel_channel_il.png" width="56" alt=""> | **ערוץ הטיולים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 17 | <img src="assets/logos/walla_news_il.png" width="56" alt=""> | **וואלה!+ חדשות – שידור חי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 18 | <img src="assets/logos/ynet_live.png" width="56" alt=""> | **ynet Live** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 19 | <img src="assets/logos/walla_yes_il.png" width="56" alt=""> | **וואלה!+ yes תרבות ובידור HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 20 | <img src="assets/logos/reshet13_comedy_il.png" width="56" alt=""> | **רשת 13 קומדיה ובידור HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 21 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **ערוץ ארץ נהדרת 24/7 HD** | 🇮🇱 ישראל | עברית | HD 24/7 | 🌐 אתר + 📲 אפליקציות |
+| 22 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **ערוץ סברי מרנן 24/7 HD** | 🇮🇱 ישראל | עברית | HD 24/7 | 🌐 אתר + 📲 אפליקציות |
 | 24 | <img src="assets/logos/ch24.png" width="56" alt=""> | **ערוץ 24 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 25 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **ערוץ סברי מרנן 24/7 HD** | 🇮🇱 ישראל | עברית | HD 24/7 | 🌐 אתר + 📲 אפליקציות |
+| 25 | <img src="assets/logos/reshet13_reality_il.png" width="56" alt=""> | **רשת 13 ערוץ הריאליטי HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 26 | <img src="assets/logos/reshet13_nofesh_il.png" width="56" alt=""> | **רשת 13 ערוץ הנופש HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 27 | <img src="assets/logos/hot_vacation.png" width="56" alt=""> | **HOT ערוץ החופש HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 28 | <img src="assets/logos/partner.png" width="56" alt=""> | **ערוץ בית ועיצוב ישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 29 | <img src="assets/logos/travel_channel_il.png" width="56" alt=""> | **ערוץ הטיולים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 33 | <img src="assets/logos/makan33.png" width="56" alt=""> | **ערוץ מכאן 33 FHD** | 🇮🇱 ישראל | ערבית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 70 | <img src="assets/logos/knesset.png" width="56" alt=""> | **ערוץ הכנסת 99 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 71 | <img src="assets/logos/beautyz_il.png" width="56" alt=""> | **ערוץ Beautyz אופנה ויופי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 72 | <img src="assets/logos/music_il_tv.png" width="56" alt=""> | **ערוץ מוזיקה il HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 73 | <img src="assets/logos/keshet_music.png" width="56" alt=""> | **ערוץ המוזיקה – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 75 | <img src="assets/logos/kan11.png" width="56" alt=""> | **כאן 11 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | נגיש | 🌐 אתר + 📲 אפליקציות |
-| 76 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **קשת 12 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 77 | <img src="assets/logos/reshet13.png" width="56" alt=""> | **רשת 13 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | נגיש | 🌐 אתר + 📲 אפליקציות |
-| 78 | <img src="assets/logos/now14.png" width="56" alt=""> | **עכשיו 14 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 79 | <img src="assets/logos/hot_vacation.png" width="56" alt=""> | **HOT ערוץ החופש HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 80 | <img src="assets/logos/shelanu_tv.png" width="56" alt=""> | **Shelanu.TV – ערוץ שלנו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 81 | <img src="assets/logos/iltv_fr.png" width="56" alt=""> | **ILTV ישראל בצרפתית** | 🇮🇱 ישראל | צרפתית | HD | 🌐 אתר + 📲 אפליקציות |
-| 82 | <img src="assets/logos/jltv.png" width="56" alt=""> | **JLTV טלוויזיה יהודית HD** | 🇮🇱 ישראל | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 83 | <img src="assets/logos/angel_tv_hebrew_hd.png" width="56" alt=""> | **Angel TV Hebrew HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 84 | <img src="assets/logos/kan11_subs.png" width="56" alt=""> | **כאן 11 – כתוביות** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 85 | <img src="assets/logos/reshet13.png" width="56" alt=""> | **רשת 13 – נגיש** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 86 | <img src="assets/logos/knesset_access.png" width="56" alt=""> | **ערוץ הכנסת – נגיש** | 🇮🇱 ישראל | עברית | SD | 🌐 אתר + 📲 אפליקציות |
-| 87 | <img src="assets/logos/i24news_en.png" width="56" alt=""> | **i24NEWS English** | 🇮🇱 ישראל | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 88 | <img src="assets/logos/i24news_fr.png" width="56" alt=""> | **i24NEWS צרפתית HD** | 🇮🇱 ישראל | צרפתית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 89 | <img src="assets/logos/freetv_doco_il.png" width="56" alt=""> | **FreeTV דוקו ישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 91 | <img src="assets/logos/reshet13_nofesh_il.png" width="56" alt=""> | **רשת 13 ערוץ הנופש HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 92 | <img src="assets/logos/reshet13_reality_il.png" width="56" alt=""> | **רשת 13 ערוץ הריאליטי HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 93 | <img src="assets/logos/knesset_subs_il.png" width="56" alt=""> | **ערוץ הכנסת – שפת הסימנים ונגישות** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 94 | <img src="assets/logos/ynet_live_2_il.png" width="56" alt=""> | **Ynet Live 2 – שידורי חדשות** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 95 | <img src="assets/logos/radio_891_video_il.png" width="56" alt=""> | **הרדיו הראשון 89.1FM – וידאו חי** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 96 | <img src="assets/logos/radio_91fm_video_il.png" width="56" alt=""> | **רדיו לב המדינה 91FM – וידאו חי** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 97 | <img src="assets/logos/daystar_freetv_il.png" width="56" alt=""> | **Daystar TV (FreeTV ישראל)** | 🇮🇱 ישראל |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 98 | <img src="assets/logos/i24news_fr_il.png" width="56" alt=""> | **i24NEWS צרפתית ישראל FHD** | 🇮🇱 ישראל |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 373 | <img src="assets/logos/comedy_channel.png" width="56" alt=""> | **ערוץ הקומדיה הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 374 | <img src="assets/logos/kabbalah.png" width="56" alt=""> | **ערוץ קבלה לעם שידור חי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 381 | <img src="assets/logos/ch16_immergo_il.png" width="56" alt=""> | **ערוץ 16 ישראל HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 382 | <img src="assets/logos/i24news_he.png" width="56" alt=""> | **ערוץ i24NEWS עברית HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 411 | <img src="assets/logos/hala_tv_il.png" width="56" alt=""> | **ערוץ הלא TV HD (Hala TV)** | 🇮🇱 ישראל | ar,he | HD | 🌐 אתר + 📲 אפליקציות |
-| 513 | <img src="assets/logos/ch9.png" width="56" alt=""> | **ערוץ 9 ישראל HD** | 🇮🇱 ישראל | he,ru | HD | 🌐 אתר + 📲 אפליקציות |
-| 528 | <img src="assets/logos/karaoke_il.png" width="56" alt=""> | **ערוץ הקריוקי הישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 536 |  | **הרשת הישראלית – The Israeli Network HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 687 |  | **ערוץ 16 ישראל HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 688 |  | **i24NEWS ערבית ישראל FHD** | 🇮🇱 ישראל | ערבית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 34 | <img src="assets/logos/freetv_doco_il.png" width="56" alt=""> | **FreeTV דוקו ישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 35 | <img src="assets/logos/music_il_tv.png" width="56" alt=""> | **ערוץ מוזיקה il HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 36 | <img src="assets/logos/keshet_music.png" width="56" alt=""> | **ערוץ המוזיקה – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 37 | <img src="assets/logos/beautyz_il.png" width="56" alt=""> | **ערוץ Beautyz אופנה ויופי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 38 | <img src="assets/logos/ynet_live_2_il.png" width="56" alt=""> | **Ynet Live 2 – שידורי חדשות** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 39 | <img src="assets/logos/i24news_en.png" width="56" alt=""> | **i24NEWS English** | 🇮🇱 ישראל | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 40 | <img src="assets/logos/i24news_fr.png" width="56" alt=""> | **i24NEWS צרפתית HD** | 🇮🇱 ישראל | צרפתית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 41 | <img src="assets/logos/i24news_fr_il.png" width="56" alt=""> | **i24NEWS צרפתית ישראל FHD** | 🇮🇱 ישראל |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 42 | <img src="assets/logos/shelanu_tv.png" width="56" alt=""> | **Shelanu.TV – ערוץ שלנו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 43 | <img src="assets/logos/kan11.png" width="56" alt=""> | **כאן 11 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | נגיש | 🌐 אתר + 📲 אפליקציות |
+| 44 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **קשת 12 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 45 | <img src="assets/logos/reshet13.png" width="56" alt=""> | **רשת 13 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | נגיש | 🌐 אתר + 📲 אפליקציות |
+| 46 | <img src="assets/logos/now14.png" width="56" alt=""> | **עכשיו 14 – כתוביות ונגישות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 47 | <img src="assets/logos/kan11_subs.png" width="56" alt=""> | **כאן 11 – כתוביות** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 48 | <img src="assets/logos/reshet13.png" width="56" alt=""> | **רשת 13 – נגיש** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 49 | <img src="assets/logos/knesset_subs_il.png" width="56" alt=""> | **ערוץ הכנסת – שפת הסימנים ונגישות** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 91 | <img src="assets/logos/radio_891_video_il.png" width="56" alt=""> | **הרדיו הראשון 89.1FM – וידאו חי** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 92 | <img src="assets/logos/radio_91fm_video_il.png" width="56" alt=""> | **רדיו לב המדינה 91FM – וידאו חי** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 93 | <img src="assets/logos/daystar_freetv_il.png" width="56" alt=""> | **Daystar TV (FreeTV ישראל)** | 🇮🇱 ישראל |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 94 | <img src="assets/logos/jltv.png" width="56" alt=""> | **JLTV טלוויזיה יהודית HD** | 🇮🇱 ישראל | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 95 | <img src="assets/logos/iltv_fr.png" width="56" alt=""> | **ILTV ישראל בצרפתית** | 🇮🇱 ישראל | צרפתית | HD | 🌐 אתר + 📲 אפליקציות |
+| 96 | <img src="assets/logos/angel_tv_hebrew_hd.png" width="56" alt=""> | **Angel TV Hebrew HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 97 | <img src="assets/logos/knesset_access.png" width="56" alt=""> | **ערוץ הכנסת – נגיש** | 🇮🇱 ישראל | עברית | SD | 🌐 אתר + 📲 אפליקציות |
+| 99 | <img src="assets/logos/knesset.png" width="56" alt=""> | **ערוץ הכנסת 99 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 294 | <img src="assets/logos/comedy_channel.png" width="56" alt=""> | **ערוץ הקומדיה הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 295 | <img src="assets/logos/kabbalah.png" width="56" alt=""> | **ערוץ קבלה לעם שידור חי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 301 | <img src="assets/logos/ch16_immergo_il.png" width="56" alt=""> | **ערוץ 16 ישראל HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 302 | <img src="assets/logos/i24news_he.png" width="56" alt=""> | **ערוץ i24NEWS עברית HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 305 | <img src="assets/logos/hala_tv_il.png" width="56" alt=""> | **ערוץ הלא TV HD (Hala TV)** | 🇮🇱 ישראל | ar,he | HD | 🌐 אתר + 📲 אפליקציות |
+| 314 | <img src="assets/logos/ch9.png" width="56" alt=""> | **ערוץ 9 ישראל HD** | 🇮🇱 ישראל | he,ru | HD | 🌐 אתר + 📲 אפליקציות |
+| 317 | <img src="assets/logos/karaoke_il.png" width="56" alt=""> | **ערוץ הקריוקי הישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 322 |  | **הרשת הישראלית – The Israeli Network HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 456 |  | **ערוץ 16 ישראל HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 457 |  | **i24NEWS ערבית ישראל FHD** | 🇮🇱 ישראל | ערבית | FHD | 🌐 אתר + 📲 אפליקציות |
 
 ## ילדים ונוער (בעברית)
 
-🧸 18 ערוצים
+🧸 17 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
 | 23 | <img src="assets/logos/kan_hinuchit.png" width="56" alt=""> | **כאן חינוכית 23 FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 42 | <img src="assets/logos/arutz_hayeladim.png" width="56" alt=""> | **ערוץ הילדים HD (המקום האמיתי)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 43 | <img src="assets/logos/logi_tv.png" width="56" alt=""> | **ערוץ לוגי HD (Logi)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 45 | <img src="assets/logos/yalduti_tv.png" width="56" alt=""> | **ערוץ ילדותי ישראלי HD (FreeTV Yalduti)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 46 | <img src="assets/logos/hop_pele_tv.png" width="56" alt=""> | **ערוץ הופ! פלא HD (Hop Pele)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 49 | <img src="assets/logos/disney_junior.png" width="56" alt=""> | **ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 54 | <img src="assets/logos/junior.png" width="56" alt=""> | **ערוץ ג'וניור HD (Junior)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 55 | <img src="assets/logos/yoyo_tv.png" width="56" alt=""> | **ערוץ יויו HD (YoYo)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 56 | <img src="assets/logos/baby_tv_he.png" width="56" alt=""> | **ערוץ בייבי ישראל HD (BabyTV)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 60 | <img src="assets/logos/freetv_kids_family_il.png" width="56" alt=""> | **ערוץ סרטי ילדים ומשפחה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 61 | <img src="assets/logos/fomo_tv.png" width="56" alt=""> | **ערוץ FOMO לנוער ורשת HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 62 | <img src="assets/logos/yalduti_songs_tv.png" width="56" alt=""> | **ערוץ שירי ילדותי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 63 | <img src="assets/logos/a_plus_kids_il.png" width="56" alt=""> | **ערוץ A+ ילדים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 64 | <img src="assets/logos/stars_kids_il.png" width="56" alt=""> | **ערוץ הכוכבים לילדים ונוער HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 65 | <img src="assets/logos/radios_disney.png" width="56" alt=""> | **רדיוס 100% שירי דיסני** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 66 | <img src="assets/logos/radios_kids.png" width="56" alt=""> | **רדיוס 100% ילדים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 67 | <img src="assets/logos/radios_stars.png" width="56" alt=""> | **רדיוס 100% ערוץ הכוכבים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 404 | <img src="assets/logos/junior.png" width="56" alt=""> | **ערוץ ג'וניור HD (Junior)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 70 | <img src="assets/logos/arutz_hayeladim.png" width="56" alt=""> | **ערוץ הילדים HD (המקום האמיתי)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 71 | <img src="assets/logos/logi_tv.png" width="56" alt=""> | **ערוץ לוגי HD (Logi)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 72 | <img src="assets/logos/hop_pele_tv.png" width="56" alt=""> | **ערוץ הופ! פלא HD (Hop Pele)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 73 | <img src="assets/logos/disney_junior.png" width="56" alt=""> | **ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 74 | <img src="assets/logos/junior.png" width="56" alt=""> | **ערוץ ג'וניור HD (Junior)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 75 | <img src="assets/logos/yalduti_tv.png" width="56" alt=""> | **ערוץ ילדותי ישראלי HD (FreeTV Yalduti)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 76 | <img src="assets/logos/yoyo_tv.png" width="56" alt=""> | **ערוץ יויו HD (YoYo)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 77 | <img src="assets/logos/baby_tv_he.png" width="56" alt=""> | **ערוץ בייבי ישראל HD (BabyTV)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 78 | <img src="assets/logos/fomo_tv.png" width="56" alt=""> | **ערוץ FOMO לנוער ורשת HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 79 | <img src="assets/logos/a_plus_kids_il.png" width="56" alt=""> | **ערוץ A+ ילדים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 80 | <img src="assets/logos/stars_kids_il.png" width="56" alt=""> | **ערוץ הכוכבים לילדים ונוער HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 81 | <img src="assets/logos/yalduti_songs_tv.png" width="56" alt=""> | **ערוץ שירי ילדותי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 82 | <img src="assets/logos/freetv_kids_family_il.png" width="56" alt=""> | **ערוץ סרטי ילדים ומשפחה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 100 | <img src="assets/logos/radios_disney.png" width="56" alt=""> | **רדיוס 100% שירי דיסני** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 101 | <img src="assets/logos/radios_kids.png" width="56" alt=""> | **רדיוס 100% ילדים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 102 | <img src="assets/logos/radios_stars.png" width="56" alt=""> | **רדיוס 100% ערוץ הכוכבים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
 
 ## רדיו ישראלי (Israeli Radio)
 
@@ -119,137 +118,137 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 223 | <img src="assets/logos/kan_bet.png" width="56" alt=""> | **כאן ב - רשת ב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 224 | <img src="assets/logos/kan_gimel.png" width="56" alt=""> | **כאן גימל** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 225 | <img src="assets/logos/kan_88.png" width="56" alt=""> | **כאן 88** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 226 | <img src="assets/logos/kan_tarbut.png" width="56" alt=""> | **כאן תרבות** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 227 | <img src="assets/logos/kan_moreshet.png" width="56" alt=""> | **כאן מורשת** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 228 | <img src="assets/logos/kan_reka.png" width="56" alt=""> | **כאן רקע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 229 | <img src="assets/logos/kan_kol_hamusica.png" width="56" alt=""> | **כאן קול המוזיקה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 230 | <img src="assets/logos/galgalatz_live.png" width="56" alt=""> | **גלגלצ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 231 | <img src="assets/logos/glz_live.png" width="56" alt=""> | **גלי צה"ל** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 232 | <img src="assets/logos/galgalatz_hits_live.png" width="56" alt=""> | **גלגלצ להיטים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 233 | <img src="assets/logos/eco99fm.png" width="56" alt=""> | **eco99fm** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 234 | <img src="assets/logos/radio_103fm.png" width="56" alt=""> | **103FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 235 | <img src="assets/logos/radios_100fm.png" width="56" alt=""> | **רדיוס 100FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 236 | <img src="assets/logos/lev_hamedina.png" width="56" alt=""> | **לב המדינה 91FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 237 | <img src="assets/logos/radio_102fm.png" width="56" alt=""> | **102FM רדיו תל אביב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 238 | <img src="assets/logos/radio_haifa.png" width="56" alt=""> | **רדיו חיפה 107.5FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 239 | <img src="assets/logos/radio_101fm.png" width="56" alt=""> | **101FM רדיו ירושלים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 240 | <img src="assets/logos/radio_90fm.png" width="56" alt=""> | **90FM אמצע הדרך** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 241 | <img src="assets/logos/radio_darom_live.png" width="56" alt=""> | **רדיו דרום 101.5FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 242 | <img src="assets/logos/radio_darom_97.png" width="56" alt=""> | **רדיו דרום 97FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 243 | <img src="assets/logos/radio_1045fm.png" width="56" alt=""> | **104.5FM רדיו צפון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 244 | <img src="assets/logos/kol_rega.png" width="56" alt=""> | **קול רגע 96FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 245 | <img src="assets/logos/radio_eilat.png" width="56" alt=""> | **102FM קול הים האדום** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 246 | <img src="assets/logos/galei_israel.png" width="56" alt=""> | **גלי ישראל 94FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 247 | <img src="assets/logos/kol_chai.png" width="56" alt=""> | **קול חי 93FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 248 | <img src="assets/logos/kol_chai_music.png" width="56" alt=""> | **קול חי מיוזיק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 249 | <img src="assets/logos/kol_barama_live.png" width="56" alt=""> | **קול ברמה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 250 | <img src="assets/logos/kol_barama_music_live.png" width="56" alt=""> | **קול ברמה מוזיקה (קול פליי)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 251 | <img src="assets/logos/radio_2000_live.png" width="56" alt=""> | **רדיו 2000** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 252 | <img src="assets/logos/radio_breslev.png" width="56" alt=""> | **רדיו ברסלב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 253 | <img src="assets/logos/mizrahit_fm.png" width="56" alt=""> | **מזרחית FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 📲 אפליקציות בלבד |
-| 254 | <img src="assets/logos/noshmim_mizrahit.png" width="56" alt=""> | **נושמים מזרחית** | 🇮🇱 ישראל | מוזיקה | LIVE | 📲 אפליקציות בלבד |
-| 255 | <img src="assets/logos/ivri6.png" width="56" alt=""> | **רדיו עברי 6 (מוזיקה ישראלית)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 256 | <img src="assets/logos/kz_radio_live.png" width="56" alt=""> | **רדיו הקצה KZ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 257 | <img src="assets/logos/radio_sport5.png" width="56" alt=""> | **רדיו ספורט 5** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 258 | <img src="assets/logos/radio_995.png" width="56" alt=""> | **99.5FM רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 260 | <img src="assets/logos/israeli_voice.png" width="56" alt=""> | **Israeli Voice Radio** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 262 | <img src="assets/logos/timbr_radio.png" width="56" alt=""> | **TIMBR רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 263 | <img src="assets/logos/up2dance.png" width="56" alt=""> | **Up2Dance רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 264 | <img src="assets/logos/ystream.png" width="56" alt=""> | **yStream** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 265 | <img src="assets/logos/joint_blues.png" width="56" alt=""> | **ג'וינט רדיו בלוז רוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 266 | <img src="assets/logos/joint_beat.png" width="56" alt=""> | **ג'וינט רדיו טראנס** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 267 | <img src="assets/logos/joint_reggae.png" width="56" alt=""> | **ג'וינט רדיו רגאיי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 268 | <img src="assets/logos/glglz_decades.png" width="56" alt=""> | **גלגלצ עשורים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 269 | <img src="assets/logos/glglz_weekend.png" width="56" alt=""> | **גלגלצ רגוע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 270 | <img src="assets/logos/glglz_rock.png" width="56" alt=""> | **גלגלצ רוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 271 | <img src="assets/logos/star33.png" width="56" alt=""> | **סטאר 33 רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 276 | <img src="assets/logos/kol_hatzafon.png" width="56" alt=""> | **קול הצפון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 277 | <img src="assets/logos/radio_cs.png" width="56" alt=""> | **רדיו CS קלאסי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 278 | <img src="assets/logos/radio_love_romantic.png" width="56" alt=""> | **רדיו אהבה – רומנטי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 279 | <img src="assets/logos/radio_hatahana.png" width="56" alt=""> | **רדיו התחנה 101.5** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 280 | <img src="assets/logos/radio_nahariya.png" width="56" alt=""> | **רדיו נהריה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 281 | <img src="assets/logos/radio_sahar.png" width="56" alt=""> | **רדיו סהר** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 282 | <img src="assets/logos/radio_diki.png" width="56" alt=""> | **רדיו שירי דיכאון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 283 | <img src="assets/logos/radios_kpop.png" width="56" alt=""> | **רדיוס 100% K-Pop** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 284 | <img src="assets/logos/radios_legends.png" width="56" alt=""> | **רדיוס 100% אגדות** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 285 | <img src="assets/logos/radios_love.png" width="56" alt=""> | **רדיוס 100% אהבה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 286 | <img src="assets/logos/radios_oldies.png" width="56" alt=""> | **רדיוס 100% אולדיז** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 287 | <img src="assets/logos/radios_workout.png" width="56" alt=""> | **רדיוס 100% אימון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 288 | <img src="assets/logos/radios_eurovision.png" width="56" alt=""> | **רדיוס 100% אירוויזיון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 289 | <img src="assets/logos/radios_blues.png" width="56" alt=""> | **רדיוס 100% בלוז** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 290 | <img src="assets/logos/radios_britpop.png" width="56" alt=""> | **רדיוס 100% בריטפופ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 291 | <img src="assets/logos/radios_jazz.png" width="56" alt=""> | **רדיוס 100% ג'אז** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 292 | <img src="assets/logos/radios_gamer.png" width="56" alt=""> | **רדיוס 100% גיימר** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 293 | <img src="assets/logos/radios_top40.png" width="56" alt=""> | **רדיוס 100% טופ 40** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 294 | <img src="assets/logos/radios_tiktok.png" width="56" alt=""> | **רדיוס 100% טיקטוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 295 | <img src="assets/logos/radios_yehudi.png" width="56" alt=""> | **רדיוס 100% יהודי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 296 | <img src="assets/logos/radios_hits.png" width="56" alt=""> | **רדיוס 100% להיטים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 297 | <img src="assets/logos/radios_latin.png" width="56" alt=""> | **רדיוס 100% לטינו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 298 | <img src="assets/logos/radios_world.png" width="56" alt=""> | **רדיוס 100% מוזיקת עולם** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 299 | <img src="assets/logos/radios_mizrahit.png" width="56" alt=""> | **רדיוס 100% מזרחית** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 300 | <img src="assets/logos/radios_standup.png" width="56" alt=""> | **רדיוס 100% סטנדאפ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 301 | <img src="assets/logos/radios_selfie.png" width="56" alt=""> | **רדיוס 100% סלפי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 302 | <img src="assets/logos/radios_movies.png" width="56" alt=""> | **רדיוס 100% סרטים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 303 | <img src="assets/logos/radios_chillout.png" width="56" alt=""> | **רדיוס 100% צ'ילאאוט** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 304 | <img src="assets/logos/radios_covers.png" width="56" alt=""> | **רדיוס 100% קאברים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 305 | <img src="assets/logos/radios_country.png" width="56" alt=""> | **רדיוס 100% קאנטרי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 306 | <img src="assets/logos/radios_club.png" width="56" alt=""> | **רדיוס 100% קלאב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 307 | <img src="assets/logos/radios_classic.png" width="56" alt=""> | **רדיוס 100% קלאסית** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 308 | <img src="assets/logos/radios_relax.png" width="56" alt=""> | **רדיוס 100% רגוע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 309 | <img src="assets/logos/radios_rock.png" width="56" alt=""> | **רדיוס 100% רוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 310 | <img src="assets/logos/radios_classic_rock.png" width="56" alt=""> | **רדיוס 100% רוק קלאסי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 311 | <img src="assets/logos/radios_retro.png" width="56" alt=""> | **רדיוס 100% רטרו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 312 | <img src="assets/logos/radios_80s.png" width="56" alt=""> | **רדיוס 100% שנות ה-80** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 313 | <img src="assets/logos/radios_90s.png" width="56" alt=""> | **רדיוס 100% שנות ה-90** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 314 | <img src="assets/logos/radios_nostalgia.png" width="56" alt=""> | **רדיוס נוסטלגי 96.3** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 315 | <img src="assets/logos/rak_musica.png" width="56" alt=""> | **רק מוזיקה (Rak Musica)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 316 | <img src="assets/logos/audioversity_live.png" width="56" alt=""> | **AudioVersity רדיו אוניברסיטת רייכמן** | 🇮🇱 ישראל | עברית | חי | 🌐 אתר + 📲 אפליקציות |
-| 317 | <img src="assets/logos/radio_angelika_live.png" width="56" alt=""> | **Radio Angelika תל אביב** | 🇮🇱 ישראל | עברית | חי | 🌐 אתר + 📲 אפליקציות |
-| 318 | <img src="assets/logos/radio_qualita.png" width="56" alt=""> | **רדיו קווליטה (Radio Qualita)** | 🇮🇱 ישראל | צרפתית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 319 | <img src="assets/logos/radio_plus_il.png" width="56" alt=""> | **Radio Plus ישראל** | 🇮🇱 ישראל | עברית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 320 | <img src="assets/logos/jewish_music_stream_live.png" width="56" alt=""> | **Jewish Music Stream (מוזיקה יהודית)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 321 | <img src="assets/logos/radios_shlomo_artzi.png" width="56" alt=""> | **רדיוס 100% שלמה ארצי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 322 | <img src="assets/logos/radios_israeli.png" width="56" alt=""> | **רדיוס 100% ישראלי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 323 | <img src="assets/logos/radios_hafla.png" width="56" alt=""> | **רדיוס 100% חפלה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 324 | <img src="assets/logos/radios_91_hot.png" width="56" alt=""> | **רדיוס 100% ים תיכוני לוהט** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 325 | <img src="assets/logos/radios_100_nostalgia.png" width="56" alt=""> | **רדיוס 100% נוסטלגיה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 326 | <img src="assets/logos/radios_history.png" width="56" alt=""> | **רדיוס 100FM – עושים היסטוריה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 327 | <img src="assets/logos/radios_70s.png" width="56" alt=""> | **רדיוס 100% שנות ה-70** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 328 | <img src="assets/logos/radios_2000s.png" width="56" alt=""> | **רדיוס 100% שנות ה-2000** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 329 | <img src="assets/logos/radios_trance.png" width="56" alt=""> | **רדיוס 100% טראנס** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 330 | <img src="assets/logos/radios_dance.png" width="56" alt=""> | **רדיוס 100% דאנס** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 331 | <img src="assets/logos/radios_hiphop.png" width="56" alt=""> | **רדיוס 100% היפ הופ** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 332 | <img src="assets/logos/radios_deep.png" width="56" alt=""> | **רדיוס 100% דיפ (Deep)** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 333 | <img src="assets/logos/radios_djset.png" width="56" alt=""> | **רדיוס 100% סט די-ג'יי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 334 | <img src="assets/logos/radios_karaoke.png" width="56" alt=""> | **רדיוס 100% קריוקי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 335 | <img src="assets/logos/radios_cafe.png" width="56" alt=""> | **רדיוס 100% קפה (Café)** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 336 | <img src="assets/logos/radios_drivetime.png" width="56" alt=""> | **רדיוס 100% דרייב טיים** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 337 | <img src="assets/logos/radios_number1.png" width="56" alt=""> | **רדיוס 100% מקום ראשון (No.1)** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 338 | <img src="assets/logos/radios_live_perf.png" width="56" alt=""> | **רדיוס 100% הופעות חיות** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 339 | <img src="assets/logos/radios_greek.png" width="56" alt=""> | **רדיוס 100% יוונית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 340 | <img src="assets/logos/radios_italian.png" width="56" alt=""> | **רדיוס 100% איטלקית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 341 | <img src="assets/logos/radios_french.png" width="56" alt=""> | **רדיוס 100% צרפתית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 342 | <img src="assets/logos/radios_tomer_maizner.png" width="56" alt=""> | **רדיוס 100FM – תומר מייזנר** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 343 | <img src="assets/logos/radios_vip_digital.png" width="56" alt=""> | **רדיוס 100FM – VIP Digital** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 344 | <img src="assets/logos/radios_loewenstein.png" width="56" alt=""> | **רדיוס 100FM – בית לוינשטיין** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 345 | <img src="assets/logos/radios_taklitia.png" width="56" alt=""> | **רדיוס 100FM – התקליטייה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 346 | <img src="assets/logos/radios_news12_flash.png" width="56" alt=""> | **רדיוס 100FM – מבזק חדשות 12** | 🇮🇱 ישראל |  | LIVE | 📲 אפליקציות בלבד |
-| 347 | <img src="assets/logos/kan_kids_radio.png" width="56" alt=""> | **כאן חינוכית – רדיו ילדים** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 348 | <img src="assets/logos/chabad_music_radio.png" width="56" alt=""> | **רדיו חב"ד – מוזיקה יהודית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 349 | <img src="assets/logos/chabad_torah_radio.png" width="56" alt=""> | **רדיו חב"ד – שיעורי תורה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 350 | <img src="assets/logos/kol_radio_il.png" width="56" alt=""> | **קול רדיו (Kol Radio)** | 🇮🇱 ישראל |  | LIVE | 📲 אפליקציות בלבד |
-| 351 | <img src="assets/logos/imsostablee_radio_il.png" width="56" alt=""> | **Imsostablee Radio ישראל** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 533 | <img src="assets/logos/radio_best_1064.png" width="56" alt=""> | **הרדיו הטוב 106.4FM (The Best Radio)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 534 | <img src="assets/logos/pervoe_radio.png" width="56" alt=""> | **הרדיו הראשון 89.1FM (Первое радио)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 535 | <img src="assets/logos/radios_russian_891.png" width="56" alt=""> | **רדיוס 100% רוסית 89.1 (Radios Russian)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 538 |  | **רדיו זה רוק (Ze Rock Radio)** | 🇮🇱 ישראל | עברית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 557 |  | **רדיו א-שמס 101FM (A-Shams)** | 🇮🇱 ישראל | ערבית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 558 |  | **רדיו נאס ישראל (Radio Nas)** | 🇮🇱 ישראל | ערבית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 559 |  | **רדיו אנג'ליקה ישראל (Radio Angelika)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 560 |  | **רדיו אלי ניסמן ישראל (Eli Nisman)** | 🇮🇱 ישראל | עברית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 158 | <img src="assets/logos/kan_bet.png" width="56" alt=""> | **כאן ב - רשת ב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 159 | <img src="assets/logos/kan_gimel.png" width="56" alt=""> | **כאן גימל** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 160 | <img src="assets/logos/kan_88.png" width="56" alt=""> | **כאן 88** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 161 | <img src="assets/logos/kan_tarbut.png" width="56" alt=""> | **כאן תרבות** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 162 | <img src="assets/logos/kan_moreshet.png" width="56" alt=""> | **כאן מורשת** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 163 | <img src="assets/logos/kan_reka.png" width="56" alt=""> | **כאן רקע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 164 | <img src="assets/logos/kan_kol_hamusica.png" width="56" alt=""> | **כאן קול המוזיקה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 165 | <img src="assets/logos/galgalatz_live.png" width="56" alt=""> | **גלגלצ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 166 | <img src="assets/logos/glz_live.png" width="56" alt=""> | **גלי צה"ל** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 167 | <img src="assets/logos/galgalatz_hits_live.png" width="56" alt=""> | **גלגלצ להיטים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 168 | <img src="assets/logos/eco99fm.png" width="56" alt=""> | **eco99fm** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 169 | <img src="assets/logos/radio_103fm.png" width="56" alt=""> | **103FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 170 | <img src="assets/logos/radios_100fm.png" width="56" alt=""> | **רדיוס 100FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 171 | <img src="assets/logos/lev_hamedina.png" width="56" alt=""> | **לב המדינה 91FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 172 | <img src="assets/logos/radio_102fm.png" width="56" alt=""> | **102FM רדיו תל אביב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 173 | <img src="assets/logos/radio_haifa.png" width="56" alt=""> | **רדיו חיפה 107.5FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 174 | <img src="assets/logos/radio_101fm.png" width="56" alt=""> | **101FM רדיו ירושלים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 175 | <img src="assets/logos/radio_90fm.png" width="56" alt=""> | **90FM אמצע הדרך** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 176 | <img src="assets/logos/radio_darom_live.png" width="56" alt=""> | **רדיו דרום 101.5FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 177 | <img src="assets/logos/radio_darom_97.png" width="56" alt=""> | **רדיו דרום 97FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 178 | <img src="assets/logos/radio_1045fm.png" width="56" alt=""> | **104.5FM רדיו צפון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 179 | <img src="assets/logos/kol_rega.png" width="56" alt=""> | **קול רגע 96FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 180 | <img src="assets/logos/radio_eilat.png" width="56" alt=""> | **102FM קול הים האדום** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 181 | <img src="assets/logos/galei_israel.png" width="56" alt=""> | **גלי ישראל 94FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 182 | <img src="assets/logos/kol_chai.png" width="56" alt=""> | **קול חי 93FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 183 | <img src="assets/logos/kol_chai_music.png" width="56" alt=""> | **קול חי מיוזיק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 184 | <img src="assets/logos/kol_barama_live.png" width="56" alt=""> | **קול ברמה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 185 | <img src="assets/logos/kol_barama_music_live.png" width="56" alt=""> | **קול ברמה מוזיקה (קול פליי)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 186 | <img src="assets/logos/radio_2000_live.png" width="56" alt=""> | **רדיו 2000** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 187 | <img src="assets/logos/radio_breslev.png" width="56" alt=""> | **רדיו ברסלב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 188 | <img src="assets/logos/mizrahit_fm.png" width="56" alt=""> | **מזרחית FM** | 🇮🇱 ישראל | מוזיקה | LIVE | 📲 אפליקציות בלבד |
+| 189 | <img src="assets/logos/noshmim_mizrahit.png" width="56" alt=""> | **נושמים מזרחית** | 🇮🇱 ישראל | מוזיקה | LIVE | 📲 אפליקציות בלבד |
+| 190 | <img src="assets/logos/ivri6.png" width="56" alt=""> | **רדיו עברי 6 (מוזיקה ישראלית)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 191 | <img src="assets/logos/kz_radio_live.png" width="56" alt=""> | **רדיו הקצה KZ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 192 | <img src="assets/logos/radio_sport5.png" width="56" alt=""> | **רדיו ספורט 5** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 193 | <img src="assets/logos/radio_995.png" width="56" alt=""> | **99.5FM רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 194 | <img src="assets/logos/israeli_voice.png" width="56" alt=""> | **Israeli Voice Radio** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 195 | <img src="assets/logos/timbr_radio.png" width="56" alt=""> | **TIMBR רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 196 | <img src="assets/logos/up2dance.png" width="56" alt=""> | **Up2Dance רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 197 | <img src="assets/logos/ystream.png" width="56" alt=""> | **yStream** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 198 | <img src="assets/logos/joint_blues.png" width="56" alt=""> | **ג'וינט רדיו בלוז רוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 199 | <img src="assets/logos/joint_beat.png" width="56" alt=""> | **ג'וינט רדיו טראנס** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 200 | <img src="assets/logos/joint_reggae.png" width="56" alt=""> | **ג'וינט רדיו רגאיי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 201 | <img src="assets/logos/glglz_decades.png" width="56" alt=""> | **גלגלצ עשורים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 202 | <img src="assets/logos/glglz_weekend.png" width="56" alt=""> | **גלגלצ רגוע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 203 | <img src="assets/logos/glglz_rock.png" width="56" alt=""> | **גלגלצ רוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 204 | <img src="assets/logos/star33.png" width="56" alt=""> | **סטאר 33 רדיו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 205 | <img src="assets/logos/kol_hatzafon.png" width="56" alt=""> | **קול הצפון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 206 | <img src="assets/logos/radio_cs.png" width="56" alt=""> | **רדיו CS קלאסי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 207 | <img src="assets/logos/radio_love_romantic.png" width="56" alt=""> | **רדיו אהבה – רומנטי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 208 | <img src="assets/logos/radio_hatahana.png" width="56" alt=""> | **רדיו התחנה 101.5** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 209 | <img src="assets/logos/radio_nahariya.png" width="56" alt=""> | **רדיו נהריה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 210 | <img src="assets/logos/radio_sahar.png" width="56" alt=""> | **רדיו סהר** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 211 | <img src="assets/logos/radio_diki.png" width="56" alt=""> | **רדיו שירי דיכאון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 212 | <img src="assets/logos/radios_kpop.png" width="56" alt=""> | **רדיוס 100% K-Pop** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 213 | <img src="assets/logos/radios_legends.png" width="56" alt=""> | **רדיוס 100% אגדות** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 214 | <img src="assets/logos/radios_love.png" width="56" alt=""> | **רדיוס 100% אהבה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 215 | <img src="assets/logos/radios_oldies.png" width="56" alt=""> | **רדיוס 100% אולדיז** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 216 | <img src="assets/logos/radios_workout.png" width="56" alt=""> | **רדיוס 100% אימון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 217 | <img src="assets/logos/radios_eurovision.png" width="56" alt=""> | **רדיוס 100% אירוויזיון** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 218 | <img src="assets/logos/radios_blues.png" width="56" alt=""> | **רדיוס 100% בלוז** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 219 | <img src="assets/logos/radios_britpop.png" width="56" alt=""> | **רדיוס 100% בריטפופ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 220 | <img src="assets/logos/radios_jazz.png" width="56" alt=""> | **רדיוס 100% ג'אז** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 221 | <img src="assets/logos/radios_gamer.png" width="56" alt=""> | **רדיוס 100% גיימר** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 222 | <img src="assets/logos/radios_top40.png" width="56" alt=""> | **רדיוס 100% טופ 40** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 223 | <img src="assets/logos/radios_tiktok.png" width="56" alt=""> | **רדיוס 100% טיקטוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 224 | <img src="assets/logos/radios_yehudi.png" width="56" alt=""> | **רדיוס 100% יהודי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 225 | <img src="assets/logos/radios_hits.png" width="56" alt=""> | **רדיוס 100% להיטים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 226 | <img src="assets/logos/radios_latin.png" width="56" alt=""> | **רדיוס 100% לטינו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 227 | <img src="assets/logos/radios_world.png" width="56" alt=""> | **רדיוס 100% מוזיקת עולם** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 228 | <img src="assets/logos/radios_mizrahit.png" width="56" alt=""> | **רדיוס 100% מזרחית** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 229 | <img src="assets/logos/radios_standup.png" width="56" alt=""> | **רדיוס 100% סטנדאפ** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 230 | <img src="assets/logos/radios_selfie.png" width="56" alt=""> | **רדיוס 100% סלפי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 231 | <img src="assets/logos/radios_movies.png" width="56" alt=""> | **רדיוס 100% סרטים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 232 | <img src="assets/logos/radios_chillout.png" width="56" alt=""> | **רדיוס 100% צ'ילאאוט** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 233 | <img src="assets/logos/radios_covers.png" width="56" alt=""> | **רדיוס 100% קאברים** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 234 | <img src="assets/logos/radios_country.png" width="56" alt=""> | **רדיוס 100% קאנטרי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 235 | <img src="assets/logos/radios_club.png" width="56" alt=""> | **רדיוס 100% קלאב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 236 | <img src="assets/logos/radios_classic.png" width="56" alt=""> | **רדיוס 100% קלאסית** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 237 | <img src="assets/logos/radios_relax.png" width="56" alt=""> | **רדיוס 100% רגוע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 238 | <img src="assets/logos/radios_rock.png" width="56" alt=""> | **רדיוס 100% רוק** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 239 | <img src="assets/logos/radios_classic_rock.png" width="56" alt=""> | **רדיוס 100% רוק קלאסי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 240 | <img src="assets/logos/radios_retro.png" width="56" alt=""> | **רדיוס 100% רטרו** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 241 | <img src="assets/logos/radios_80s.png" width="56" alt=""> | **רדיוס 100% שנות ה-80** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 242 | <img src="assets/logos/radios_90s.png" width="56" alt=""> | **רדיוס 100% שנות ה-90** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 243 | <img src="assets/logos/radios_nostalgia.png" width="56" alt=""> | **רדיוס נוסטלגי 96.3** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 244 | <img src="assets/logos/rak_musica.png" width="56" alt=""> | **רק מוזיקה (Rak Musica)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 245 | <img src="assets/logos/audioversity_live.png" width="56" alt=""> | **AudioVersity רדיו אוניברסיטת רייכמן** | 🇮🇱 ישראל | עברית | חי | 🌐 אתר + 📲 אפליקציות |
+| 246 | <img src="assets/logos/radio_angelika_live.png" width="56" alt=""> | **Radio Angelika תל אביב** | 🇮🇱 ישראל | עברית | חי | 🌐 אתר + 📲 אפליקציות |
+| 247 | <img src="assets/logos/radio_qualita.png" width="56" alt=""> | **רדיו קווליטה (Radio Qualita)** | 🇮🇱 ישראל | צרפתית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 248 | <img src="assets/logos/radio_plus_il.png" width="56" alt=""> | **Radio Plus ישראל** | 🇮🇱 ישראל | עברית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 249 | <img src="assets/logos/jewish_music_stream_live.png" width="56" alt=""> | **Jewish Music Stream (מוזיקה יהודית)** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 250 | <img src="assets/logos/radios_shlomo_artzi.png" width="56" alt=""> | **רדיוס 100% שלמה ארצי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 251 | <img src="assets/logos/radios_israeli.png" width="56" alt=""> | **רדיוס 100% ישראלי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 252 | <img src="assets/logos/radios_hafla.png" width="56" alt=""> | **רדיוס 100% חפלה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 253 | <img src="assets/logos/radios_91_hot.png" width="56" alt=""> | **רדיוס 100% ים תיכוני לוהט** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 254 | <img src="assets/logos/radios_100_nostalgia.png" width="56" alt=""> | **רדיוס 100% נוסטלגיה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 255 | <img src="assets/logos/radios_history.png" width="56" alt=""> | **רדיוס 100FM – עושים היסטוריה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 256 | <img src="assets/logos/radios_70s.png" width="56" alt=""> | **רדיוס 100% שנות ה-70** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 257 | <img src="assets/logos/radios_2000s.png" width="56" alt=""> | **רדיוס 100% שנות ה-2000** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 258 | <img src="assets/logos/radios_trance.png" width="56" alt=""> | **רדיוס 100% טראנס** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 259 | <img src="assets/logos/radios_dance.png" width="56" alt=""> | **רדיוס 100% דאנס** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 260 | <img src="assets/logos/radios_hiphop.png" width="56" alt=""> | **רדיוס 100% היפ הופ** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 261 | <img src="assets/logos/radios_deep.png" width="56" alt=""> | **רדיוס 100% דיפ (Deep)** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 262 | <img src="assets/logos/radios_djset.png" width="56" alt=""> | **רדיוס 100% סט די-ג'יי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 263 | <img src="assets/logos/radios_karaoke.png" width="56" alt=""> | **רדיוס 100% קריוקי** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 264 | <img src="assets/logos/radios_cafe.png" width="56" alt=""> | **רדיוס 100% קפה (Café)** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 265 | <img src="assets/logos/radios_drivetime.png" width="56" alt=""> | **רדיוס 100% דרייב טיים** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 266 | <img src="assets/logos/radios_number1.png" width="56" alt=""> | **רדיוס 100% מקום ראשון (No.1)** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 267 | <img src="assets/logos/radios_live_perf.png" width="56" alt=""> | **רדיוס 100% הופעות חיות** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 268 | <img src="assets/logos/radios_greek.png" width="56" alt=""> | **רדיוס 100% יוונית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 269 | <img src="assets/logos/radios_italian.png" width="56" alt=""> | **רדיוס 100% איטלקית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 270 | <img src="assets/logos/radios_french.png" width="56" alt=""> | **רדיוס 100% צרפתית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 271 | <img src="assets/logos/radios_tomer_maizner.png" width="56" alt=""> | **רדיוס 100FM – תומר מייזנר** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 272 | <img src="assets/logos/radios_vip_digital.png" width="56" alt=""> | **רדיוס 100FM – VIP Digital** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 273 | <img src="assets/logos/radios_loewenstein.png" width="56" alt=""> | **רדיוס 100FM – בית לוינשטיין** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 274 | <img src="assets/logos/radios_taklitia.png" width="56" alt=""> | **רדיוס 100FM – התקליטייה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 275 | <img src="assets/logos/radios_news12_flash.png" width="56" alt=""> | **רדיוס 100FM – מבזק חדשות 12** | 🇮🇱 ישראל |  | LIVE | 📲 אפליקציות בלבד |
+| 276 | <img src="assets/logos/kan_kids_radio.png" width="56" alt=""> | **כאן חינוכית – רדיו ילדים** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 277 | <img src="assets/logos/chabad_music_radio.png" width="56" alt=""> | **רדיו חב"ד – מוזיקה יהודית** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 278 | <img src="assets/logos/chabad_torah_radio.png" width="56" alt=""> | **רדיו חב"ד – שיעורי תורה** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 279 | <img src="assets/logos/kol_radio_il.png" width="56" alt=""> | **קול רדיו (Kol Radio)** | 🇮🇱 ישראל |  | LIVE | 📲 אפליקציות בלבד |
+| 280 | <img src="assets/logos/imsostablee_radio_il.png" width="56" alt=""> | **Imsostablee Radio ישראל** | 🇮🇱 ישראל |  | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 319 | <img src="assets/logos/radio_best_1064.png" width="56" alt=""> | **הרדיו הטוב 106.4FM (The Best Radio)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 320 | <img src="assets/logos/pervoe_radio.png" width="56" alt=""> | **הרדיו הראשון 89.1FM (Первое радио)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 321 | <img src="assets/logos/radios_russian_891.png" width="56" alt=""> | **רדיוס 100% רוסית 89.1 (Radios Russian)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 323 |  | **רדיו זה רוק (Ze Rock Radio)** | 🇮🇱 ישראל | עברית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 339 |  | **רדיו א-שמס 101FM (A-Shams)** | 🇮🇱 ישראל | ערבית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 340 |  | **רדיו נאס ישראל (Radio Nas)** | 🇮🇱 ישראל | ערבית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 341 |  | **רדיו אנג'ליקה ישראל (Radio Angelika)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 342 |  | **רדיו אלי ניסמן ישראל (Eli Nisman)** | 🇮🇱 ישראל | עברית | LIVE | 🌐 אתר + 📲 אפליקציות |
 
 ## מסורת וקהילה
 
@@ -258,59 +257,56 @@
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
 | 90 | <img src="assets/logos/kotel_live_il.png" width="56" alt=""> | **הכותל המערבי – שידור חי 24/7 HD** | 🇮🇱 ישראל | עברית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 213 | <img src="assets/logos/hidabroot.png" width="56" alt=""> | **ערוץ הידברות 97 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 214 | <img src="assets/logos/kabbalah.png" width="56" alt=""> | **ערוץ קבלה לעם 66 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 215 | <img src="assets/logos/kabbalah_tv_fr_il.png" width="56" alt=""> | **קבלה לעם – צרפתית HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 216 | <img src="assets/logos/kabbalah_tv_de_il.png" width="56" alt=""> | **קבלה לעם – גרמנית HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 217 | <img src="assets/logos/kabbalah_tv_it_il.png" width="56" alt=""> | **קבלה לעם – איטלקית HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 218 | <img src="assets/logos/jaitv_il.png" width="56" alt=""> | **Jai TV – טלוויזיה יהודית וישראלית** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 219 | <img src="assets/logos/breslev_halachot.png" width="56" alt=""> | **ברסלב: הלכות ודף יומי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 220 | <img src="assets/logos/breslev_books.png" width="56" alt=""> | **ברסלב: ספרי ברסלב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 221 | <img src="assets/logos/breslev_shorts.png" width="56" alt=""> | **ברסלב: קצר וקולע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 222 | <img src="assets/logos/breslev_torah.png" width="56" alt=""> | **ברסלב: תורה וזימרה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 527 | <img src="assets/logos/kabbalah_tv_ru_il.png" width="56" alt=""> | **ערוץ קבלה לעם ברוסית HD** | 🇮🇱 ישראל | רוסית | HD | 🌐 אתר + 📲 אפליקציות |
-| 635 |  | **קבלה לעם (ערוץ 66) HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 148 | <img src="assets/logos/hidabroot.png" width="56" alt=""> | **ערוץ הידברות 97 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 149 | <img src="assets/logos/kabbalah.png" width="56" alt=""> | **ערוץ קבלה לעם 66 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 150 | <img src="assets/logos/kabbalah_tv_fr_il.png" width="56" alt=""> | **קבלה לעם – צרפתית HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 151 | <img src="assets/logos/kabbalah_tv_de_il.png" width="56" alt=""> | **קבלה לעם – גרמנית HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 152 | <img src="assets/logos/kabbalah_tv_it_il.png" width="56" alt=""> | **קבלה לעם – איטלקית HD** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 153 | <img src="assets/logos/jaitv_il.png" width="56" alt=""> | **Jai TV – טלוויזיה יהודית וישראלית** | 🇮🇱 ישראל |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 154 | <img src="assets/logos/breslev_halachot.png" width="56" alt=""> | **ברסלב: הלכות ודף יומי** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 155 | <img src="assets/logos/breslev_books.png" width="56" alt=""> | **ברסלב: ספרי ברסלב** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 156 | <img src="assets/logos/breslev_shorts.png" width="56" alt=""> | **ברסלב: קצר וקולע** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 157 | <img src="assets/logos/breslev_torah.png" width="56" alt=""> | **ברסלב: תורה וזימרה** | 🇮🇱 ישראל | מוזיקה | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 316 | <img src="assets/logos/kabbalah_tv_ru_il.png" width="56" alt=""> | **ערוץ קבלה לעם ברוסית HD** | 🇮🇱 ישראל | רוסית | HD | 🌐 אתר + 📲 אפליקציות |
+| 410 |  | **קבלה לעם (ערוץ 66) HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 
 ## ספורט (Sports)
 
-⚽ 34 ערוצים
+⚽ 31 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 36 | <img src="assets/logos/sport5.png" width="56" alt=""> | **ערוץ ספורט 5 4K UHD** | 🇮🇱 ישראל | עברית | 4K UHD | 🌐 אתר + 📲 אפליקציות |
-| 37 | <img src="assets/logos/one_doco_hd.png" width="56" alt=""> | **ערוץ ONE דוקו ספורט HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 38 | <img src="assets/logos/sport1_israel.png" width="56" alt=""> | **ספורט 1 HD (Sport 1)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 39 | <img src="assets/logos/sport2_israel.png" width="56" alt=""> | **ספורט 2 HD (Sport 2)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 40 | <img src="assets/logos/sport3_israel.png" width="56" alt=""> | **ספורט 3 HD (Sport 3)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 41 | <img src="assets/logos/sport4_israel.png" width="56" alt=""> | **ספורט 4 FHD (Sport 4)** | 🇮🇱 ישראל | עברית | FHD | 📲 אפליקציות בלבד |
-| 100 | <img src="assets/logos/sport5_israel_hd.png" width="56" alt=""> | **ספורט 5 FHD (5SPORT)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 101 | <img src="assets/logos/sport5_plus.png" width="56" alt=""> | **ספורט 5 פלוס FHD (5PLUS)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 102 | <img src="assets/logos/sport5_live.png" width="56" alt=""> | **ספורט 5 לייב FHD (5LIVE)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 103 | <img src="assets/logos/sport5_gold_hd.png" width="56" alt=""> | **ספורט 5 גולד HD (5GOLD)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 104 | <img src="assets/logos/sport5_stars_hd.png" width="56" alt=""> | **ספורט 5 סטארס FHD (5STARS)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 105 | <img src="assets/logos/sport5_max_hd.png" width="56" alt=""> | **ספורט 5 מקס FHD (5MAX)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 107 | <img src="assets/logos/one_hd.png" width="56" alt=""> | **ערוץ ONE 1 FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 108 | <img src="assets/logos/one_2_hd.png" width="56" alt=""> | **ערוץ ONE 2 FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 109 | <img src="assets/logos/one_doco_hd.png" width="56" alt=""> | **ערוץ ONE דוקו HD (ONE DOCO)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 110 | <img src="assets/logos/one_edge_hd.png" width="56" alt=""> | **ערוץ ONE Edge HD (אדג' ספורט)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 112 | <img src="assets/logos/sky_sports_racing.png" width="56" alt=""> | **Sky Racing 1 HD (סקיי רייסינג ספורט)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 113 | <img src="assets/logos/sport5_live.png" width="56" alt=""> | **ספורט 5 – שידור חי** |  | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 364 | <img src="assets/logos/beinsports_xtra_fhd.png" width="56" alt=""> | **beIN SPORTS XTRA FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 365 | <img src="assets/logos/pga_tour_golf_fhd.png" width="56" alt=""> | **PGA Tour Golf Live FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 367 | <img src="assets/logos/cbs_sports_hq_fhd.png" width="56" alt=""> | **CBS Sports HQ FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 375 | <img src="assets/logos/formula1.png" width="56" alt=""> | **Sky Sports F1 HD (פורמולה 1 שידור חי)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 376 | <img src="assets/logos/motorvision_hd.png" width="56" alt=""> | **מוטורוויז'ן Motorvision HD** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 378 | <img src="assets/logos/racer_international_hd.png" width="56" alt=""> | **ערוץ מרוצים RACER International HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 379 | <img src="assets/logos/powernation.png" width="56" alt=""> | **ערוץ PowerNation TV מנועים ומוטורספורט** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 380 | <img src="assets/logos/sky_racing_hd.png" width="56" alt=""> | **ערוץ מרוצים Sky Racing 1 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 571 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" width="56" alt=""> | **פיפ״א+ כדורגל (FIFA+)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 572 | <img src="https://i.imgur.com/I8mviBy.png" width="56" alt=""> | **ספורט אקסטרים (FUEL TV)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 573 | <img src="https://i.imgur.com/mRsnztA.png" width="56" alt=""> | **אומנויות לחימה (FightBox HD)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 574 | <img src="https://i.imgur.com/VBKoLHk.png" width="56" alt=""> | **בלטור MMA (Bellator)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 575 | <img src="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" width="56" alt=""> | **מרוצי מוטורספורט (FloRacing)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 576 | <img src="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" width="56" alt=""> | **DAZN חצים (DAZN Darts)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 685 | <img src="assets/logos/sport5.svg" width="56" alt=""> | **ספורט 5 מקס HD (5MAX)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 686 | <img src="assets/logos/one.svg" width="56" alt=""> | **ערוץ ONE Edge אקסטרים HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 50 | <img src="assets/logos/one_hd.png" width="56" alt=""> | **ערוץ ONE 1 FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 51 | <img src="assets/logos/sport1_israel.png" width="56" alt=""> | **ספורט 1 HD (Sport 1)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 52 | <img src="assets/logos/sport2_israel.png" width="56" alt=""> | **ספורט 2 HD (Sport 2)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 53 | <img src="assets/logos/sport3_israel.png" width="56" alt=""> | **ספורט 3 HD (Sport 3)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 54 | <img src="assets/logos/sport4_israel.png" width="56" alt=""> | **ספורט 4 FHD (Sport 4)** | 🇮🇱 ישראל | עברית | FHD | 📲 אפליקציות בלבד |
+| 55 | <img src="assets/logos/sport5_israel_hd.png" width="56" alt=""> | **ספורט 5 FHD (5SPORT)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 56 | <img src="assets/logos/sport5_plus.png" width="56" alt=""> | **ספורט 5 פלוס FHD (5PLUS)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 57 | <img src="assets/logos/sport5.png" width="56" alt=""> | **ערוץ ספורט 5 4K UHD** | 🇮🇱 ישראל | עברית | 4K UHD | 🌐 אתר + 📲 אפליקציות |
+| 58 | <img src="assets/logos/sport5_live.png" width="56" alt=""> | **ספורט 5 לייב FHD (5LIVE)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 59 | <img src="assets/logos/sport5_gold_hd.png" width="56" alt=""> | **ספורט 5 גולד HD (5GOLD)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 60 | <img src="assets/logos/one_2_hd.png" width="56" alt=""> | **ערוץ ONE 2 FHD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 61 | <img src="assets/logos/sport5_stars_hd.png" width="56" alt=""> | **ספורט 5 סטארס FHD (5STARS)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 62 | <img src="assets/logos/sport5_max_hd.png" width="56" alt=""> | **ספורט 5 מקס FHD (5MAX)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 63 | <img src="assets/logos/one_doco_hd.png" width="56" alt=""> | **ערוץ ONE דוקו ספורט HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 64 | <img src="assets/logos/one_edge_hd.png" width="56" alt=""> | **ערוץ ONE Edge HD (אדג' ספורט)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 103 | <img src="assets/logos/sky_sports_racing.png" width="56" alt=""> | **Sky Racing 1 HD (סקיי רייסינג ספורט)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 104 | <img src="assets/logos/sport5_live.png" width="56" alt=""> | **ספורט 5 – שידור חי** |  | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 287 | <img src="assets/logos/beinsports_xtra_fhd.png" width="56" alt=""> | **beIN SPORTS XTRA FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 288 | <img src="assets/logos/pga_tour_golf_fhd.png" width="56" alt=""> | **PGA Tour Golf Live FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 290 | <img src="assets/logos/cbs_sports_hq_fhd.png" width="56" alt=""> | **CBS Sports HQ FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 296 | <img src="assets/logos/formula1.png" width="56" alt=""> | **Sky Sports F1 HD (פורמולה 1 שידור חי)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 297 | <img src="assets/logos/motorvision_hd.png" width="56" alt=""> | **מוטורוויז'ן Motorvision HD** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 298 | <img src="assets/logos/racer_international_hd.png" width="56" alt=""> | **ערוץ מרוצים RACER International HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 299 | <img src="assets/logos/powernation.png" width="56" alt=""> | **ערוץ PowerNation TV מנועים ומוטורספורט** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 300 | <img src="assets/logos/sky_racing_hd.png" width="56" alt=""> | **ערוץ מרוצים Sky Racing 1 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 352 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" width="56" alt=""> | **פיפ״א+ כדורגל (FIFA+)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 353 | <img src="https://i.imgur.com/I8mviBy.png" width="56" alt=""> | **ספורט אקסטרים (FUEL TV)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 354 | <img src="https://i.imgur.com/mRsnztA.png" width="56" alt=""> | **אומנויות לחימה (FightBox HD)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 355 | <img src="https://i.imgur.com/VBKoLHk.png" width="56" alt=""> | **בלטור MMA (Bellator)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 356 | <img src="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" width="56" alt=""> | **מרוצי מוטורספורט (FloRacing)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 357 | <img src="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" width="56" alt=""> | **DAZN חצים (DAZN Darts)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## חדשות מהעולם (News)
 
@@ -318,27 +314,27 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 183 | <img src="assets/logos/i24news_en.png" width="56" alt=""> | **i24NEWS English World HD** | 🇮🇱 ישראל | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 184 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News UK FHD** | 🇬🇧 בריטניה | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 185 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News Australia Extra 1 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 186 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News Australia Extra 2 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 187 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News Australia Extra 3 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 188 | <img src="assets/logos/dw_english.png" width="56" alt=""> | **DW News English HD** |  | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 189 | <img src="assets/logos/bfmtv.png" width="56" alt=""> | **BFM TV HD (France)** |  | צרפתית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 190 | <img src="assets/logos/bfm_tech.png" width="56" alt=""> | **BFM Tech & Co HD** |  | צרפתית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 192 | <img src="assets/logos/bbc_news_hd.png" width="56" alt=""> | **BBC News World FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 193 | <img src="assets/logos/cnn_intl_hd.png" width="56" alt=""> | **CNN International HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 195 | <img src="assets/logos/fox_livenow_hd.png" width="56" alt=""> | **FOX LiveNOW News HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 196 | <img src="assets/logos/cbs_news_hd.png" width="56" alt=""> | **CBS News 24/7 FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 197 | <img src="assets/logos/bloomberg_tv_hd.png" width="56" alt=""> | **Bloomberg TV+ Business FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 199 | <img src="assets/logos/newsmax_hd.png" width="56" alt=""> | **Newsmax TV HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 200 | <img src="assets/logos/trt_world_hd.png" width="56" alt=""> | **TRT World News FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 201 | <img src="assets/logos/cgtn_news_hd.png" width="56" alt=""> | **CGTN News English FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 515 | <img src="assets/logos/i24news_ar.png" width="56" alt=""> | **ערוץ i24NEWS ערבית HD** | 🇮🇱 ישראל | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
-| 590 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" width="56" alt=""> | **ABC News Live HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 591 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" width="56" alt=""> | **CBS News 24/7 HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 592 | <img src="https://i.imgur.com/7bRVpnu.png" width="56" alt=""> | **Al Jazeera English HD** | 🇶🇦 קטאר | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 593 | <img src="https://i.imgur.com/4ESi2La.png" width="56" alt=""> | **NHK World יפן HD** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 129 | <img src="assets/logos/i24news_en.png" width="56" alt=""> | **i24NEWS English World HD** | 🇮🇱 ישראל | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 130 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News UK FHD** | 🇬🇧 בריטניה | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 131 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News Australia Extra 1 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 132 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News Australia Extra 2 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 133 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky News Australia Extra 3 HD** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 134 | <img src="assets/logos/dw_english.png" width="56" alt=""> | **DW News English HD** |  | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 135 | <img src="assets/logos/bfmtv.png" width="56" alt=""> | **BFM TV HD (France)** |  | צרפתית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 136 | <img src="assets/logos/bfm_tech.png" width="56" alt=""> | **BFM Tech & Co HD** |  | צרפתית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 137 | <img src="assets/logos/bbc_news_hd.png" width="56" alt=""> | **BBC News World FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 138 | <img src="assets/logos/cnn_intl_hd.png" width="56" alt=""> | **CNN International HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 139 | <img src="assets/logos/fox_livenow_hd.png" width="56" alt=""> | **FOX LiveNOW News HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 140 | <img src="assets/logos/cbs_news_hd.png" width="56" alt=""> | **CBS News 24/7 FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 141 | <img src="assets/logos/bloomberg_tv_hd.png" width="56" alt=""> | **Bloomberg TV+ Business FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 142 | <img src="assets/logos/newsmax_hd.png" width="56" alt=""> | **Newsmax TV HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 143 | <img src="assets/logos/trt_world_hd.png" width="56" alt=""> | **TRT World News FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 144 | <img src="assets/logos/cgtn_news_hd.png" width="56" alt=""> | **CGTN News English FHD** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 315 | <img src="assets/logos/i24news_ar.png" width="56" alt=""> | **ערוץ i24NEWS ערבית HD** | 🇮🇱 ישראל | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
+| 369 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" width="56" alt=""> | **ABC News Live HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 370 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" width="56" alt=""> | **CBS News 24/7 HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 371 | <img src="https://i.imgur.com/7bRVpnu.png" width="56" alt=""> | **Al Jazeera English HD** | 🇶🇦 קטאר | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 372 | <img src="https://i.imgur.com/4ESi2La.png" width="56" alt=""> | **NHK World יפן HD** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## כלכלה ועסקים (Business)
 
@@ -346,10 +342,10 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 594 | <img src="https://i.imgur.com/OuogLHx.png" width="56" alt=""> | **Bloomberg TV+ כלכלה ועסקים** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 595 | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" width="56" alt=""> | **Bloomberg Originals דוקו ועסקים** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 596 | <img src="https://i.imgur.com/OuogLHx.png" width="56" alt=""> | **Bloomberg Europe שוק ההון** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 597 | <img src="https://i.imgur.com/qBmomnF.png" width="56" alt=""> | **CGTN Global Business** | 🇨🇳 סין | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 373 | <img src="https://i.imgur.com/OuogLHx.png" width="56" alt=""> | **Bloomberg TV+ כלכלה ועסקים** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 374 | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" width="56" alt=""> | **Bloomberg Originals דוקו ועסקים** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 375 | <img src="https://i.imgur.com/OuogLHx.png" width="56" alt=""> | **Bloomberg Europe שוק ההון** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 376 | <img src="https://i.imgur.com/qBmomnF.png" width="56" alt=""> | **CGTN Global Business** | 🇨🇳 סין | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## סרטים וסדרות (Movies & Series)
 
@@ -359,50 +355,50 @@
 |---|---|---|---|---|---|---|
 | 31 | <img src="assets/logos/viva_istanbul.png" width="56" alt=""> | **ערוץ ויוה איסטנבול HD (Viva Istanbul)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 32 | <img src="assets/logos/viva_israel.png" width="56" alt=""> | **ערוץ ויוה טלנובלות HD (Viva)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 156 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **סברי מרנן 24/7 – קשת / FreeTV** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 157 | <img src="assets/logos/keshet_drama.png" width="56" alt=""> | **ערוץ הדרמה – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 158 | <img src="assets/logos/keshet_comedy.png" width="56" alt=""> | **ערוץ הקומדיה – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 159 | <img src="assets/logos/freetv_israeli_movies.png" width="56" alt=""> | **FreeTV סרטים ישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 160 | <img src="assets/logos/freetv_movies_action.png" width="56" alt=""> | **FreeTV סרטים פעולה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 161 | <img src="assets/logos/freetv_movies_comedy.png" width="56" alt=""> | **FreeTV סרטים קומדיה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 162 | <img src="assets/logos/freetv_movies_drama.png" width="56" alt=""> | **FreeTV סרטים דרמה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 163 | <img src="assets/logos/freetv_movies_thriller.png" width="56" alt=""> | **FreeTV סרטים מתח HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 164 | <img src="assets/logos/freetv_movies_horror.png" width="56" alt=""> | **FreeTV סרטים אימה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 165 | <img src="assets/logos/freetv_movies_romance.png" width="56" alt=""> | **FreeTV סרטים רומנטי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 166 | <img src="assets/logos/freetv_movies_feelgood.png" width="56" alt=""> | **FreeTV סרטים פיל גוד HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 167 | <img src="assets/logos/freetv_movies_family.png" width="56" alt=""> | **FreeTV סרטים משפחה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 168 | <img src="assets/logos/freetv_movies_10stars.png" width="56" alt=""> | **FreeTV 10 Stars סרטים HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 169 | <img src="assets/logos/freetv_series_comedy2.png" width="56" alt=""> | **FreeTV סדרות קומדיה 2 HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 170 | <img src="assets/logos/daily_drama_il.png" width="56" alt=""> | **ערוץ הדרמות היומיות HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 171 | <img src="assets/logos/vamos_telenovela_il.png" width="56" alt=""> | **ערוץ וואמוס HD (Vamos)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 172 | <img src="assets/logos/freetv_global_il.png" width="56" alt=""> | **FreeTV גלובל סדרות HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 531 | <img src="assets/logos/partner_reality_il.png" width="56" alt=""> | **ערוץ הריאליטי הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 551 |  | **AMC Thrillers HD (סרטי מתח)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 552 |  | **ARTFLIX Movie Classics HD (קלאסיקות)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
-| 553 |  | **70s Cinema (קולנוע שנות ה-70)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 554 |  | **80s Rewind (קולנוע שנות ה-80)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 555 |  | **90s Throwback (קולנוע שנות ה-90)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 556 |  | **00s Replay (קולנוע שנות ה-2000)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 578 | <img src="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" width="56" alt=""> | **סאות׳ פארק 24/7 (South Park)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 579 | <img src="https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png" width="56" alt=""> | **קומדי סנטרל רוסט (CC Roast)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 580 | <img src="https://i.imgur.com/3N2C60N.png" width="56" alt=""> | **סטנדאפ נקי (Dry Bar Comedy)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 581 | <img src="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" width="56" alt=""> | **קומדיה בריטית (British Comedy)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 583 | <img src="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" width="56" alt=""> | **סרטי אקשן (50 Cent Action)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 609 | <img src="https://i.imgur.com/xLLNEfA.png" width="56" alt=""> | **זירת הפשע 24/7 (CSI)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 610 | <img src="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" width="56" alt=""> | **זירת הפשע מיאמי (CSI: Miami)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 611 | <img src="https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoPNG_1731837277521.png" width="56" alt=""> | **זירת הפשע ניו יורק (CSI: NY)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 612 | <img src="https://i.imgur.com/JIqJQQM.png" width="56" alt=""> | **דוקטור הו קלאסי (Doctor Who)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 613 | <img src="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png" width="56" alt=""> | **שרלוק הולמס 24/7 (Sherlock)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 614 | <img src="https://i.imgur.com/HctHhLL.png" width="56" alt=""> | **דרמות בריטיות (BBC Drama)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 803 |  | **ערוץ סרטי Feel Good HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 804 |  | **ערוץ סרטי 10 Stars HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 805 |  | **ערוץ סרטי אקשן FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 806 |  | **ערוץ סרטי קומדיה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 807 |  | **ערוץ סרטי דרמה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 808 |  | **ערוץ סרטי משפחה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 809 |  | **ערוץ סרטי רומנטיקה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 810 |  | **ערוץ סרטי מתח FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 811 |  | **ערוץ ואמוס טלנובלות HD (Vamos)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 105 | <img src="assets/logos/keshet12.png" width="56" alt=""> | **סברי מרנן 24/7 – קשת / FreeTV** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 106 | <img src="assets/logos/keshet_drama.png" width="56" alt=""> | **ערוץ הדרמה – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 107 | <img src="assets/logos/keshet_comedy.png" width="56" alt=""> | **ערוץ הקומדיה – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 108 | <img src="assets/logos/freetv_israeli_movies.png" width="56" alt=""> | **FreeTV סרטים ישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 109 | <img src="assets/logos/freetv_movies_action.png" width="56" alt=""> | **FreeTV סרטים פעולה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 110 | <img src="assets/logos/freetv_movies_comedy.png" width="56" alt=""> | **FreeTV סרטים קומדיה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 111 | <img src="assets/logos/freetv_movies_drama.png" width="56" alt=""> | **FreeTV סרטים דרמה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 112 | <img src="assets/logos/freetv_movies_thriller.png" width="56" alt=""> | **FreeTV סרטים מתח HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 113 | <img src="assets/logos/freetv_movies_horror.png" width="56" alt=""> | **FreeTV סרטים אימה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 114 | <img src="assets/logos/freetv_movies_romance.png" width="56" alt=""> | **FreeTV סרטים רומנטי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 115 | <img src="assets/logos/freetv_movies_feelgood.png" width="56" alt=""> | **FreeTV סרטים פיל גוד HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 116 | <img src="assets/logos/freetv_movies_family.png" width="56" alt=""> | **FreeTV סרטים משפחה HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 117 | <img src="assets/logos/freetv_movies_10stars.png" width="56" alt=""> | **FreeTV 10 Stars סרטים HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 118 | <img src="assets/logos/freetv_series_comedy2.png" width="56" alt=""> | **FreeTV סדרות קומדיה 2 HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 119 | <img src="assets/logos/daily_drama_il.png" width="56" alt=""> | **ערוץ הדרמות היומיות HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 120 | <img src="assets/logos/vamos_telenovela_il.png" width="56" alt=""> | **ערוץ וואמוס HD (Vamos)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 121 | <img src="assets/logos/freetv_global_il.png" width="56" alt=""> | **FreeTV גלובל סדרות HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 318 | <img src="assets/logos/partner_reality_il.png" width="56" alt=""> | **ערוץ הריאליטי הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 333 |  | **AMC Thrillers HD (סרטי מתח)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 334 |  | **ARTFLIX Movie Classics HD (קלאסיקות)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
+| 335 |  | **70s Cinema (קולנוע שנות ה-70)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 336 |  | **80s Rewind (קולנוע שנות ה-80)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 337 |  | **90s Throwback (קולנוע שנות ה-90)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 338 |  | **00s Replay (קולנוע שנות ה-2000)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 358 | <img src="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" width="56" alt=""> | **סאות׳ פארק 24/7 (South Park)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 359 | <img src="https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png" width="56" alt=""> | **קומדי סנטרל רוסט (CC Roast)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 360 | <img src="https://i.imgur.com/3N2C60N.png" width="56" alt=""> | **סטנדאפ נקי (Dry Bar Comedy)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 361 | <img src="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" width="56" alt=""> | **קומדיה בריטית (British Comedy)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 362 | <img src="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" width="56" alt=""> | **סרטי אקשן (50 Cent Action)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 387 | <img src="https://i.imgur.com/xLLNEfA.png" width="56" alt=""> | **זירת הפשע 24/7 (CSI)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 388 | <img src="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" width="56" alt=""> | **זירת הפשע מיאמי (CSI: Miami)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 389 | <img src="https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoPNG_1731837277521.png" width="56" alt=""> | **זירת הפשע ניו יורק (CSI: NY)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 390 | <img src="https://i.imgur.com/JIqJQQM.png" width="56" alt=""> | **דוקטור הו קלאסי (Doctor Who)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 391 | <img src="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png" width="56" alt=""> | **שרלוק הולמס 24/7 (Sherlock)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 392 | <img src="https://i.imgur.com/HctHhLL.png" width="56" alt=""> | **דרמות בריטיות (BBC Drama)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 570 |  | **ערוץ סרטי Feel Good HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 571 |  | **ערוץ סרטי 10 Stars HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 572 |  | **ערוץ סרטי אקשן FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 573 |  | **ערוץ סרטי קומדיה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 574 |  | **ערוץ סרטי דרמה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 575 |  | **ערוץ סרטי משפחה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 576 |  | **ערוץ סרטי רומנטיקה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 577 |  | **ערוץ סרטי מתח FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 578 |  | **ערוץ ואמוס טלנובלות HD (Vamos)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 
 ## קומדיה (Comedy)
 
@@ -410,9 +406,9 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 615 | <img src="https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png" width="56" alt=""> | **סאות׳ פארק: קרטמן (Cartman 24/7)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 616 | <img src="https://i.imgur.com/1a03FlX.png" width="56" alt=""> | **מופע קומדיה קלאסי (Carol Burnett)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 617 | <img src="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" width="56" alt=""> | **איי קארלי 24/7 (iCarly)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 393 | <img src="https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png" width="56" alt=""> | **סאות׳ פארק: קרטמן (Cartman 24/7)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 394 | <img src="https://i.imgur.com/1a03FlX.png" width="56" alt=""> | **מופע קומדיה קלאסי (Carol Burnett)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 395 | <img src="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" width="56" alt=""> | **איי קארלי 24/7 (iCarly)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## ערוצי אוכל (Food Channels)
 
@@ -421,18 +417,18 @@
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
 | 30 | <img src="assets/logos/food_channel.png" width="56" alt=""> | **ערוץ פודי Foody בישול ישראלי HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 174 | <img src="assets/logos/foody_tv.png" width="56" alt=""> | **ערוץ פודי Foody HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 175 | <img src="assets/logos/keshet_food.png" width="56" alt=""> | **ערוץ האוכל והבישול – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 176 | <img src="assets/logos/bon_appetit_hd.png" width="56" alt=""> | **Bon Appétit HD – ערוץ הבישול בון אפטיט** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 177 | <img src="assets/logos/gusto_tv_hd.png" width="56" alt=""> | **Gusto TV FHD – ערוץ האוכל העולמי גוסטו** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
-| 179 | <img src="assets/logos/food_network_eu.png" width="56" alt=""> | **Food Network International HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 180 | <img src="assets/logos/tv5monde_chefs_hd.png" width="56" alt=""> | **TV5MONDE Chefs HD – שפים וגסטרונומיה** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 181 | <img src="assets/logos/cooking_panda_hd.png" width="56" alt=""> | **Cooking Panda HD – מתכונים ובישול** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 619 | <img src="https://i.imgur.com/4v93XUB.png" width="56" alt=""> | **השף ג׳יימי אוליבר (Jamie Oliver)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 620 | <img src="https://i.imgur.com/xP7Ehn8.png" width="56" alt=""> | **אוכל וקולינריה (Tastemade)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 621 | <img src="https://i.imgur.com/prMkTsZ.png" width="56" alt=""> | **מטבח המבחן (Test Kitchen)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 622 | <img src="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" width="56" alt=""> | **אוכל קוריאני (K-FOOD)** | 🇰🇷 דרום קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 636 | <img src="https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png" width="56" alt=""> | **Hell's Kitchen (גורדון רמזי)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 122 | <img src="assets/logos/foody_tv.png" width="56" alt=""> | **ערוץ פודי Foody HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 123 | <img src="assets/logos/keshet_food.png" width="56" alt=""> | **ערוץ האוכל והבישול – קשת / FreeTV** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 124 | <img src="assets/logos/bon_appetit_hd.png" width="56" alt=""> | **Bon Appétit HD – ערוץ הבישול בון אפטיט** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 125 | <img src="assets/logos/gusto_tv_hd.png" width="56" alt=""> | **Gusto TV FHD – ערוץ האוכל העולמי גוסטו** |  |  | FHD | 🌐 אתר + 📲 אפליקציות |
+| 126 | <img src="assets/logos/food_network_eu.png" width="56" alt=""> | **Food Network International HD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 127 | <img src="assets/logos/tv5monde_chefs_hd.png" width="56" alt=""> | **TV5MONDE Chefs HD – שפים וגסטרונומיה** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 128 | <img src="assets/logos/cooking_panda_hd.png" width="56" alt=""> | **Cooking Panda HD – מתכונים ובישול** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 396 | <img src="https://i.imgur.com/4v93XUB.png" width="56" alt=""> | **השף ג׳יימי אוליבר (Jamie Oliver)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 397 | <img src="https://i.imgur.com/xP7Ehn8.png" width="56" alt=""> | **אוכל וקולינריה (Tastemade)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 398 | <img src="https://i.imgur.com/prMkTsZ.png" width="56" alt=""> | **מטבח המבחן (Test Kitchen)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 399 | <img src="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" width="56" alt=""> | **אוכל קוריאני (K-FOOD)** | 🇰🇷 דרום קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 411 | <img src="https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png" width="56" alt=""> | **Hell's Kitchen (גורדון רמזי)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## ילדים מהעולם (Kids World)
 
@@ -440,31 +436,31 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 352 | <img src="assets/logos/babyshark_tv_hd.png" width="56" alt=""> | **Baby Shark TV (בייבי שארק לילדים)** | 🇮🇱 ישראל | kids | FHD | 🌐 אתר + 📲 אפליקציות |
-| 353 | <img src="assets/logos/babytv_global_hd.png" width="56" alt=""> | **ערוץ בייבי BabyTV Global HD** | 🇮🇱 ישראל | kids | HD | 🌐 אתר + 📲 אפליקציות |
-| 354 | <img src="assets/logos/zoomoo_kids_hd.png" width="56" alt=""> | **ערוץ זו-מו לילדים (ZooMoo HD)** | 🇮🇱 ישראל | kids | HD | 🌐 אתר + 📲 אפליקציות |
-| 361 | <img src="assets/logos/ducktv_plus_hd.png" width="56" alt=""> | **דאק טי וי פלוס ducktv PLUS HD** |  | — | FHD | 🌐 אתר + 📲 אפליקציות |
-| 362 | <img src="assets/logos/lego_channel_hd.png" width="56" alt=""> | **ערוץ לגו Lego Channel HD** |  | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 363 | <img src="assets/logos/ducktv_hd.png" width="56" alt=""> | **דאק טי וי ducktv HD** |  | — | FHD | 🌐 אתר + 📲 אפליקציות |
-| 368 | <img src="assets/logos/cartoon_network_hd.png" width="56" alt=""> | **Cartoon Network HD (קארטון נטוורק)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 371 | <img src="assets/logos/crunchyroll_anime.png" width="56" alt=""> | **Crunchyroll Anime HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 372 | <img src="assets/logos/pbs_kids.png" width="56" alt=""> | **PBS Kids HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 539 |  | **Moonbug Kids HD (קוקומלון ומונבאג קידס)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 540 |  | **Peppa Pig TV (פפה פיג 24/7)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 541 |  | **Smurf TV (הדרדסים 24/7)** | 🇺🇸 ארצות הברית | אנגלית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 542 |  | **Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
-| 543 |  | **Nickelodeon Pluto TV HD (ניקלודיאון עולמי)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
-| 544 |  | **NickToons Pluto TV HD (ניקטונס)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
-| 598 | <img src="https://i.imgur.com/tMfEsVr.png" width="56" alt=""> | **ערוץ לגו לילדים (LEGO Kids TV)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 599 | <img src="https://i.imgur.com/evzfe9C.png" width="56" alt=""> | **גארפילד וחברים 24/7 (Garfield)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 600 | <img src="https://i.imgur.com/6vYWCD0.png" width="56" alt=""> | **קרטוניטו לילדים (Cartoonito HD)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 601 | <img src="https://i.imgur.com/1luzP3T.png" width="56" alt=""> | **ערוץ המצוירים (Kartoon Channel!)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 602 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" width="56" alt=""> | **מצוירים קלאסיים (MeTV Toons)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 603 | <img src="https://i.imgur.com/TKhRlrR.png" width="56" alt=""> | **סוניק הקיפוד 24/7 (Sonic TV)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 605 | <img src="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" width="56" alt=""> | **נארוטו שיפודן 24/7 (Shippuden)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 606 | <img src="https://i.imgur.com/v0BlxCa.png" width="56" alt=""> | **ערוץ אנימה (Anime x HIDIVE)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 607 | <img src="https://i.imgur.com/M40b4YI.png" width="56" alt=""> | **אנימה רטרו קלאסית (RetroCrush)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 608 | <img src="https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png" width="56" alt=""> | **סרטי אנימה (Pluto Anime Movies)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 83 |  | **Nickelodeon Pluto TV HD (ניקלודיאון עולמי)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
+| 84 |  | **Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
+| 85 |  | **NickToons Pluto TV HD (ניקטונס)** | 🇺🇸 ארצות הברית | אנגלית | 720p | 🌐 אתר + 📲 אפליקציות |
+| 281 | <img src="assets/logos/babyshark_tv_hd.png" width="56" alt=""> | **Baby Shark TV (בייבי שארק לילדים)** | 🇮🇱 ישראל | kids | FHD | 🌐 אתר + 📲 אפליקציות |
+| 282 | <img src="assets/logos/babytv_global_hd.png" width="56" alt=""> | **ערוץ בייבי BabyTV Global HD** | 🇮🇱 ישראל | kids | HD | 🌐 אתר + 📲 אפליקציות |
+| 283 | <img src="assets/logos/zoomoo_kids_hd.png" width="56" alt=""> | **ערוץ זו-מו לילדים (ZooMoo HD)** | 🇮🇱 ישראל | kids | HD | 🌐 אתר + 📲 אפליקציות |
+| 284 | <img src="assets/logos/ducktv_plus_hd.png" width="56" alt=""> | **דאק טי וי פלוס ducktv PLUS HD** |  | — | FHD | 🌐 אתר + 📲 אפליקציות |
+| 285 | <img src="assets/logos/lego_channel_hd.png" width="56" alt=""> | **ערוץ לגו Lego Channel HD** |  | אנגלית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 286 | <img src="assets/logos/ducktv_hd.png" width="56" alt=""> | **דאק טי וי ducktv HD** |  | — | FHD | 🌐 אתר + 📲 אפליקציות |
+| 291 | <img src="assets/logos/cartoon_network_hd.png" width="56" alt=""> | **Cartoon Network HD (קארטון נטוורק)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 292 | <img src="assets/logos/crunchyroll_anime.png" width="56" alt=""> | **Crunchyroll Anime HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 293 | <img src="assets/logos/pbs_kids.png" width="56" alt=""> | **PBS Kids HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 324 |  | **Moonbug Kids HD (קוקומלון ומונבאג קידס)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 325 |  | **Peppa Pig TV (פפה פיג 24/7)** | 🇺🇸 ארצות הברית | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 326 |  | **Smurf TV (הדרדסים 24/7)** | 🇺🇸 ארצות הברית | אנגלית | LIVE | 🌐 אתר + 📲 אפליקציות |
+| 377 | <img src="https://i.imgur.com/tMfEsVr.png" width="56" alt=""> | **ערוץ לגו לילדים (LEGO Kids TV)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 378 | <img src="https://i.imgur.com/evzfe9C.png" width="56" alt=""> | **גארפילד וחברים 24/7 (Garfield)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 379 | <img src="https://i.imgur.com/6vYWCD0.png" width="56" alt=""> | **קרטוניטו לילדים (Cartoonito HD)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 380 | <img src="https://i.imgur.com/1luzP3T.png" width="56" alt=""> | **ערוץ המצוירים (Kartoon Channel!)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 381 | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" width="56" alt=""> | **מצוירים קלאסיים (MeTV Toons)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 382 | <img src="https://i.imgur.com/TKhRlrR.png" width="56" alt=""> | **סוניק הקיפוד 24/7 (Sonic TV)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 383 | <img src="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" width="56" alt=""> | **נארוטו שיפודן 24/7 (Shippuden)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 384 | <img src="https://i.imgur.com/v0BlxCa.png" width="56" alt=""> | **ערוץ אנימה (Anime x HIDIVE)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 385 | <img src="https://i.imgur.com/M40b4YI.png" width="56" alt=""> | **אנימה רטרו קלאסית (RetroCrush)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 386 | <img src="https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png" width="56" alt=""> | **סרטי אנימה (Pluto Anime Movies)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## טבע ודוקו (Documentary & Nature)
 
@@ -472,22 +468,22 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 206 | <img src="assets/logos/teva_israel_hd.png" width="56" alt=""> | **ערוץ הטבע הישראלי HD (Teva)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
-| 545 |  | **BBC Earth HD (טבע ומדע)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 546 |  | **History Hit HD (היסטוריה)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 547 |  | **NatureTime HD (עולם הטבע)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 548 |  | **Love The Planet HD (כדור הארץ)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 549 |  | **Love Pets HD (חיות מחמד וטבע)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 550 |  | **INWILD HD (חיות בר)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
-| 561 | <img src="https://static.frequency.com/studio/itv/channels/1224-400x200.png" width="56" alt=""> | **חלל בשידור חי (Space Live 4K)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 562 | <img src="https://i.imgur.com/Vhv5gjN.png" width="56" alt=""> | **ספארי חי באפריקה (WildEarth)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 563 | <img src="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" width="56" alt=""> | **אווירה ורגיעה (ZenLIFE)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 565 | <img src="https://i.imgur.com/D8Vuw6I.png" width="56" alt=""> | **טבע ונופים (Better Life)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 566 | <img src="https://i.imgur.com/Kt5j8Vr.png" width="56" alt=""> | **סמית׳סוניאן דוקו (Smithsonian)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 567 | <img src="https://i.imgur.com/uhunRoU.png" width="56" alt=""> | **ערוץ המדע (Pluto Science)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 568 | <img src="https://i.imgur.com/OGyeLLR.png" width="56" alt=""> | **דוקו עולמי (DocuBay)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 569 | <img src="https://i.imgur.com/x57klfS.png" width="56" alt=""> | **דוקומנטרי+ (Documentary+)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 570 | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" width="56" alt=""> | **טיולים בעולם (INTRAVEL)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 145 | <img src="assets/logos/teva_israel_hd.png" width="56" alt=""> | **ערוץ הטבע הישראלי HD (Teva)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 327 |  | **BBC Earth HD (טבע ומדע)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 328 |  | **History Hit HD (היסטוריה)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 329 |  | **NatureTime HD (עולם הטבע)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 330 |  | **Love The Planet HD (כדור הארץ)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 331 |  | **Love Pets HD (חיות מחמד וטבע)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 332 |  | **INWILD HD (חיות בר)** | 🇺🇸 ארצות הברית | אנגלית | 1080p | 🌐 אתר + 📲 אפליקציות |
+| 343 | <img src="https://static.frequency.com/studio/itv/channels/1224-400x200.png" width="56" alt=""> | **חלל בשידור חי (Space Live 4K)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 344 | <img src="https://i.imgur.com/Vhv5gjN.png" width="56" alt=""> | **ספארי חי באפריקה (WildEarth)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 345 | <img src="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" width="56" alt=""> | **אווירה ורגיעה (ZenLIFE)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 346 | <img src="https://i.imgur.com/D8Vuw6I.png" width="56" alt=""> | **טבע ונופים (Better Life)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 347 | <img src="https://i.imgur.com/Kt5j8Vr.png" width="56" alt=""> | **סמית׳סוניאן דוקו (Smithsonian)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 348 | <img src="https://i.imgur.com/uhunRoU.png" width="56" alt=""> | **ערוץ המדע (Pluto Science)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 349 | <img src="https://i.imgur.com/OGyeLLR.png" width="56" alt=""> | **דוקו עולמי (DocuBay)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 350 | <img src="https://i.imgur.com/x57klfS.png" width="56" alt=""> | **דוקומנטרי+ (Documentary+)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 351 | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" width="56" alt=""> | **טיולים בעולם (INTRAVEL)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## טיולים והרפתקאות (Travel)
 
@@ -495,7 +491,7 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 633 | <img src="https://i.imgur.com/QiuYWs9.png" width="56" alt=""> | **מסעות בעולם (BBC Travel)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 409 | <img src="https://i.imgur.com/QiuYWs9.png" width="56" alt=""> | **מסעות בעולם (BBC Travel)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## מוזיקה (Music TV)
 
@@ -503,22 +499,22 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 207 | <img src="assets/logos/radios_video.png" width="56" alt=""> | **רדיוס 100FM – אולפן וידאו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 208 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky Folk TV HD (סקיי פולק)** | 🇲🇰 מקדוניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 366 | <img src="assets/logos/vevo_pop_live_fhd.png" width="56" alt=""> | **Vevo Pop Music Hits FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 387 | <img src="assets/logos/keshet_music.png" width="56" alt=""> | **ערוץ מוזיקה ישראלית 24/7 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
-| 397 | <img src="assets/logos/mtv_hits.png" width="56" alt=""> | **MTV Hits & Clips HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 584 | <img src="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" width="56" alt=""> | **MTV להיטי פופ (MTV Pop)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 585 | <img src="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" width="56" alt=""> | **MTV שירים חדשים (MTV New)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 586 | <img src="https://i.imgur.com/GuM4GnX.png" width="56" alt=""> | **ערוץ הרוק (NOW Rock)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 587 | <img src="https://i.imgur.com/MyiA92q.png" width="56" alt=""> | **מוזיקה אלקטרונית (Clubbing TV)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 588 | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" width="56" alt=""> | **פסקולים מסרטים (Movie Music)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 589 | <img src="https://i.imgur.com/bLjmQTU.png" width="56" alt=""> | **מוזיקה קלאסית (Classica)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
-| 639 |  | **Stingray Greatest Hits – קלאסיקות** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 640 |  | **Stingray 2000s – להיטי שנות ה-2000** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 641 |  | **Stingray Hit List – להיטים עכשוויים** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 642 |  | **Stingray Hip-Hop / R&B** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 812 |  | **ערוץ פטפונה TV (Patefona)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 146 | <img src="assets/logos/radios_video.png" width="56" alt=""> | **רדיוס 100FM – אולפן וידאו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 147 | <img src="assets/logos/sky_news.png" width="56" alt=""> | **Sky Folk TV HD (סקיי פולק)** | 🇲🇰 מקדוניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 289 | <img src="assets/logos/vevo_pop_live_fhd.png" width="56" alt=""> | **Vevo Pop Music Hits FHD** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 303 | <img src="assets/logos/keshet_music.png" width="56" alt=""> | **ערוץ מוזיקה ישראלית 24/7 HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 304 | <img src="assets/logos/mtv_hits.png" width="56" alt=""> | **MTV Hits & Clips HD** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 363 | <img src="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" width="56" alt=""> | **MTV להיטי פופ (MTV Pop)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 364 | <img src="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" width="56" alt=""> | **MTV שירים חדשים (MTV New)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 365 | <img src="https://i.imgur.com/GuM4GnX.png" width="56" alt=""> | **ערוץ הרוק (NOW Rock)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 366 | <img src="https://i.imgur.com/MyiA92q.png" width="56" alt=""> | **מוזיקה אלקטרונית (Clubbing TV)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 367 | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" width="56" alt=""> | **פסקולים מסרטים (Movie Music)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 368 | <img src="https://i.imgur.com/bLjmQTU.png" width="56" alt=""> | **מוזיקה קלאסית (Classica)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 413 |  | **Stingray Greatest Hits – קלאסיקות** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 414 |  | **Stingray 2000s – להיטי שנות ה-2000** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 415 |  | **Stingray Hit List – להיטים עכשוויים** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 416 |  | **Stingray Hip-Hop / R&B** | 🇨🇦 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 579 |  | **ערוץ פטפונה TV (Patefona)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 
 ## לייף סטייל ובידור
 
@@ -526,242 +522,15 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 623 | <img src="https://i.imgur.com/S6Su6QH.png" width="56" alt=""> | **טופ גיר רכב 24/7 (Top Gear)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 624 | <img src="https://i.imgur.com/v4kj8pI.png" width="56" alt=""> | **עולם הרכב והמרוצים (Motorvision FHD)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 625 | <img src="https://i.imgur.com/JLSHiTp.png" width="56" alt=""> | **מכוניות על (Cars.TV)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 626 | <img src="https://images.pluto.tv/channels/65244c403fd33c0008ffff31/colorLogoPNG.png" width="56" alt=""> | **מרדפי מכוניות בשידור חי (Car Chase)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 627 | <img src="https://i.imgur.com/lZvNXA1.png" width="56" alt=""> | **דיל או לא דיל 24/7 (Deal or No Deal)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 628 | <img src="https://i.imgur.com/CIYnLWz.png" width="56" alt=""> | **אפקט הפחד 24/7 (Fear Factor)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 629 | <img src="https://i.imgur.com/UDeCRW1.png" width="56" alt=""> | **ווייפאאוט אקסטרים (Wipeout)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 631 | <img src="https://i.imgur.com/GFTAN5Q.png" width="56" alt=""> | **ערוץ האופנה פריז (FashionTV)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 632 | <img src="https://i.imgur.com/J5YJ3r3.png" width="56" alt=""> | **עיצוב ואדריכלות (Design Network)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-
-## ערוצים בינלאומיים (World TV)
-
-📺 39 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 643 |  | **3Cat Càmeres del temps (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 644 |  | **3Cat Plats bruts (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 645 |  | **3CatInfo (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 646 |  | **A Nove TV (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 647 |  | **7 Gold (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 648 |  | **50 Canale (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 649 |  | **70-80 TV (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 650 |  | **111 TV (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 651 |  | **+MaisUm (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
-| 652 |  | **Adesso TV (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
-| 653 |  | **Amazon Sat (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
-| 654 |  | **Araruna TV (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
-| 655 |  | **5tv (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 656 |  | **24/7 Canal de Noticias (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 657 |  | **ABTV Bariloche (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 658 |  | **Aire de Santa Fe (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 660 |  | **7S Music (הודו)** | 🇮🇳 הודו | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 661 |  | **7X Music (הודו)** | 🇮🇳 הודו | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 662 |  | **9 Plus News (הודו)** | 🇮🇳 הודו | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 663 |  | **1Almere TV (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 664 |  | **1Twente TV (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 665 |  | **360TuneBox (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 666 |  | **Altena TV (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
-| 667 |  | **4U TV (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 668 |  | **A Haber (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 669 |  | **Afroturk TV (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 670 |  | **Aksu TV (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
-| 671 |  | **Ajman TV (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
-| 672 |  | **Al Arabiya (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
-| 673 |  | **Al Arabiya Business (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
-| 674 |  | **Al Arabiya Programs (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
-| 675 |  | **6ter (צרפת)** | 🇫🇷 צרפת | צרפתית | HD | 🌐 אתר + 📲 אפליקציות |
-| 677 |  | **AB1 (צרפת)** | 🇫🇷 צרפת | צרפתית | HD | 🌐 אתר + 📲 אפליקציות |
-| 678 |  | **3sat (גרמניה)** | 🇩🇪 גרמניה | גרמנית | HD | 🌐 אתר + 📲 אפליקציות |
-| 680 |  | **Gaki no Tsukai (יפן)** | 🇯🇵 יפן | יפנית | HD | 🌐 אתר + 📲 אפליקציות |
-| 681 |  | **JOJG-DTV (יפן)** | 🇯🇵 יפן | יפנית | HD | 🌐 אתר + 📲 אפליקציות |
-| 682 |  | **ABN TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
-| 683 |  | **Arirang Radio (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
-| 684 |  | **Arirang TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
-
-## ערוצי עולם פופולריים (World TV)
-
-📺 159 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 689 |  | **6 Wise Tv (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 690 |  | **48 Hours (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 691 |  | **ABC News Live 1 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 692 |  | **ABC News Live 6 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 693 |  | **ABC News Live 7 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 694 |  | **ABC News Live 8 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 695 |  | **ABC News Live 9 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 696 |  | **ABC News Live 10 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 697 |  | **ABHP TV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 698 |  | **ABN Afghanistan (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 699 |  | **ABN Africa (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 700 |  | **ABN Bible Movies (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 701 |  | **ABN China (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 702 |  | **ABN Freedom of Speech (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 703 |  | **ABN I AM (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 704 |  | **Afghanistan International (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 705 |  | **Ahlulbayt TV (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 706 |  | **ATN Bangla UK (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 707 |  | **BBC News Europe (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 709 |  | **BBC News South Asia (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 710 |  | **BBC News UK HD (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 711 |  | **BBC One (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 712 |  | **BBC Two HD (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 713 |  | **Bloomberg TV EMEA Live Event (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 714 |  | **Az Star TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 715 |  | **Azan TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 716 |  | **C Malayalam TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 717 |  | **Canal Savoir (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 718 |  | **CBC News Network (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 719 |  | **CityNews Calgary (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 720 |  | **CityNews Edmonton (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 721 |  | **CityNews Toronto (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 722 |  | **CityNews Vancouver (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 724 |  | **10 Bold Adelaide (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 725 |  | **ABC Entertains (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 726 |  | **ABC Kids (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 727 |  | **ABC News (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 728 |  | **ABC TV ACT (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 729 |  | **ABC TV NSW (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 730 |  | **ABC TV QLD (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 731 |  | **ABC TV SA (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 732 |  | **ABC TV VIC (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 733 |  | **Action (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 734 |  | **ADN TV+ (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 735 |  | **Africa 24 (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 736 |  | **Africa 24 English (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 737 |  | **Africa 24 Sport (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 738 |  | **Africanews English (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 739 |  | **Africanews French (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 740 |  | **Animaux (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 741 |  | **arte (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 742 |  | **Automoto la chaine (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 743 |  | **BFM2 (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 744 |  | **BFM Business (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 745 |  | **BFM Lyon (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 746 |  | **BFM TV (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 747 |  | **Brionnais TV (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 748 |  | **Adventure Earth (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 749 |  | **Alex Berlin (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 750 |  | **Allgäu TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 751 |  | **ARD-alpha (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 752 |  | **Augsburg TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 753 |  | **Autentic History (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 754 |  | **Autentic Travel (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 755 |  | **Bibel TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 756 |  | **Bibel TV Impuls (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 757 |  | **BurrianaTeVe (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 758 |  | **7 TeleValencia (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 759 |  | **7TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 760 |  | **8 La Marina TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 761 |  | **24 Horas (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 762 |  | **28 kanala (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 763 |  | **A Punt (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 764 |  | **Activa TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 765 |  | **Arabí TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 766 |  | **Atlantico Television (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 767 |  | **BCN Gospel TV HD (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 768 |  | **Bon Dia TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 769 |  | **A2i TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 770 |  | **ACI Sport TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 771 |  | **Alto Adige TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 772 |  | **Antenna 2 TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 773 |  | **Antenna Sicilia (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 774 |  | **Aurora Arte (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 775 |  | **Azzurra TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 776 |  | **BeJoy.kids (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 777 |  | **Bike Channel HD (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 778 |  | **Boing HD (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 779 |  | **Bom Channel (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 780 |  | **NHK General TV JOJG-DTV (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 781 |  | **NHK World-Japan (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 782 |  | **NHK World-Japan HD (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 783 |  | **QVC (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 784 |  | **Sakuranbo TV (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 785 |  | **TV-U Yamagata (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 786 |  | **Weathernews (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 787 |  | **YTS Yamagata TV (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 788 |  | **Arirang TV UN (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 789 |  | **BTN TV (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 790 |  | **CJ OnStyle (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 791 |  | **CJ OnStyle Plus (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 792 |  | **EBS+ 1 (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 793 |  | **EBS+ 2 (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 794 |  | **FGTV (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 795 |  | **Gongyoung Shopping (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 796 |  | **GS My Shop (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 797 |  | **GS Shop (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 798 |  | **GugakTV 국악방송 (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 799 |  | **Home & Shopping (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 800 |  | **Hyundai Home Shopping (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 801 |  | **Hyundai Home Shopping Plus (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 802 |  | **Korea TV (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 813 |  | **Access 4 PAC (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 814 |  | **Access 19 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 815 |  | **Access Nashua (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 816 |  | **AccessVision Channel 16 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 817 |  | **AccessVision Channel 17 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 818 |  | **Ace TV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 819 |  | **ACTV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 820 |  | **AfroLandTV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 821 |  | **AFTV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 822 |  | **Akaku 53 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 823 |  | **Afrobeats (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 824 |  | **BBC First Romania (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 825 |  | **Brit Asia TV (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 826 |  | **Canaf54 TV (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 827 |  | **Amazing Discoveries TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 828 |  | **DesheBideshe TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 829 |  | **Doyel TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 830 |  | **Erfan Halgheh TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 831 |  | **ABC TV Plus (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 832 |  | **ABC TV TAS (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 833 |  | **ABC TV WA (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 834 |  | **Bloomberg TV Australia (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 835 |  | **C31 Melbourne (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 836 |  | **Channel 44 (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 837 |  | **C Star (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 838 |  | **Caillou (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 839 |  | **Cannes Lérins TV (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 840 |  | **Chasse & Peche (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 841 |  | **CNews (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 842 |  | **CNEWS PRIME (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 843 |  | **Comedy Central (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 844 |  | **Comedy Central HD (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 845 |  | **Crime District (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 846 |  | **Bibel TV Musik (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 847 |  | **BLK Regional TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 848 |  | **BR Fernsehen Nord (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 849 |  | **Almeria 24h TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 850 |  | **Afortunadas TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 851 |  | **Ahora TV Tenerife (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 852 |  | **Canal 4 Tenerife (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 853 |  | **Canal 24 Horas Canarias (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 854 |  | **Canal 24 Horas Catalunya (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 855 |  | **CafeTV24 (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 856 |  | **Calabria TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 857 |  | **Camera dei Deputati (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 858 |  | **Canale 5 HD (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 859 |  | **Casa Italia 53 (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-
-## סדרות לצפייה ישירה (VOD)
-
-📺 8 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 501 | <img src="assets/logos/vod_checkout.png" width="56" alt=""> | **קופה ראשית FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 504 | <img src="assets/logos/vod_hayehudim_baim.jpg" width="56" alt=""> | **היהודים באים FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 505 | <img src="assets/logos/vod_hamefakedet.jpg" width="56" alt=""> | **המפקדת FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 506 | <img src="assets/logos/vod_bo_nechol.jpg" width="56" alt=""> | **בואו לאכול איתי FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 507 | <img src="assets/logos/vod_cramel.jpg" width="56" alt=""> | **כראמל FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 508 | <img src="assets/logos/vod_zehu_ze.jpg" width="56" alt=""> | **זהו זה! FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 509 | <img src="assets/logos/vod_rehearsals.jpg" width="56" alt=""> | **חזרות FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-| 510 | <img src="assets/logos/vod_valley_of_tears.jpg" width="56" alt=""> | **שעת נעילה FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 400 | <img src="https://i.imgur.com/S6Su6QH.png" width="56" alt=""> | **טופ גיר רכב 24/7 (Top Gear)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 401 | <img src="https://i.imgur.com/v4kj8pI.png" width="56" alt=""> | **עולם הרכב והמרוצים (Motorvision FHD)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 402 | <img src="https://i.imgur.com/JLSHiTp.png" width="56" alt=""> | **מכוניות על (Cars.TV)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 403 | <img src="https://images.pluto.tv/channels/65244c403fd33c0008ffff31/colorLogoPNG.png" width="56" alt=""> | **מרדפי מכוניות בשידור חי (Car Chase)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 404 | <img src="https://i.imgur.com/lZvNXA1.png" width="56" alt=""> | **דיל או לא דיל 24/7 (Deal or No Deal)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 405 | <img src="https://i.imgur.com/CIYnLWz.png" width="56" alt=""> | **אפקט הפחד 24/7 (Fear Factor)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 406 | <img src="https://i.imgur.com/UDeCRW1.png" width="56" alt=""> | **ווייפאאוט אקסטרים (Wipeout)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 407 | <img src="https://i.imgur.com/GFTAN5Q.png" width="56" alt=""> | **ערוץ האופנה פריז (FashionTV)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 408 | <img src="https://i.imgur.com/J5YJ3r3.png" width="56" alt=""> | **עיצוב ואדריכלות (Design Network)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## סרטים (Movies)
 
@@ -769,7 +538,234 @@
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
-| 638 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 412 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+
+## ערוצי עולם פופולריים (World TV)
+
+📺 159 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 458 |  | **6 Wise Tv (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 459 |  | **48 Hours (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 460 |  | **ABC News Live 1 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 461 |  | **ABC News Live 6 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 462 |  | **ABC News Live 7 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 463 |  | **ABC News Live 8 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 464 |  | **ABC News Live 9 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 465 |  | **ABC News Live 10 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 466 |  | **ABHP TV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 467 |  | **ABN Afghanistan (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 468 |  | **ABN Africa (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 469 |  | **ABN Bible Movies (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 470 |  | **ABN China (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 471 |  | **ABN Freedom of Speech (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 472 |  | **ABN I AM (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 473 |  | **Afghanistan International (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 474 |  | **Ahlulbayt TV (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 475 |  | **ATN Bangla UK (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 476 |  | **BBC News Europe (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 477 |  | **BBC News South Asia (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 478 |  | **BBC News UK HD (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 479 |  | **BBC One (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 480 |  | **BBC Two HD (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 481 |  | **Bloomberg TV EMEA Live Event (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 482 |  | **Az Star TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 483 |  | **Azan TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 484 |  | **C Malayalam TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 485 |  | **Canal Savoir (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 486 |  | **CBC News Network (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 487 |  | **CityNews Calgary (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 488 |  | **CityNews Edmonton (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 489 |  | **CityNews Toronto (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 490 |  | **CityNews Vancouver (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 491 |  | **10 Bold Adelaide (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 492 |  | **ABC Entertains (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 493 |  | **ABC Kids (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 494 |  | **ABC News (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 495 |  | **ABC TV ACT (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 496 |  | **ABC TV NSW (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 497 |  | **ABC TV QLD (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 498 |  | **ABC TV SA (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 499 |  | **ABC TV VIC (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 500 |  | **Action (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 501 |  | **ADN TV+ (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 502 |  | **Africa 24 (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 503 |  | **Africa 24 English (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 504 |  | **Africa 24 Sport (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 505 |  | **Africanews English (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 506 |  | **Africanews French (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 507 |  | **Animaux (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 508 |  | **arte (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 509 |  | **Automoto la chaine (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 510 |  | **BFM2 (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 511 |  | **BFM Business (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 512 |  | **BFM Lyon (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 513 |  | **BFM TV (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 514 |  | **Brionnais TV (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 515 |  | **Adventure Earth (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 516 |  | **Alex Berlin (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 517 |  | **Allgäu TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 518 |  | **ARD-alpha (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 519 |  | **Augsburg TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 520 |  | **Autentic History (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 521 |  | **Autentic Travel (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 522 |  | **Bibel TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 523 |  | **Bibel TV Impuls (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 524 |  | **BurrianaTeVe (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 525 |  | **7 TeleValencia (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 526 |  | **7TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 527 |  | **8 La Marina TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 528 |  | **24 Horas (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 529 |  | **28 kanala (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 530 |  | **A Punt (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 531 |  | **Activa TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 532 |  | **Arabí TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 533 |  | **Atlantico Television (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 534 |  | **BCN Gospel TV HD (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 535 |  | **Bon Dia TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 536 |  | **A2i TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 537 |  | **ACI Sport TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 538 |  | **Alto Adige TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 539 |  | **Antenna 2 TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 540 |  | **Antenna Sicilia (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 541 |  | **Aurora Arte (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 542 |  | **Azzurra TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 543 |  | **BeJoy.kids (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 544 |  | **Bike Channel HD (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 545 |  | **Boing HD (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 546 |  | **Bom Channel (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 547 |  | **NHK General TV JOJG-DTV (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 548 |  | **NHK World-Japan (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 549 |  | **NHK World-Japan HD (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 550 |  | **QVC (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 551 |  | **Sakuranbo TV (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 552 |  | **TV-U Yamagata (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 553 |  | **Weathernews (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 554 |  | **YTS Yamagata TV (יפן)** | 🇯🇵 יפן | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 555 |  | **Arirang TV UN (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 556 |  | **BTN TV (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 557 |  | **CJ OnStyle (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 558 |  | **CJ OnStyle Plus (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 559 |  | **EBS+ 1 (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 560 |  | **EBS+ 2 (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 561 |  | **FGTV (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 562 |  | **Gongyoung Shopping (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 563 |  | **GS My Shop (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 564 |  | **GS Shop (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 565 |  | **GugakTV 국악방송 (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 566 |  | **Home & Shopping (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 567 |  | **Hyundai Home Shopping (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 568 |  | **Hyundai Home Shopping Plus (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 569 |  | **Korea TV (קוריאה)** | 🇰🇷 קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 580 |  | **Access 4 PAC (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 581 |  | **Access 19 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 582 |  | **Access Nashua (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 583 |  | **AccessVision Channel 16 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 584 |  | **AccessVision Channel 17 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 585 |  | **Ace TV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 586 |  | **ACTV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 587 |  | **AfroLandTV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 588 |  | **AFTV (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 589 |  | **Akaku 53 (ארה״ב)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 590 |  | **Afrobeats (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 591 |  | **BBC First Romania (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 592 |  | **Brit Asia TV (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 593 |  | **Canaf54 TV (בריטניה)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 594 |  | **Amazing Discoveries TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 595 |  | **DesheBideshe TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 596 |  | **Doyel TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 597 |  | **Erfan Halgheh TV (קנדה)** | 🇨🇦 קנדה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 598 |  | **ABC TV Plus (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 599 |  | **ABC TV TAS (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 600 |  | **ABC TV WA (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 601 |  | **Bloomberg TV Australia (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 602 |  | **C31 Melbourne (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 603 |  | **Channel 44 (אוסטרליה)** | 🇦🇺 אוסטרליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 604 |  | **C Star (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 605 |  | **Caillou (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 606 |  | **Cannes Lérins TV (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 607 |  | **Chasse & Peche (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 608 |  | **CNews (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 609 |  | **CNEWS PRIME (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 610 |  | **Comedy Central (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 611 |  | **Comedy Central HD (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 612 |  | **Crime District (צרפת)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 613 |  | **Bibel TV Musik (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 614 |  | **BLK Regional TV (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 615 |  | **BR Fernsehen Nord (גרמניה)** | 🇩🇪 גרמניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 616 |  | **Almeria 24h TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 617 |  | **Afortunadas TV (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 618 |  | **Ahora TV Tenerife (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 619 |  | **Canal 4 Tenerife (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 620 |  | **Canal 24 Horas Canarias (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 621 |  | **Canal 24 Horas Catalunya (ספרד)** | 🇪🇸 ספרד | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 622 |  | **CafeTV24 (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 623 |  | **Calabria TV (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 624 |  | **Camera dei Deputati (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 625 |  | **Canale 5 HD (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 626 |  | **Casa Italia 53 (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+
+## ערוצים בינלאומיים (World TV)
+
+📺 39 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 417 |  | **3Cat Càmeres del temps (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 418 |  | **3Cat Plats bruts (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 419 |  | **3CatInfo (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 420 |  | **A Nove TV (ספרד)** | 🇪🇸 ספרד | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 421 |  | **7 Gold (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 422 |  | **50 Canale (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 423 |  | **70-80 TV (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 424 |  | **111 TV (איטליה)** | 🇮🇹 איטליה | איטלקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 425 |  | **+MaisUm (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
+| 426 |  | **Adesso TV (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
+| 427 |  | **Amazon Sat (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
+| 428 |  | **Araruna TV (ברזיל)** | 🇧🇷 ברזיל | פורטוגזית | HD | 🌐 אתר + 📲 אפליקציות |
+| 429 |  | **5tv (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 430 |  | **24/7 Canal de Noticias (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 431 |  | **ABTV Bariloche (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 432 |  | **Aire de Santa Fe (ארגנטינה)** | 🇦🇷 ארגנטינה | ספרדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 433 |  | **7S Music (הודו)** | 🇮🇳 הודו | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 434 |  | **7X Music (הודו)** | 🇮🇳 הודו | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 435 |  | **9 Plus News (הודו)** | 🇮🇳 הודו | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 436 |  | **1Almere TV (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 437 |  | **1Twente TV (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 438 |  | **360TuneBox (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 439 |  | **Altena TV (הולנד)** | 🇳🇱 הולנד | הולנדית | HD | 🌐 אתר + 📲 אפליקציות |
+| 440 |  | **4U TV (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 441 |  | **A Haber (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 442 |  | **Afroturk TV (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 443 |  | **Aksu TV (טורקיה)** | 🇹🇷 טורקיה | טורקית | HD | 🌐 אתר + 📲 אפליקציות |
+| 444 |  | **Ajman TV (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
+| 445 |  | **Al Arabiya (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
+| 446 |  | **Al Arabiya Business (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
+| 447 |  | **Al Arabiya Programs (אמירויות)** | 🇦🇪 אמירויות | ערבית | HD | 🌐 אתר + 📲 אפליקציות |
+| 448 |  | **6ter (צרפת)** | 🇫🇷 צרפת | צרפתית | HD | 🌐 אתר + 📲 אפליקציות |
+| 449 |  | **AB1 (צרפת)** | 🇫🇷 צרפת | צרפתית | HD | 🌐 אתר + 📲 אפליקציות |
+| 450 |  | **3sat (גרמניה)** | 🇩🇪 גרמניה | גרמנית | HD | 🌐 אתר + 📲 אפליקציות |
+| 451 |  | **Gaki no Tsukai (יפן)** | 🇯🇵 יפן | יפנית | HD | 🌐 אתר + 📲 אפליקציות |
+| 452 |  | **JOJG-DTV (יפן)** | 🇯🇵 יפן | יפנית | HD | 🌐 אתר + 📲 אפליקציות |
+| 453 |  | **ABN TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
+| 454 |  | **Arirang Radio (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
+| 455 |  | **Arirang TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
+
+## סדרות לצפייה ישירה (VOD)
+
+📺 8 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 306 | <img src="assets/logos/vod_checkout.png" width="56" alt=""> | **קופה ראשית FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 307 | <img src="assets/logos/vod_hayehudim_baim.jpg" width="56" alt=""> | **היהודים באים FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 308 | <img src="assets/logos/vod_hamefakedet.jpg" width="56" alt=""> | **המפקדת FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 309 | <img src="assets/logos/vod_bo_nechol.jpg" width="56" alt=""> | **בואו לאכול איתי FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 310 | <img src="assets/logos/vod_cramel.jpg" width="56" alt=""> | **כראמל FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 311 | <img src="assets/logos/vod_zehu_ze.jpg" width="56" alt=""> | **זהו זה! FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 312 | <img src="assets/logos/vod_rehearsals.jpg" width="56" alt=""> | **חזרות FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+| 313 | <img src="assets/logos/vod_valley_of_tears.jpg" width="56" alt=""> | **שעת נעילה FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 
 ---
 

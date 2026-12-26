@@ -1,126 +1,5 @@
 window.CHANNELS_DATA = window.ITV_CHANNELS = [
  {
-  "id": "walla_news_il",
-  "name": "וואלה!+ חדשות – שידור חי HD",
-  "title": "וואלה!+ חדשות חי HD",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://live.wcdn.co.il/news/prog_index.m3u8",
-  "logo": "assets/logos/walla_news_il.png",
-  "badge": "HD",
-  "desc": "אולפן החדשות והשידורים החיים של וואלה!+ – חדשות, אקטואליה וראיונות 24/7",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 1,
-  "src": {
-   "by": "live.wcdn.co.il",
-   "kind": "official",
-   "host": "live.wcdn.co.il",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "ynet_live",
-  "name": "ynet Live",
-  "title": "ynet Live (ידיעות אחרונות)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://ynet-live-01.ynet-pic1.yit.co.il/ynet/live.m3u8",
-  "lang": "he",
-  "badge": "HD",
-  "desc": "השידור החי של ynet – חדשות, אולפן ושידורים מיוחדים",
-  "logo": "assets/logos/ynet_live.png",
-  "number": 2,
-  "src": {
-   "by": "ynet – השרת של ידיעות אחרונות",
-   "kind": "official",
-   "host": "ynet-live-01.ynet-pic1.yit.co.il",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "walla_yes_il",
-  "name": "וואלה!+ yes תרבות ובידור HD",
-  "title": "ערוץ וואלה!+ yes בידור ויצירה ישראלית (Walla+ yes HD)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://live.wcdn.co.il/yes/prog_index.m3u8",
-  "fallbackUrls": [],
-  "logo": "assets/logos/walla_yes_il.png",
-  "badge": "HD",
-  "lang": "he",
-  "iptv": "WallaYes.il",
-  "desc": "שיתוף הפעולה של וואלה!+ ו-yes – ראיונות תרבות, סדרות מקור, דוקו ובידור ישראלי",
-  "number": 3,
-  "src": {
-   "by": "live.wcdn.co.il",
-   "kind": "official",
-   "host": "live.wcdn.co.il",
-   "found": "iptv-org (WallaYes.il)",
-   "web": "✅"
-  },
-  "backups": []
- },
- {
-  "id": "reshet13_comedy_il",
-  "name": "רשת 13 קומדיה ובידור HD",
-  "title": "ערוץ הקומדיה והבידור של רשת 13 (Reshet 13 Comedy HD)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
-  "fallbackUrls": [],
-  "logo": "assets/logos/reshet13_comedy_il.png",
-  "badge": "HD",
-  "lang": "he",
-  "iptv": "Reshet13Comedy.il",
-  "desc": "מיטב הקומדיות, הסטנדאפ ותוכניות הבידור של רשת 13 בשידור רציף 24/7",
-  "number": 6,
-  "src": {
-   "by": "ערוץ FAST ישראלי – AWS CloudFront",
-   "kind": "fast",
-   "host": "d15ds134q59udk.cloudfront.net",
-   "found": "iptv-org (Reshet13Comedy.il)",
-   "web": "✅"
-  },
-  "backups": [],
-  "backupUrls": []
- },
- {
-  "id": "home_design_israel_hd",
-  "name": "ערוץ בית ועיצוב ישראלי HD",
-  "title": "ערוץ בית ועיצוב ישראלי – לייף סטייל ושיפוצים",
-  "desc": "ערוץ העיצוב והסטיילינג הישראלי – שיפוצים, אדריכלות, עיצוב הבית ולייף סטייל בשידור חי 24/7 באיכות Full HD.",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8",
-  "backup_urls": [],
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "badge": "FHD",
-  "kind": "live",
-  "logo": "assets/logos/partner.png",
-  "number": 7,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "backups": [],
-  "fallbackUrls": []
- },
- {
   "id": "channel9",
   "name": "ערוץ 9 הישראלי FHD",
   "title": "ערוץ 9 ישראל בשפה הרוסית FHD (Channel 9 Israel)",
@@ -443,6 +322,101 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv"
  },
  {
+  "id": "walla_news_il",
+  "name": "וואלה!+ חדשות – שידור חי HD",
+  "title": "וואלה!+ חדשות חי HD",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://live.wcdn.co.il/news/prog_index.m3u8",
+  "logo": "assets/logos/walla_news_il.png",
+  "badge": "HD",
+  "desc": "אולפן החדשות והשידורים החיים של וואלה!+ – חדשות, אקטואליה וראיונות 24/7",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 17,
+  "src": {
+   "by": "live.wcdn.co.il",
+   "kind": "official",
+   "host": "live.wcdn.co.il",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "ynet_live",
+  "name": "ynet Live",
+  "title": "ynet Live (ידיעות אחרונות)",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://ynet-live-01.ynet-pic1.yit.co.il/ynet/live.m3u8",
+  "lang": "he",
+  "badge": "HD",
+  "desc": "השידור החי של ynet – חדשות, אולפן ושידורים מיוחדים",
+  "logo": "assets/logos/ynet_live.png",
+  "number": 18,
+  "src": {
+   "by": "ynet – השרת של ידיעות אחרונות",
+   "kind": "official",
+   "host": "ynet-live-01.ynet-pic1.yit.co.il",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "walla_yes_il",
+  "name": "וואלה!+ yes תרבות ובידור HD",
+  "title": "ערוץ וואלה!+ yes בידור ויצירה ישראלית (Walla+ yes HD)",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://live.wcdn.co.il/yes/prog_index.m3u8",
+  "fallbackUrls": [],
+  "logo": "assets/logos/walla_yes_il.png",
+  "badge": "HD",
+  "lang": "he",
+  "iptv": "WallaYes.il",
+  "desc": "שיתוף הפעולה של וואלה!+ ו-yes – ראיונות תרבות, סדרות מקור, דוקו ובידור ישראלי",
+  "number": 19,
+  "src": {
+   "by": "live.wcdn.co.il",
+   "kind": "official",
+   "host": "live.wcdn.co.il",
+   "found": "iptv-org (WallaYes.il)",
+   "web": "✅"
+  },
+  "backups": []
+ },
+ {
+  "id": "reshet13_comedy_il",
+  "name": "רשת 13 קומדיה ובידור HD",
+  "title": "ערוץ הקומדיה והבידור של רשת 13 (Reshet 13 Comedy HD)",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8",
+  "fallbackUrls": [],
+  "logo": "assets/logos/reshet13_comedy_il.png",
+  "badge": "HD",
+  "lang": "he",
+  "iptv": "Reshet13Comedy.il",
+  "desc": "מיטב הקומדיות, הסטנדאפ ותוכניות הבידור של רשת 13 בשידור רציף 24/7",
+  "number": 20,
+  "src": {
+   "by": "ערוץ FAST ישראלי – AWS CloudFront",
+   "kind": "fast",
+   "host": "d15ds134q59udk.cloudfront.net",
+   "found": "iptv-org (Reshet13Comedy.il)",
+   "web": "✅"
+  },
+  "backups": [],
+  "backupUrls": []
+ },
+ {
   "id": "erez_nehederet_tv",
   "name": "ערוץ ארץ נהדרת 24/7 HD",
   "title": "ארץ נהדרת – ערוץ המערכונים הרשמי 24/7",
@@ -457,7 +431,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "IL",
   "countryHe": "ישראל",
   "backups": [],
-  "number": 17,
+  "number": 21,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -468,27 +442,29 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "fallbackUrls": []
  },
  {
-  "id": "travel_channel_il",
-  "name": "ערוץ הטיולים HD",
-  "title": "ערוץ הטיולים והתיירות בעברית HD",
+  "id": "savri_maranan_tv",
+  "name": "ערוץ סברי מרנן 24/7 HD",
+  "title": "סברי מרנן – כל הפרקים והעונות 24/7",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8",
-  "logo": "assets/logos/travel_channel_il.png",
-  "badge": "HD",
+  "kind": "tv",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8?bitrate=5628000&audioId=1&videoId=0",
+  "badge": "HD 24/7",
+  "desc": "סדרת הקומדיה המשפחתית המצליחה בישראל: כל ארוחות שישי של משפחת חסון ורוזן בשידור רציף מסביב לשעון.",
   "lang": "he",
-  "desc": "ערוץ הטיולים – מסעות, יעדים קסומים, תרבויות וחוויות בארץ ובעולם",
+  "logo": "assets/logos/keshet12.png",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "backups": [],
   "number": 22,
   "src": {
-   "by": "ערוץ FAST ישראלי – AWS CloudFront",
-   "kind": "fast",
-   "host": "d1yd8hohnldm33.cloudfront.net",
-   "found": "שידור רשמי ערוץ הנופש והתיירות HD",
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "fallbackUrls": [],
-  "backups": [],
-  "webOk": true
+  "fallbackUrls": []
  },
  {
   "id": "kan_hinuchit",
@@ -557,21 +533,98 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   ]
  },
  {
-  "id": "savri_maranan_tv",
-  "name": "ערוץ סברי מרנן 24/7 HD",
-  "title": "סברי מרנן – כל הפרקים והעונות 24/7",
+  "id": "reshet13_reality_il",
+  "name": "רשת 13 ערוץ הריאליטי HD",
+  "category": "ערוצי ישראל - שידור חי",
+  "url": "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index.m3u8",
+  "fallbackUrls": [
+   "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8"
+  ],
+  "logo": "assets/logos/reshet13_reality_il.png",
+  "badge": "HD",
+  "color": "#f43f5e",
+  "desc": "ערוץ הריאליטי של רשת 13 – הישרדות, המירוץ למיליון, האח הגדול ומשחקי השף 24/7",
+  "isIsraeli": true,
+  "kind": "tv",
+  "number": 25,
+  "src": {
+   "by": "ערוץ FAST ישראלי – AWS CloudFront",
+   "kind": "fast",
+   "host": "d2dffl3588mvfk.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": [
+   "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8"
+  ],
+  "backupUrls": [
+   "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8"
+  ]
+ },
+ {
+  "id": "reshet13_nofesh_il",
+  "name": "רשת 13 ערוץ הנופש HD",
+  "category": "ערוצי ישראל - שידור חי",
+  "url": "https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8",
+  "fallbackUrls": [],
+  "logo": "assets/logos/reshet13_nofesh_il.png",
+  "badge": "HD",
+  "color": "#38bdf8",
+  "desc": "ערוץ הנופש, הטיולים והחופשות של רשת 13 בשידור רציף 24/7",
+  "isIsraeli": true,
+  "kind": "tv",
+  "number": 26,
+  "src": {
+   "by": "ערוץ FAST ישראלי – AWS CloudFront",
+   "kind": "fast",
+   "host": "d1yd8hohnldm33.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": [],
+  "backupUrls": []
+ },
+ {
+  "id": "hot_vacation",
+  "name": "HOT ערוץ החופש HD",
+  "title": "HOT ערוץ החופש HD (HOT Vacation)",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "kind": "tv",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8?bitrate=5628000&audioId=1&videoId=0",
-  "badge": "HD 24/7",
-  "desc": "סדרת הקומדיה המשפחתית המצליחה בישראל: כל ארוחות שישי של משפחת חסון ורוזן בשידור רציף מסביב לשעון.",
+  "url": "https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8",
+  "logo": "assets/logos/hot_vacation.png",
+  "badge": "HD",
+  "desc": "ערוץ התיירות, החופשות והנופש של HOT",
   "lang": "he",
-  "logo": "assets/logos/keshet12.png",
   "country": "IL",
   "countryHe": "ישראל",
-  "backups": [],
-  "number": 25,
+  "webOk": true,
+  "src": {
+   "by": "ערוץ FAST ישראלי – AWS CloudFront",
+   "kind": "fast",
+   "host": "d1yd8hohnldm33.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "number": 27,
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "home_design_israel_hd",
+  "name": "ערוץ בית ועיצוב ישראלי HD",
+  "title": "ערוץ בית ועיצוב ישראלי – לייף סטייל ושיפוצים",
+  "desc": "ערוץ העיצוב והסטיילינג הישראלי – שיפוצים, אדריכלות, עיצוב הבית ולייף סטייל בשידור חי 24/7 באיכות Full HD.",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8",
+  "backup_urls": [],
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "badge": "FHD",
+  "kind": "live",
+  "logo": "assets/logos/partner.png",
+  "number": 28,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -579,7 +632,31 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
+  "backups": [],
   "fallbackUrls": []
+ },
+ {
+  "id": "travel_channel_il",
+  "name": "ערוץ הטיולים HD",
+  "title": "ערוץ הטיולים והתיירות בעברית HD",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8",
+  "logo": "assets/logos/travel_channel_il.png",
+  "badge": "HD",
+  "lang": "he",
+  "desc": "ערוץ הטיולים – מסעות, יעדים קסומים, תרבויות וחוויות בארץ ובעולם",
+  "number": 29,
+  "src": {
+   "by": "ערוץ FAST ישראלי – AWS CloudFront",
+   "kind": "fast",
+   "host": "d1yd8hohnldm33.cloudfront.net",
+   "found": "שידור רשמי ערוץ הנופש והתיירות HD",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": [],
+  "webOk": true
  },
  {
   "id": "foody_il",
@@ -685,643 +762,19 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   ]
  },
  {
-  "id": "sport1_israel",
-  "name": "ספורט 1 HD (Sport 1)",
-  "title": "ערוץ ספורט 1 צ'רלטון שידור חי (Charlton Sport 1 HD)",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "logo": "assets/logos/sport1_israel.png",
-  "badge": "HD",
-  "desc": "ספורט 1 (צ'רלטון) – ליגת העל הישראלית, הפרמייר ליג האנגלית, גביע המדינה ומשחקים מרכזיים בשידור חי",
-  "lang": "he",
-  "country": "IL",
-  "number": 38,
-  "countryHe": "ישראל",
-  "iptv": "Sport1.il",
-  "hamalSlug": "yes-1",
-  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=a3e626b772bc92d4cd6366899cf3feef538d8520&expires=1797377276",
-  "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4Nzc0NjN9"
-  ],
-  "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4Nzc0NjN9"
-  ],
-  "webOk": false,
-  "src": {
-   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
-   "kind": "restream",
-   "host": "2lacasaba.site",
-   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
-  },
-  "tvnowId": "140",
-  "referer": "https://hamalsport.tv/",
-  "origin": "https://hamalsport.tv"
- },
- {
-  "id": "sport2_israel",
-  "name": "ספורט 2 HD (Sport 2)",
-  "title": "ערוץ ספורט 2 צ'רלטון שידור חי (Charlton Sport 2 HD)",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "logo": "assets/logos/sport2_israel.png",
-  "badge": "HD",
-  "desc": "ספורט 2 (צ'רלטון) – שידורים ישירים מהליגה האנגלית, הליגה האיטלקית, בונדסליגה, ליגה אירופית וטניס",
-  "lang": "he",
-  "country": "IL",
-  "number": 39,
-  "countryHe": "ישראל",
-  "iptv": "Sport2.il",
-  "hamalSlug": "yes-2",
-  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=3719dd15d952518edef15b655231973f3ca6d1b2&expires=1797377288",
-  "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4ODkyMDV9"
-  ],
-  "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4ODkyMDV9"
-  ],
-  "webOk": false,
-  "src": {
-   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
-   "kind": "restream",
-   "host": "2lacasaba.site",
-   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
-  },
-  "tvnowId": "141",
-  "referer": "https://hamalsport.tv/",
-  "origin": "https://hamalsport.tv"
- },
- {
-  "id": "sport3_israel",
-  "name": "ספורט 3 HD (Sport 3)",
-  "title": "ערוץ ספורט 3 צ'רלטון שידור חי (Charlton Sport 3 HD)",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "logo": "assets/logos/sport3_israel.png",
-  "badge": "HD",
-  "desc": "ספורט 3 (צ'רלטון) – כדורגל ישראלי ואירופי, כדורסל, אולפנים חיים ואירועי ספורט בינלאומיים",
-  "lang": "he",
-  "country": "IL",
-  "number": 40,
-  "countryHe": "ישראל",
-  "iptv": "Sport3.il",
-  "hamalSlug": "yes-3",
-  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=bab605aabd6136bd1044f2ac83acb9db7ce7f055&expires=1797377299",
-  "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDA0NDF9"
-  ],
-  "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDA0NDF9"
-  ],
-  "webOk": false,
-  "src": {
-   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
-   "kind": "restream",
-   "host": "2lacasaba.site",
-   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
-  },
-  "tvnowId": "142",
-  "referer": "https://hamalsport.tv/",
-  "origin": "https://hamalsport.tv"
- },
- {
-  "id": "sport4_israel",
-  "name": "ספורט 4 FHD (Sport 4)",
-  "title": "ערוץ ספורט 4 צ'רלטון שידור חי (Charlton Sport 4 FHD)",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "logo": "assets/logos/sport4_israel.png",
+  "id": "freetv_doco_il",
+  "name": "FreeTV דוקו ישראלי HD",
+  "title": "FreeTV דוקו HD",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8",
+  "logo": "assets/logos/freetv_doco_il.png",
   "badge": "FHD",
-  "desc": "ספורט 4 FHD (צ'רלטון) – שידורים חיים באיכות FHD מליגת העל, הפרמייר ליג ומפעלי אופ\"א",
-  "lang": "he",
-  "country": "IL",
-  "number": 41,
-  "countryHe": "ישראל",
-  "iptv": "Sport4.il",
-  "hamalSlug": "yes-4",
-  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=eb34ebcc97a29d59d55d97605c5934d29999f11f&expires=1797377304",
-  "fallbackUrls": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDU0NDF9"
-  ],
-  "backups": [
-   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDU0NDF9"
-  ],
-  "webOk": false,
-  "src": {
-   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
-   "kind": "restream",
-   "host": "2lacasaba.site",
-   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
-   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
-  },
-  "tvnowId": "143",
-  "referer": "https://hamalsport.tv/",
-  "origin": "https://hamalsport.tv"
- },
- {
-  "id": "sport_5_4k",
-  "name": "ערוץ ספורט 5 4K UHD",
-  "title": "ספורט 5 4K שידור חי באיכות UHD",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "kind": "tv",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
-  "badge": "4K UHD",
-  "desc": "שידורי ספורט ישירים בטכנולוגיית 4K Ultra HD ו-FHD H.264 מלא: ליגת האלופות, ליגת העל בכדורגל, מכבי תל אביב ביורוליג והמשחקים המרכזיים בחדות שיא עם גיבוי FHD אוטומטי.",
-  "lang": "he",
-  "logo": "assets/logos/sport5.png",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
-  ],
-  "number": 36,
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
-  ],
-  "webOk": true
- },
- {
-  "id": "one_doco",
-  "name": "ערוץ ONE דוקו ספורט HD",
-  "title": "ONE דוקו ספורט – סרטי תעודה וסיפורי ספורט",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "kind": "tv",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8",
-  "badge": "HD",
-  "desc": "סרטי דוקומנטרי וסיפורי עומק של גדולי הספורטאים, מאחורי הקלעים של קבוצות ליגת העל ועולם הספורט הבינלאומי.",
-  "lang": "he",
-  "logo": "assets/logos/one_doco_hd.png",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "backups": [],
-  "number": 37,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": []
- },
- {
-  "id": "arutz_hayeladim",
-  "name": "ערוץ הילדים HD (המקום האמיתי)",
-  "title": "ערוץ הילדים הישראלי בשידור חי HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8",
-  "badge": "HD",
-  "desc": "ערוץ הילדים (המקום האמיתי) – הפיג'מות, השמינייה, גאליס, סדרות נוער ואנימציה בעברית",
+  "desc": "ערוץ הדוקו של FreeTV – סרטים וסדרות תיעודיות מרתקות מישראל ומהעולם",
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "logo": "assets/logos/arutz_hayeladim.png",
-  "number": 42,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "logi_tv",
-  "name": "ערוץ לוגי HD (Logi)",
-  "title": "ערוץ לוגי מדע והרפתקאות לילדים HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8",
-  "badge": "HD",
-  "desc": "ערוץ לוגי – מדע, טבע, היסטוריה, חידות והרפתקאות מחכימות לילדים ונוער בעברית",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "logo": "assets/logos/logi_tv.png",
-  "number": 43,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "yalduti_tv",
-  "name": "ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
-  "title": "ערוץ שירי וסדרות ילדות ישראלית HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8",
-  "logo": "assets/logos/yalduti_tv.png",
-  "badge": "HD",
-  "lang": "he",
-  "desc": "ערוץ שירי וסדרות ילדות ישראלית מבית FreeTV – קלאסיקות, שירי ילדות ישראלית, תוכניות אהובות וסדרות 24/7 ללא הפסקה.",
-  "number": 45,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
-  ],
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
-  ]
- },
- {
-  "id": "hop_pele_tv",
-  "name": "ערוץ הופ! פלא HD (Hop Pele)",
-  "title": "ערוץ הופ! פלא לילדים בעברית HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8",
-  "logo": "assets/logos/hop_pele_tv.png",
-  "badge": "HD",
-  "desc": "ערוץ הופ! פלא – תוכניות העשרה, קסם, דמיון ויצירה לגיל הרך מבית הופ!",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 46,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "disney_jr_il",
-  "name": "ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)",
-  "title": "ערוץ דיסני ג'וניור בעברית (Disney Junior Israel HD)",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8",
-  "logo": "assets/logos/disney_junior.png",
-  "badge": "HD",
-  "lang": "he",
-  "iptv": "DisneyJunior.il",
-  "desc": "ערוץ דיסני ג'וניור ישראל – שידור חי ישיר 24/7 ללא לופים",
-  "number": 49,
-  "src": {
-   "by": "88.212.15.50",
-   "kind": "restream",
-   "host": "88.212.15.50",
-   "found": "iptv-org (DisneyJunior.il)",
-   "web": "❌ רק באפליקציה (HTTP)"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "junior_tv",
-  "name": "ערוץ ג'וניור HD (Junior)",
-  "title": "ערוץ ג'וניור לילדים בעברית (Junior Israel HD)",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8",
-  "logo": "assets/logos/junior.png",
-  "badge": "HD",
-  "desc": "ערוץ ג'וניור – קלאסיקות הילדים האהובות, סדרות הרפתקאות ואנימציה בדיבוב לעברית",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 54,
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8"
-  ],
-  "iptv": "Junior.il",
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8"
-  ]
- },
- {
-  "id": "yoyo_tv",
-  "name": "ערוץ יויו HD (YoYo)",
-  "title": "ערוץ יויו לילדים בעברית (YoYo HD)",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8",
-  "badge": "HD",
-  "desc": "ערוץ יויו – תוכניות ילדים, כוכבי ילדים ישראלים, שירים ואנימציה צבעונית",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "logo": "assets/logos/yoyo_tv.png",
-  "number": 55,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "baby_israel_tv",
-  "name": "ערוץ בייבי ישראל HD (BabyTV)",
-  "title": "ערוץ בייבי לפעוטות בעברית (BabyTV Israel HD)",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8?bitrate=4928000&audioId=1&videoId=0",
-  "logo": "assets/logos/baby_tv_he.png",
-  "badge": "HD",
-  "desc": "ערוץ בייבי ישראל – תוכניות התפתחות, שירים, צורות וצבעים לתינוקות ופעוטות בעברית 24/7",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 56,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8"
-  ],
-  "iptv": "BabyTV.il",
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8"
-  ]
- },
- {
-  "id": "freetv_kids_family_il",
-  "name": "ערוץ סרטי ילדים ומשפחה HD",
-  "title": "ערוץ סרטי ילדים ומשפחה HD (FreeTV Kids)",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8",
-  "logo": "assets/logos/freetv_kids_family_il.png",
-  "badge": "HD",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "desc": "ערוץ סרטי ילדים, אנימציה ומשפחה 24/7 מדובב לעברית – מיטב סרטי הילדים והקולנוע לכל המשפחה",
-  "number": 60,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "fomo_tv",
-  "name": "ערוץ FOMO לנוער ורשת HD",
-  "title": "ערוץ הנוער והרשת FOMO HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8",
-  "badge": "HD",
-  "desc": "ערוץ FOMO – סדרות נוער, יוצרי תוכן ישראלים, ולוגים ואתגרים",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "logo": "assets/logos/fomo_tv.png",
-  "number": 61,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "yalduti_songs_tv",
-  "name": "ערוץ שירי ילדותי HD",
-  "title": "ערוץ שירי ילדותי 24/7 שירי ילדים בעברית HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8",
-  "logo": "assets/logos/yalduti_songs_tv.png",
-  "badge": "HD",
-  "desc": "ערוץ שירי ילדותי – שירים וקליפים אהובים לקטנטנים ולילדים בעברית מסביב לשעון",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 62,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "a_plus_kids_il",
-  "name": "ערוץ A+ ילדים HD",
-  "title": "ערוץ הילדים A+ אנימציה ולימוד בעברית HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8",
-  "logo": "assets/logos/a_plus_kids_il.png",
-  "badge": "HD",
-  "desc": "ערוץ A+ – סדרות אנימציה, הרפתקאות ותוכניות העשרה לילדים בעברית",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 63,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "stars_kids_il",
-  "name": "ערוץ הכוכבים לילדים ונוער HD",
-  "title": "ערוץ הכוכבים מופעי וכוכבי הילדים של ישראל HD",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8",
-  "logo": "assets/logos/stars_kids_il.png",
-  "badge": "HD",
-  "desc": "ערוץ הכוכבים – מיטב כוכבי הילדים של ישראל, מופעים, הצגות וסדרות מקור",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 64,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "radios_disney",
-  "name": "רדיוס 100% שירי דיסני",
-  "title": "רדיוס 100% שירי דיסני",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "israel",
-  "kind": "radio",
-  "url": "https://gb25.streamgates.net/radios-audio/100Disney/icecast.audio",
-  "badge": "LIVE",
-  "desc": "שירים מסרטי דיסני",
-  "lang": "music",
-  "logo": "assets/logos/radios_disney.png",
-  "number": 65,
-  "src": {
-   "by": "StreamGates – ערוצי רדיוס 100FM",
-   "kind": "official",
-   "host": "gb25.streamgates.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "radios_kids",
-  "name": "רדיוס 100% ילדים",
-  "title": "רדיוס 100% ילדים",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "israel",
-  "kind": "radio",
-  "url": "https://gb25.streamgates.net/radios-audio/100Kids/icecast.audio",
-  "badge": "LIVE",
-  "desc": "שירי ילדים ברצף",
-  "lang": "music",
-  "logo": "assets/logos/radios_kids.png",
-  "number": 66,
-  "src": {
-   "by": "StreamGates – ערוצי רדיוס 100FM",
-   "kind": "official",
-   "host": "gb25.streamgates.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "radios_stars",
-  "name": "רדיוס 100% ערוץ הכוכבים",
-  "title": "רדיוס 100% ערוץ הכוכבים",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "israel",
-  "kind": "radio",
-  "url": "https://gb25.streamgates.net/radios-audio/100Stars/icecast.audio",
-  "badge": "LIVE",
-  "desc": "שירי ילדים וכוכבי ילדים",
-  "lang": "music",
-  "logo": "assets/logos/radios_stars.png",
-  "number": 67,
-  "src": {
-   "by": "StreamGates – ערוצי רדיוס 100FM",
-   "kind": "official",
-   "host": "gb25.streamgates.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "knesset",
-  "name": "ערוץ הכנסת 99 HD",
-  "title": "ערוץ הכנסת 99 שידור חי (Knesset Channel)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8",
-  "logo": "assets/logos/knesset.png",
-  "badge": "HD",
-  "desc": "ערוץ הכנסת (אפיק 99) – שידורים חיים ממליאת הכנסת, ועדות הכנסת ומשדרי אקטואליה",
-  "number": 70,
-  "lang": "he",
-  "iptv": "KnessetChannel.il",
-  "src": {
-   "by": "ערוץ הכנסת – השידור של הכנסת (GoStreaming)",
-   "kind": "official",
-   "host": "kneset.gostreaming.tv",
-   "found": "iptv-org (KnessetChannel.il)",
-   "web": "✅"
-  },
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/knesset/live.livx/playlist.m3u8",
-   "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
-   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
-  ],
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/knesset/live.livx/playlist.m3u8",
-   "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
-   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
-  ]
- },
- {
-  "id": "beautyz_il",
-  "name": "ערוץ Beautyz אופנה ויופי HD",
-  "title": "ערוץ הביוטי והיופי Beautyz HD",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8",
-  "logo": "assets/logos/beautyz_il.png",
-  "badge": "HD",
-  "desc": "ערוץ Beautyz – אופנה, טיפוח, איפור, לייף סטייל וטרנדים",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 71,
+  "number": 34,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -1345,7 +798,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "IL",
   "countryHe": "ישראל",
   "logo": "assets/logos/music_il_tv.png",
-  "number": 72,
+  "number": 35,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -1368,7 +821,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "מוזיקה ישראלית, הופעות ותוכניות מוזיקה של קשת – ערוץ חינמי של קשת ו-FreeTV",
   "logo": "assets/logos/keshet_music.png",
-  "number": 73,
+  "number": 36,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -1387,6 +840,168 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   ]
  },
  {
+  "id": "beautyz_il",
+  "name": "ערוץ Beautyz אופנה ויופי HD",
+  "title": "ערוץ הביוטי והיופי Beautyz HD",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8",
+  "logo": "assets/logos/beautyz_il.png",
+  "badge": "HD",
+  "desc": "ערוץ Beautyz – אופנה, טיפוח, איפור, לייף סטייל וטרנדים",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 37,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "ynet_live_2_il",
+  "name": "Ynet Live 2 – שידורי חדשות",
+  "category": "ערוצי ישראל - שידור חי",
+  "url": "https://ynet-live-02.ynet-pic1.yit.co.il/ynet/live.m3u8",
+  "fallbackUrls": [
+   "https://ynet-live-03.ynet-pic1.yit.co.il/ynet/live.m3u8",
+   "https://ynet-live-04.ynet-pic1.yit.co.il/ynet/live.m3u8"
+  ],
+  "logo": "assets/logos/ynet_live_2_il.png",
+  "badge": "HD",
+  "color": "#ef4444",
+  "desc": "ערוץ השידורים החיים הנוסף של אולפן Ynet",
+  "isIsraeli": true,
+  "kind": "tv",
+  "number": 38,
+  "src": {
+   "by": "ynet-live-02.ynet-pic1.yit.co.il",
+   "kind": "official",
+   "host": "ynet-live-02.ynet-pic1.yit.co.il",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": [
+   "https://ynet-live-03.ynet-pic1.yit.co.il/ynet/live.m3u8",
+   "https://ynet-live-04.ynet-pic1.yit.co.il/ynet/live.m3u8"
+  ]
+ },
+ {
+  "id": "i24news_en",
+  "name": "i24NEWS English",
+  "title": "i24NEWS English (Israel)",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8",
+  "lang": "en",
+  "badge": "FHD",
+  "desc": "ערוץ החדשות הבינלאומי של i24NEWS מישראל - באנגלית",
+  "logo": "assets/logos/i24news_en.png",
+  "number": 39,
+  "src": {
+   "by": "i24NEWS – CDN Akamai של השידור הרשמי",
+   "kind": "official",
+   "host": "hlspackager.akamaized.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": [
+   "https://i24newsenglish-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
+   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
+  ],
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [
+   "https://i24newsenglish-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
+   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
+  ]
+ },
+ {
+  "id": "i24news_fr",
+  "name": "i24NEWS צרפתית HD",
+  "title": "i24NEWS צרפתית (French)",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
+  "logo": "assets/logos/i24news_fr.png",
+  "badge": "FHD",
+  "desc": "שידורי i24NEWS בשפה הצרפתית",
+  "number": 40,
+  "lang": "fr",
+  "iptv": "i24NEWSFrench.il",
+  "src": {
+   "by": "i24NEWS – שרת רשמי",
+   "kind": "official",
+   "host": "i24newsfrench-cdn.encoders.immergo.tv",
+   "found": "iptv-org (i24NEWSFrench.il)",
+   "web": "✅"
+  },
+  "backups": [
+   "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
+  ],
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [
+   "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
+  ]
+ },
+ {
+  "id": "i24news_fr_il",
+  "name": "i24NEWS צרפתית ישראל FHD",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8",
+  "fallbackUrls": [],
+  "badge": "FHD",
+  "color": "#ef4444",
+  "isIsraeli": true,
+  "kind": "tv",
+  "desc": "ערוץ החדשות הישראלי i24NEWS בשפה הצרפתית בשידור חי מנמל יפו",
+  "logo": "assets/logos/i24news_fr_il.png",
+  "number": 41,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": []
+ },
+ {
+  "id": "shelanu_tv_live",
+  "name": "Shelanu.TV – ערוץ שלנו HD",
+  "title": "ערוץ שלנו (Shelanu.TV)",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8",
+  "logo": "assets/logos/shelanu_tv.png",
+  "badge": "HD",
+  "desc": "ערוץ הטלוויזיה שלנו בישראל – תכנים, ראיונות ושידורים חיים באיכות HD",
+  "lang": "he",
+  "country": "IL",
+  "src": {
+   "by": "שלנו TV – CDN77",
+   "kind": "official",
+   "host": "1247634592.rsc.cdn77.org",
+   "found": "סריקת ערוצים מאומתת",
+   "web": "✅"
+  },
+  "number": 42,
+  "countryHe": "ישראל",
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
   "id": "kan11_subs_il",
   "name": "כאן 11 – כתוביות ונגישות HD",
   "title": "כאן 11 עם כתוביות ותרגום לשפת הסימנים (Kan 11 Subtitles HD)",
@@ -1402,7 +1017,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "Kan11Subs.il",
   "desc": "שידור חי ונגיש של כאן 11 עם כתוביות מובנות לכבדי שמיעה",
-  "number": 75,
+  "number": 43,
   "src": {
    "by": "כאן – תאגיד השידור (CDN רשמי)",
    "kind": "official",
@@ -1428,7 +1043,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 76,
+  "number": 44,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -1465,7 +1080,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "Reshet13Subs.il",
   "desc": "שידור חי ונגיש של ערוץ רשת 13 עם כתוביות מובנות לכבדי שמיעה",
-  "number": 77,
+  "number": 45,
   "src": {
    "by": "רשת 13 – AWS CloudFront",
    "kind": "official",
@@ -1495,7 +1110,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 78,
+  "number": 46,
   "src": {
    "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
@@ -1513,128 +1128,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   ]
  },
  {
-  "id": "hot_vacation",
-  "name": "HOT ערוץ החופש HD",
-  "title": "HOT ערוץ החופש HD (HOT Vacation)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8",
-  "logo": "assets/logos/hot_vacation.png",
-  "badge": "HD",
-  "desc": "ערוץ התיירות, החופשות והנופש של HOT",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "webOk": true,
-  "src": {
-   "by": "ערוץ FAST ישראלי – AWS CloudFront",
-   "kind": "fast",
-   "host": "d1yd8hohnldm33.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "number": 79,
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "shelanu_tv_live",
-  "name": "Shelanu.TV – ערוץ שלנו HD",
-  "title": "ערוץ שלנו (Shelanu.TV)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8",
-  "logo": "assets/logos/shelanu_tv.png",
-  "badge": "HD",
-  "desc": "ערוץ הטלוויזיה שלנו בישראל – תכנים, ראיונות ושידורים חיים באיכות HD",
-  "lang": "he",
-  "country": "IL",
-  "src": {
-   "by": "שלנו TV – CDN77",
-   "kind": "official",
-   "host": "1247634592.rsc.cdn77.org",
-   "found": "סריקת ערוצים מאומתת",
-   "web": "✅"
-  },
-  "number": 80,
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "iltv_fr",
-  "name": "ILTV ישראל בצרפתית",
-  "title": "ILTV - Israël en français",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
-  "lang": "fr",
-  "badge": "HD",
-  "iptv": "ILTV.fr",
-  "desc": "ערוץ ישראלי בצרפתית - חדשות, אקטואליה, תרבות ואוכל מישראל",
-  "logo": "assets/logos/iltv_fr.png",
-  "number": 81,
-  "src": {
-   "by": "ILTV – CreaCast (רשמי)",
-   "kind": "official",
-   "host": "live.creacast.com",
-   "found": "iptv-org (ILTV.fr)",
-   "web": "✅"
-  },
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "jltv_channel",
-  "name": "JLTV טלוויזיה יהודית HD",
-  "title": "Jewish Life Television",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8",
-  "lang": "en",
-  "badge": "HD",
-  "desc": "ערוץ החיים והתרבות היהודית – תוכניות מישראל, היסטוריה, אוכל ואקטואליה",
-  "logo": "assets/logos/jltv.png",
-  "number": 82,
-  "src": {
-   "by": "JLTV – Ottera / Xumo FAST",
-   "kind": "fast",
-   "host": "jlt-jltv-xumo.otteravision.com",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "angel_tv_hebrew_hd",
-  "name": "Angel TV Hebrew HD",
-  "title": "Angel TV בעברית HD",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8",
-  "logo": "assets/logos/angel_tv_hebrew_hd.png",
-  "badge": "HD",
-  "desc": "ערוץ אנג'ל טי-וי בעברית – שידורי מסורת ותוכן דתי בישראל באיכות HD",
-  "lang": "he",
-  "country": "IL",
-  "src": {
-   "by": "Angel TV Hebrew – Akamai (רשמי)",
-   "kind": "official",
-   "host": "janya-digimix.akamaized.net",
-   "found": "סריקת ערוצים מאומתת",
-   "web": "✅"
-  },
-  "number": 83,
-  "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
- },
- {
   "id": "kan11_subs",
   "name": "כאן 11 – כתוביות",
   "title": "כאן 11 לקויי שמיעה (כתוביות)",
@@ -1645,7 +1138,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "כאן 11 עם כתוביות פתוחות בעברית לכל השידורים",
   "logo": "assets/logos/kan11_subs.png",
-  "number": 84,
+  "number": 47,
   "src": {
    "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
@@ -1673,7 +1166,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "רשת 13 בשידור נגיש לכבדי שמיעה",
   "logo": "assets/logos/reshet13.png",
-  "number": 85,
+  "number": 48,
   "src": {
    "by": "רשת 13 – השרת הרשמי (G-Mana)",
    "kind": "official",
@@ -1686,203 +1179,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "fallbackUrls": [],
   "backups": [],
   "backupUrls": []
- },
- {
-  "id": "knesset_access",
-  "name": "ערוץ הכנסת – נגיש",
-  "title": "ערוץ הכנסת 99 לקויי שמיעה",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://kneset.gostreaming.tv/p2-Accessibility/_definst_/myStream/index.m3u8",
-  "lang": "he",
-  "badge": "SD",
-  "desc": "ערוץ הכנסת בשידור נגיש לכבדי שמיעה",
-  "logo": "assets/logos/knesset_access.png",
-  "number": 86,
-  "src": {
-   "by": "ערוץ הכנסת – השידור של הכנסת (GoStreaming)",
-   "kind": "official",
-   "host": "kneset.gostreaming.tv",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
-  ],
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
-  ]
- },
- {
-  "id": "i24news_en",
-  "name": "i24NEWS English",
-  "title": "i24NEWS English (Israel)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8",
-  "lang": "en",
-  "badge": "FHD",
-  "desc": "ערוץ החדשות הבינלאומי של i24NEWS מישראל - באנגלית",
-  "logo": "assets/logos/i24news_en.png",
-  "number": 87,
-  "src": {
-   "by": "i24NEWS – CDN Akamai של השידור הרשמי",
-   "kind": "official",
-   "host": "hlspackager.akamaized.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "backups": [
-   "https://i24newsenglish-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
-  ],
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [
-   "https://i24newsenglish-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-   "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH_WORLD/hls_video/index.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_en/live.livx/playlist.m3u8"
-  ]
- },
- {
-  "id": "i24news_fr",
-  "name": "i24NEWS צרפתית HD",
-  "title": "i24NEWS צרפתית (French)",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-  "logo": "assets/logos/i24news_fr.png",
-  "badge": "FHD",
-  "desc": "שידורי i24NEWS בשפה הצרפתית",
-  "number": 88,
-  "lang": "fr",
-  "iptv": "i24NEWSFrench.il",
-  "src": {
-   "by": "i24NEWS – שרת רשמי",
-   "kind": "official",
-   "host": "i24newsfrench-cdn.encoders.immergo.tv",
-   "found": "iptv-org (i24NEWSFrench.il)",
-   "web": "✅"
-  },
-  "backups": [
-   "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
-  ],
-  "country": "IL",
-  "countryHe": "ישראל",
-  "fallbackUrls": [
-   "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8"
-  ]
- },
- {
-  "id": "freetv_doco_il",
-  "name": "FreeTV דוקו ישראלי HD",
-  "title": "FreeTV דוקו HD",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8",
-  "logo": "assets/logos/freetv_doco_il.png",
-  "badge": "FHD",
-  "desc": "ערוץ הדוקו של FreeTV – סרטים וסדרות תיעודיות מרתקות מישראל ומהעולם",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 89,
-  "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [],
-  "backups": []
- },
- {
-  "id": "kotel_live_il",
-  "name": "הכותל המערבי – שידור חי 24/7 HD",
-  "title": "הכותל המערבי HD",
-  "category": "מסורת וקהילה",
-  "categoryEn": "heritage",
-  "url": "https://cdn1.cast-tv.com/23595/Live_Kotel3_ABR/playlist.m3u8",
-  "logo": "assets/logos/kotel_live_il.png",
-  "badge": "1080p",
-  "desc": "מצלמות הכותל המערבי בירושלים – שידור ישיר באיכות Full HD 24/7 מסביב לשעון",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 90,
-  "fallbackUrls": [
-   "https://cdn1.cast-tv.com/23595/Live_Kotel1_ABR/playlist.m3u8",
-   "https://cdn1.cast-tv.com/23595/Live_Kotel2_ABR/playlist.m3u8"
-  ],
-  "backups": [
-   "https://cdn1.cast-tv.com/23595/Live_Kotel1_ABR/playlist.m3u8",
-   "https://cdn1.cast-tv.com/23595/Live_Kotel2_ABR/playlist.m3u8"
-  ],
-  "src": {
-   "by": "cdn1.cast-tv.com",
-   "kind": "restream",
-   "host": "cdn1.cast-tv.com",
-   "found": "שידור רשמי הקרן למורשת הכותל",
-   "web": "✅"
-  }
- },
- {
-  "id": "reshet13_nofesh_il",
-  "name": "רשת 13 ערוץ הנופש HD",
-  "category": "ערוצי ישראל - שידור חי",
-  "url": "https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8",
-  "fallbackUrls": [],
-  "logo": "assets/logos/reshet13_nofesh_il.png",
-  "badge": "HD",
-  "color": "#38bdf8",
-  "desc": "ערוץ הנופש, הטיולים והחופשות של רשת 13 בשידור רציף 24/7",
-  "isIsraeli": true,
-  "kind": "tv",
-  "number": 91,
-  "src": {
-   "by": "ערוץ FAST ישראלי – AWS CloudFront",
-   "kind": "fast",
-   "host": "d1yd8hohnldm33.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "backups": [],
-  "backupUrls": []
- },
- {
-  "id": "reshet13_reality_il",
-  "name": "רשת 13 ערוץ הריאליטי HD",
-  "category": "ערוצי ישראל - שידור חי",
-  "url": "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index.m3u8",
-  "fallbackUrls": [
-   "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8"
-  ],
-  "logo": "assets/logos/reshet13_reality_il.png",
-  "badge": "HD",
-  "color": "#f43f5e",
-  "desc": "ערוץ הריאליטי של רשת 13 – הישרדות, המירוץ למיליון, האח הגדול ומשחקי השף 24/7",
-  "isIsraeli": true,
-  "kind": "tv",
-  "number": 92,
-  "src": {
-   "by": "ערוץ FAST ישראלי – AWS CloudFront",
-   "kind": "fast",
-   "host": "d2dffl3588mvfk.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "backups": [
-   "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8"
-  ],
-  "backupUrls": [
-   "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8"
-  ]
  },
  {
   "id": "knesset_subs_il",
@@ -1898,7 +1194,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שידור ערוץ הכנסת 99 מונגש עם תרגום לשפת הסימנים וכתוביות",
   "isIsraeli": true,
   "kind": "tv",
-  "number": 93,
+  "number": 49,
   "src": {
    "by": "ערוץ הכנסת – השידור של הכנסת (GoStreaming)",
    "kind": "official",
@@ -1911,121 +1207,172 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   ]
  },
  {
-  "id": "ynet_live_2_il",
-  "name": "Ynet Live 2 – שידורי חדשות",
-  "category": "ערוצי ישראל - שידור חי",
-  "url": "https://ynet-live-02.ynet-pic1.yit.co.il/ynet/live.m3u8",
-  "fallbackUrls": [
-   "https://ynet-live-03.ynet-pic1.yit.co.il/ynet/live.m3u8",
-   "https://ynet-live-04.ynet-pic1.yit.co.il/ynet/live.m3u8"
-  ],
-  "logo": "assets/logos/ynet_live_2_il.png",
-  "badge": "HD",
-  "color": "#ef4444",
-  "desc": "ערוץ השידורים החיים הנוסף של אולפן Ynet",
-  "isIsraeli": true,
-  "kind": "tv",
-  "number": 94,
-  "src": {
-   "by": "ynet-live-02.ynet-pic1.yit.co.il",
-   "kind": "official",
-   "host": "ynet-live-02.ynet-pic1.yit.co.il",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
+  "id": "one_1_hd",
+  "name": "ערוץ ONE 1 FHD",
+  "title": "ערוץ הספורט ONE 1 ליגה ספרדית ואיטלקית FHD",
+  "category": "ספורט (Sports)",
+  "categoryEn": "sports",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8",
+  "logo": "assets/logos/one_hd.png",
+  "badge": "FHD",
+  "desc": "ערוץ ONE HD – הליגה הספרדית (לה ליגה), הסרייה A האיטלקית ומשחקי הפאר של ריאל מדריד וברצלונה",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 50,
   "backups": [
-   "https://ynet-live-03.ynet-pic1.yit.co.il/ynet/live.m3u8",
-   "https://ynet-live-04.ynet-pic1.yit.co.il/ynet/live.m3u8"
-  ]
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
+  ],
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
+  ],
+  "iptv": "One.il",
+  "hamalSlug": "One-1"
  },
  {
-  "id": "radio_891_video_il",
-  "name": "הרדיו הראשון 89.1FM – וידאו חי",
-  "category": "ערוצי ישראל - שידור חי",
-  "url": "https://cdn.cybercdn.live/Pervoia/Video/playlist.m3u8",
-  "fallbackUrls": [],
-  "logo": "assets/logos/radio_891_video_il.png",
+  "id": "sport1_israel",
+  "name": "ספורט 1 HD (Sport 1)",
+  "title": "ערוץ ספורט 1 צ'רלטון שידור חי (Charlton Sport 1 HD)",
+  "category": "ספורט (Sports)",
+  "categoryEn": "sports",
+  "logo": "assets/logos/sport1_israel.png",
   "badge": "HD",
-  "color": "#f59e0b",
-  "desc": "שידור וידאו חי מאולפן הרדיו הראשון 89.1FM (Первое Радио)",
-  "isIsraeli": true,
-  "kind": "tv",
-  "number": 95,
+  "desc": "ספורט 1 (צ'רלטון) – ליגת העל הישראלית, הפרמייר ליג האנגלית, גביע המדינה ומשחקים מרכזיים בשידור חי",
+  "lang": "he",
+  "country": "IL",
+  "number": 51,
+  "countryHe": "ישראל",
+  "iptv": "Sport1.il",
+  "hamalSlug": "yes-1",
+  "url": "https://2lacasaba.site/yessport1/index.m3u8?token=a3e626b772bc92d4cd6366899cf3feef538d8520&expires=1797377276",
+  "fallbackUrls": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4Nzc0NjN9"
+  ],
+  "backups": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4Nzc0NjN9"
+  ],
+  "webOk": false,
   "src": {
-   "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
-   "kind": "official",
-   "host": "cdn.cybercdn.live",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+   "kind": "restream",
+   "host": "2lacasaba.site",
+   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
+   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
   },
-  "backups": []
+  "tvnowId": "140",
+  "referer": "https://hamalsport.tv/",
+  "origin": "https://hamalsport.tv"
  },
  {
-  "id": "radio_91fm_video_il",
-  "name": "רדיו לב המדינה 91FM – וידאו חי",
-  "category": "ערוצי ישראל - שידור חי",
-  "url": "https://cdn.cybercdn.live/Lev_Hamedina/Video/playlist.m3u8",
-  "fallbackUrls": [],
-  "logo": "assets/logos/radio_91fm_video_il.png",
+  "id": "sport2_israel",
+  "name": "ספורט 2 HD (Sport 2)",
+  "title": "ערוץ ספורט 2 צ'רלטון שידור חי (Charlton Sport 2 HD)",
+  "category": "ספורט (Sports)",
+  "categoryEn": "sports",
+  "logo": "assets/logos/sport2_israel.png",
   "badge": "HD",
-  "color": "#ec4899",
-  "desc": "שידור וידאו חי מאולפן רדיו לב המדינה 91FM",
-  "isIsraeli": true,
-  "kind": "tv",
-  "number": 96,
+  "desc": "ספורט 2 (צ'רלטון) – שידורים ישירים מהליגה האנגלית, הליגה האיטלקית, בונדסליגה, ליגה אירופית וטניס",
+  "lang": "he",
+  "country": "IL",
+  "number": 52,
+  "countryHe": "ישראל",
+  "iptv": "Sport2.il",
+  "hamalSlug": "yes-2",
+  "url": "https://2lacasaba.site/yessport2/index.m3u8?token=3719dd15d952518edef15b655231973f3ca6d1b2&expires=1797377288",
+  "fallbackUrls": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4ODkyMDV9"
+  ],
+  "backups": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE4ODkyMDV9"
+  ],
+  "webOk": false,
   "src": {
-   "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
-   "kind": "official",
-   "host": "cdn.cybercdn.live",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+   "kind": "restream",
+   "host": "2lacasaba.site",
+   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
+   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
   },
-  "backups": []
+  "tvnowId": "141",
+  "referer": "https://hamalsport.tv/",
+  "origin": "https://hamalsport.tv"
  },
  {
-  "id": "daystar_freetv_il",
-  "name": "Daystar TV (FreeTV ישראל)",
-  "category": "ערוצי ישראל - שידור חי",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/daystar/live.livx/playlist.m3u8",
-  "fallbackUrls": [],
-  "logo": "assets/logos/daystar_freetv_il.png",
-  "badge": "FHD",
-  "color": "#fbbf24",
-  "desc": "ערוץ Daystar בשידור חי מישראל בהפצת FreeTV",
-  "isIsraeli": true,
-  "kind": "tv",
-  "number": 97,
+  "id": "sport3_israel",
+  "name": "ספורט 3 HD (Sport 3)",
+  "title": "ערוץ ספורט 3 צ'רלטון שידור חי (Charlton Sport 3 HD)",
+  "category": "ספורט (Sports)",
+  "categoryEn": "sports",
+  "logo": "assets/logos/sport3_israel.png",
+  "badge": "HD",
+  "desc": "ספורט 3 (צ'רלטון) – כדורגל ישראלי ואירופי, כדורסל, אולפנים חיים ואירועי ספורט בינלאומיים",
+  "lang": "he",
+  "country": "IL",
+  "number": 53,
+  "countryHe": "ישראל",
+  "iptv": "Sport3.il",
+  "hamalSlug": "yes-3",
+  "url": "https://2lacasaba.site/yessport3/index.m3u8?token=bab605aabd6136bd1044f2ac83acb9db7ce7f055&expires=1797377299",
+  "fallbackUrls": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDA0NDF9"
+  ],
+  "backups": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDA0NDF9"
+  ],
+  "webOk": false,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+   "kind": "restream",
+   "host": "2lacasaba.site",
+   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
+   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
   },
-  "backups": []
+  "tvnowId": "142",
+  "referer": "https://hamalsport.tv/",
+  "origin": "https://hamalsport.tv"
  },
  {
-  "id": "i24news_fr_il",
-  "name": "i24NEWS צרפתית ישראל FHD",
-  "category": "ערוצי ישראל - שידור חי",
-  "categoryEn": "israel",
-  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8",
-  "fallbackUrls": [],
+  "id": "sport4_israel",
+  "name": "ספורט 4 FHD (Sport 4)",
+  "title": "ערוץ ספורט 4 צ'רלטון שידור חי (Charlton Sport 4 FHD)",
+  "category": "ספורט (Sports)",
+  "categoryEn": "sports",
+  "logo": "assets/logos/sport4_israel.png",
   "badge": "FHD",
-  "color": "#ef4444",
-  "isIsraeli": true,
-  "kind": "tv",
-  "desc": "ערוץ החדשות הישראלי i24NEWS בשפה הצרפתית בשידור חי מנמל יפו",
-  "logo": "assets/logos/i24news_fr_il.png",
-  "number": 98,
+  "desc": "ספורט 4 FHD (צ'רלטון) – שידורים חיים באיכות FHD מליגת העל, הפרמייר ליג ומפעלי אופ\"א",
+  "lang": "he",
+  "country": "IL",
+  "number": 54,
+  "countryHe": "ישראל",
+  "iptv": "Sport4.il",
+  "hamalSlug": "yes-4",
+  "url": "https://2lacasaba.site/yessport4/index.m3u8?token=eb34ebcc97a29d59d55d97605c5934d29999f11f&expires=1797377304",
+  "fallbackUrls": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDU0NDF9"
+  ],
+  "backups": [
+   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTczNzE5MDU0NDF9"
+  ],
+  "webOk": false,
   "src": {
-   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
-   "kind": "official",
-   "host": "d1zqtf09wb8nt5.cloudfront.net",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
+   "by": "HamalSport Direct HLS – שידור ספורט ישיר (רענון טוקן אוטומטי)",
+   "kind": "restream",
+   "host": "2lacasaba.site",
+   "found": "שידור ישיר צ׳רלטון HD/FHD (שרת ראשי CORS * + גיבוי 2lacasaba)",
+   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
   },
-  "backups": []
+  "tvnowId": "143",
+  "referer": "https://hamalsport.tv/",
+  "origin": "https://hamalsport.tv"
  },
  {
   "id": "sport5_israel_hd",
@@ -2039,7 +1386,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ הספורט (ספורט 5) – ליגת האלופות, יורוליג, ליגת העל בכדורסל, חדשות הספורט ויציע העיתונות",
   "lang": "he",
   "country": "IL",
-  "number": 100,
+  "number": 55,
   "countryHe": "ישראל",
   "src": {
    "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
@@ -2074,7 +1421,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 101,
+  "number": 56,
   "backups": [],
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
@@ -2090,6 +1437,36 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "hamalSlug": "yes-5-plus"
  },
  {
+  "id": "sport_5_4k",
+  "name": "ערוץ ספורט 5 4K UHD",
+  "title": "ספורט 5 4K שידור חי באיכות UHD",
+  "category": "ספורט (Sports)",
+  "categoryEn": "sports",
+  "kind": "tv",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
+  "badge": "4K UHD",
+  "desc": "שידורי ספורט ישירים בטכנולוגיית 4K Ultra HD ו-FHD H.264 מלא: ליגת האלופות, ליגת העל בכדורגל, מכבי תל אביב ביורוליג והמשחקים המרכזיים בחדות שיא עם גיבוי FHD אוטומטי.",
+  "lang": "he",
+  "logo": "assets/logos/sport5.png",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+  ],
+  "number": 57,
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+  ],
+  "webOk": true
+ },
+ {
   "id": "sport5_live_hd",
   "name": "ספורט 5 לייב FHD (5LIVE)",
   "title": "ערוץ ספורט 5 לייב שידורים חיים (Sport 5 Live FHD)",
@@ -2102,7 +1479,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 102,
+  "number": 58,
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live_hevc/live.livx/playlist.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
@@ -2134,7 +1511,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "IL",
   "countryHe": "ישראל",
   "logo": "assets/logos/sport5_gold_hd.png",
-  "number": 103,
+  "number": 59,
   "src": {
    "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
@@ -2152,6 +1529,38 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "hamalSlug": "yes-5-gold"
  },
  {
+  "id": "one_2_hd",
+  "name": "ערוץ ONE 2 FHD",
+  "title": "ערוץ הספורט ONE 2 שידורים ישירים FHD",
+  "category": "ספורט (Sports)",
+  "categoryEn": "sports",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8",
+  "badge": "FHD",
+  "desc": "ערוץ ONE 2 – שידורים חיים מהליגה הספרדית, הליגה האיטלקית וגביעים אירופיים",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "logo": "assets/logos/one_2_hd.png",
+  "number": 60,
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8"
+  ],
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8"
+  ],
+  "iptv": "One2.il",
+  "hamalSlug": "one-2"
+ },
+ {
   "id": "sport5_stars_hd",
   "name": "ספורט 5 סטארס FHD (5STARS)",
   "title": "ערוץ ספורט 5 סטארס שידור חי (Sport 5 Stars FHD)",
@@ -2164,7 +1573,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 104,
+  "number": 61,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2190,7 +1599,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 105,
+  "number": 62,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2207,68 +1616,29 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "hamalSlug": "sport-5-max"
  },
  {
-  "id": "one_1_hd",
-  "name": "ערוץ ONE 1 FHD",
-  "title": "ערוץ הספורט ONE 1 ליגה ספרדית ואיטלקית FHD",
+  "id": "one_doco",
+  "name": "ערוץ ONE דוקו ספורט HD",
+  "title": "ONE דוקו ספורט – סרטי תעודה וסיפורי ספורט",
   "category": "ספורט (Sports)",
   "categoryEn": "sports",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8",
-  "logo": "assets/logos/one_hd.png",
-  "badge": "FHD",
-  "desc": "ערוץ ONE HD – הליגה הספרדית (לה ליגה), הסרייה A האיטלקית ומשחקי הפאר של ריאל מדריד וברצלונה",
+  "kind": "tv",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8",
+  "badge": "HD",
+  "desc": "סרטי דוקומנטרי וסיפורי עומק של גדולי הספורטאים, מאחורי הקלעים של קבוצות ליגת העל ועולם הספורט הבינלאומי.",
   "lang": "he",
+  "logo": "assets/logos/one_doco_hd.png",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 107,
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
-  ],
+  "backups": [],
+  "number": 63,
   "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
-   "host": "r.il.cdn-redge.media",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
-  ],
-  "iptv": "One.il",
-  "hamalSlug": "One-1"
- },
- {
-  "id": "one_2_hd",
-  "name": "ערוץ ONE 2 FHD",
-  "title": "ערוץ הספורט ONE 2 שידורים ישירים FHD",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8",
-  "badge": "FHD",
-  "desc": "ערוץ ONE 2 – שידורים חיים מהליגה הספרדית, הליגה האיטלקית וגביעים אירופיים",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "logo": "assets/logos/one_2_hd.png",
-  "number": 108,
-  "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8"
-  ],
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  },
-  "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8"
-  ],
-  "iptv": "One2.il",
-  "hamalSlug": "one-2"
+  "fallbackUrls": []
  },
  {
   "id": "one_edge_hd",
@@ -2283,7 +1653,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 110,
+  "number": 64,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2291,6 +1661,708 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "arutz_hayeladim",
+  "name": "ערוץ הילדים HD (המקום האמיתי)",
+  "title": "ערוץ הילדים הישראלי בשידור חי HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8",
+  "badge": "HD",
+  "desc": "ערוץ הילדים (המקום האמיתי) – הפיג'מות, השמינייה, גאליס, סדרות נוער ואנימציה בעברית",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "logo": "assets/logos/arutz_hayeladim.png",
+  "number": 70,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "logi_tv",
+  "name": "ערוץ לוגי HD (Logi)",
+  "title": "ערוץ לוגי מדע והרפתקאות לילדים HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8",
+  "badge": "HD",
+  "desc": "ערוץ לוגי – מדע, טבע, היסטוריה, חידות והרפתקאות מחכימות לילדים ונוער בעברית",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "logo": "assets/logos/logi_tv.png",
+  "number": 71,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "hop_pele_tv",
+  "name": "ערוץ הופ! פלא HD (Hop Pele)",
+  "title": "ערוץ הופ! פלא לילדים בעברית HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8",
+  "logo": "assets/logos/hop_pele_tv.png",
+  "badge": "HD",
+  "desc": "ערוץ הופ! פלא – תוכניות העשרה, קסם, דמיון ויצירה לגיל הרך מבית הופ!",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 72,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "disney_jr_il",
+  "name": "ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)",
+  "title": "ערוץ דיסני ג'וניור בעברית (Disney Junior Israel HD)",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8",
+  "logo": "assets/logos/disney_junior.png",
+  "badge": "HD",
+  "lang": "he",
+  "iptv": "DisneyJunior.il",
+  "desc": "ערוץ דיסני ג'וניור ישראל – שידור חי ישיר 24/7 ללא לופים",
+  "number": 73,
+  "src": {
+   "by": "88.212.15.50",
+   "kind": "restream",
+   "host": "88.212.15.50",
+   "found": "iptv-org (DisneyJunior.il)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "junior_tv",
+  "name": "ערוץ ג'וניור HD (Junior)",
+  "title": "ערוץ ג'וניור לילדים בעברית (Junior Israel HD)",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8",
+  "logo": "assets/logos/junior.png",
+  "badge": "HD",
+  "desc": "ערוץ ג'וניור – קלאסיקות הילדים האהובות, סדרות הרפתקאות ואנימציה בדיבוב לעברית",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 74,
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8"
+  ],
+  "iptv": "Junior.il",
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8"
+  ]
+ },
+ {
+  "id": "yalduti_tv",
+  "name": "ערוץ ילדותי ישראלי HD (FreeTV Yalduti)",
+  "title": "ערוץ שירי וסדרות ילדות ישראלית HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8",
+  "logo": "assets/logos/yalduti_tv.png",
+  "badge": "HD",
+  "lang": "he",
+  "desc": "ערוץ שירי וסדרות ילדות ישראלית מבית FreeTV – קלאסיקות, שירי ילדות ישראלית, תוכניות אהובות וסדרות 24/7 ללא הפסקה.",
+  "number": 75,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
+  ],
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
+  ]
+ },
+ {
+  "id": "yoyo_tv",
+  "name": "ערוץ יויו HD (YoYo)",
+  "title": "ערוץ יויו לילדים בעברית (YoYo HD)",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8",
+  "badge": "HD",
+  "desc": "ערוץ יויו – תוכניות ילדים, כוכבי ילדים ישראלים, שירים ואנימציה צבעונית",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "logo": "assets/logos/yoyo_tv.png",
+  "number": 76,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "baby_israel_tv",
+  "name": "ערוץ בייבי ישראל HD (BabyTV)",
+  "title": "ערוץ בייבי לפעוטות בעברית (BabyTV Israel HD)",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8?bitrate=4928000&audioId=1&videoId=0",
+  "logo": "assets/logos/baby_tv_he.png",
+  "badge": "HD",
+  "desc": "ערוץ בייבי ישראל – תוכניות התפתחות, שירים, צורות וצבעים לתינוקות ופעוטות בעברית 24/7",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 77,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8"
+  ],
+  "iptv": "BabyTV.il",
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8"
+  ]
+ },
+ {
+  "id": "fomo_tv",
+  "name": "ערוץ FOMO לנוער ורשת HD",
+  "title": "ערוץ הנוער והרשת FOMO HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8",
+  "badge": "HD",
+  "desc": "ערוץ FOMO – סדרות נוער, יוצרי תוכן ישראלים, ולוגים ואתגרים",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "logo": "assets/logos/fomo_tv.png",
+  "number": 78,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "a_plus_kids_il",
+  "name": "ערוץ A+ ילדים HD",
+  "title": "ערוץ הילדים A+ אנימציה ולימוד בעברית HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8",
+  "logo": "assets/logos/a_plus_kids_il.png",
+  "badge": "HD",
+  "desc": "ערוץ A+ – סדרות אנימציה, הרפתקאות ותוכניות העשרה לילדים בעברית",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 79,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "stars_kids_il",
+  "name": "ערוץ הכוכבים לילדים ונוער HD",
+  "title": "ערוץ הכוכבים מופעי וכוכבי הילדים של ישראל HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8",
+  "logo": "assets/logos/stars_kids_il.png",
+  "badge": "HD",
+  "desc": "ערוץ הכוכבים – מיטב כוכבי הילדים של ישראל, מופעים, הצגות וסדרות מקור",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 80,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "yalduti_songs_tv",
+  "name": "ערוץ שירי ילדותי HD",
+  "title": "ערוץ שירי ילדותי 24/7 שירי ילדים בעברית HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8",
+  "logo": "assets/logos/yalduti_songs_tv.png",
+  "badge": "HD",
+  "desc": "ערוץ שירי ילדותי – שירים וקליפים אהובים לקטנטנים ולילדים בעברית מסביב לשעון",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 81,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "freetv_kids_family_il",
+  "name": "ערוץ סרטי ילדים ומשפחה HD",
+  "title": "ערוץ סרטי ילדים ומשפחה HD (FreeTV Kids)",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids_he",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8",
+  "logo": "assets/logos/freetv_kids_family_il.png",
+  "badge": "HD",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "desc": "ערוץ סרטי ילדים, אנימציה ומשפחה 24/7 מדובב לעברית – מיטב סרטי הילדים והקולנוע לכל המשפחה",
+  "number": 82,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "nickelodeon_pluto_hd",
+  "name": "Nickelodeon Pluto TV HD (ניקלודיאון עולמי)",
+  "title": "Nickelodeon Pluto TV HD",
+  "category": "ילדים מהעולם (Kids World)",
+  "categoryEn": "kids_world",
+  "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
+  "logo": "",
+  "badge": "720p",
+  "desc": "ערוץ ניקלודיאון Pluto TV – בובספוג, אוואטר, סדרות אנימציה ונוער 24/7",
+  "lang": "en",
+  "country": "US",
+  "countryHe": "ארצות הברית",
+  "number": 83,
+  "fallbackUrls": [],
+  "backups": [],
+  "src": {
+   "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+   "kind": "fast",
+   "host": "jmp2.uk",
+   "found": "שידור FAST רשמי Pluto TV",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "nick_jr_pluto_hd",
+  "name": "Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)",
+  "title": "Nick Jr. Pluto TV HD",
+  "category": "ילדים מהעולם (Kids World)",
+  "categoryEn": "kids_world",
+  "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
+  "logo": "",
+  "badge": "720p",
+  "desc": "ערוץ Nick Jr. Pluto TV – מפרץ ההרפתקאות, דורה, בייבי שארק ועוד לגיל הרך",
+  "lang": "en",
+  "country": "US",
+  "countryHe": "ארצות הברית",
+  "number": 84,
+  "fallbackUrls": [],
+  "backups": [],
+  "src": {
+   "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+   "kind": "fast",
+   "host": "jmp2.uk",
+   "found": "שידור FAST רשמי Pluto TV",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "nicktoons_pluto_hd",
+  "name": "NickToons Pluto TV HD (ניקטונס)",
+  "title": "NickToons Pluto TV HD",
+  "category": "ילדים מהעולם (Kids World)",
+  "categoryEn": "kids_world",
+  "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
+  "logo": "",
+  "badge": "720p",
+  "desc": "ערוץ NickToons Pluto TV – סדרות האנימציה האהובות של ניקלודיאון 24/7",
+  "lang": "en",
+  "country": "US",
+  "countryHe": "ארצות הברית",
+  "number": 85,
+  "fallbackUrls": [],
+  "backups": [],
+  "src": {
+   "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
+   "kind": "fast",
+   "host": "jmp2.uk",
+   "found": "שידור FAST רשמי Pluto TV",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kotel_live_il",
+  "name": "הכותל המערבי – שידור חי 24/7 HD",
+  "title": "הכותל המערבי HD",
+  "category": "מסורת וקהילה",
+  "categoryEn": "heritage",
+  "url": "https://cdn1.cast-tv.com/23595/Live_Kotel3_ABR/playlist.m3u8",
+  "logo": "assets/logos/kotel_live_il.png",
+  "badge": "1080p",
+  "desc": "מצלמות הכותל המערבי בירושלים – שידור ישיר באיכות Full HD 24/7 מסביב לשעון",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 90,
+  "fallbackUrls": [
+   "https://cdn1.cast-tv.com/23595/Live_Kotel1_ABR/playlist.m3u8",
+   "https://cdn1.cast-tv.com/23595/Live_Kotel2_ABR/playlist.m3u8"
+  ],
+  "backups": [
+   "https://cdn1.cast-tv.com/23595/Live_Kotel1_ABR/playlist.m3u8",
+   "https://cdn1.cast-tv.com/23595/Live_Kotel2_ABR/playlist.m3u8"
+  ],
+  "src": {
+   "by": "cdn1.cast-tv.com",
+   "kind": "restream",
+   "host": "cdn1.cast-tv.com",
+   "found": "שידור רשמי הקרן למורשת הכותל",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "radio_891_video_il",
+  "name": "הרדיו הראשון 89.1FM – וידאו חי",
+  "category": "ערוצי ישראל - שידור חי",
+  "url": "https://cdn.cybercdn.live/Pervoia/Video/playlist.m3u8",
+  "fallbackUrls": [],
+  "logo": "assets/logos/radio_891_video_il.png",
+  "badge": "HD",
+  "color": "#f59e0b",
+  "desc": "שידור וידאו חי מאולפן הרדיו הראשון 89.1FM (Первое Радио)",
+  "isIsraeli": true,
+  "kind": "tv",
+  "number": 91,
+  "src": {
+   "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
+   "kind": "official",
+   "host": "cdn.cybercdn.live",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": []
+ },
+ {
+  "id": "radio_91fm_video_il",
+  "name": "רדיו לב המדינה 91FM – וידאו חי",
+  "category": "ערוצי ישראל - שידור חי",
+  "url": "https://cdn.cybercdn.live/Lev_Hamedina/Video/playlist.m3u8",
+  "fallbackUrls": [],
+  "logo": "assets/logos/radio_91fm_video_il.png",
+  "badge": "HD",
+  "color": "#ec4899",
+  "desc": "שידור וידאו חי מאולפן רדיו לב המדינה 91FM",
+  "isIsraeli": true,
+  "kind": "tv",
+  "number": 92,
+  "src": {
+   "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
+   "kind": "official",
+   "host": "cdn.cybercdn.live",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": []
+ },
+ {
+  "id": "daystar_freetv_il",
+  "name": "Daystar TV (FreeTV ישראל)",
+  "category": "ערוצי ישראל - שידור חי",
+  "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/daystar/live.livx/playlist.m3u8",
+  "fallbackUrls": [],
+  "logo": "assets/logos/daystar_freetv_il.png",
+  "badge": "FHD",
+  "color": "#fbbf24",
+  "desc": "ערוץ Daystar בשידור חי מישראל בהפצת FreeTV",
+  "isIsraeli": true,
+  "kind": "tv",
+  "number": 93,
+  "src": {
+   "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
+   "kind": "official",
+   "host": "d1zqtf09wb8nt5.cloudfront.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "backups": []
+ },
+ {
+  "id": "jltv_channel",
+  "name": "JLTV טלוויזיה יהודית HD",
+  "title": "Jewish Life Television",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8",
+  "lang": "en",
+  "badge": "HD",
+  "desc": "ערוץ החיים והתרבות היהודית – תוכניות מישראל, היסטוריה, אוכל ואקטואליה",
+  "logo": "assets/logos/jltv.png",
+  "number": 94,
+  "src": {
+   "by": "JLTV – Ottera / Xumo FAST",
+   "kind": "fast",
+   "host": "jlt-jltv-xumo.otteravision.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "iltv_fr",
+  "name": "ILTV ישראל בצרפתית",
+  "title": "ILTV - Israël en français",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+  "lang": "fr",
+  "badge": "HD",
+  "iptv": "ILTV.fr",
+  "desc": "ערוץ ישראלי בצרפתית - חדשות, אקטואליה, תרבות ואוכל מישראל",
+  "logo": "assets/logos/iltv_fr.png",
+  "number": 95,
+  "src": {
+   "by": "ILTV – CreaCast (רשמי)",
+   "kind": "official",
+   "host": "live.creacast.com",
+   "found": "iptv-org (ILTV.fr)",
+   "web": "✅"
+  },
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "angel_tv_hebrew_hd",
+  "name": "Angel TV Hebrew HD",
+  "title": "Angel TV בעברית HD",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8",
+  "logo": "assets/logos/angel_tv_hebrew_hd.png",
+  "badge": "HD",
+  "desc": "ערוץ אנג'ל טי-וי בעברית – שידורי מסורת ותוכן דתי בישראל באיכות HD",
+  "lang": "he",
+  "country": "IL",
+  "src": {
+   "by": "Angel TV Hebrew – Akamai (רשמי)",
+   "kind": "official",
+   "host": "janya-digimix.akamaized.net",
+   "found": "סריקת ערוצים מאומתת",
+   "web": "✅"
+  },
+  "number": 96,
+  "countryHe": "ישראל",
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "knesset_access",
+  "name": "ערוץ הכנסת – נגיש",
+  "title": "ערוץ הכנסת 99 לקויי שמיעה",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://kneset.gostreaming.tv/p2-Accessibility/_definst_/myStream/index.m3u8",
+  "lang": "he",
+  "badge": "SD",
+  "desc": "ערוץ הכנסת בשידור נגיש לכבדי שמיעה",
+  "logo": "assets/logos/knesset_access.png",
+  "number": 97,
+  "src": {
+   "by": "ערוץ הכנסת – השידור של הכנסת (GoStreaming)",
+   "kind": "official",
+   "host": "kneset.gostreaming.tv",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
+  ],
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
+  ]
+ },
+ {
+  "id": "knesset",
+  "name": "ערוץ הכנסת 99 HD",
+  "title": "ערוץ הכנסת 99 שידור חי (Knesset Channel)",
+  "category": "ערוצי ישראל - שידור חי",
+  "categoryEn": "israel",
+  "url": "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8",
+  "logo": "assets/logos/knesset.png",
+  "badge": "HD",
+  "desc": "ערוץ הכנסת (אפיק 99) – שידורים חיים ממליאת הכנסת, ועדות הכנסת ומשדרי אקטואליה",
+  "number": 99,
+  "lang": "he",
+  "iptv": "KnessetChannel.il",
+  "src": {
+   "by": "ערוץ הכנסת – השידור של הכנסת (GoStreaming)",
+   "kind": "official",
+   "host": "kneset.gostreaming.tv",
+   "found": "iptv-org (KnessetChannel.il)",
+   "web": "✅"
+  },
+  "backups": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/knesset/live.livx/playlist.m3u8",
+   "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
+   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
+  ],
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/knesset/live.livx/playlist.m3u8",
+   "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
+   "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/index.m3u8",
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
+  ]
+ },
+ {
+  "id": "radios_disney",
+  "name": "רדיוס 100% שירי דיסני",
+  "title": "רדיוס 100% שירי דיסני",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "israel",
+  "kind": "radio",
+  "url": "https://gb25.streamgates.net/radios-audio/100Disney/icecast.audio",
+  "badge": "LIVE",
+  "desc": "שירים מסרטי דיסני",
+  "lang": "music",
+  "logo": "assets/logos/radios_disney.png",
+  "number": 100,
+  "src": {
+   "by": "StreamGates – ערוצי רדיוס 100FM",
+   "kind": "official",
+   "host": "gb25.streamgates.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "radios_kids",
+  "name": "רדיוס 100% ילדים",
+  "title": "רדיוס 100% ילדים",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "israel",
+  "kind": "radio",
+  "url": "https://gb25.streamgates.net/radios-audio/100Kids/icecast.audio",
+  "badge": "LIVE",
+  "desc": "שירי ילדים ברצף",
+  "lang": "music",
+  "logo": "assets/logos/radios_kids.png",
+  "number": 101,
+  "src": {
+   "by": "StreamGates – ערוצי רדיוס 100FM",
+   "kind": "official",
+   "host": "gb25.streamgates.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "country": "IL",
+  "countryHe": "ישראל",
+  "fallbackUrls": [],
+  "backups": []
+ },
+ {
+  "id": "radios_stars",
+  "name": "רדיוס 100% ערוץ הכוכבים",
+  "title": "רדיוס 100% ערוץ הכוכבים",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "israel",
+  "kind": "radio",
+  "url": "https://gb25.streamgates.net/radios-audio/100Stars/icecast.audio",
+  "badge": "LIVE",
+  "desc": "שירי ילדים וכוכבי ילדים",
+  "lang": "music",
+  "logo": "assets/logos/radios_stars.png",
+  "number": 102,
+  "src": {
+   "by": "StreamGates – ערוצי רדיוס 100FM",
+   "kind": "official",
+   "host": "gb25.streamgates.net",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  },
+  "country": "IL",
+  "countryHe": "ישראל",
   "fallbackUrls": [],
   "backups": []
  },
@@ -2314,7 +2386,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "שידור רשמי Sky",
    "web": "✅"
   },
-  "number": 112,
+  "number": 103,
   "fallbackUrls": [],
   "backups": []
  },
@@ -2329,7 +2401,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "השידור החי החינמי מאתר ספורט 5 (sport5.co.il) – משדר בזמן משחקים ושידורים חיים באתר; בין השידורים המסך שחור",
   "logo": "assets/logos/sport5_live.png",
-  "number": 113,
+  "number": 104,
   "src": {
    "by": "ספורט 5 – השידור הרשמי של RGE (Akamai)",
    "kind": "official",
@@ -2358,7 +2430,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "FHD",
   "desc": "כל העונות והפרקים של סברי מרנן ברצף 24/7 – ערוץ חינמי של קשת ו-FreeTV",
   "logo": "assets/logos/keshet12.png",
-  "number": 156,
+  "number": 105,
   "src": {
    "by": "קשת – ה-CDN של mako (עם הרשאת צפייה של mako)",
    "kind": "official",
@@ -2387,7 +2459,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "דרמות וסדרות ישראליות של קשת 24/7 – ערוץ חינמי של קשת ו-FreeTV",
   "logo": "assets/logos/keshet_drama.png",
-  "number": 157,
+  "number": 106,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2417,7 +2489,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "קומדיות ישראליות של קשת 24/7 – ערוץ חינמי של קשת ו-FreeTV",
   "logo": "assets/logos/keshet_comedy.png",
-  "number": 158,
+  "number": 107,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2448,7 +2520,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 159,
+  "number": 108,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2472,7 +2544,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 160,
+  "number": 109,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2496,7 +2568,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 161,
+  "number": 110,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2520,7 +2592,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 162,
+  "number": 111,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2544,7 +2616,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 163,
+  "number": 112,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2568,7 +2640,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 164,
+  "number": 113,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2592,7 +2664,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 165,
+  "number": 114,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2616,7 +2688,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 166,
+  "number": 115,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2640,7 +2712,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 167,
+  "number": 116,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2664,7 +2736,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 168,
+  "number": 117,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2688,7 +2760,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 169,
+  "number": 118,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2712,7 +2784,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 170,
+  "number": 119,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2736,7 +2808,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 171,
+  "number": 120,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2760,7 +2832,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 172,
+  "number": 121,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2770,6 +2842,36 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "backups": [],
   "fallbackUrls": []
+ },
+ {
+  "id": "foody_tv",
+  "name": "ערוץ פודי Foody HD",
+  "title": "ערוץ פודי אוכל ובישול ישראלי (Foody HD)",
+  "category": "ערוצי אוכל (Food Channels)",
+  "categoryEn": "food",
+  "kind": "tv",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8",
+  "backups": [
+   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/32154/index.m3u8"
+  ],
+  "fallbackUrls": [
+   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/32154/index.m3u8"
+  ],
+  "logo": "assets/logos/foody_tv.png",
+  "badge": "HD",
+  "desc": "ערוץ פודי (Foody) – מיטב השפים, המתכונים ותוכניות הבישול והאפייה מישראל",
+  "lang": "he",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "number": 122,
+  "webOk": false,
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "שידור ישראלי חי מאומת",
+   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
+  }
  },
  {
   "id": "keshet_food",
@@ -2783,7 +2885,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "ערוץ האוכל והבישול של קשת ו-FreeTV 24/7 – מתכונים, שפים מובילים ומאסטר שף",
   "logo": "assets/logos/keshet_food.png",
-  "number": 175,
+  "number": 123,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -2814,7 +2916,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ הקולינריה והשפים הבינלאומי Bon Appétit בשידור חי 24/7",
   "logo": "assets/logos/bon_appetit_hd.png",
-  "number": 176,
+  "number": 124,
   "src": {
    "by": "bonappetit-samsung.amagi.tv",
    "kind": "restream",
@@ -2837,7 +2939,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ האוכל הבינלאומי המוביל Gusto TV – מתכונים, בישול עולמי, אפייה ואירוח ב-FHD",
   "logo": "assets/logos/gusto_tv_hd.png",
-  "number": 177,
+  "number": 125,
   "src": {
    "by": "e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com",
    "kind": "restream",
@@ -2862,7 +2964,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ Food Network הבינלאומי – תחרויות בישול, קונדיטוריה ומסעדות",
   "logo": "assets/logos/food_network_eu.png",
-  "number": 179,
+  "number": 126,
   "src": {
    "by": "streaming.aurora.enhanced.live",
    "kind": "restream",
@@ -2887,7 +2989,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ השפים, הקונדיטוריה והגסטרונומיה הצרפתית והעולמית TV5MONDE Chefs",
   "logo": "assets/logos/tv5monde_chefs_hd.png",
-  "number": 180,
+  "number": 127,
   "src": {
    "by": "tvf-tv5ch.otteravision.com",
    "kind": "restream",
@@ -2910,7 +3012,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ הבישול Cooking Panda – מתכונים יצירתיים, מנות מהירות וטיפים למטבח 24/7",
   "logo": "assets/logos/cooking_panda_hd.png",
-  "number": 181,
+  "number": 128,
   "src": {
    "by": "stream-us-east-1.getpublica.com",
    "kind": "restream",
@@ -2939,7 +3041,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "סריקת ערוצים מאומתת",
    "web": "✅"
   },
-  "number": 183,
+  "number": 129,
   "countryHe": "ישראל",
   "fallbackUrls": [],
   "backups": []
@@ -2964,7 +3066,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "שידור רשמי Sky",
    "web": "✅"
   },
-  "number": 184,
+  "number": 130,
   "fallbackUrls": [],
   "backups": []
  },
@@ -2988,7 +3090,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "שידור רשמי Sky",
    "web": "✅"
   },
-  "number": 185,
+  "number": 131,
   "fallbackUrls": [
    "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8"
   ],
@@ -3019,7 +3121,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "שידור רשמי Sky",
    "web": "✅"
   },
-  "number": 186,
+  "number": 132,
   "fallbackUrls": [],
   "backups": []
  },
@@ -3043,7 +3145,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "שידור רשמי Sky",
    "web": "✅"
   },
-  "number": 187,
+  "number": 133,
   "fallbackUrls": [],
   "backups": []
  },
@@ -3057,7 +3159,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/dw_english.png",
   "badge": "FHD",
   "desc": "רשת השידור הגרמנית הבינלאומית באנגלית - סיקור עולמי אובייקטיבי",
-  "number": 188,
+  "number": 134,
   "lang": "en",
   "src": {
    "by": "DW – Akamai (רשמי)",
@@ -3079,7 +3181,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/bfmtv.png",
   "badge": "FHD",
   "desc": "רשת החדשות המובילה בצרפת",
-  "number": 189,
+  "number": 135,
   "lang": "fr",
   "iptv": "BFMTV.fr",
   "src": {
@@ -3102,7 +3204,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/bfm_tech.png",
   "badge": "FHD",
   "desc": "ערוץ טכנולוגיה, גאדג'טים, AI והיי-טק",
-  "number": 190,
+  "number": 136,
   "lang": "fr",
   "iptv": "BFMTechCo.fr",
   "src": {
@@ -3128,7 +3230,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ החדשות הבינלאומי BBC News בשידור חי FHD מלונדון 24/7",
   "logo": "assets/logos/bbc_news_hd.png",
-  "number": 192,
+  "number": 137,
   "src": {
    "by": "vs-hls-push-ww-live.akamaized.net",
    "kind": "restream",
@@ -3153,7 +3255,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ החדשות העולמי CNN International בשידור חי 24/7",
   "logo": "assets/logos/cnn_intl_hd.png",
-  "number": 193,
+  "number": 138,
   "src": {
    "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
    "kind": "fast",
@@ -3180,7 +3282,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "שידורי חדשות מתפרצות ואירועים חיים מארה״ב ומהעולם מבית FOX",
   "logo": "assets/logos/fox_livenow_hd.png",
-  "number": 195,
+  "number": 139,
   "src": {
    "by": "cdn-uw2-prod.tsv2.amagi.tv",
    "kind": "restream",
@@ -3205,7 +3307,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ החדשות האמריקאי CBS News 24/7 בשידור חי מניו יורק",
   "logo": "assets/logos/cbs_news_hd.png",
-  "number": 196,
+  "number": 140,
   "src": {
    "by": "cbsn-us.cbsnstream.cbsnews.com",
    "kind": "restream",
@@ -3231,7 +3333,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ הכלכלה, שוק ההון והחדשות העולמי Bloomberg TV+",
   "logo": "assets/logos/bloomberg_tv_hd.png",
-  "number": 197,
+  "number": 141,
   "src": {
    "by": "www.bloomberg.com",
    "kind": "restream",
@@ -3257,7 +3359,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ החדשות והאקטואליה האמריקאי Newsmax TV בשידור חי 24/7",
   "logo": "assets/logos/newsmax_hd.png",
-  "number": 199,
+  "number": 142,
   "src": {
    "by": "amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv",
    "kind": "restream",
@@ -3280,7 +3382,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ החדשות הבינלאומי בשפה האנגלית TRT World",
   "logo": "assets/logos/trt_world_hd.png",
-  "number": 200,
+  "number": 143,
   "src": {
    "by": "tv-trtworld.medya.trt.com.tr",
    "kind": "restream",
@@ -3306,7 +3408,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "kind": "tv",
   "desc": "ערוץ החדשות הבינלאומי בשפה האנגלית CGTN News",
   "logo": "assets/logos/cgtn_news_hd.png",
-  "number": 201,
+  "number": 144,
   "src": {
    "by": "english-livetx.cgtn.com",
    "kind": "restream",
@@ -3332,7 +3434,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 206,
+  "number": 145,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -3355,7 +3457,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "האולפן של רדיוס 100FM בשידור וידאו חי מהאולפן",
   "lang": "he",
   "country": "IL",
-  "number": 207,
+  "number": 146,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -3386,7 +3488,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "שידור רשמי Sky",
    "web": "✅ מתנגן בכל הפלטפורמות"
   },
-  "number": 208,
+  "number": 147,
   "backups": [],
   "fallbackUrls": []
  },
@@ -3400,7 +3502,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/hidabroot.png",
   "badge": "HD",
   "desc": "ערוץ הידברות (אפיק 97) – הרצאות, שיעורי תורה, תוכניות משפחה, מדע ויהדות",
-  "number": 213,
+  "number": 148,
   "lang": "he",
   "iptv": "Hidabroot.il",
   "src": {
@@ -3430,7 +3532,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "desc": "ערוץ קבלה לעם (אפיק 66) – שיעורים יומיים, תוכניות העשרה, חברה ורוחניות בעברית",
   "logo": "assets/logos/kabbalah.png",
-  "number": 214,
+  "number": 149,
   "src": {
    "by": "edge1.il.kab.tv",
    "kind": "restream",
@@ -3460,7 +3562,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ קבלה לעם (ערוץ 66) בצרפתית בשידור חי מישראל",
   "isIsraeli": true,
   "kind": "tv",
-  "number": 215,
+  "number": 150,
   "src": {
    "by": "edge1.il.kab.tv",
    "kind": "restream",
@@ -3482,7 +3584,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ קבלה לעם (ערוץ 66) בגרמנית בשידור חי מישראל",
   "isIsraeli": true,
   "kind": "tv",
-  "number": 216,
+  "number": 151,
   "src": {
    "by": "edge1.il.kab.tv",
    "kind": "restream",
@@ -3504,7 +3606,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ קבלה לעם (ערוץ 66) באיטלקית בשידור חי מישראל",
   "isIsraeli": true,
   "kind": "tv",
-  "number": 217,
+  "number": 152,
   "src": {
    "by": "edge1.il.kab.tv",
    "kind": "restream",
@@ -3526,7 +3628,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ הטלוויזיה והרדיו היהודי-ישראלי Radio Jai TV בשידור חי",
   "isIsraeli": true,
   "kind": "tv",
-  "number": 218,
+  "number": 153,
   "src": {
    "by": "vivo.solumedia.com",
    "kind": "restream",
@@ -3548,7 +3650,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הלכה יומית ודף יומי",
   "lang": "music",
   "logo": "assets/logos/breslev_halachot.png",
-  "number": 219,
+  "number": 154,
   "src": {
    "by": "רדיו ברסלב – שרת התחנה",
    "kind": "official",
@@ -3573,7 +3675,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "קריאה בספרי ברסלב",
   "lang": "music",
   "logo": "assets/logos/breslev_books.png",
-  "number": 220,
+  "number": 155,
   "src": {
    "by": "רדיו ברסלב – שרת התחנה",
    "kind": "official",
@@ -3598,7 +3700,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שיעורים קצרים",
   "lang": "music",
   "logo": "assets/logos/breslev_shorts.png",
-  "number": 221,
+  "number": 156,
   "src": {
    "by": "רדיו ברסלב – שרת התחנה",
    "kind": "official",
@@ -3623,7 +3725,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שיעורים ונגינה חסידית",
   "lang": "music",
   "logo": "assets/logos/breslev_torah.png",
-  "number": 222,
+  "number": 157,
   "src": {
    "by": "רדיו ברסלב – שרת התחנה",
    "kind": "official",
@@ -3648,7 +3750,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רשת החדשות והאקטואליה של תאגיד השידור",
   "lang": "music",
   "logo": "assets/logos/kan_bet.png",
-  "number": 223,
+  "number": 158,
   "src": {
    "by": "Triton StreamTheWorld – מפיץ הרדיו של כאן",
    "kind": "official",
@@ -3681,7 +3783,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רק מוזיקה ישראלית - מכל התקופות",
   "lang": "music",
   "logo": "assets/logos/kan_gimel.png",
-  "number": 224,
+  "number": 159,
   "src": {
    "by": "Triton StreamTheWorld – מפיץ הרדיו של כאן",
    "kind": "official",
@@ -3710,7 +3812,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רוק, אינדי, ג'אז ומוזיקה איכותית מהעולם",
   "lang": "music",
   "logo": "assets/logos/kan_88.png",
-  "number": 225,
+  "number": 160,
   "src": {
    "by": "Triton StreamTheWorld – מפיץ הרדיו של כאן",
    "kind": "official",
@@ -3739,7 +3841,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "תרבות, ספרות, הגות ושיחות",
   "lang": "music",
   "logo": "assets/logos/kan_tarbut.png",
-  "number": 226,
+  "number": 161,
   "src": {
    "by": "Triton StreamTheWorld – מפיץ הרדיו של כאן",
    "kind": "official",
@@ -3768,7 +3870,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "יהדות, מסורת, פיוט וחזנות",
   "lang": "music",
   "logo": "assets/logos/kan_moreshet.png",
-  "number": 227,
+  "number": 162,
   "src": {
    "by": "Triton StreamTheWorld – מפיץ הרדיו של כאן",
    "kind": "official",
@@ -3797,7 +3899,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו העלייה - שידורים בשפות רבות",
   "lang": "music",
   "logo": "assets/logos/kan_reka.png",
-  "number": 228,
+  "number": 163,
   "src": {
    "by": "Triton StreamTheWorld – מפיץ הרדיו של כאן",
    "kind": "official",
@@ -3828,7 +3930,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה קלאסית, אופרה וג'אז",
   "lang": "music",
   "logo": "assets/logos/kan_kol_hamusica.png",
-  "number": 229,
+  "number": 164,
   "src": {
    "by": "Triton StreamTheWorld – מפיץ הרדיו של כאן",
    "kind": "official",
@@ -3855,7 +3957,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/galgalatz_live.png",
   "badge": "LIVE",
   "desc": "תחנת הרדיו והמוזיקה הפופולרית בישראל בשידור חי",
-  "number": 230,
+  "number": 165,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -3880,7 +3982,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/glz_live.png",
   "badge": "LIVE",
   "desc": "חדשות, אקטואליה ושיח ציבורי 24/7",
-  "number": 231,
+  "number": 166,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -3905,7 +4007,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/galgalatz_hits_live.png",
   "badge": "LIVE",
   "desc": "ערוץ הלהיטים של גלגלצ - הלהיטים הגדולים ביותר בישראל ובעולם ברצף",
-  "number": 232,
+  "number": 167,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -3932,7 +4034,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "התחנה המובילה בישראל - להיטים ותוכניות אישיות",
   "lang": "music",
   "logo": "assets/logos/eco99fm.png",
-  "number": 233,
+  "number": 168,
   "src": {
    "by": "eco99fm – Mediacast (רשמי)",
    "kind": "official",
@@ -3955,7 +4057,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/radio_103fm.png",
   "badge": "LIVE",
   "desc": "שידורי רדיו חיים של 103FM",
-  "number": 234,
+  "number": 169,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -3980,7 +4082,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/radios_100fm.png",
   "badge": "LIVE",
   "desc": "תחנת הרדיו המובילה בישראל למוזיקה בינלאומית, להיטים עכשוויים ותוכניות מובילות",
-  "number": 235,
+  "number": 170,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -4007,7 +4109,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו לב המדינה - השרון והמרכז",
   "lang": "music",
   "logo": "assets/logos/lev_hamedina.png",
-  "number": 236,
+  "number": 171,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -4032,7 +4134,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו תל אביב - מוזיקה, שיח ואקטואליה",
   "lang": "music",
   "logo": "assets/logos/radio_102fm.png",
-  "number": 237,
+  "number": 172,
   "src": {
    "by": "102FM – LiveCDN (רשמי)",
    "kind": "official",
@@ -4057,7 +4159,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הרדיו האזורי של חיפה והקריות",
   "lang": "music",
   "logo": "assets/logos/radio_haifa.png",
-  "number": 238,
+  "number": 173,
   "src": {
    "by": "רדיו חיפה – LiveCDN (רשמי)",
    "kind": "official",
@@ -4082,7 +4184,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הרדיו האזורי של ירושלים",
   "lang": "music",
   "logo": "assets/logos/radio_101fm.png",
-  "number": 239,
+  "number": 174,
   "src": {
    "by": "StreamGates – ה-CDN של התחנה",
    "kind": "official",
@@ -4107,7 +4209,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו אמצע הדרך - מוזיקה ישראלית",
   "lang": "music",
   "logo": "assets/logos/radio_90fm.png",
-  "number": 240,
+  "number": 175,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -4130,7 +4232,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/radio_darom_live.png",
   "badge": "LIVE",
   "desc": "התחנה המובילה בדרום - מוזיקה ישראלית, ים תיכונית, אקטואליה וחדשות",
-  "number": 241,
+  "number": 176,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -4157,7 +4259,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו דרום - הרדיו של הנגב",
   "lang": "music",
   "logo": "assets/logos/radio_darom_97.png",
-  "number": 242,
+  "number": 177,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -4182,7 +4284,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הרדיו האזורי של הצפון",
   "lang": "music",
   "logo": "assets/logos/radio_1045fm.png",
-  "number": 243,
+  "number": 178,
   "src": {
    "by": "StreamGates – ה-CDN של התחנה",
    "kind": "official",
@@ -4211,7 +4313,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הרדיו של הצפון והעמקים",
   "lang": "music",
   "logo": "assets/logos/kol_rega.png",
-  "number": 244,
+  "number": 179,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -4236,7 +4338,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הרדיו של אילת והערבה",
   "lang": "music",
   "logo": "assets/logos/radio_eilat.png",
-  "number": 245,
+  "number": 180,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -4261,7 +4363,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו גלי ישראל - אקטואליה, שיח ומוזיקה",
   "lang": "music",
   "logo": "assets/logos/galei_israel.png",
-  "number": 246,
+  "number": 181,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -4290,7 +4392,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו קול חי - אקטואליה ותוכן יהודי",
   "lang": "music",
   "logo": "assets/logos/kol_chai.png",
-  "number": 247,
+  "number": 182,
   "src": {
    "by": "קול חי – שרת התחנה",
    "kind": "official",
@@ -4315,7 +4417,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה יהודית וחסידית ברצף",
   "lang": "music",
   "logo": "assets/logos/kol_chai_music.png",
-  "number": 248,
+  "number": 183,
   "src": {
    "by": "קול חי – שרת התחנה",
    "kind": "official",
@@ -4342,7 +4444,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/kol_barama_live.png",
   "badge": "LIVE",
   "desc": "שידורי רדיו קול ברמה",
-  "number": 249,
+  "number": 184,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -4371,7 +4473,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/kol_barama_music_live.png",
   "badge": "LIVE",
   "desc": "ערוץ המוזיקה של קול ברמה - 24 שעות של שירים חסידיים, מזרחיים ויהודיים",
-  "number": 250,
+  "number": 185,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -4396,7 +4498,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/radio_2000_live.png",
   "badge": "LIVE",
   "desc": "ערוץ רדיו ליהדות, מורשת ישראל, שיעורים ומוזיקה יהודית וחסידית",
-  "number": 251,
+  "number": 186,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -4423,7 +4525,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שיעורים, ניגונים ומוזיקה חסידית",
   "lang": "music",
   "logo": "assets/logos/radio_breslev.png",
-  "number": 252,
+  "number": 187,
   "src": {
    "by": "רדיו ברסלב – שרת התחנה",
    "kind": "official",
@@ -4448,7 +4550,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הלהיטים הגדולים של המוזיקה המזרחית",
   "lang": "music",
   "logo": "assets/logos/mizrahit_fm.png",
-  "number": 253,
+  "number": 188,
   "src": {
    "by": "rs.mizrahit.fm",
    "kind": "restream",
@@ -4473,7 +4575,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה מזרחית ים תיכונית 24/7",
   "lang": "music",
   "logo": "assets/logos/noshmim_mizrahit.png",
-  "number": 254,
+  "number": 189,
   "src": {
    "by": "www.rs.mizrahit.fm",
    "kind": "restream",
@@ -4500,7 +4602,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "music",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 255,
+  "number": 190,
   "src": {
    "by": "streaming.radio.co",
    "kind": "restream",
@@ -4521,7 +4623,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/kz_radio_live.png",
   "badge": "LIVE",
   "desc": "תחנת הרדיו העצמאית המובילה למוזיקה אלטרנטיבית, אינדי ויצירה ישראלית",
-  "number": 256,
+  "number": 191,
   "lang": "music",
   "kind": "radio",
   "src": {
@@ -4548,7 +4650,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הרדיו של ספורט 5 – שידורי משחקים, פרשנות ושיחות ספורט",
   "lang": "music",
   "logo": "assets/logos/radio_sport5.png",
-  "number": 257,
+  "number": 192,
   "src": {
    "by": "ספורט 5 – השידור הרשמי של RGE (Akamai)",
    "kind": "official",
@@ -4573,7 +4675,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו אזורי 99.5FM",
   "lang": "music",
   "logo": "assets/logos/radio_995.png",
-  "number": 258,
+  "number": 193,
   "src": {
    "by": "99.5FM – LiveCDN (רשמי)",
    "kind": "official",
@@ -4598,7 +4700,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה ישראלית ברצף",
   "lang": "music",
   "logo": "assets/logos/israeli_voice.png",
-  "number": 260,
+  "number": 194,
   "src": {
    "by": "icecast.live",
    "kind": "restream",
@@ -4623,7 +4725,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "תחנה ישראלית – מוזיקה עכשווית",
   "lang": "music",
   "logo": "assets/logos/timbr_radio.png",
-  "number": 262,
+  "number": 195,
   "src": {
    "by": "radio.betteradio.live",
    "kind": "restream",
@@ -4648,7 +4750,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "דאנס ומוזיקה אלקטרונית – תחנה ישראלית",
   "lang": "music",
   "logo": "assets/logos/up2dance.png",
-  "number": 263,
+  "number": 196,
   "src": {
    "by": "icecast.live",
    "kind": "restream",
@@ -4673,7 +4775,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה ישראלית ובינלאומית",
   "lang": "music",
   "logo": "assets/logos/ystream.png",
-  "number": 264,
+  "number": 197,
   "src": {
    "by": "ystream.live",
    "kind": "restream",
@@ -4698,7 +4800,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "בלוז ורוק קלאסי – תחנה ישראלית",
   "lang": "music",
   "logo": "assets/logos/joint_blues.png",
-  "number": 265,
+  "number": 198,
   "src": {
    "by": "jointil.com",
    "kind": "restream",
@@ -4723,7 +4825,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "טראנס ואלקטרוני – תחנה ישראלית",
   "lang": "music",
   "logo": "assets/logos/joint_beat.png",
-  "number": 266,
+  "number": 199,
   "src": {
    "by": "jointil.com",
    "kind": "restream",
@@ -4748,7 +4850,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רגאיי ודאב – תחנה ישראלית",
   "lang": "music",
   "logo": "assets/logos/joint_reggae.png",
-  "number": 267,
+  "number": 200,
   "src": {
    "by": "jointil.com",
    "kind": "restream",
@@ -4773,7 +4875,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטים מכל העשורים",
   "lang": "music",
   "logo": "assets/logos/glglz_decades.png",
-  "number": 268,
+  "number": 201,
   "src": {
    "by": "גלי צה\"ל / גלגלצ – CDN רשמי (Bynet)",
    "kind": "official",
@@ -4798,7 +4900,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה רגועה לסוף השבוע",
   "lang": "music",
   "logo": "assets/logos/glglz_weekend.png",
-  "number": 269,
+  "number": 202,
   "src": {
    "by": "גלי צה\"ל / גלגלצ – CDN רשמי (Bynet)",
    "kind": "official",
@@ -4823,7 +4925,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ הרוק של גלגלצ",
   "lang": "music",
   "logo": "assets/logos/glglz_rock.png",
-  "number": 270,
+  "number": 203,
   "src": {
    "by": "גלי צה\"ל / גלגלצ – CDN רשמי (Bynet)",
    "kind": "official",
@@ -4848,7 +4950,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "תחנת רדיו ישראלית",
   "lang": "music",
   "logo": "assets/logos/star33.png",
-  "number": 271,
+  "number": 204,
   "src": {
    "by": "online.star33radio.com",
    "kind": "restream",
@@ -4873,7 +4975,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו קול הצפון",
   "lang": "music",
   "logo": "assets/logos/kol_hatzafon.png",
-  "number": 276,
+  "number": 205,
   "src": {
    "by": "eCast – שרת התחנה",
    "kind": "official",
@@ -4898,7 +5000,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה קלאסית",
   "lang": "music",
   "logo": "assets/logos/radio_cs.png",
-  "number": 277,
+  "number": 206,
   "src": {
    "by": "n0a.radiojar.com",
    "kind": "restream",
@@ -4923,7 +5025,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שירי אהבה רומנטיים",
   "lang": "music",
   "logo": "assets/logos/radio_love_romantic.png",
-  "number": 278,
+  "number": 207,
   "src": {
    "by": "liveradio.co.il",
    "kind": "official",
@@ -4948,7 +5050,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "נותנים למוזיקה לדבר",
   "lang": "music",
   "logo": "assets/logos/radio_hatahana.png",
-  "number": 279,
+  "number": 208,
   "src": {
    "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
    "kind": "official",
@@ -4973,7 +5075,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו מקומי מנהריה",
   "lang": "music",
   "logo": "assets/logos/radio_nahariya.png",
-  "number": 280,
+  "number": 209,
   "src": {
    "by": "רדיו נהריה – שרת התחנה",
    "kind": "official",
@@ -4998,7 +5100,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רוק, אינדי והיפ הופ ישראלי",
   "lang": "music",
   "logo": "assets/logos/radio_sahar.png",
-  "number": 281,
+  "number": 210,
   "src": {
    "by": "eCast – שרת התחנה",
    "kind": "official",
@@ -5023,7 +5125,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שירים מזרחיים עצובים ברצף",
   "lang": "music",
   "logo": "assets/logos/radio_diki.png",
-  "number": 282,
+  "number": 211,
   "src": {
    "by": "רדיו שירי דיכאון – השרת של התחנה",
    "kind": "official",
@@ -5048,7 +5150,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "קיי-פופ קוריאני",
   "lang": "music",
   "logo": "assets/logos/radios_kpop.png",
-  "number": 283,
+  "number": 212,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5073,7 +5175,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "האמנים הגדולים בכל הזמנים",
   "lang": "music",
   "logo": "assets/logos/radios_legends.png",
-  "number": 284,
+  "number": 213,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5102,7 +5204,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שירי אהבה ברצף",
   "lang": "music",
   "logo": "assets/logos/radios_love.png",
-  "number": 285,
+  "number": 214,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5131,7 +5233,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי הזהב של שנות ה-50 וה-60",
   "lang": "music",
   "logo": "assets/logos/radios_oldies.png",
-  "number": 286,
+  "number": 215,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5156,7 +5258,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה קצבית לאימון ולספורט",
   "lang": "music",
   "logo": "assets/logos/radios_workout.png",
-  "number": 287,
+  "number": 216,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5181,7 +5283,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שירי אירוויזיון",
   "lang": "music",
   "logo": "assets/logos/radios_eurovision.png",
-  "number": 288,
+  "number": 217,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5210,7 +5312,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "בלוז",
   "lang": "music",
   "logo": "assets/logos/radios_blues.png",
-  "number": 289,
+  "number": 218,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5239,7 +5341,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "בריטפופ",
   "lang": "music",
   "logo": "assets/logos/radios_britpop.png",
-  "number": 290,
+  "number": 219,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5268,7 +5370,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ג'אז",
   "lang": "music",
   "logo": "assets/logos/radios_jazz.png",
-  "number": 291,
+  "number": 220,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5293,7 +5395,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה למשחקים",
   "lang": "music",
   "logo": "assets/logos/radios_gamer.png",
-  "number": 292,
+  "number": 221,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5318,7 +5420,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "40 הלהיטים הגדולים עכשיו",
   "lang": "music",
   "logo": "assets/logos/radios_top40.png",
-  "number": 293,
+  "number": 222,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5343,7 +5445,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הלהיטים של טיקטוק",
   "lang": "music",
   "logo": "assets/logos/radios_tiktok.png",
-  "number": 294,
+  "number": 223,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5368,7 +5470,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה יהודית וחסידית",
   "lang": "music",
   "logo": "assets/logos/radios_yehudi.png",
-  "number": 295,
+  "number": 224,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5397,7 +5499,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "הלהיטים הגדולים ברצף",
   "lang": "music",
   "logo": "assets/logos/radios_hits.png",
-  "number": 296,
+  "number": 225,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5426,7 +5528,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה לטינית",
   "lang": "music",
   "logo": "assets/logos/radios_latin.png",
-  "number": 297,
+  "number": 226,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5455,7 +5557,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקת עולם",
   "lang": "music",
   "logo": "assets/logos/radios_world.png",
-  "number": 298,
+  "number": 227,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5484,7 +5586,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה מזרחית ים תיכונית ברצף",
   "lang": "music",
   "logo": "assets/logos/radios_mizrahit.png",
-  "number": 299,
+  "number": 228,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5509,7 +5611,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "סטנדאפ וקומדיה ברצף",
   "lang": "music",
   "logo": "assets/logos/radios_standup.png",
-  "number": 300,
+  "number": 229,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5534,7 +5636,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי פופ צעירים",
   "lang": "music",
   "logo": "assets/logos/radios_selfie.png",
-  "number": 301,
+  "number": 230,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5563,7 +5665,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "פסקולים ומוזיקה מהסרטים",
   "lang": "music",
   "logo": "assets/logos/radios_movies.png",
-  "number": 302,
+  "number": 231,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5588,7 +5690,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה רגועה ואלקטרונית",
   "lang": "music",
   "logo": "assets/logos/radios_chillout.png",
-  "number": 303,
+  "number": 232,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5617,7 +5719,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "גרסאות כיסוי",
   "lang": "music",
   "logo": "assets/logos/radios_covers.png",
-  "number": 304,
+  "number": 233,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5646,7 +5748,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "קאנטרי אמריקאי",
   "lang": "music",
   "logo": "assets/logos/radios_country.png",
-  "number": 305,
+  "number": 234,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5675,7 +5777,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקת מועדונים ודאנס",
   "lang": "music",
   "logo": "assets/logos/radios_club.png",
-  "number": 306,
+  "number": 235,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5700,7 +5802,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה קלאסית",
   "lang": "music",
   "logo": "assets/logos/radios_classic.png",
-  "number": 307,
+  "number": 236,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5729,7 +5831,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה רגועה",
   "lang": "music",
   "logo": "assets/logos/radios_relax.png",
-  "number": 308,
+  "number": 237,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5754,7 +5856,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רוק",
   "lang": "music",
   "logo": "assets/logos/radios_rock.png",
-  "number": 309,
+  "number": 238,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5783,7 +5885,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רוק קלאסי",
   "lang": "music",
   "logo": "assets/logos/radios_classic_rock.png",
-  "number": 310,
+  "number": 239,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5812,7 +5914,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי רטרו",
   "lang": "music",
   "logo": "assets/logos/radios_retro.png",
-  "number": 311,
+  "number": 240,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5837,7 +5939,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי שנות ה-80",
   "lang": "music",
   "logo": "assets/logos/radios_80s.png",
-  "number": 312,
+  "number": 241,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5862,7 +5964,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי שנות ה-90",
   "lang": "music",
   "logo": "assets/logos/radios_90s.png",
-  "number": 313,
+  "number": 242,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -5887,7 +5989,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי נוסטלגיה ישראליים ולועזיים",
   "lang": "music",
   "logo": "assets/logos/radios_nostalgia.png",
-  "number": 314,
+  "number": 243,
   "src": {
    "by": "StreamGates – ה-CDN של התחנה",
    "kind": "official",
@@ -5912,7 +6014,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רק מוזיקה, בלי דיבורים",
   "lang": "music",
   "logo": "assets/logos/rak_musica.png",
-  "number": 315,
+  "number": 244,
   "src": {
    "by": "play.radioking.io",
    "kind": "restream",
@@ -5944,7 +6046,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "סריקת ערוצים מאומתת",
    "web": "✅"
   },
-  "number": 316,
+  "number": 245,
   "kind": "radio",
   "countryHe": "ישראל",
   "backups": [],
@@ -5969,7 +6071,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "סריקת ערוצים מאומתת",
    "web": "✅"
   },
-  "number": 317,
+  "number": 246,
   "kind": "radio",
   "countryHe": "ישראל",
   "backups": [],
@@ -5986,7 +6088,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/radio_qualita.png",
   "badge": "LIVE",
   "desc": "רדיו אינטרנט ישראלי בצרפתית מבית Qualita, עם חדשות ותוכניות לעולים",
-  "number": 318,
+  "number": 247,
   "lang": "fr",
   "country": "IL",
   "src": {
@@ -6011,7 +6113,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/radio_plus_il.png",
   "badge": "LIVE",
   "desc": "רדיו ישראלי המשדר מוזיקה ותוכניות ברצף",
-  "number": 319,
+  "number": 248,
   "lang": "he",
   "country": "IL",
   "src": {
@@ -6039,7 +6141,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "IL",
   "countryHe": "ישראל",
   "logo": "assets/logos/jewish_music_stream_live.png",
-  "number": 320,
+  "number": 249,
   "src": {
    "by": "stream.jewishmusicstream.com",
    "kind": "restream",
@@ -6064,7 +6166,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה ישראלית – שירי שלמה ארצי 24/7",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 321,
+  "number": 250,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6090,7 +6192,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מיטב המוזיקה הישראלית מכל הזמנים",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 322,
+  "number": 251,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6116,7 +6218,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שירים שמחים וחפלה ים תיכונית ללא הפסקה",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 323,
+  "number": 252,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6142,7 +6244,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטים ים תיכוניים חמים מבית 91FM ו-100FM",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 324,
+  "number": 253,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6168,7 +6270,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "קלאסיקות נוסטלגיות אהובות",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 325,
+  "number": 254,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6194,7 +6296,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ הפודקאסטים והתוכן עושים היסטוריה עם רן לוי",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 326,
+  "number": 255,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6220,7 +6322,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי שנות ה-70 הגדולים",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 327,
+  "number": 256,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6246,7 +6348,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי שנות ה-2000 ללא הפסקה",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 328,
+  "number": 257,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6272,7 +6374,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקת טראנס ואלקטרוני 24/7",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 329,
+  "number": 258,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6298,7 +6400,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי דאנס ומסיבות",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 330,
+  "number": 259,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6324,7 +6426,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "היפ הופ, ראפ ו-R&B",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 331,
+  "number": 260,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6350,7 +6452,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "דיפ האוס ואלקטרוני רגוע",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 332,
+  "number": 261,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6376,7 +6478,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "סטים חיים של מיטב התקליטנים",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 333,
+  "number": 262,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6402,7 +6504,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "להיטי קריוקי לשירה משותפת",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 334,
+  "number": 263,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6428,7 +6530,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקת בית קפה נעימה ורגועה",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 335,
+  "number": 264,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6454,7 +6556,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה מעולה לנסיעה בדרכים",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 336,
+  "number": 265,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6480,7 +6582,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רק שירים שהגיעו למקום הראשון במצעדים",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 337,
+  "number": 266,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6506,7 +6608,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ביצועים חיים והופעות בלתי נשכחות",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 338,
+  "number": 267,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6532,7 +6634,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מוזיקה יוונית אותנטית ולהיטים מיוון",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 339,
+  "number": 268,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6558,7 +6660,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "קלאסיקות ולהיטים מאיטליה",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 340,
+  "number": 269,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6584,7 +6686,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שאנסונים ולהיטים בצרפתית",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 341,
+  "number": 270,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6610,7 +6712,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "סטים ומיקסים של DJ תומר מייזנר",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 342,
+  "number": 271,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6636,7 +6738,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ערוץ ה-VIP הדיגיטלי של רדיוס 100FM",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 343,
+  "number": 272,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6662,7 +6764,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו קהילתי מיוחד בשיתוף המרכז הרפואי בית לוינשטיין",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 344,
+  "number": 273,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6688,7 +6790,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ספיישלים ופלייליסטים נבחרים מהתקליטייה של 100FM",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 345,
+  "number": 274,
   "src": {
    "by": "StreamGates – ערוצי רדיוס 100FM",
    "kind": "official",
@@ -6712,7 +6814,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "מבזק השעה של חדשות 12 ברדיוס 100FM",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 346,
+  "number": 275,
   "src": {
    "by": "ff_engine.streamgates.net",
    "kind": "restream",
@@ -6734,7 +6836,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "רדיו הילדים של כאן חינוכית – שירים, סיפורים והסכתים לילדים",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 347,
+  "number": 276,
   "src": {
    "by": "כאן – תאגיד השידור (CDN רשמי)",
    "kind": "official",
@@ -6756,7 +6858,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "ניגוני חב\"ד ומוזיקה יהודית שמחה 24 שעות ביממה",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 348,
+  "number": 277,
   "src": {
    "by": "stream.radio.co",
    "kind": "restream",
@@ -6778,7 +6880,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "שיעורי תורה, חסידות ותניא בשידור חי 24/6",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 349,
+  "number": 278,
   "src": {
    "by": "streams.radio.co",
    "kind": "restream",
@@ -6800,7 +6902,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "קול רדיו – מוזיקה יהודית וישראלית מהארץ ומהעולם",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 350,
+  "number": 279,
   "src": {
    "by": "uksoutha.streaming.broadcast.radio",
    "kind": "restream",
@@ -6824,7 +6926,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "desc": "תחנת מוזיקה אלקטרונית וישראלית עצמאית בשידור חי",
   "isIsraeli": true,
   "kind": "radio",
-  "number": 351,
+  "number": 280,
   "src": {
    "by": "c44.radioboss.fm",
    "kind": "restream",
@@ -6855,7 +6957,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "סריקת ערוצי ילדים",
    "web": "✅"
   },
-  "number": 352,
+  "number": 281,
   "backups": [],
   "fallbackUrls": []
  },
@@ -6878,7 +6980,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "סריקת ערוצי ילדים",
    "web": "✅"
   },
-  "number": 353,
+  "number": 282,
   "backups": [],
   "fallbackUrls": []
  },
@@ -6901,7 +7003,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "סריקת ערוצי ילדים",
    "web": "✅"
   },
-  "number": 354,
+  "number": 283,
   "backups": [],
   "fallbackUrls": []
  },
@@ -6915,7 +7017,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/ducktv_plus_hd.png",
   "badge": "FHD",
   "desc": "ערוץ תוכניות העשרה והפעלות נוספות לגיל הרך מבית ducktv",
-  "number": 361,
+  "number": 284,
   "lang": "auto",
   "iptv": "ducktvPLUS.sk",
   "src": {
@@ -6938,7 +7040,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/lego_channel_hd.png",
   "badge": "FHD",
   "desc": "ערוץ סדרות וסרטי לגו נינג'גו, לגו חברים, הרפתקאות ובנייה",
-  "number": 362,
+  "number": 285,
   "lang": "en",
   "iptv": "LegoChannel.us",
   "src": {
@@ -6965,7 +7067,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "logo": "assets/logos/ducktv_hd.png",
   "badge": "FHD",
   "desc": "ערוץ הפעוטות וההתפתחות המוביל מבית yes ו-HOT - אנימציה עדינה וצבעים",
-  "number": 363,
+  "number": 286,
   "lang": "auto",
   "iptv": "ducktv.sk",
   "src": {
@@ -7009,7 +7111,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://bein-xtra-xumo.amagi.tv/playlist.m3u8",
    "https://aegis-cloudfront-1.tubi.video/651ee7d3-e75b-4748-be86-422d43ff24b6/playlist.m3u8"
   ],
-  "number": 364,
+  "number": 287,
   "src": {
    "by": "bein-xtra-bein.amagi.tv",
    "kind": "restream",
@@ -7038,7 +7140,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "fallbackUrls": [
    "https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8"
   ],
-  "number": 365,
+  "number": 288,
   "src": {
    "by": "d11k1mnrgfposz.cloudfront.net",
    "kind": "restream",
@@ -7069,7 +7171,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://jmp2.uk/plu-5d93b635b43dd1a399b39eee.m3u8",
    "https://amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8"
   ],
-  "number": 366,
+  "number": 289,
   "src": {
    "by": "amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv",
    "kind": "restream",
@@ -7094,7 +7196,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "externalUrl": "",
   "backups": [],
   "fallbackUrls": [],
-  "number": 367,
+  "number": 290,
   "src": {
    "by": "dai.google.com",
    "kind": "restream",
@@ -7133,7 +7235,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "host": "vodzong.mjunoon.tv",
    "web": "✅"
   },
-  "number": 368
+  "number": 291
  },
  {
   "id": "crunchyroll_anime",
@@ -7157,7 +7259,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 371
+  "number": 292
  },
  {
   "id": "pbs_kids_hd",
@@ -7181,7 +7283,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 372
+  "number": 293
  },
  {
   "id": "comedy_channel_freetv",
@@ -7205,7 +7307,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 373
+  "number": 294
  },
  {
   "id": "kabbalah_tv_direct",
@@ -7229,7 +7331,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 374
+  "number": 295
  },
  {
   "id": "formula1_hd",
@@ -7254,7 +7356,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 375
+  "number": 296
  },
  {
   "id": "motorvision_hd",
@@ -7278,7 +7380,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 376
+  "number": 297
  },
  {
   "id": "racer_international_hd",
@@ -7306,7 +7408,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 378
+  "number": 298
  },
  {
   "id": "powernation_hd",
@@ -7330,7 +7432,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 379
+  "number": 299
  },
  {
   "id": "sky_racing_hd",
@@ -7358,7 +7460,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 380
+  "number": 300
  },
  {
   "id": "ch16_immergo_il",
@@ -7383,7 +7485,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 381
+  "number": 301
  },
  {
   "id": "i24news_hebrew_hd",
@@ -7408,12 +7510,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "number": 382
+  "number": 302
  },
  {
   "id": "keshet_music_il",
   "name": "ערוץ מוזיקה ישראלית 24/7 HD",
-  "number": 387,
+  "number": 303,
   "category": "מוזיקה (Music TV)",
   "categoryEn": "music",
   "country": "IL",
@@ -7450,7 +7552,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "US",
   "countryHe": "ארה״ב",
   "webOk": true,
-  "number": 397,
+  "number": 304,
   "src": {
    "by": "ma.anixa.tv",
    "kind": "restream",
@@ -7463,7 +7565,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "hala_tv_hd",
   "name": "ערוץ הלא TV HD (Hala TV)",
   "title": "ערוץ הלא TV הישראלי – שידורי חדשות, תרבות ואירוח HD",
-  "number": 411,
+  "number": 305,
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
   "url": "https://stream.panet.com/edge/halaTV/playlist.m3u8",
@@ -7495,7 +7597,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_checkout",
   "name": "קופה ראשית FHD (VOD)",
   "title": "קופה ראשית – עונות מלאות לצפייה ישירה 1080p",
-  "number": 501,
+  "number": 306,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2248982/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -7596,7 +7698,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_hayehudim_baim",
   "name": "היהודים באים FHD (VOD)",
   "title": "היהודים באים – עונות מלאות לצפייה ישירה 1080p",
-  "number": 504,
+  "number": 307,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2g3g8n3j/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -7697,7 +7799,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_hamefakedet",
   "name": "המפקדת FHD (VOD)",
   "title": "המפקדת – עונות מלאות לצפייה ישירה 1080p",
-  "number": 505,
+  "number": 308,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7bm87dkj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -7796,7 +7898,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_bo_nechol",
   "name": "בואו לאכול איתי FHD (VOD)",
   "title": "בואו לאכול איתי – עונות מלאות לצפייה ישירה 1080p",
-  "number": 506,
+  "number": 309,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2214986/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -7897,7 +7999,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_cramel",
   "name": "כראמל FHD (VOD)",
   "title": "כראמל – עונות מלאות לצפייה ישירה 1080p",
-  "number": 507,
+  "number": 310,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1948788/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -7998,7 +8100,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_zehu_ze",
   "name": "זהו זה! FHD (VOD)",
   "title": "זהו זה! – עונות מלאות לצפייה ישירה 1080p",
-  "number": 508,
+  "number": 311,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2173358/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8097,7 +8199,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_rehearsals",
   "name": "חזרות FHD (VOD)",
   "title": "חזרות – עונות מלאות לצפייה ישירה 1080p",
-  "number": 509,
+  "number": 312,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_j54ll6qm/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8196,7 +8298,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "id": "vod_valley_of_tears",
   "name": "שעת נעילה FHD (VOD)",
   "title": "שעת נעילה – עונות מלאות לצפייה ישירה 1080p",
-  "number": 510,
+  "number": 313,
   "category": "סדרות לצפייה ישירה (VOD)",
   "categoryEn": "vod",
   "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2x78e9bg/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
@@ -8291,7 +8393,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://hlspackager.akamaized.net/live/DB/Israel9/HLS/Israel9.m3u8"
   ],
   "channelNumber": 9,
-  "number": 513,
+  "number": 314,
   "language": "Hebrew/Russian",
   "lang": "he,ru",
   "country": "IL",
@@ -8326,7 +8428,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8"
   ],
   "channelNumber": 331,
-  "number": 515,
+  "number": 315,
   "language": "Arabic",
   "lang": "ar",
   "country": "IL",
@@ -8362,7 +8464,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ru",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 527,
+  "number": 316,
   "src": {
    "by": "קבלה לעם – שרת רשמי",
    "kind": "official",
@@ -8386,7 +8488,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 528,
+  "number": 317,
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -8410,7 +8512,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 531,
+  "number": 318,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8434,7 +8536,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ru",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 533,
+  "number": 319,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8458,7 +8560,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ru",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 534,
+  "number": 320,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8482,7 +8584,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ru",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 535,
+  "number": 321,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8506,7 +8608,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 536,
+  "number": 322,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8531,7 +8633,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 538,
+  "number": 323,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8555,7 +8657,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 539,
+  "number": 324,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8579,7 +8681,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 540,
+  "number": 325,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8603,7 +8705,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 541,
+  "number": 326,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8611,78 +8713,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "kind": "restream",
    "host": "stream.ads.ottera.tv",
    "found": "שידור FAST רשמי Smurf TV",
-   "web": "✅"
-  }
- },
- {
-  "id": "nick_jr_pluto_hd",
-  "name": "Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)",
-  "title": "Nick Jr. Pluto TV HD",
-  "category": "ילדים מהעולם (Kids World)",
-  "categoryEn": "kids_world",
-  "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
-  "logo": "",
-  "badge": "720p",
-  "desc": "ערוץ Nick Jr. Pluto TV – מפרץ ההרפתקאות, דורה, בייבי שארק ועוד לגיל הרך",
-  "lang": "en",
-  "country": "US",
-  "countryHe": "ארצות הברית",
-  "number": 542,
-  "fallbackUrls": [],
-  "backups": [],
-  "src": {
-   "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
-   "kind": "fast",
-   "host": "jmp2.uk",
-   "found": "שידור FAST רשמי Pluto TV",
-   "web": "✅"
-  }
- },
- {
-  "id": "nickelodeon_pluto_hd",
-  "name": "Nickelodeon Pluto TV HD (ניקלודיאון עולמי)",
-  "title": "Nickelodeon Pluto TV HD",
-  "category": "ילדים מהעולם (Kids World)",
-  "categoryEn": "kids_world",
-  "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
-  "logo": "",
-  "badge": "720p",
-  "desc": "ערוץ ניקלודיאון Pluto TV – בובספוג, אוואטר, סדרות אנימציה ונוער 24/7",
-  "lang": "en",
-  "country": "US",
-  "countryHe": "ארצות הברית",
-  "number": 543,
-  "fallbackUrls": [],
-  "backups": [],
-  "src": {
-   "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
-   "kind": "fast",
-   "host": "jmp2.uk",
-   "found": "שידור FAST רשמי Pluto TV",
-   "web": "✅"
-  }
- },
- {
-  "id": "nicktoons_pluto_hd",
-  "name": "NickToons Pluto TV HD (ניקטונס)",
-  "title": "NickToons Pluto TV HD",
-  "category": "ילדים מהעולם (Kids World)",
-  "categoryEn": "kids_world",
-  "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
-  "logo": "",
-  "badge": "720p",
-  "desc": "ערוץ NickToons Pluto TV – סדרות האנימציה האהובות של ניקלודיאון 24/7",
-  "lang": "en",
-  "country": "US",
-  "countryHe": "ארצות הברית",
-  "number": 544,
-  "fallbackUrls": [],
-  "backups": [],
-  "src": {
-   "by": "Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk",
-   "kind": "fast",
-   "host": "jmp2.uk",
-   "found": "שידור FAST רשמי Pluto TV",
    "web": "✅"
   }
  },
@@ -8699,7 +8729,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 545,
+  "number": 327,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8723,7 +8753,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 546,
+  "number": 328,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8747,7 +8777,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 547,
+  "number": 329,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8771,7 +8801,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 548,
+  "number": 330,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8795,7 +8825,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 549,
+  "number": 331,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8819,7 +8849,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 550,
+  "number": 332,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8843,7 +8873,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 551,
+  "number": 333,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8867,7 +8897,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 552,
+  "number": 334,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8891,7 +8921,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 553,
+  "number": 335,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8915,7 +8945,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 554,
+  "number": 336,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8939,7 +8969,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 555,
+  "number": 337,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8963,7 +8993,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "US",
   "countryHe": "ארצות הברית",
-  "number": 556,
+  "number": 338,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -8988,7 +9018,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ar",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 557,
+  "number": 339,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -9013,7 +9043,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ar",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 558,
+  "number": 340,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -9038,7 +9068,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ru",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 559,
+  "number": 341,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -9063,7 +9093,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 560,
+  "number": 342,
   "fallbackUrls": [],
   "backups": [],
   "src": {
@@ -9083,7 +9113,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
   "logo": "https://static.frequency.com/studio/itv/channels/1224-400x200.png",
   "source": "FAST",
-  "number": 561,
+  "number": 343,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9104,7 +9134,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
   "logo": "https://i.imgur.com/Vhv5gjN.png",
   "source": "FAST",
-  "number": 562,
+  "number": 344,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9125,7 +9155,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8",
   "logo": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
   "source": "FAST",
-  "number": 563,
+  "number": 345,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9146,7 +9176,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8",
   "logo": "https://i.imgur.com/D8Vuw6I.png",
   "source": "FAST",
-  "number": 565,
+  "number": 346,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9167,7 +9197,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8",
   "logo": "https://i.imgur.com/Kt5j8Vr.png",
   "source": "FAST",
-  "number": 566,
+  "number": 347,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9188,7 +9218,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8",
   "logo": "https://i.imgur.com/uhunRoU.png",
   "source": "FAST",
-  "number": 567,
+  "number": 348,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9209,7 +9239,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8",
   "logo": "https://i.imgur.com/OGyeLLR.png",
   "source": "FAST",
-  "number": 568,
+  "number": 349,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9230,7 +9260,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
   "logo": "https://i.imgur.com/x57klfS.png",
   "source": "FAST",
-  "number": 569,
+  "number": 350,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9251,7 +9281,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png",
   "source": "FAST",
-  "number": 570,
+  "number": 351,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9272,7 +9302,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
   "source": "FAST",
-  "number": 571,
+  "number": 352,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9293,7 +9323,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
   "logo": "https://i.imgur.com/I8mviBy.png",
   "source": "FAST",
-  "number": 572,
+  "number": 353,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9314,7 +9344,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
   "logo": "https://i.imgur.com/mRsnztA.png",
   "source": "FAST",
-  "number": 573,
+  "number": 354,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9335,7 +9365,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8",
   "logo": "https://i.imgur.com/VBKoLHk.png",
   "source": "FAST",
-  "number": 574,
+  "number": 355,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9356,7 +9386,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8",
   "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png",
   "source": "FAST",
-  "number": 575,
+  "number": 356,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9377,7 +9407,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8",
   "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
   "source": "FAST",
-  "number": 576,
+  "number": 357,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9398,7 +9428,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8",
   "logo": "https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png",
   "source": "FAST",
-  "number": 578,
+  "number": 358,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9419,7 +9449,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-6641fd41b18d700008e7e2b8.m3u8",
   "logo": "https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png",
   "source": "FAST",
-  "number": 579,
+  "number": 359,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9440,7 +9470,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8",
   "logo": "https://i.imgur.com/3N2C60N.png",
   "source": "FAST",
-  "number": 580,
+  "number": 360,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9461,7 +9491,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8",
   "logo": "https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png",
   "source": "FAST",
-  "number": 581,
+  "number": 361,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9482,7 +9512,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8",
   "logo": "https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png",
   "source": "FAST",
-  "number": 583,
+  "number": 362,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9503,7 +9533,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8",
   "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
   "source": "FAST",
-  "number": 584,
+  "number": 363,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9524,7 +9554,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8",
   "logo": "https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png",
   "source": "FAST",
-  "number": 585,
+  "number": 364,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9545,7 +9575,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
   "logo": "https://i.imgur.com/GuM4GnX.png",
   "source": "FAST",
-  "number": 586,
+  "number": 365,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9566,7 +9596,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8",
   "logo": "https://i.imgur.com/MyiA92q.png",
   "source": "FAST",
-  "number": 587,
+  "number": 366,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9587,7 +9617,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8",
   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s",
   "source": "FAST",
-  "number": 588,
+  "number": 367,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9608,7 +9638,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8",
   "logo": "https://i.imgur.com/bLjmQTU.png",
   "source": "FAST",
-  "number": 589,
+  "number": 368,
   "backups": [],
   "fallbackUrls": [],
   "badge": "HD",
@@ -9643,7 +9673,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 590
+  "number": 369
  },
  {
   "id": "cbs_news_247",
@@ -9668,7 +9698,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 591
+  "number": 370
  },
  {
   "id": "aljazeera_en_hd",
@@ -9693,7 +9723,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 592
+  "number": 371
  },
  {
   "id": "nhk_world_prem",
@@ -9718,7 +9748,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 593
+  "number": 372
  },
  {
   "id": "bloomberg_tv_plus",
@@ -9743,7 +9773,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 594
+  "number": 373
  },
  {
   "id": "bloomberg_originals",
@@ -9768,7 +9798,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 595
+  "number": 374
  },
  {
   "id": "bloomberg_europe",
@@ -9793,7 +9823,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 596
+  "number": 375
  },
  {
   "id": "cgtn_global_biz",
@@ -9818,7 +9848,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 597
+  "number": 376
  },
  {
   "id": "lego_kids_tv",
@@ -9843,7 +9873,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 598
+  "number": 377
  },
  {
   "id": "garfield_tv",
@@ -9868,7 +9898,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 599
+  "number": 378
  },
  {
   "id": "cartoonito_hd",
@@ -9893,7 +9923,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 600
+  "number": 379
  },
  {
   "id": "kartoon_channel",
@@ -9918,7 +9948,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 601
+  "number": 380
  },
  {
   "id": "metv_toons",
@@ -9943,7 +9973,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 602
+  "number": 381
  },
  {
   "id": "sonic_tv_fast",
@@ -9968,7 +9998,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 603
+  "number": 382
  },
  {
   "id": "naruto_shippuden_247",
@@ -9993,7 +10023,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 605
+  "number": 383
  },
  {
   "id": "anime_hidive",
@@ -10018,7 +10048,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 606
+  "number": 384
  },
  {
   "id": "retrocrush_anime",
@@ -10043,7 +10073,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 607
+  "number": 385
  },
  {
   "id": "pluto_anime_movies",
@@ -10068,7 +10098,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 608
+  "number": 386
  },
  {
   "id": "csi_las_vegas_247",
@@ -10093,7 +10123,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 609
+  "number": 387
  },
  {
   "id": "csi_miami_247",
@@ -10118,7 +10148,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 610
+  "number": 388
  },
  {
   "id": "csi_ny_247",
@@ -10143,7 +10173,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 611
+  "number": 389
  },
  {
   "id": "doctor_who_classic",
@@ -10168,7 +10198,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 612
+  "number": 390
  },
  {
   "id": "pluto_sherlock",
@@ -10193,7 +10223,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 613
+  "number": 391
  },
  {
   "id": "bbc_drama_fast",
@@ -10218,7 +10248,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 614
+  "number": 392
  },
  {
   "id": "southpark_cartman",
@@ -10243,7 +10273,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 615
+  "number": 393
  },
  {
   "id": "carol_burnett_247",
@@ -10268,7 +10298,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 616
+  "number": 394
  },
  {
   "id": "icarly_247",
@@ -10293,7 +10323,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 617
+  "number": 395
  },
  {
   "id": "jamie_oliver_tv",
@@ -10318,7 +10348,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 619
+  "number": 396
  },
  {
   "id": "tastemade_food",
@@ -10343,7 +10373,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 620
+  "number": 397
  },
  {
   "id": "americas_test_kitchen",
@@ -10368,7 +10398,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 621
+  "number": 398
  },
  {
   "id": "pluto_kfood",
@@ -10393,7 +10423,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 622
+  "number": 399
  },
  {
   "id": "top_gear_247",
@@ -10418,7 +10448,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 623
+  "number": 400
  },
  {
   "id": "motorvision_fhd",
@@ -10443,7 +10473,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 624
+  "number": 401
  },
  {
   "id": "cars_tv_hd",
@@ -10468,7 +10498,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 625
+  "number": 402
  },
  {
   "id": "car_chase_tv",
@@ -10493,7 +10523,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 626
+  "number": 403
  },
  {
   "id": "deal_or_no_deal_247",
@@ -10518,7 +10548,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 627
+  "number": 404
  },
  {
   "id": "fear_factor_247",
@@ -10543,7 +10573,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 628
+  "number": 405
  },
  {
   "id": "wipeout_xtra_247",
@@ -10568,7 +10598,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 629
+  "number": 406
  },
  {
   "id": "fashiontv_paris_orig",
@@ -10593,7 +10623,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 631
+  "number": 407
  },
  {
   "id": "design_network_tv",
@@ -10618,7 +10648,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 632
+  "number": 408
  },
  {
   "id": "bbc_travel_fast",
@@ -10643,7 +10673,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "iptv-org verified",
    "web": "✅"
   },
-  "number": 633
+  "number": 409
  },
  {
   "id": "kabbalah_66_hd",
@@ -10661,7 +10691,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "country": "IL",
   "countryHe": "ישראל",
-  "number": 635,
+  "number": 410,
   "webOk": true,
   "src": {
    "by": "קבלה לעם – שרת רשמי",
@@ -10693,7 +10723,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "fallbackUrls": [],
   "backups": [],
-  "number": 636
+  "number": 411
  },
  {
   "id": "pluto_action_hd",
@@ -10717,7 +10747,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "fallbackUrls": [],
   "backups": [],
-  "number": 638
+  "number": 412
  },
  {
   "id": "stingray_greatest_hits",
@@ -10740,7 +10770,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "fallbackUrls": [],
   "backups": [],
-  "number": 639
+  "number": 413
  },
  {
   "id": "stingray_noughties",
@@ -10763,7 +10793,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "fallbackUrls": [],
   "backups": [],
-  "number": 640
+  "number": 414
  },
  {
   "id": "stingray_hit_list",
@@ -10786,7 +10816,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "fallbackUrls": [],
   "backups": [],
-  "number": 641
+  "number": 415
  },
  {
   "id": "stingray_hiphop",
@@ -10809,7 +10839,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "fallbackUrls": [],
   "backups": [],
-  "number": 642
+  "number": 416
  },
  {
   "id": "world_es_3cat_c_meres_del_temps",
@@ -10822,7 +10852,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "ES",
   "countryHe": "ספרד",
-  "number": 643,
+  "number": 417,
   "iptv": "3CatCameresdeltemps.es",
   "url": "https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8",
   "fallbackUrls": [],
@@ -10847,7 +10877,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "ES",
   "countryHe": "ספרד",
-  "number": 644,
+  "number": 418,
   "iptv": "3CatPlatsbruts.es",
   "url": "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8",
   "fallbackUrls": [],
@@ -10872,7 +10902,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "ES",
   "countryHe": "ספרד",
-  "number": 645,
+  "number": 419,
   "iptv": "3CatInfo.es",
   "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
   "fallbackUrls": [],
@@ -10897,7 +10927,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "ES",
   "countryHe": "ספרד",
-  "number": 646,
+  "number": 420,
   "iptv": "ANoveTV.es",
   "url": "https://cloud.streamingconnect.tv/hls/anove/anove.m3u8",
   "fallbackUrls": [],
@@ -10922,7 +10952,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "it",
   "country": "IT",
   "countryHe": "איטליה",
-  "number": 647,
+  "number": 421,
   "iptv": "7Gold.it",
   "url": "https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8",
   "fallbackUrls": [],
@@ -10947,7 +10977,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "it",
   "country": "IT",
   "countryHe": "איטליה",
-  "number": 648,
+  "number": 422,
   "iptv": "50Canale.it",
   "url": "https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8",
   "fallbackUrls": [],
@@ -10972,7 +11002,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "it",
   "country": "IT",
   "countryHe": "איטליה",
-  "number": 649,
+  "number": 423,
   "iptv": "7080TV.it",
   "url": "https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8",
   "fallbackUrls": [],
@@ -10997,7 +11027,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "it",
   "country": "IT",
   "countryHe": "איטליה",
-  "number": 650,
+  "number": 424,
   "iptv": "111TV.it",
   "url": "https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8",
   "fallbackUrls": [],
@@ -11022,7 +11052,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "pt",
   "country": "BR",
   "countryHe": "ברזיל",
-  "number": 651,
+  "number": 425,
   "iptv": "PlusMaisUm.br",
   "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
   "fallbackUrls": [],
@@ -11047,7 +11077,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "pt",
   "country": "BR",
   "countryHe": "ברזיל",
-  "number": 652,
+  "number": 426,
   "iptv": "AdessoTV.br",
   "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
   "fallbackUrls": [],
@@ -11072,7 +11102,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "pt",
   "country": "BR",
   "countryHe": "ברזיל",
-  "number": 653,
+  "number": 427,
   "iptv": "AmazonSat.br",
   "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
   "fallbackUrls": [],
@@ -11097,7 +11127,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "pt",
   "country": "BR",
   "countryHe": "ברזיל",
-  "number": 654,
+  "number": 428,
   "iptv": "ArarunaTV.br",
   "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
   "fallbackUrls": [],
@@ -11122,7 +11152,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "AR",
   "countryHe": "ארגנטינה",
-  "number": 655,
+  "number": 429,
   "iptv": "5tv.ar",
   "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
   "fallbackUrls": [],
@@ -11147,7 +11177,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "AR",
   "countryHe": "ארגנטינה",
-  "number": 656,
+  "number": 430,
   "iptv": "247CanaldeNoticias.ar",
   "url": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
   "fallbackUrls": [],
@@ -11172,7 +11202,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "AR",
   "countryHe": "ארגנטינה",
-  "number": 657,
+  "number": 431,
   "iptv": "ABTVBariloche.ar",
   "url": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8",
   "fallbackUrls": [],
@@ -11197,7 +11227,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "es",
   "country": "AR",
   "countryHe": "ארגנטינה",
-  "number": 658,
+  "number": 432,
   "iptv": "AiredeSantaFe.ar",
   "url": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
   "fallbackUrls": [],
@@ -11222,7 +11252,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "IN",
   "countryHe": "הודו",
-  "number": 660,
+  "number": 433,
   "iptv": "7SMusic.in",
   "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
   "fallbackUrls": [],
@@ -11247,7 +11277,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "IN",
   "countryHe": "הודו",
-  "number": 661,
+  "number": 434,
   "iptv": "7XMusic.in",
   "url": "https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8",
   "fallbackUrls": [],
@@ -11272,7 +11302,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "en",
   "country": "IN",
   "countryHe": "הודו",
-  "number": 662,
+  "number": 435,
   "iptv": "9PlusNews.in",
   "url": "https://stream.ottlive.co.in/9plusnews/index.m3u8",
   "fallbackUrls": [],
@@ -11297,7 +11327,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "nl",
   "country": "NL",
   "countryHe": "הולנד",
-  "number": 663,
+  "number": 436,
   "iptv": "1AlmereTV.nl",
   "url": "https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8",
   "fallbackUrls": [],
@@ -11322,7 +11352,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "nl",
   "country": "NL",
   "countryHe": "הולנד",
-  "number": 664,
+  "number": 437,
   "iptv": "1TwenteTV.nl",
   "url": "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8",
   "fallbackUrls": [],
@@ -11347,7 +11377,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "nl",
   "country": "NL",
   "countryHe": "הולנד",
-  "number": 665,
+  "number": 438,
   "iptv": "360TuneBox.nl",
   "url": "https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8",
   "fallbackUrls": [],
@@ -11372,7 +11402,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "nl",
   "country": "NL",
   "countryHe": "הולנד",
-  "number": 666,
+  "number": 439,
   "iptv": "AltenaTV.nl",
   "url": "https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8",
   "fallbackUrls": [],
@@ -11397,7 +11427,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "tr",
   "country": "TR",
   "countryHe": "טורקיה",
-  "number": 667,
+  "number": 440,
   "iptv": "4UTV.tr",
   "url": "https://hls.4utv.live/hls/stream.m3u8",
   "fallbackUrls": [],
@@ -11422,7 +11452,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "tr",
   "country": "TR",
   "countryHe": "טורקיה",
-  "number": 668,
+  "number": 441,
   "iptv": "AHaber.tr",
   "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
   "fallbackUrls": [],
@@ -11447,7 +11477,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "tr",
   "country": "TR",
   "countryHe": "טורקיה",
-  "number": 669,
+  "number": 442,
   "iptv": "AfroturkTV.tr",
   "url": "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
   "fallbackUrls": [],
@@ -11472,7 +11502,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "tr",
   "country": "TR",
   "countryHe": "טורקיה",
-  "number": 670,
+  "number": 443,
   "iptv": "AksuTV.tr",
   "url": "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8",
   "fallbackUrls": [],
@@ -11497,7 +11527,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ar",
   "country": "AE",
   "countryHe": "אמירויות",
-  "number": 671,
+  "number": 444,
   "iptv": "AjmanTV.ae",
   "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
   "fallbackUrls": [],
@@ -11522,7 +11552,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ar",
   "country": "AE",
   "countryHe": "אמירויות",
-  "number": 672,
+  "number": 445,
   "iptv": "Alarabiya.ae",
   "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
   "fallbackUrls": [],
@@ -11547,7 +11577,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ar",
   "country": "AE",
   "countryHe": "אמירויות",
-  "number": 673,
+  "number": 446,
   "iptv": "AlArabiyaBusiness.ae",
   "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
   "fallbackUrls": [],
@@ -11572,7 +11602,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ar",
   "country": "AE",
   "countryHe": "אמירויות",
-  "number": 674,
+  "number": 447,
   "iptv": "AlArabiyaPrograms.ae",
   "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
   "fallbackUrls": [],
@@ -11597,7 +11627,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "fr",
   "country": "FR",
   "countryHe": "צרפת",
-  "number": 675,
+  "number": 448,
   "iptv": "6ter.fr",
   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
   "fallbackUrls": [],
@@ -11622,7 +11652,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "fr",
   "country": "FR",
   "countryHe": "צרפת",
-  "number": 677,
+  "number": 449,
   "iptv": "AB1.fr",
   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8",
   "fallbackUrls": [],
@@ -11647,7 +11677,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "de",
   "country": "DE",
   "countryHe": "גרמניה",
-  "number": 678,
+  "number": 450,
   "iptv": "3sat.de",
   "url": "https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8",
   "fallbackUrls": [],
@@ -11672,7 +11702,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ja",
   "country": "JP",
   "countryHe": "יפן",
-  "number": 680,
+  "number": 451,
   "iptv": "",
   "url": "https://hamada.gaki-no-tsukai.stream/hls/test.m3u8",
   "fallbackUrls": [],
@@ -11697,7 +11727,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ja",
   "country": "JP",
   "countryHe": "יפן",
-  "number": 681,
+  "number": 452,
   "iptv": "",
   "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8",
   "fallbackUrls": [],
@@ -11722,7 +11752,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ko",
   "country": "KR",
   "countryHe": "קוריאה",
-  "number": 682,
+  "number": 453,
   "iptv": "ABN.kr",
   "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8",
   "fallbackUrls": [],
@@ -11747,7 +11777,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ko",
   "country": "KR",
   "countryHe": "קוריאה",
-  "number": 683,
+  "number": 454,
   "iptv": "ArirangRadio.kr",
   "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
   "fallbackUrls": [],
@@ -11772,7 +11802,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "ko",
   "country": "KR",
   "countryHe": "קוריאה",
-  "number": 684,
+  "number": 455,
   "iptv": "ArirangTV.kr",
   "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
   "fallbackUrls": [],
@@ -11784,142 +11814,6 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "host": "amdlive-ch01-ctnd-com.akamaized.net",
    "found": "שידור חי מאומת מקוריאה",
    "web": "✅ עובד בדפדפן ובכל האפליקציות"
-  }
- },
- {
-  "id": "junior_channel_hd",
-  "name": "ערוץ ג'וניור HD (Junior)",
-  "title": "ערוץ ג'וניור HD (Junior)",
-  "category": "ילדים ונוער (בעברית)",
-  "categoryEn": "kids_he",
-  "kind": "tv",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8",
-  "backups": [
-   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/2366/index.m3u8"
-  ],
-  "fallbackUrls": [
-   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/2366/index.m3u8"
-  ],
-  "logo": "assets/logos/junior.png",
-  "badge": "HD",
-  "desc": "ערוץ ג'וניור HD (Junior) — שידור חי ישיר בעברית.",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 404,
-  "webOk": false,
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "שידור ישראלי חי מאומת",
-   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
-  }
- },
- {
-  "id": "one_doco_hd",
-  "name": "ערוץ ONE דוקו HD (ONE DOCO)",
-  "title": "ערוץ ONE DOCO סרטי וסדרות דוקו ספורט HD",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "kind": "tv",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8",
-  "backups": [
-   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/32129/index.m3u8"
-  ],
-  "fallbackUrls": [
-   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/32129/index.m3u8"
-  ],
-  "logo": "assets/logos/one_doco_hd.png",
-  "badge": "HD",
-  "desc": "ערוץ ONE DOCO – סרטים דוקומנטריים וסיפורים מרתקים מעולם הכדורגל והספורט",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 109,
-  "webOk": false,
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "שידור ישראלי חי מאומת",
-   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
-  }
- },
- {
-  "id": "foody_tv",
-  "name": "ערוץ פודי Foody HD",
-  "title": "ערוץ פודי אוכל ובישול ישראלי (Foody HD)",
-  "category": "ערוצי אוכל (Food Channels)",
-  "categoryEn": "food",
-  "kind": "tv",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8",
-  "backups": [
-   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/32154/index.m3u8"
-  ],
-  "fallbackUrls": [
-   "http://osoyz0xv.ottclub.xyz/iptv/HSD8UEK6E2AENH/32154/index.m3u8"
-  ],
-  "logo": "assets/logos/foody_tv.png",
-  "badge": "HD",
-  "desc": "ערוץ פודי (Foody) – מיטב השפים, המתכונים ותוכניות הבישול והאפייה מישראל",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "number": 174,
-  "webOk": false,
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "שידור ישראלי חי מאומת",
-   "web": "❌ רק באפליקציה (הפניה בלי CORS)"
-  }
- },
- {
-  "id": "sport_5_max_il",
-  "name": "ספורט 5 מקס HD (5MAX)",
-  "title": "ערוץ ספורט 5 מקס (5MAX)",
-  "desc": "ערוץ ספורט 5 מקס בשידור חי.",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "badge": "FHD",
-  "kind": "live",
-  "logo": "assets/logos/sport5.svg",
-  "number": 685,
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
-  }
- },
- {
-  "id": "one_edge_il",
-  "name": "ערוץ ONE Edge אקסטרים HD",
-  "title": "ערוץ ONE Edge ספורט אתגרי",
-  "desc": "ערוץ ONE Edge – ספורט אתגרי, גיימינג ואקסטרים בשידור חי.",
-  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8",
-  "category": "ספורט (Sports)",
-  "categoryEn": "sports",
-  "lang": "he",
-  "country": "IL",
-  "countryHe": "ישראל",
-  "badge": "FHD",
-  "kind": "live",
-  "logo": "assets/logos/one.svg",
-  "number": 686,
-  "src": {
-   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
-   "kind": "official",
-   "host": "r.il.cdn-redge.media",
-   "found": "רשימה ידנית (גרסה קודמת)",
-   "web": "✅"
   }
  },
  {
@@ -11935,7 +11829,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "badge": "FHD",
   "kind": "live",
-  "number": 687,
+  "number": 456,
   "src": {
    "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
@@ -11957,7 +11851,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ישראל",
   "badge": "FHD",
   "kind": "live",
-  "number": 688,
+  "number": 457,
   "src": {
    "by": "i24NEWS – CDN Akamai של השידור הרשמי",
    "kind": "official",
@@ -11979,7 +11873,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 689,
+  "number": 458,
   "src": {
    "by": "edge.enhdtv.com",
    "kind": "restream",
@@ -12001,7 +11895,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 690,
+  "number": 459,
   "src": {
    "by": "dai.google.com",
    "kind": "restream",
@@ -12023,7 +11917,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 691,
+  "number": 460,
   "src": {
    "by": "abcnews-livestreams.akamaized.net",
    "kind": "restream",
@@ -12045,7 +11939,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 692,
+  "number": 461,
   "src": {
    "by": "abcnews-livestreams.akamaized.net",
    "kind": "restream",
@@ -12067,7 +11961,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 693,
+  "number": 462,
   "src": {
    "by": "abcnews-livestreams.akamaized.net",
    "kind": "restream",
@@ -12089,7 +11983,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 694,
+  "number": 463,
   "src": {
    "by": "abcnews-livestreams.akamaized.net",
    "kind": "restream",
@@ -12111,7 +12005,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 695,
+  "number": 464,
   "src": {
    "by": "abcnews-livestreams.akamaized.net",
    "kind": "restream",
@@ -12133,7 +12027,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 696,
+  "number": 465,
   "src": {
    "by": "abcnews-livestreams.akamaized.net",
    "kind": "restream",
@@ -12155,7 +12049,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 697,
+  "number": 466,
   "src": {
    "by": "vietprocast.app",
    "kind": "restream",
@@ -12177,7 +12071,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 698,
+  "number": 467,
   "src": {
    "by": "mediaserver.abnvideos.com",
    "kind": "restream",
@@ -12199,7 +12093,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 699,
+  "number": 468,
   "src": {
    "by": "mediaserver.abnvideos.com",
    "kind": "restream",
@@ -12221,7 +12115,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 700,
+  "number": 469,
   "src": {
    "by": "mediaserver.abnvideos.com",
    "kind": "restream",
@@ -12243,7 +12137,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 701,
+  "number": 470,
   "src": {
    "by": "mediaserver.abnvideos.com",
    "kind": "restream",
@@ -12265,7 +12159,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 702,
+  "number": 471,
   "src": {
    "by": "mediaserver.abnvideos.com",
    "kind": "restream",
@@ -12287,7 +12181,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ארה״ב",
   "badge": "HD",
   "kind": "live",
-  "number": 703,
+  "number": 472,
   "src": {
    "by": "mediaserver.abnvideos.com",
    "kind": "restream",
@@ -12309,7 +12203,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 704,
+  "number": 473,
   "src": {
    "by": "hls.afintl.com",
    "kind": "restream",
@@ -12331,7 +12225,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 705,
+  "number": 474,
   "src": {
    "by": "cd198.anystream.uk",
    "kind": "restream",
@@ -12353,7 +12247,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 706,
+  "number": 475,
   "src": {
    "by": "app.ncare.live",
    "kind": "restream",
@@ -12375,7 +12269,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 707,
+  "number": 476,
   "src": {
    "by": "Cinerama.uz – ספק IPTV באוזבקיסטן",
    "kind": "restream",
@@ -12397,7 +12291,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 709,
+  "number": 477,
   "src": {
    "by": "mumbai-edge.smartplaytv.in",
    "kind": "restream",
@@ -12419,7 +12313,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 710,
+  "number": 478,
   "src": {
    "by": "n-5-1.eu.cdn-redge.media",
    "kind": "restream",
@@ -12441,7 +12335,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 711,
+  "number": 479,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -12463,7 +12357,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 712,
+  "number": 480,
   "src": {
    "by": "n-5-1.eu.cdn-redge.media",
    "kind": "restream",
@@ -12485,7 +12379,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "בריטניה",
   "badge": "HD",
   "kind": "live",
-  "number": 713,
+  "number": 481,
   "src": {
    "by": "bloomberg.com",
    "kind": "restream",
@@ -12507,7 +12401,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 714,
+  "number": 482,
   "src": {
    "by": "live.livestreamtv.ca",
    "kind": "restream",
@@ -12529,7 +12423,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 715,
+  "number": 483,
   "src": {
    "by": "dbcanada.sonarbanglatv.com",
    "kind": "restream",
@@ -12551,7 +12445,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 716,
+  "number": 484,
   "src": {
    "by": "2-fss-2.streamhoster.com",
    "kind": "restream",
@@ -12573,7 +12467,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 717,
+  "number": 485,
   "src": {
    "by": "hls.savoir.media",
    "kind": "restream",
@@ -12595,7 +12489,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 718,
+  "number": 486,
   "src": {
    "by": "aka-live1050.delivery.roku.com",
    "kind": "restream",
@@ -12617,7 +12511,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 719,
+  "number": 487,
   "src": {
    "by": "citynewsregional.akamaized.net",
    "kind": "restream",
@@ -12639,7 +12533,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 720,
+  "number": 488,
   "src": {
    "by": "citynewsregional.akamaized.net",
    "kind": "restream",
@@ -12661,7 +12555,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 721,
+  "number": 489,
   "src": {
    "by": "citynewsregional.akamaized.net",
    "kind": "restream",
@@ -12683,7 +12577,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קנדה",
   "badge": "HD",
   "kind": "live",
-  "number": 722,
+  "number": 490,
   "src": {
    "by": "citynewsregional.akamaized.net",
    "kind": "restream",
@@ -12705,7 +12599,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 724,
+  "number": 491,
   "src": {
    "by": "dce3793146fef017.mediapackage.us-west-2.amazonaws.com",
    "kind": "restream",
@@ -12727,7 +12621,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 725,
+  "number": 492,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -12749,7 +12643,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 726,
+  "number": 493,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -12771,7 +12665,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 727,
+  "number": 494,
   "src": {
    "by": "abc-news-dmd-streams-1.akamaized.net",
    "kind": "restream",
@@ -12793,7 +12687,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 728,
+  "number": 495,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -12815,7 +12709,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 729,
+  "number": 496,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -12837,7 +12731,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 730,
+  "number": 497,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -12859,7 +12753,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 731,
+  "number": 498,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -12881,7 +12775,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "אוסטרליה",
   "badge": "HD",
   "kind": "live",
-  "number": 732,
+  "number": 499,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -12903,7 +12797,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 733,
+  "number": 500,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -12925,7 +12819,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 734,
+  "number": 501,
   "src": {
    "by": "d3b73b34o7cvkq.cloudfront.net",
    "kind": "restream",
@@ -12947,7 +12841,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 735,
+  "number": 502,
   "src": {
    "by": "africa24.vedge.infomaniak.com",
    "kind": "restream",
@@ -12969,7 +12863,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 736,
+  "number": 503,
   "src": {
    "by": "edge20.vedge.infomaniak.com",
    "kind": "restream",
@@ -12991,7 +12885,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 737,
+  "number": 504,
   "src": {
    "by": "africa24.vedge.infomaniak.com",
    "kind": "restream",
@@ -13013,7 +12907,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 738,
+  "number": 505,
   "src": {
    "by": "cdn-euronews.akamaized.net",
    "kind": "restream",
@@ -13035,7 +12929,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 739,
+  "number": 506,
   "src": {
    "by": "cdn-euronews.akamaized.net",
    "kind": "restream",
@@ -13057,7 +12951,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 740,
+  "number": 507,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -13079,7 +12973,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 741,
+  "number": 508,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -13101,7 +12995,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 742,
+  "number": 509,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -13123,7 +13017,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 743,
+  "number": 510,
   "src": {
    "by": "d1ib1gsg71oarf.cloudfront.net",
    "kind": "restream",
@@ -13145,7 +13039,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 744,
+  "number": 511,
   "src": {
    "by": "live-cdn-stream-euw1.bfmb.bct.nextradiotv.com",
    "kind": "restream",
@@ -13167,7 +13061,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 745,
+  "number": 512,
   "src": {
    "by": "live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com",
    "kind": "restream",
@@ -13189,7 +13083,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 746,
+  "number": 513,
   "src": {
    "by": "n-5-2.eu.cdn-redge.media",
    "kind": "restream",
@@ -13211,7 +13105,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "צרפת",
   "badge": "HD",
   "kind": "live",
-  "number": 747,
+  "number": 514,
   "src": {
    "by": "stream2.mandarine.media",
    "kind": "restream",
@@ -13233,7 +13127,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 748,
+  "number": 515,
   "src": {
    "by": "a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com",
    "kind": "restream",
@@ -13255,7 +13149,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 749,
+  "number": 516,
   "src": {
    "by": "alex-stream.rosebud-media.de",
    "kind": "restream",
@@ -13277,7 +13171,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 750,
+  "number": 517,
   "src": {
    "by": "stream01.welocal.stream",
    "kind": "restream",
@@ -13299,7 +13193,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 751,
+  "number": 518,
   "src": {
    "by": "mcdn.br.de",
    "kind": "restream",
@@ -13321,7 +13215,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 752,
+  "number": 519,
   "src": {
    "by": "stream02.welocal.stream",
    "kind": "restream",
@@ -13343,7 +13237,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 753,
+  "number": 520,
   "src": {
    "by": "9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com",
    "kind": "restream",
@@ -13365,7 +13259,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 754,
+  "number": 521,
   "src": {
    "by": "cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com",
    "kind": "restream",
@@ -13387,7 +13281,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 755,
+  "number": 522,
   "src": {
    "by": "bibint01.iptv-playoutcenter.de",
    "kind": "restream",
@@ -13409,7 +13303,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "גרמניה",
   "badge": "HD",
   "kind": "live",
-  "number": 756,
+  "number": 523,
   "src": {
    "by": "bibeltv02.iptv-playoutcenter.de",
    "kind": "restream",
@@ -13431,7 +13325,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 757,
+  "number": 524,
   "src": {
    "by": "stream.burrianateve.com",
    "kind": "restream",
@@ -13453,7 +13347,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 758,
+  "number": 525,
   "src": {
    "by": "play.cdn.enetres.net",
    "kind": "restream",
@@ -13475,7 +13369,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 759,
+  "number": 526,
   "src": {
    "by": "especial7tv.gestec-video.com",
    "kind": "restream",
@@ -13497,7 +13391,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 760,
+  "number": 527,
   "src": {
    "by": "streaming005.gestec-video.com",
    "kind": "restream",
@@ -13519,7 +13413,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 761,
+  "number": 528,
   "src": {
    "by": "n-5-2.eu.cdn-redge.media",
    "kind": "restream",
@@ -13541,7 +13435,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 762,
+  "number": 529,
   "src": {
    "by": "streaming.28kanala.eus",
    "kind": "restream",
@@ -13563,7 +13457,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 763,
+  "number": 530,
   "src": {
    "by": "fastly.live.brightcove.com",
    "kind": "restream",
@@ -13585,7 +13479,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 764,
+  "number": 531,
   "src": {
    "by": "streamtv.mediasector.es",
    "kind": "restream",
@@ -13607,7 +13501,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 765,
+  "number": 532,
   "src": {
    "by": "streamtv2.elitecomunicacion.cloud",
    "kind": "restream",
@@ -13629,7 +13523,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 766,
+  "number": 533,
   "src": {
    "by": "live.atlanticotelevision.com",
    "kind": "restream",
@@ -13651,7 +13545,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 767,
+  "number": 534,
   "src": {
    "by": "live1.ovalcast.com",
    "kind": "restream",
@@ -13673,7 +13567,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "ספרד",
   "badge": "HD",
   "kind": "live",
-  "number": 768,
+  "number": 535,
   "src": {
    "by": "directes-tv-int.3catdirectes.cat",
    "kind": "restream",
@@ -13695,7 +13589,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 769,
+  "number": 536,
   "src": {
    "by": "stream.sen-gt.com",
    "kind": "restream",
@@ -13717,7 +13611,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 770,
+  "number": 537,
   "src": {
    "by": "webstream.multistream.it",
    "kind": "restream",
@@ -13739,7 +13633,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 771,
+  "number": 538,
   "src": {
    "by": "5f204aff97bee.streamlock.net",
    "kind": "restream",
@@ -13761,7 +13655,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 772,
+  "number": 539,
   "src": {
    "by": "58f12ffd2447a.streamlock.net",
    "kind": "restream",
@@ -13783,7 +13677,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 773,
+  "number": 540,
   "src": {
    "by": "antennasicilialive.cdn.netrw.it",
    "kind": "restream",
@@ -13805,7 +13699,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 774,
+  "number": 541,
   "src": {
    "by": "59d7d6f47d7fc.streamlock.net",
    "kind": "restream",
@@ -13827,7 +13721,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 775,
+  "number": 542,
   "src": {
    "by": "ed05.top-ix.org",
    "kind": "restream",
@@ -13849,7 +13743,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 776,
+  "number": 543,
   "src": {
    "by": "stream.paroledivita.org",
    "kind": "restream",
@@ -13871,7 +13765,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 777,
+  "number": 544,
   "src": {
    "by": "018e1901ad234f04ae16388eda6778e5.msvdn.net",
    "kind": "restream",
@@ -13893,7 +13787,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 778,
+  "number": 545,
   "src": {
    "by": "boing.akamaized.net",
    "kind": "restream",
@@ -13915,7 +13809,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "איטליה",
   "badge": "HD",
   "kind": "live",
-  "number": 779,
+  "number": 546,
   "src": {
    "by": "5f22d76e220e1.streamlock.net",
    "kind": "restream",
@@ -13937,7 +13831,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 780,
+  "number": 547,
   "src": {
    "by": "tv-stream-test.daydreamer-json.cc",
    "kind": "restream",
@@ -13959,7 +13853,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 781,
+  "number": 548,
   "src": {
    "by": "cdn.pishow.tv",
    "kind": "restream",
@@ -13981,7 +13875,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 782,
+  "number": 549,
   "src": {
    "by": "freem3u.xyz",
    "kind": "restream",
@@ -14003,7 +13897,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 783,
+  "number": 550,
   "src": {
    "by": "d1flvb4iqlercm.cloudfront.net",
    "kind": "restream",
@@ -14025,7 +13919,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 784,
+  "number": 551,
   "src": {
    "by": "tv-stream-test.daydreamer-json.cc",
    "kind": "restream",
@@ -14047,7 +13941,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 785,
+  "number": 552,
   "src": {
    "by": "tv-stream-test.daydreamer-json.cc",
    "kind": "restream",
@@ -14069,7 +13963,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 786,
+  "number": 553,
   "src": {
    "by": "rch01e-alive-hls.akamaized.net",
    "kind": "restream",
@@ -14091,7 +13985,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "יפן",
   "badge": "HD",
   "kind": "live",
-  "number": 787,
+  "number": 554,
   "src": {
    "by": "tv-stream-test.daydreamer-json.cc",
    "kind": "restream",
@@ -14113,7 +14007,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 788,
+  "number": 555,
   "src": {
    "by": "amdlive-ch02-ctnd-com.akamaized.net",
    "kind": "restream",
@@ -14135,7 +14029,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 789,
+  "number": 556,
   "src": {
    "by": "btn.nowcdn.co.kr",
    "kind": "restream",
@@ -14157,7 +14051,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 790,
+  "number": 557,
   "src": {
    "by": "live-ch1.cjonstyle.net",
    "kind": "restream",
@@ -14179,7 +14073,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 791,
+  "number": 558,
   "src": {
    "by": "live-ch2.cjonstyle.net",
    "kind": "restream",
@@ -14201,7 +14095,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 792,
+  "number": 559,
   "src": {
    "by": "ebsonair.ebs.co.kr",
    "kind": "restream",
@@ -14223,7 +14117,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 793,
+  "number": 560,
   "src": {
    "by": "ebsonair.ebs.co.kr",
    "kind": "restream",
@@ -14245,7 +14139,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 794,
+  "number": 561,
   "src": {
    "by": "fgtvlive.fgtv.com",
    "kind": "restream",
@@ -14267,7 +14161,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 795,
+  "number": 562,
   "src": {
    "by": "etv.publichs.com",
    "kind": "restream",
@@ -14289,7 +14183,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 796,
+  "number": 563,
   "src": {
    "by": "gstv-myshop.gsshop.com",
    "kind": "restream",
@@ -14311,7 +14205,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 797,
+  "number": 564,
   "src": {
    "by": "gstv-gsshop.gsshop.com",
    "kind": "restream",
@@ -14333,7 +14227,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 798,
+  "number": 565,
   "src": {
    "by": "mgugaklive.nowcdn.co.kr",
    "kind": "restream",
@@ -14355,7 +14249,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 799,
+  "number": 566,
   "src": {
    "by": "s28.qtcdn.co.kr",
    "kind": "restream",
@@ -14377,7 +14271,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 800,
+  "number": 567,
   "src": {
    "by": "livejj.hyundaihmall.com",
    "kind": "restream",
@@ -14399,7 +14293,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 801,
+  "number": 568,
   "src": {
    "by": "dtvstreaming.hyundaihmall.com",
    "kind": "restream",
@@ -14421,7 +14315,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "countryHe": "קוריאה",
   "badge": "HD",
   "kind": "live",
-  "number": 802,
+  "number": 569,
   "src": {
    "by": "hlive.ktv.go.kr",
    "kind": "restream",
@@ -14432,7 +14326,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_feel_good_il",
-  "number": 803,
+  "number": 570,
   "name": "ערוץ סרטי Feel Good HD",
   "title": "ערוץ סרטי Feel Good HD",
   "desc": "סרטי קולנוע קלילים ומעודדים 24/7 ב-FreeTV.",
@@ -14455,7 +14349,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_movies_10_il",
-  "number": 804,
+  "number": 571,
   "name": "ערוץ סרטי 10 Stars HD",
   "title": "ערוץ סרטי 10 Stars HD",
   "desc": "סרטי קולנוע מובילים בערוץ 10 Stars של FreeTV.",
@@ -14478,7 +14372,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_movies_action_il",
-  "number": 805,
+  "number": 572,
   "name": "ערוץ סרטי אקשן FreeTV HD",
   "title": "ערוץ סרטי אקשן FreeTV HD",
   "desc": "סרטי פעולה ואקשן ללא הפסקה בערוץ FreeTV.",
@@ -14501,7 +14395,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_movies_comedy_il",
-  "number": 806,
+  "number": 573,
   "name": "ערוץ סרטי קומדיה FreeTV HD",
   "title": "ערוץ סרטי קומדיה FreeTV HD",
   "desc": "סרטי קומדיה וצחוק 24/7 בערוץ FreeTV.",
@@ -14524,7 +14418,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_movies_drama_il",
-  "number": 807,
+  "number": 574,
   "name": "ערוץ סרטי דרמה FreeTV HD",
   "title": "ערוץ סרטי דרמה FreeTV HD",
   "desc": "סרטי דרמה מרגשים ואיכותיים 24/7 בערוץ FreeTV.",
@@ -14547,7 +14441,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_movies_family_il",
-  "number": 808,
+  "number": 575,
   "name": "ערוץ סרטי משפחה FreeTV HD",
   "title": "ערוץ סרטי משפחה FreeTV HD",
   "desc": "סרטי משפחה והרפתקאות לכל הגילאים בערוץ FreeTV.",
@@ -14570,7 +14464,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_movies_romance_il",
-  "number": 809,
+  "number": 576,
   "name": "ערוץ סרטי רומנטיקה FreeTV HD",
   "title": "ערוץ סרטי רומנטיקה FreeTV HD",
   "desc": "סרטי אהבה ורומנטיקה 24/7 בערוץ FreeTV.",
@@ -14593,7 +14487,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "freetv_movies_thriller_il",
-  "number": 810,
+  "number": 577,
   "name": "ערוץ סרטי מתח FreeTV HD",
   "title": "ערוץ סרטי מתח FreeTV HD",
   "desc": "סרטי מתח ומסתורין 24/7 בערוץ FreeTV.",
@@ -14616,7 +14510,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "vamos_telenovelas_il",
-  "number": 811,
+  "number": 578,
   "name": "ערוץ ואמוס טלנובלות HD (Vamos)",
   "title": "ערוץ ואמוס טלנובלות HD (Vamos)",
   "desc": "ערוץ הטלנובלות והדרמות הלטיניות ואמוס בשידור חי.",
@@ -14639,7 +14533,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
  },
  {
   "id": "patefona_tv_il",
-  "number": 812,
+  "number": 579,
   "name": "ערוץ פטפונה TV (Patefona)",
   "title": "ערוץ פטפונה TV (Patefona)",
   "desc": "ערוץ מוזיקה ותרבות מישראל בשידור חי.",
@@ -14674,7 +14568,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 813,
+  "number": 580,
   "src": {
    "by": "reflect-channel18vod-springfield-il-us.cablecast.tv",
    "kind": "restream",
@@ -14697,7 +14591,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 814,
+  "number": 581,
   "src": {
    "by": "reflect-montgomerycommunitymedia.cablecast.tv",
    "kind": "restream",
@@ -14720,7 +14614,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 815,
+  "number": 582,
   "src": {
    "by": "livestream.telvue.com",
    "kind": "restream",
@@ -14743,7 +14637,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 816,
+  "number": 583,
   "src": {
    "by": "livestream.telvue.com",
    "kind": "restream",
@@ -14766,7 +14660,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 817,
+  "number": 584,
   "src": {
    "by": "livestream.telvue.com",
    "kind": "restream",
@@ -14789,7 +14683,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 818,
+  "number": 585,
   "src": {
    "by": "c.streamhoster.com",
    "kind": "restream",
@@ -14812,7 +14706,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 819,
+  "number": 586,
   "src": {
    "by": "castus-vod-dev.s3.amazonaws.com",
    "kind": "restream",
@@ -14835,7 +14729,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 820,
+  "number": 587,
   "src": {
    "by": "alt-al.otteravision.com",
    "kind": "restream",
@@ -14858,7 +14752,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 821,
+  "number": 588,
   "src": {
    "by": "livestream.telvue.com",
    "kind": "restream",
@@ -14881,7 +14775,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 822,
+  "number": 589,
   "src": {
    "by": "castus-vod-dev.s3.amazonaws.com",
    "kind": "restream",
@@ -14904,7 +14798,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 823,
+  "number": 590,
   "src": {
    "by": "stream.ecable.tv",
    "kind": "restream",
@@ -14927,7 +14821,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 824,
+  "number": 591,
   "src": {
    "by": "rundle.tv",
    "kind": "restream",
@@ -14950,7 +14844,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 825,
+  "number": 592,
   "src": {
    "by": "hls.autopo.st",
    "kind": "restream",
@@ -14973,7 +14867,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 826,
+  "number": 593,
   "src": {
    "by": "5caf24a595d94.streamlock.net",
    "kind": "restream",
@@ -14996,7 +14890,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 827,
+  "number": 594,
   "src": {
    "by": "uni01rtmp.tulix.tv",
    "kind": "restream",
@@ -15019,7 +14913,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 828,
+  "number": 595,
   "src": {
    "by": "dbcanada.sonarbanglatv.com",
    "kind": "restream",
@@ -15042,7 +14936,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 829,
+  "number": 596,
   "src": {
    "by": "3d46w.doyeltv.com",
    "kind": "restream",
@@ -15065,7 +14959,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 830,
+  "number": 597,
   "src": {
    "by": "hls.erfanhalgheh.live",
    "kind": "restream",
@@ -15088,7 +14982,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 831,
+  "number": 598,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -15111,7 +15005,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 832,
+  "number": 599,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -15134,7 +15028,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 833,
+  "number": 600,
   "src": {
    "by": "c.mjh.nz",
    "kind": "restream",
@@ -15157,7 +15051,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 834,
+  "number": 601,
   "src": {
    "by": "bloomberg.com",
    "kind": "restream",
@@ -15180,7 +15074,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 835,
+  "number": 602,
   "src": {
    "by": "d1k6kax80wecy5.cloudfront.net",
    "kind": "restream",
@@ -15203,7 +15097,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 836,
+  "number": 603,
   "src": {
    "by": "d1k6kax80wecy5.cloudfront.net",
    "kind": "restream",
@@ -15226,7 +15120,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 837,
+  "number": 604,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -15249,7 +15143,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 838,
+  "number": 605,
   "src": {
    "by": "do7nccdsswstc.cloudfront.net",
    "kind": "restream",
@@ -15272,7 +15166,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 839,
+  "number": 606,
   "src": {
    "by": "vdo2.pro-fhi.net",
    "kind": "restream",
@@ -15295,7 +15189,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 840,
+  "number": 607,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -15318,7 +15212,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 841,
+  "number": 608,
   "src": {
    "by": "raw.githubusercontent.com",
    "kind": "restream",
@@ -15341,7 +15235,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 842,
+  "number": 609,
   "src": {
    "by": "raw.githubusercontent.com",
    "kind": "restream",
@@ -15364,7 +15258,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 843,
+  "number": 610,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -15387,7 +15281,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 844,
+  "number": 611,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -15410,7 +15304,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 845,
+  "number": 612,
   "src": {
    "by": "r.eu.cdn-redge.media",
    "kind": "restream",
@@ -15433,7 +15327,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 846,
+  "number": 613,
   "src": {
    "by": "bibeltv03.iptv-playoutcenter.de",
    "kind": "restream",
@@ -15456,7 +15350,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 847,
+  "number": 614,
   "src": {
    "by": "58bd5b7a98e04.streamlock.net",
    "kind": "restream",
@@ -15479,7 +15373,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 848,
+  "number": 615,
   "src": {
    "by": "mcdn.br.de",
    "kind": "restream",
@@ -15502,7 +15396,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 849,
+  "number": 616,
   "src": {
    "by": "broadcast1.radioponiente.org",
    "kind": "restream",
@@ -15525,7 +15419,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 850,
+  "number": 617,
   "src": {
    "by": "cloudvideo.servers10.com",
    "kind": "restream",
@@ -15548,7 +15442,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 851,
+  "number": 618,
   "src": {
    "by": "tv.mediacp.eu",
    "kind": "restream",
@@ -15571,7 +15465,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 852,
+  "number": 619,
   "src": {
    "by": "videoserver.tmcreativos.com",
    "kind": "restream",
@@ -15594,7 +15488,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 853,
+  "number": 620,
   "src": {
    "by": "rtvelivestream.rtve.es",
    "kind": "restream",
@@ -15617,7 +15511,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 854,
+  "number": 621,
   "src": {
    "by": "rtvelivestream.rtve.es",
    "kind": "restream",
@@ -15640,7 +15534,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 855,
+  "number": 622,
   "src": {
    "by": "srvx1.selftv.video",
    "kind": "restream",
@@ -15663,7 +15557,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 856,
+  "number": 623,
   "src": {
    "by": "64b16f23efbee.streamlock.net",
    "kind": "restream",
@@ -15686,7 +15580,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 857,
+  "number": 624,
   "src": {
    "by": "video-ar.radioradicale.it",
    "kind": "restream",
@@ -15709,7 +15603,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 858,
+  "number": 625,
   "src": {
    "by": "n-5-1.eu.cdn-redge.media",
    "kind": "restream",
@@ -15732,7 +15626,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "badge": "HD",
   "kind": "live",
   "found": "מאגר ציבורי iptv-org/iptv + אימות #EXTM3U ומקטע וידאו חי",
-  "number": 859,
+  "number": 626,
   "src": {
    "by": "ovp-live.akamaized.net",
    "kind": "restream",

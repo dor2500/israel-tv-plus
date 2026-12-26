@@ -3023,6 +3023,14 @@
       buckets[b].push(c);
     });
     kidsRadio.forEach(function (c) { buckets.radio.push(c); });
+    // NEXT TV channel order: Kan 11..Ch 16 first in Broadcast, and Sports/Kids/All sorted by channel number
+    var byNum = function (a, b) { return (a.number || 9999) - (b.number || 9999); };
+    var bRank = function (c) { var n = c.number || 9999; return (n >= 11 && n <= 16) ? (n - 100) : n; };
+    if (buckets.broadcast) buckets.broadcast.sort(function (a, b) { return bRank(a) - bRank(b); });
+    if (buckets.sports) buckets.sports.sort(byNum);
+    if (buckets.kids) buckets.kids.sort(byNum);
+    if (buckets.movies) buckets.movies.sort(byNum);
+    if (buckets.all_channels) buckets.all_channels.sort(byNum);
     var rows = [], seen = {}, mine = [];
     state.recents.concat(state.favorites).forEach(function (id) {
       var i = indexInAll(id);
@@ -3264,7 +3272,7 @@
     if (atv.restTimer) clearTimeout(atv.restTimer);
     if (state.playing && state.playing !== ch && state.overlay !== 'player') atvStopPreview();
     if (!ch) return;
-    atv.restTimer = setTimeout(function () { atvPreview(ch); }, PLATFORM === 'webos' ? 1400 : 1100);
+    atv.restTimer = setTimeout(function () { atvPreview(ch); }, S.design === 'next-tv' ? 650 : (PLATFORM === 'webos' ? 1400 : 1100));
   }
 
   /** The focused channel's details, sliding up into the second of two layers while the first fades. */
@@ -3312,7 +3320,7 @@
           '<div class="next-hero-info">' +
             '<div class="next-hero-now">משודר עכשיו</div>' +
             '<h1 class="next-hero-title">' + esc(curShow) + '</h1>' +
-            '<div class="next-hero-cat">' + esc(splitCat(ch.category)) + (mInfo ? (' · ✨ AI ' + mInfo.score + '%') : '') + '</div>' +
+            '<div class="next-hero-cat">' + esc(splitCat(ch.category)) + (pi && pi.next ? (' · הבאה ב-' + formatEpgTime(pi.next[0]) + ': ' + esc(pi.next[2])) : '') + '</div>' +
             (descText ? '<p class="next-hero-desc">' + esc(descText) + '</p>' : '') +
           '</div>' +
           '<div class="next-hero-prev">' +
@@ -3352,7 +3360,8 @@
   function atvPreview(ch) {
     if (!TVUI || state.overlay || state.zone !== 'atv' || ch !== atvCurrent()) return;
     if (state.playing === ch) { document.body.classList.add('atv-live'); return; }
-    if (isRadioCh(ch) || isApp(ch) || appOnly(ch) || fastMode()) return;
+    var skipPerf = S.design === 'next-tv' ? (S.perf === 'fast') : fastMode();
+    if (isRadioCh(ch) || isApp(ch) || appOnly(ch) || skipPerf) return;
     if (atv.stopTimer) { clearTimeout(atv.stopTimer); atv.stopTimer = null; }
     if (state.playing) stopPlayback();
     state.preview = ch;

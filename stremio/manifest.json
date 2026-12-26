@@ -1,8 +1,8 @@
 {
   "id": "org.israeltvplus.addon",
-  "version": "4.9.8",
+  "version": "4.9.9",
   "name": "ישראל TV+ Live",
-  "description": "612 ערוצי טלוויזיה ישראליים ובינלאומיים בשידור חי, תחנות רדיו, שרתי גיבוי ומספור שלט נוח.",
+  "description": "608 ערוצי טלוויזיה ישראליים ובינלאומיים בשידור חי, תחנות רדיו, שרתי גיבוי ומספור שלט נוח.",
   "logo": "https://dor2500.github.io/israel-tv-plus/assets/app/icon-512.png",
   "background": "https://dor2500.github.io/israel-tv-plus/splash.png",
   "types": [
@@ -136,7 +136,7 @@
     },
     {
       "type": "tv",
-      "id": "itv_kids",
+      "id": "itv_kids_world",
       "name": "ילדים מהעולם",
       "extra": [
         {

@@ -3,7 +3,7 @@
     {
       "id": "itv_world_ca_az_star_tv",
       "type": "tv",
-      "name": "714. Az Star TV (קנדה)",
+      "name": "482. Az Star TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: live.livestreamtv.ca\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_ca_azan_tv",
       "type": "tv",
-      "name": "715. Azan TV (קנדה)",
+      "name": "483. Azan TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: dbcanada.sonarbanglatv.com\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_ca_c_malayalam_tv",
       "type": "tv",
-      "name": "716. C Malayalam TV (קנדה)",
+      "name": "484. C Malayalam TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: 2-fss-2.streamhoster.com\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_ca_canal_savoir",
       "type": "tv",
-      "name": "717. Canal Savoir (קנדה)",
+      "name": "485. Canal Savoir (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: hls.savoir.media\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_ca_cbc_news_network",
       "type": "tv",
-      "name": "718. CBC News Network (קנדה)",
+      "name": "486. CBC News Network (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: aka-live1050.delivery.roku.com\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_ca_citynews_calgary",
       "type": "tv",
-      "name": "719. CityNews Calgary (קנדה)",
+      "name": "487. CityNews Calgary (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_ca_citynews_edmonton",
       "type": "tv",
-      "name": "720. CityNews Edmonton (קנדה)",
+      "name": "488. CityNews Edmonton (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_world_ca_citynews_toronto",
       "type": "tv",
-      "name": "721. CityNews Toronto (קנדה)",
+      "name": "489. CityNews Toronto (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_world_ca_citynews_vancouver",
       "type": "tv",
-      "name": "722. CityNews Vancouver (קנדה)",
+      "name": "490. CityNews Vancouver (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_world_ca_amazing_discoveries_tv",
       "type": "tv",
-      "name": "827. Amazing Discoveries TV (קנדה)",
+      "name": "594. Amazing Discoveries TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: uni01rtmp.tulix.tv\n⚠️ ממסר צד שלישי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_world_ca_deshebideshe_tv",
       "type": "tv",
-      "name": "828. DesheBideshe TV (קנדה)",
+      "name": "595. DesheBideshe TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: dbcanada.sonarbanglatv.com\n⚠️ ממסר צד שלישי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_world_ca_doyel_tv",
       "type": "tv",
-      "name": "829. Doyel TV (קנדה)",
+      "name": "596. Doyel TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: 3d46w.doyeltv.com\n⚠️ ממסר צד שלישי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_world_ca_erfan_halgheh_tv",
       "type": "tv",
-      "name": "830. Erfan Halgheh TV (קנדה)",
+      "name": "597. Erfan Halgheh TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: hls.erfanhalgheh.live\n⚠️ ממסר צד שלישי",

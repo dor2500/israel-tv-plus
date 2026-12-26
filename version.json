@@ -1,16 +1,29 @@
 {
-  "version": "4.9.8",
-  "code": 202612152159,
-  "app": 40908,
+  "version": "4.9.9",
+  "code": 202612260856,
+  "app": 40909,
   "shell": 3,
-  "date": "2026-12-15",
+  "date": "2026-12-26",
   "notes": [
-    "🌐 התאמת שרת צ׳רלטון (2lacasaba.site + Referer: https://hamalsport.tv/) לכל הפלטפורמות:",
-    "Kodi (plugin.video.israeltvplus): הוספת כותרות Referer ו-Origin של hamalsport.tv הן בשלב בדיקת הזמינות (answers) והן בשלב הניגון (|User-Agent=...&Referer=...&Origin=...), כדי שערוצי צ׳רלטון 1–4 יעבדו גם ב-Kodi.",
-    "Stremio (tools/make_stremio.py): הוספת proxyHeaders.request (Referer + Origin) ו-notWebReady: true לערוצים הדורשים הפניה (כגון צ׳רלטון ספורט 1–4), כך שיפעלו תקין באפליקציית Stremio במחשב ובטלפון.",
-    "סנכרון ואימות מלא: סנכרון טוקנים חיים מ-hamalsport.tv ובניית כל חבילות ההפצה (Windows, Android, Android TV, Wear OS, LG webOS IPK, Samsung Tizen, Kodi, Stremio, Linux, macOS)."
+    "📺 תיקון חלון התצוגה המקדימה החיה במצב NEXT TV (z-index: 36 + הפעלה מיידית):",
+    "תוקן באג ה-CSS ב-[style.css](style.css) שגרם לנגן התצוגה המקדימה (#player) להישאר מוסתר מאחורי שכבת ה-.atv (z-index: 35) במצב NEXT TV — מעתה השידור החי של הערוץ המסומן מתנגן מיידית בתוך חלון ה-16:9 שבפינה השמאלית העליונה (כמו ב-NEXT TV המקורי), עם השהיית פתיחה קצרה של 650ms ומעבר חלק למסך מלא בלחיצת OK.",
+    "הצגת התוכנית הבאה (הבאה ב-HH:MM: ...) בכותרת הראשית של NEXT TV במקום תגיות מיותרות.",
+    "🔢 סדר ומספור ערוצים ישראליים בדיוק כמו NEXT TV + ניקוי כפילויות:",
+    "סידור מחדש ב-[channel_numbers.py](tools/channel_numbers.py) ו-[app.js](app.js): ערוצי הברודקאסט המרכזיים ראשונים (11 כאן 11, 12 קשת 12, 13 רשת 13, 14 עכשיו 14, 15 i24NEWS, 16 ערוץ 16), ערוצי הספורט במספור המוכר (50 ONE, 51–54 ספורט 1–4, 55–59 ספורט 5 / 5PLUS / 4K / 5LIVE / 5GOLD, 60–64 ONE 2 / 5STARS / 5MAX / ONE DOCO / ONE EDGE), ערוצי הילדים (70–85) וערוץ הכנסת ב-99.",
+    "הוסרו 4 ערוצים כפולים זהים (608 ערוצים חיים ומאומתים)."
   ],
   "history": [
+    {
+      "version": "4.9.9",
+      "notes": [
+        "📺 תיקון חלון התצוגה המקדימה החיה במצב NEXT TV (z-index: 36 + הפעלה מיידית):",
+        "תוקן באג ה-CSS ב-[style.css](style.css) שגרם לנגן התצוגה המקדימה (#player) להישאר מוסתר מאחורי שכבת ה-.atv (z-index: 35) במצב NEXT TV — מעתה השידור החי של הערוץ המסומן מתנגן מיידית בתוך חלון ה-16:9 שבפינה השמאלית העליונה (כמו ב-NEXT TV המקורי), עם השהיית פתיחה קצרה של 650ms ומעבר חלק למסך מלא בלחיצת OK.",
+        "הצגת התוכנית הבאה (הבאה ב-HH:MM: ...) בכותרת הראשית של NEXT TV במקום תגיות מיותרות.",
+        "🔢 סדר ומספור ערוצים ישראליים בדיוק כמו NEXT TV + ניקוי כפילויות:",
+        "סידור מחדש ב-[channel_numbers.py](tools/channel_numbers.py) ו-[app.js](app.js): ערוצי הברודקאסט המרכזיים ראשונים (11 כאן 11, 12 קשת 12, 13 רשת 13, 14 עכשיו 14, 15 i24NEWS, 16 ערוץ 16), ערוצי הספורט במספור המוכר (50 ONE, 51–54 ספורט 1–4, 55–59 ספורט 5 / 5PLUS / 4K / 5LIVE / 5GOLD, 60–64 ONE 2 / 5STARS / 5MAX / ONE DOCO / ONE EDGE), ערוצי הילדים (70–85) וערוץ הכנסת ב-99.",
+        "הוסרו 4 ערוצים כפולים זהים (608 ערוצים חיים ומאומתים)."
+      ]
+    },
     {
       "version": "4.9.8",
       "notes": [
@@ -212,53 +225,44 @@
         "📺 נגן הטלוויזיה/מחשב: \"לשידור החי\" מופיע רק כשצופים בשידור חוזר, ליד \"אפשרויות\" (קודם הופיע תמיד, מעל השעון); החיצים ‹ › חזרו ונעלמים כשאין תכנית קודמת או הבאה.",
         "🏠 Home Assistant: כרטיס הערוצים ורשימת הערוצים עודכנו לקישורים שעובדים."
       ]
-    },
-    {
-      "version": "4.8.95",
-      "notes": [
-        "🕰️ מכונת הזמן של הטלוויזיה הישראלית (TV Time Machine — שנות ה-70 עד 2020s): פורטל מסע בזמן בין עשורי השידור בישראל (*1970s שחור-לבן ובורקס*, *1980s קלטות VHS*, *1990s תור הזהב של ערוץ 2*, *2000s מהפכת הקאלט*, *2020s תור הזהב החדש*) עם אוצרות תוכן מותאמת לכל עשור ואפקטי תמונה תקופתיים אוטומטיים.",
-        "🧠 משחק טריוויה TV ישראלית חי (במסך הבית + בהפסקת פרסומות על גבי הנגן!): חידון אינטראקטיבי ממכר על סדרות, קולנוע וטלוויזיה ישראלית עם צבירת נקודות, מד רצף ניצחונות (🔥), דרגות צפייה (*צופה מתחיל* ⟵ *אגדת טלוויזיה*) ותמיכה במקשי 1–4 בשלט.",
-        "📳 נענע לזפזופ (Shake-to-Zap במובייל): שימוש בחיישן התאוצה (Accelerometer) של הטלפון — נענעו את המכשיר בזמן צפייה למעבר מיידי לערוץ מפתיע עם פידבק רטט!",
-        "🛡️ בקרת איכות וליטוש מקצה לקצה: נוסף מנגנון Failover אוטומטי לשרתי גיבוי והעברת כותרות צ׳רלטון גם בתוך פיד הרילס וקיר החמ״ל 2×2, תוקנה תמיכת שלט טלוויזיה מלאה (BACK/חיצים/OK) בכל מסכי החוויות, וסונכרן משגר החוויות גם לממשק Nuvio."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.9.8",
-      "app": 40908,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-android.apk"
+      "version": "4.9.9",
+      "app": 40909,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.9.8",
-      "app": 40908,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-windows-setup.exe"
+      "version": "4.9.9",
+      "app": 40909,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.9.8",
-      "app": 40908,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/com.israeltv.plus_all.ipk",
+      "version": "4.9.9",
+      "app": 40909,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.9.8",
-      "app": 40908,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-tizen-project.zip"
+      "version": "4.9.9",
+      "app": 40909,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.9.8",
-      "app": 40908,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.9.9",
+      "app": 40909,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.9.8",
-      "app": 40908,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-linux-x64.zip"
+      "version": "4.9.9",
+      "app": 40909,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.9.8",
-      "app": 1040908,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-wearos.apk"
+      "version": "4.9.9",
+      "app": 1040909,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.9/IsraelTVPlus-wearos.apk"
     }
   }
 }
