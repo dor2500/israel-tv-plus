@@ -121,7 +121,7 @@ window.ITVGuide = function (api) {
       '<div id="tvo-peek" data-tv="peek"><i class="tv-chev right"></i><div class="tv-peek-txt"></div></div>' +
       '<div id="tvo-main"><div id="tvo-big" class="tv-card" data-tv="big"></div>' +
         '<div id="tvo-bar"><i></i><u></u></div><div class="tv-timing" id="tvo-timing"></div>' +
-        '<div id="tvo-opts-wrap"><span id="tvo-live" data-tv="live">לשידור החי</span><span id="tvo-opts" data-tv="opts">אפשרויות</span></div></div>' +
+        '<div id="tvo-opts-wrap"><span id="tvo-live" data-tv="live">לשידור החי</span><span id="tvo-opts" data-tv="opts">אפשרויות</span><span id="tvo-rec" data-tv="rec">🔴 הקלטה</span></div></div>' +
       '<div id="tvo-next"><div id="tvo-small" class="tv-card" data-tv="small"></div><div class="tv-timing" id="tvo-next-time"></div></div>' +
       '<div id="tvo-go" data-tv="small"><i class="tv-chev left"></i></div>';
     api.osdEl.appendChild(box);
@@ -129,7 +129,7 @@ window.ITVGuide = function (api) {
     brand.className = 'tv-brand';
     brand.innerHTML = '<div class="tv-clock"></div>';
     api.osdEl.appendChild(brand);
-    ['strip', 'peek', 'big', 'bar', 'timing', 'opts', 'live', 'next', 'small', 'go'].forEach(function (k) { o[k] = document.getElementById('tvo-' + (k === 'timing' ? 'timing' : k)); });
+    ['strip', 'peek', 'big', 'bar', 'timing', 'opts', 'rec', 'live', 'next', 'small', 'go'].forEach(function (k) { o[k] = document.getElementById('tvo-' + (k === 'timing' ? 'timing' : k)); });
     o.nextTime = document.getElementById('tvo-next-time');
     box.addEventListener('click', function (e) {
       e.stopPropagation();
@@ -138,6 +138,7 @@ window.ITVGuide = function (api) {
       var v = n.getAttribute('data-tv');
       if (v === 'big') { osd.zone = 'big'; ok(); }
       else if (v === 'opts') { osd.zone = 'opts'; ok(); }
+      else if (v === 'rec') { osd.zone = 'rec'; ok(); }
       else if (v === 'live') api.goLive();
       else if (v === 'small') moveOffset(1);
       else if (v === 'peek') moveOffset(-1);
@@ -189,6 +190,7 @@ window.ITVGuide = function (api) {
     progress();
 
     o.opts.classList.toggle('focus', osd.zone === 'opts');
+    if (o.rec) o.rec.classList.toggle('focus', osd.zone === 'rec');
     o.live.classList.remove('focus');
     o.next.style.visibility = next ? '' : 'hidden';
     o.go.className = next && osd.offset < MAX_OFFSET ? '' : 'none';
@@ -250,6 +252,7 @@ window.ITVGuide = function (api) {
   function ok() {
     var ch = browsed();
     if (osd.zone === 'opts') { api.playerMenu(); return; }
+    if (osd.zone === 'rec') { if (api.recordLive) api.recordLive(); return; }
     if (osd.zone === 'live') { api.goLive(); return; }
     if (api.inCatchup()) { api.togglePlay(); return; }
     if (osd.zone === 'strip') { var c = osd.browse; resetOsd(); if (c && c.id !== api.state.playing.id) api.play(c); else renderOsd(); return; }
@@ -290,8 +293,10 @@ window.ITVGuide = function (api) {
       else return false;                     // Up keeps zapping
       return true;
     }
-    if (osd.zone === 'opts') {
+    if (osd.zone === 'opts' || osd.zone === 'rec') {
       if (code === 38) { osd.zone = 'big'; renderOsd(); return true; }
+      if (code === 37 && osd.zone === 'opts') { osd.zone = 'rec'; renderOsd(); return true; }
+      if (code === 39 && osd.zone === 'rec') { osd.zone = 'opts'; renderOsd(); return true; }
       if (code === 40) return false;          // Down from options zaps channel down!
       return true;
     }

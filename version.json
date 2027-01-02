@@ -1,15 +1,23 @@
 {
-  "version": "4.11.10",
-  "code": 202701021106,
-  "app": 41110,
+  "version": "4.11.11",
+  "code": 202701021108,
+  "app": 41111,
   "shell": 3,
   "date": "2027-01-02",
   "notes": [
-    "☁️ החזרת כפתור ההקלטות בסרגל הטלוויזיה ובנגן (gdrive + record):",
-    "הוחזרה לשונית הקלטות Drive (gdrive) לתפריט הניווט בממשק NEXT TV בטלוויזיה ב-[app.js](app.js) (שנעלמה מאז המעבר לעיצוב next-tv ב-4.10.0).",
-    "נוסף כפתור ישיר ☁️ הקלטה בסרגל הנגן ב-[ui.js](ui.js) להקלטה מיידית של כל שידור חי ישירות ל-Google Drive."
+    "🔴 הצגת ההקלטות בראש תפריט \"אפשרויות\" ובסרגל הטלוויזיה (tvosd):",
+    "הועלו 🔴 הקלטת שידור זה (Google Drive) ו-☁️ ההקלטות שלי (Google Drive) לראש תפריט אפשרויות ב-[app.js](app.js) כך שיראו מיד בלי גלילה למטה.",
+    "נוסף כפתור 🔴 הקלטה ישירות לצד כפתור אפשרויות בתוך #tvosd ב-[tvguide.js](tvguide.js) ו-[style.css](style.css)."
   ],
   "history": [
+    {
+      "version": "4.11.11",
+      "notes": [
+        "🔴 הצגת ההקלטות בראש תפריט \"אפשרויות\" ובסרגל הטלוויזיה (tvosd):",
+        "הועלו 🔴 הקלטת שידור זה (Google Drive) ו-☁️ ההקלטות שלי (Google Drive) לראש תפריט אפשרויות ב-[app.js](app.js) כך שיראו מיד בלי גלילה למטה.",
+        "נוסף כפתור 🔴 הקלטה ישירות לצד כפתור אפשרויות בתוך #tvosd ב-[tvguide.js](tvguide.js) ו-[style.css](style.css)."
+      ]
+    },
     {
       "version": "4.11.10",
       "notes": [
@@ -220,56 +228,44 @@
         "במת Hero עליונה בשחור OLED מוחלט (3 עמודות): לוגו + מספר ערוץ מימין, \"משודר עכשיו\" + כותרת באדום + תקציר נקי (ללא גלישה לרשת!) במרכז, ותיבת תצוגה מקדימה 16:9 משמאל עם פס התקדמות אדום וזמן שנותר.",
         "רשת ערוצים חדה באריחי #1c1c1c עם מסגרת לבנה חדה (2.5px) ומספר + שם ערוץ מתחת לכרטיס."
       ]
-    },
-    {
-      "version": "4.8.110",
-      "notes": [
-        "🤖 צוות הבוטים AI (4 סוכנים אוטונומיים באפליקציה) + 114 ערוצי עולם מאומתים (646 ערוצים סה\"כ!):",
-        "צוות הבוטים AI (openAiBotsOverlay):",
-        "🛡️ בוט שומר צ׳רלטון ורשת: סריקה חיה של צ׳רלטון 1–4 ישירות מהדפדפן.",
-        "🎛️ בוט Auto-Surf DJ: זפזופ אוטומטי חכם בין ערוצי ספורט, חדשות, סרטים או ישראל כל 12 שניות.",
-        "📺 בוט גילוי ערוצים (AI Discovery): חשיפת ערוצים ישראליים שעדיין לא צפית בהם.",
-        "⏰ בוט תזכורות EPG: קביעת תזכורות לשידורים קרובים עם התראה ומעבר אוטומטי כשהתוכנית מתחילה.",
-        "נוספו 114 ערוצים חיים ומאומתים מארה״ב, בריטניה, קנדה, אוסטרליה, צרפת, גרמניה, ספרד, איטליה, יפן וקוריאה (סה״כ 646 ערוצים)."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.11.10",
-      "app": 41110,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.10/IsraelTVPlus-android.apk"
+      "version": "4.11.11",
+      "app": 41111,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.11/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.11.10",
-      "app": 41110,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.10/IsraelTVPlus-windows-setup.exe"
+      "version": "4.11.11",
+      "app": 41111,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.11/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.11.10",
-      "app": 41110,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.10/com.israeltv.plus_all.ipk",
+      "version": "4.11.11",
+      "app": 41111,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.11/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.11.10",
-      "app": 41110,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.10/IsraelTVPlus-tizen-project.zip"
+      "version": "4.11.11",
+      "app": 41111,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.11/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.11.10",
-      "app": 41110,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.10/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.11.11",
+      "app": 41111,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.11/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.11.10",
-      "app": 41110,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.10/IsraelTVPlus-linux-x64.zip"
+      "version": "4.11.11",
+      "app": 41111,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.11/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.11.10",
-      "app": 1041110,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.10/IsraelTVPlus-wearos.apk"
+      "version": "4.11.11",
+      "app": 1041111,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.11/IsraelTVPlus-wearos.apk"
     }
   }
 }

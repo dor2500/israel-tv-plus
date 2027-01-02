@@ -7915,6 +7915,7 @@
     }
     Guide = window.ITVGuide({
       state: state, S: S, osdEl: el.osd, isBack: isBack, isFav: isFav, toggleFav: toggleFav, toast: toast, showOsd: showOsd, playerMenu: playerMenu, markFocus: markFocus,
+      recordLive: function () { if (state.playing) startLiveRecordingDialog(state.playing); },
       hasReminder: hasReminder, toggleReminder: toggleReminder,
       playable: function (ch) { return !isApp(ch) && !appOnly(ch); },
       catchupHours: function (ch) { return ch && CATCHUP[ch.id] ? CATCHUP[ch.id].hours : (hasArchiveCatchup(ch) ? (ch.catchupDays ? ch.catchupDays * 24 : 24) : 0); },
@@ -8430,6 +8431,21 @@
         act: switchPreviousChannel
       });
     }
+    if (ch.isVod && ch.series) {
+      items.push({
+        ico: '💾', label: 'הקלט פרק זה ל-Google Drive', act: function () {
+          var ep = ch.currentEpisode || ch.vodEp;
+          if (window.GDrive && ch.series && ep) {
+            window.GDrive.recordVodEpisode(ch.series, ep);
+          } else {
+            toast('🔴 שומר פרק ל-Google Drive...');
+          }
+        }
+      });
+    } else if (!ch.isVod) {
+      items.push({ ico: '🔴', label: 'הקלטת שידור זה (Google Drive)', act: function () { startLiveRecordingDialog(ch); } });
+    }
+    items.push({ ico: '☁️', label: 'ההקלטות שלי (Google Drive)', act: openDriveRecordingsDialog });
     items.push({
       ico: '🌙',
       label: 'טיימר שינה וכיבוי',
@@ -8549,22 +8565,10 @@
       });
       if (ch.series) {
         items.push({ ico: '📋', label: 'פרקים בסדרה (' + ch.series.title + ')', act: function () { openVodModal(ch.series); } });
-        items.push({
-          ico: '💾', label: 'הקלט פרק זה ל-Google Drive', act: function () {
-            var ep = ch.currentEpisode || ch.vodEp;
-            if (window.GDrive && ch.series && ep) {
-              window.GDrive.recordVodEpisode(ch.series, ep);
-            } else {
-              toast('🔴 שומר פרק ל-Google Drive...');
-            }
-          }
-        });
       }
       items.push({ ico: '⏭️', label: 'פרק הבא', act: playNextVodEpisode });
       items.push({ ico: '⏮️', label: 'פרק קודם', act: playPrevVodEpisode });
       items.push({ ico: '⚡', label: 'מהירות ניגון', stay: true, val: function () { return (el.video.playbackRate || 1) + 'x'; }, act: cyclePlaybackSpeed });
-    } else {
-      items.push({ ico: '☁️', label: 'הקלטת שידור בענן / שרת (Server DVR)', act: function () { startLiveRecordingDialog(ch); } });
     }
     if (state.catchup) {
       items.push({ ico: '🔴', label: 'חזרה לשידור חי', act: function () { if (state.playing) loadStream(state.playing); } });
