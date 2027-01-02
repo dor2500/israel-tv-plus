@@ -35,6 +35,30 @@
         "קומדיה",
         "ארה״ב"
       ]
+    },
+    {
+      "id": "itv_classic_comedy_il",
+      "type": "tv",
+      "name": "743. ערוץ הקומדיות הקלאסיות HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/classic_comedy_il.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הקומדיות הקלאסיות – קומדיות מצליחות ונוסטלגיות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "קומדיה",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_humor_channel_il",
+      "type": "tv",
+      "name": "744. ערוץ ההומור הישראלי HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/humor_channel_il.png",
+      "posterShape": "landscape",
+      "description": "ערוץ ההומור – סטנד-אפ, מערכונים וקומדיות ישראליות מסביב לשעון.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "קומדיה",
+        "ישראל"
+      ]
     }
   ]
 }

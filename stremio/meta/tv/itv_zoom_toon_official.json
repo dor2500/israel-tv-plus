@@ -2,17 +2,17 @@
   "meta": {
     "id": "itv_zoom_toon_official",
     "type": "tv",
-    "name": "74. ZOOM TOON (רשמי)",
-    "poster": "https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg",
+    "name": "74. ZOOM TOON ישראל HD",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/zoom_kids.png",
     "posterShape": "landscape",
-    "logo": "https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg",
-    "background": "https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg",
-    "description": "ערוץ האנימציה ZOOM TOON – נפתח ב-NEXT TV / באתר הרשמי של ZOOM\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/zoom_kids.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/zoom_kids.png",
+    "description": "ערוץ זום טון ZOOM TOON לילדים – סדרות אנימציה והרפתקאות בעברית בשידור חי.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
     "genres": [
       "ילדים ונוער",
       "ישראל"
     ],
-    "releaseInfo": "אפליקציה",
+    "releaseInfo": "LIVE",
     "country": "ישראל"
   }
 }

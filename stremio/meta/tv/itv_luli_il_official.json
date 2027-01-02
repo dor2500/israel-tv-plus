@@ -2,17 +2,17 @@
   "meta": {
     "id": "itv_luli_il_official",
     "type": "tv",
-    "name": "76. HOT לולי (רשמי)",
-    "poster": "https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png",
+    "name": "76. ערוץ לולי לפעוטות HD (Luli)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/luli_tv.png",
     "posterShape": "landscape",
-    "logo": "https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png",
-    "background": "https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png",
-    "description": "ערוץ לולי לפעוטות – נפתח ב-NEXT TV / בפורטל הרשמי luli.tv\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/luli_tv.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/luli_tv.png",
+    "description": "ערוץ לולי לפעוטות מבית הופ! – שירים, סיפורים והפעלות בעברית בשידור חי.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
     "genres": [
       "ילדים ונוער",
       "ישראל"
     ],
-    "releaseInfo": "אפליקציה",
+    "releaseInfo": "LIVE",
     "country": "ישראל"
   }
 }

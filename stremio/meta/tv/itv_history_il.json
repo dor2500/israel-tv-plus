@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_history_il",
+    "type": "tv",
+    "name": "740. ערוץ ההיסטוריה HD (History Israel)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/history_il.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/history_il.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/history_il.png",
+    "description": "ערוץ ההיסטוריה ישראל – סדרות תיעודיות, היסטוריה עולמית ומדע עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+    "genres": [
+      "טבע ודוקו",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

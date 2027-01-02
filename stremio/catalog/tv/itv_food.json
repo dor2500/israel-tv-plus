@@ -155,6 +155,30 @@
         "ערוצי אוכל",
         "עולמי"
       ]
+    },
+    {
+      "id": "itv_food_channel_il",
+      "type": "tv",
+      "name": "736. ערוץ האוכל Food Network ישראל FHD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/food_network_il.png",
+      "posterShape": "landscape",
+      "description": "ערוץ האוכל Food Network ישראל – תוכניות בישול, אפייה ותחרויות שפים עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "ערוצי אוכל",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_food_plus_il",
+      "type": "tv",
+      "name": "737. ערוץ האוכל הישראלי פלוס HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/food_channel.png",
+      "posterShape": "landscape",
+      "description": "ערוץ האוכל הישראלי פלוס – מתכונים, מסעדות ותוכניות קולינריה ישראליות.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "ערוצי אוכל",
+        "ישראל"
+      ]
     }
   ]
 }

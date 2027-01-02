@@ -2,17 +2,17 @@
   "meta": {
     "id": "itv_hop_il_official",
     "type": "tv",
-    "name": "77. ערוץ הופ! (רשמי)",
-    "poster": "https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg",
+    "name": "77. ערוץ הופ! ילדים HD (Hop!)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hop.png",
     "posterShape": "landscape",
-    "logo": "https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg",
-    "background": "https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg",
-    "description": "ערוץ הופ! לגיל הרך – נפתח ב-NEXT TV / בפורטל הפרקים המלאים hop.co.il\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/hop.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/hop.png",
+    "description": "ערוץ הופ! לילדים בעברית – סדרות ותכנים לגיל הרך בשידור חי 24/7.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
     "genres": [
       "ילדים ונוער",
       "ישראל"
     ],
-    "releaseInfo": "אפליקציה",
+    "releaseInfo": "LIVE",
     "country": "ישראל"
   }
 }

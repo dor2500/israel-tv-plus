@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_yes_movies_kids_il",
+    "type": "tv",
+    "name": "693. yes קולנוע ילדים HD (yes Movies Kids)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_kids_il.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_kids_il.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_kids_il.png",
+    "description": "ערוץ סרטי הילדים והמשפחה של yes – סרטי אנימציה ומשפחה מדובבים ומתורגמים לעברית 24/7.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

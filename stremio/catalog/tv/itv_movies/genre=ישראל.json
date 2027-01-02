@@ -347,6 +347,42 @@
         "סרטים וסדרות",
         "ישראל"
       ]
+    },
+    {
+      "id": "itv_hot_israeli_cinema_il",
+      "type": "tv",
+      "name": "742. HOT קולנוע ישראלי HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_israeli_cinema.png",
+      "posterShape": "landscape",
+      "description": "HOT קולנוע ישראלי – סרטים ישראליים קלאסיים ועכשוויים 24/7.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_mediterranean_movies_1",
+      "type": "tv",
+      "name": "747. ערוץ הסרטים הים תיכוני 1 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הסרטים הים תיכוני 1 – קולנוע טורקי וים-תיכוני מתורגם לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_mediterranean_movies_2",
+      "type": "tv",
+      "name": "748. ערוץ הסרטים הים תיכוני 2 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_2.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הסרטים הים תיכוני 2 – סרטים ודרמות ים-תיכוניות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
     }
   ]
 }

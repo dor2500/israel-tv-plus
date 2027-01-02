@@ -2,17 +2,17 @@
   "meta": {
     "id": "itv_disney_il_official",
     "type": "tv",
-    "name": "79. ערוץ דיסני ישראל (רשמי)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "name": "79. ערוץ דיסני ישראל HD (Disney Channel)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney.png",
     "posterShape": "landscape",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-    "description": "ערוץ דיסני ישראל – נפתח באפליקציה הרשמית / באתר דיסני ישראל\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney.png",
+    "description": "ערוץ דיסני ישראל – סדרות דיסני, אנימציה ותכניות נוער עם תרגום ודיבוב לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
     "genres": [
       "ילדים ונוער",
       "ישראל"
     ],
-    "releaseInfo": "אפליקציה",
+    "releaseInfo": "LIVE",
     "country": "ישראל"
   }
 }

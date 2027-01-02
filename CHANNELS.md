@@ -1,30 +1,30 @@
 # 📺 כל הערוצים – ישראל TV+
 
-נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **677** פריטים: **517** ערוצי טלוויזיה, **151** תחנות רדיו ו-**9** שירותי מנויים, מ-**21** מדינות. 654 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
+נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **734** פריטים: **580** ערוצי טלוויזיה, **151** תחנות רדיו ו-**3** שירותי מנויים, מ-**21** מדינות. 695 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
 
 **▶ צפייה:** https://dor2500.github.io/israel-tv-plus/ · **🎬 Stremio:** https://dor2500.github.io/israel-tv-plus/stremio/ · **📋 מקור כל שידור:** [SOURCES.md](SOURCES.md)
 
 ## תוכן
 
 - 🇮🇱 [ערוצי ישראל - שידור חי](#ערוצי-ישראל---שידור-חי) – 55
-- 🧸 [ילדים ונוער (בעברית)](#ילדים-ונוער-בעברית) – 60
+- 🧸 [ילדים ונוער (בעברית)](#ילדים-ונוער-בעברית) – 104
 - 📻 [רדיו ישראלי (Israeli Radio)](#רדיו-ישראלי-israeli-radio) – 147
 - 🕯️ [מסורת וקהילה](#מסורת-וקהילה) – 13
 - ⚽ [ספורט (Sports)](#ספורט-sports) – 31
 - 📰 [חדשות מהעולם (News)](#חדשות-מהעולם-news) – 21
 - 📈 [כלכלה ועסקים (Business)](#כלכלה-ועסקים-business) – 4
-- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 46
-- 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 3
-- 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 13
+- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 49
+- 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 5
+- 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 15
 - 🎈 [ילדים מהעולם (Kids World)](#ילדים-מהעולם-kids-world) – 25
-- 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 16
+- 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 18
 - ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 1
 - 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 16
-- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 9
+- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 13
 - 📺 [ילדים ונוער (מהעולם)](#ילדים-ונוער-מהעולם) – 10
 - 📺 [ערוצים בינלאומיים (World TV)](#ערוצים-בינלאומיים-world-tv) – 39
-- 📺 [סרטים (Movies)](#סרטים-movies) – 1
 - 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
+- 📺 [סרטים (Movies)](#סרטים-movies) – 1
 - 📺 [ערוצי עולם פופולריים (World TV)](#ערוצי-עולם-פופולריים-world-tv) – 159
 
 ## ערוצי ישראל - שידור חי
@@ -91,7 +91,7 @@
 
 ## ילדים ונוער (בעברית)
 
-🧸 60 ערוצים
+🧸 104 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -100,15 +100,15 @@
 | 71 | <img src="assets/logos/logi_tv.png" width="56" alt=""> | **ערוץ לוגי HD (Logi)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 72 | <img src="assets/logos/hop_pele_tv.png" width="56" alt=""> | **ערוץ הופ! פלא HD (Hop Pele)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 73 | <img src="https://upload.wikimedia.org/wikipedia/he/9/9b/HOT_Buzz_logo.png" width="56" alt=""> | **ערוץ באזז HOT (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
-| 74 | <img src="https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg" width="56" alt=""> | **ZOOM TOON (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
+| 74 | <img src="assets/logos/zoom_kids.png" width="56" alt=""> | **ZOOM TOON ישראל HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 75 | <img src="https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg" width="56" alt=""> | **ערוץ ZOOM (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
-| 76 | <img src="https://upload.wikimedia.org/wikipedia/he/0/07/Luli_logo.png" width="56" alt=""> | **HOT לולי (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
-| 77 | <img src="https://upload.wikimedia.org/wikipedia/he/8/87/Hop_channel_logo.svg" width="56" alt=""> | **ערוץ הופ! (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
+| 76 | <img src="assets/logos/luli_tv.png" width="56" alt=""> | **ערוץ לולי לפעוטות HD (Luli)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 77 | <img src="assets/logos/hop.png" width="56" alt=""> | **ערוץ הופ! ילדים HD (Hop!)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 78 | <img src="assets/logos/disney_junior.png" width="56" alt=""> | **ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-| 79 | <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" width="56" alt=""> | **ערוץ דיסני ישראל (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
+| 79 | <img src="assets/logos/disney.png" width="56" alt=""> | **ערוץ דיסני ישראל HD (Disney Channel)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 80 | <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Nickelodeon_2023_logo.svg" width="56" alt=""> | **ניקלודיאון ישראל (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
-| 81 | <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg" width="56" alt=""> | **טין ניק ישראל (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
-| 82 | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg" width="56" alt=""> | **ניק גוניור ישראל (רשמי)** | 🇮🇱 ישראל | עברית | רשמי | 📲 פותח את האפליקציה הרשמית |
+| 81 | <img src="assets/logos/teennick.png" width="56" alt=""> | **ערוץ טין ניק ישראל HD (TeenNick)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 82 | <img src="assets/logos/nick_jr.png" width="56" alt=""> | **ערוץ ניק ג'וניור ישראל HD (Nick Jr.)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 83 | <img src="assets/logos/junior.png" width="56" alt=""> | **ערוץ ג'וניור HD (Junior)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 84 | <img src="assets/logos/yalduti_tv.png" width="56" alt=""> | **ערוץ ילדותי ישראלי HD (FreeTV Yalduti)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 85 | <img src="assets/logos/yoyo_tv.png" width="56" alt=""> | **ערוץ יויו HD (YoYo)** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
@@ -155,6 +155,50 @@
 | 673 | <img src="https://www.kan.org.il/media/ou1hflu3/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – זה יוני HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 674 | <img src="https://www.kan.org.il/media/wkeig1uk/share_1200_630-%d7%94%d7%a1%d7%93%d7%a8%d7%aa%d7%99%d7%99%d7%9d.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – הסדרתיים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 | 675 | <img src="https://www.kan.org.il/media/y1njndt1/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – ילדי בית העץ HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 692 | <img src="assets/logos/wiz.png" width="56" alt=""> | **ערוץ WIZ! לילדים ונוער HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 693 | <img src="assets/logos/yes_movies_kids_il.png" width="56" alt=""> | **yes קולנוע ילדים HD (yes Movies Kids)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 694 | <img src="assets/logos/hot_cinema_family_il.png" width="56" alt=""> | **HOT סינמה פמילי HD (סרטי ילדים ומשפחה)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 695 | <img src="https://www.kan.org.il/media/xeecg5sw/2022-10-27-imgid-84212_x.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – מהצד שלנו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 696 | <img src="https://www.kan.org.il/media/onsffefb/2019-12-17-imgid-25182_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – משחקי המוח - בהנחיית מירב פלדמן ואיתי הרמן HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 697 | <img src="https://www.kan.org.il/media/5xjng04z/2020-11-29-imgid-42841_x.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – חיות שטח HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 698 | <img src="https://www.kan.org.il/media/opanqut5/2019-12-17-imgid-25294_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – אבודים בריבוע - עם נעמי לבוב ויובל סגל HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 699 | <img src="https://www.kan.org.il/media/hmdhcf03/cat1333_img_share275184360.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – החפרנים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 700 | <img src="https://www.kan.org.il/media/g0uhdb41/2019-12-17-imgid-25171_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – השופטת ליטל HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 701 | <img src="https://www.kan.org.il/media/padfhvrr/2020-11-20-imgid-8336_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – חיות רשת HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 702 | <img src="https://www.kan.org.il/media/tqablej0/2020-11-20-imgid-13163_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – האוצר שלנו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 703 | <img src="https://www.kan.org.il/media/gjdacgwy/2020-11-21-imgid-13168_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – מתחת לעור בהגשת הילה קורח, דובדבני וקובץ HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 704 | <img src="https://www.kan.org.il/media/wdzn5shs/2019-12-17-imgid-25183_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – רק בהצבעה - בהנחיית לוסי אהריש HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 705 | <img src="https://www.kan.org.il/media/ecwborp3/2020-11-21-imgid-21126_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – המחלקה לחפצים מיוחדים עם אודי ואביעד HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 706 | <img src="https://www.kan.org.il/media/wozknixb/2020-11-21-imgid-14215_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – מתויגים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 707 | <img src="https://www.kan.org.il/media/z1mjbos5/cat1318_img_share741683967.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – חיות במה צוחקות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 708 | <img src="https://www.kan.org.il/media/akhl3sy4/2020-11-21-imgid-21135_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – חיות במה בהופעה - שאנן סטריט מארח מוזיקאים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 709 | <img src="https://www.kan.org.il/media/g3caqaxh/2020-11-21-imgid-21137_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – חיות במה יוצרות בהגשת תם אהרון HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 710 | <img src="https://www.kan.org.il/media/jg3nddxz/cat1317_img_share669579336.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – חיות מסך בהנחיית דאנה איבגי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 711 | <img src="https://www.kan.org.il/media/bhmha1wk/2020-11-21-imgid-21149_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – כאן ואומן בהנחיית טל פרידמן HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 712 | <img src="https://www.kan.org.il/media/c0com05h/2020-11-21-imgid-21150_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – אחת שיודעת בהנחיית שני כהן HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 713 | <img src="https://www.kan.org.il/media/b40nzyxo/2020-11-21-imgid-21147_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – תריץ אחורה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 714 | <img src="https://www.kan.org.il/media/e1zfpl4y/2020-11-21-imgid-21154_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – הפסקת אוכל עם רותי רוסו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 715 | <img src="https://www.kan.org.il/media/2t0hr02f/2019-2-5-imgid-4101_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – בין השורות: דמוקרטיה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 716 | <img src="https://www.kan.org.il/media/ngod010d/2020-11-21-imgid-21151_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – מה הדיבור עם אילן פלד HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 717 | <img src="https://www.kan.org.il/media/1hqn0uga/2020-11-21-imgid-21153_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – אפסילון HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 718 | <img src="https://www.kan.org.il/media/fcvhcwuq/share-image_1200x630_%d7%90%d7%a0%d7%97%d7%a0%d7%95-%d7%9b%d7%90%d7%9f_%d7%a2%d7%9d-%d7%aa%d7%9e%d7%95%d7%a0%d7%94.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – אנחנו כאן HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 719 | <img src="https://www.kan.org.il/media/xl5grvrb/2020-8-6-imgid-37017_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – עיר המספרים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 720 | <img src="https://www.kan.org.il/media/wuyd4znj/2021-3-21-imgid-49452_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – קפה עמליה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 721 | <img src="https://www.kan.org.il/media/hgilvqc5/2020-11-21-imgid-21139_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – דן ומוזלי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 722 | <img src="https://www.kan.org.il/media/qeopzpep/2020-11-21-imgid-38708_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – משפחה באוטו HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 723 | <img src="https://www.kan.org.il/media/yfmfo2rl/2020-11-21-imgid-14225_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – בחצר של פופיק HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 724 | <img src="https://www.kan.org.il/media/ofclhkoe/2019-7-22-imgid-16428_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – הפלנטונים - סדרת אנימציה לילדים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 725 | <img src="https://www.kan.org.il/media/kbjbbx5w/cat1314_img_share805957258.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – אולי פיל HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 726 | <img src="https://www.kan.org.il/media/fanhjbfy/2020-11-21-imgid-21142_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – עולם הבובות של גלי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 727 | <img src="https://www.kan.org.il/media/kxafhjvp/2020-11-21-imgid-21140_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – שרגא בישגדא HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 728 | <img src="https://www.kan.org.il/media/hm2phueh/2020-11-21-imgid-21155_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – העיפרון הכי מחודד עם אורי פינק HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 729 | <img src="https://www.kan.org.il/media/tajcypk3/2020-11-21-imgid-21144_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – פילו וסופי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 730 | <img src="https://www.kan.org.il/media/awcdtjy0/2020-11-21-imgid-21145_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – צמר ויעלי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 731 | <img src="https://www.kan.org.il/media/d0adqstk/2020-11-21-imgid-21156_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – בית ספר לקוסמים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 732 | <img src="https://www.kan.org.il/media/m2qo2rxk/2020-11-21-imgid-21146_d.jpeg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – חלם בהלם HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 733 | <img src="https://www.kan.org.il/media/yexhoiwg/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – הדרדסים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 734 | <img src="https://www.kan.org.il/media/iftorgys/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – הנסיך הקטן וחברים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 735 | <img src="https://www.kan.org.il/media/a2scspks/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" width="56" alt=""> | **כאן חינוכית – פרפר נחמד HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## רדיו ישראלי (Israeli Radio)
 
@@ -293,22 +337,22 @@
 | 349 |  | **רדיו נאס ישראל (Radio Nas)** | 🇮🇱 ישראל | ערבית | LIVE | 🌐 אתר + 📲 אפליקציות |
 | 350 |  | **רדיו אנג'ליקה ישראל (Radio Angelika)** | 🇮🇱 ישראל | רוסית | LIVE | 🌐 אתר + 📲 אפליקציות |
 | 351 |  | **רדיו אלי ניסמן ישראל (Eli Nisman)** | 🇮🇱 ישראל | עברית | LIVE | 🌐 אתר + 📲 אפליקציות |
-| 676 | <img src="assets/logos/kessem_106fm.svg" width="56" alt=""> | **רדיו קסם 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 677 | <img src="assets/logos/mahut_hahaim.svg" width="56" alt=""> | **רדיו מהות החיים** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 678 | <img src="assets/logos/ketzev_mizrahit.svg" width="56" alt=""> | **רדיו קצב מזרחית** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 679 | <img src="assets/logos/kol_hagalil.svg" width="56" alt=""> | **רדיו קול הגליל העליון 105.3FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 680 | <img src="assets/logos/kol_hakinneret.svg" width="56" alt=""> | **רדיו קול הכנרת 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 681 | <img src="assets/logos/kol_hashfela.svg" width="56" alt=""> | **רדיו קול השפלה 103.6FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 682 | <img src="assets/logos/kol_yizrael.svg" width="56" alt=""> | **רדיו קול יזרעאל 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 683 | <img src="assets/logos/kol_galim.svg" width="56" alt=""> | **רדיו קול גלים 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 684 | <img src="assets/logos/kol_hagolan.svg" width="56" alt=""> | **רדיו קול הגולן** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 685 | <img src="assets/logos/toker_fm.svg" width="56" alt=""> | **טוקר FM (מוזיקה יהודית)** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 686 | <img src="assets/logos/kahol_lavan.svg" width="56" alt=""> | **רדיו כחול לבן** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 687 | <img src="assets/logos/radio_menta.svg" width="56" alt=""> | **רדיו מנטה** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 688 | <img src="assets/logos/radio_hevrati.svg" width="56" alt=""> | **הרדיו החברתי הראשון** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 689 | <img src="assets/logos/kol_ramat_hasharon.svg" width="56" alt=""> | **רדיו קול רמת השרון 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 690 | <img src="assets/logos/patefona_literary.svg" width="56" alt=""> | **רדיו פטפונה – ספרות ושירה** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
-| 691 | <img src="assets/logos/patefona_kids.svg" width="56" alt=""> | **רדיו פטפונה – לילדים 0+** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 676 | <img src="playlist-logos/kessem_106fm.png" width="56" alt=""> | **רדיו קסם 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 677 | <img src="playlist-logos/mahut_hahaim.png" width="56" alt=""> | **רדיו מהות החיים** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 678 | <img src="playlist-logos/ketzev_mizrahit.png" width="56" alt=""> | **רדיו קצב מזרחית** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 679 | <img src="playlist-logos/kol_hagalil.png" width="56" alt=""> | **רדיו קול הגליל העליון 105.3FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 680 | <img src="playlist-logos/kol_hakinneret.png" width="56" alt=""> | **רדיו קול הכנרת 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 681 | <img src="playlist-logos/kol_hashfela.png" width="56" alt=""> | **רדיו קול השפלה 103.6FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 682 | <img src="playlist-logos/kol_yizrael.png" width="56" alt=""> | **רדיו קול יזרעאל 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 683 | <img src="playlist-logos/kol_galim.png" width="56" alt=""> | **רדיו קול גלים 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 684 | <img src="playlist-logos/kol_hagolan.png" width="56" alt=""> | **רדיו קול הגולן** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 685 | <img src="playlist-logos/toker_fm.png" width="56" alt=""> | **טוקר FM (מוזיקה יהודית)** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 686 | <img src="playlist-logos/kahol_lavan.png" width="56" alt=""> | **רדיו כחול לבן** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 687 | <img src="playlist-logos/radio_menta.png" width="56" alt=""> | **רדיו מנטה** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 688 | <img src="playlist-logos/radio_hevrati.png" width="56" alt=""> | **הרדיו החברתי הראשון** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 689 | <img src="playlist-logos/kol_ramat_hasharon.png" width="56" alt=""> | **רדיו קול רמת השרון 106FM** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 690 | <img src="playlist-logos/patefona_literary.png" width="56" alt=""> | **רדיו פטפונה – ספרות ושירה** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
+| 691 | <img src="playlist-logos/patefona_kids.png" width="56" alt=""> | **רדיו פטפונה – לילדים 0+** | 🇮🇱 ישראל | עברית |  | 🌐 אתר + 📲 אפליקציות |
 
 ## מסורת וקהילה
 
@@ -409,7 +453,7 @@
 
 ## סרטים וסדרות (Movies & Series)
 
-🎬 46 ערוצים
+🎬 49 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -459,20 +503,25 @@
 | 585 |  | **ערוץ סרטי רומנטיקה FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 | 586 |  | **ערוץ סרטי מתח FreeTV HD** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
 | 587 |  | **ערוץ ואמוס טלנובלות HD (Vamos)** | 🇮🇱 ישראל | עברית | FHD | 🌐 אתר + 📲 אפליקציות |
+| 742 | <img src="assets/logos/hot_israeli_cinema.png" width="56" alt=""> | **HOT קולנוע ישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 747 | <img src="assets/logos/mediterranean_movies_1.png" width="56" alt=""> | **ערוץ הסרטים הים תיכוני 1 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 748 | <img src="assets/logos/mediterranean_movies_2.png" width="56" alt=""> | **ערוץ הסרטים הים תיכוני 2 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## קומדיה (Comedy)
 
-😂 3 ערוצים
+😂 5 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
 | 402 | <img src="https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png" width="56" alt=""> | **סאות׳ פארק: קרטמן (Cartman 24/7)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 403 | <img src="https://i.imgur.com/1a03FlX.png" width="56" alt=""> | **מופע קומדיה קלאסי (Carol Burnett)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 404 | <img src="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" width="56" alt=""> | **איי קארלי 24/7 (iCarly)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 743 | <img src="assets/logos/classic_comedy_il.png" width="56" alt=""> | **ערוץ הקומדיות הקלאסיות HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 744 | <img src="assets/logos/humor_channel_il.png" width="56" alt=""> | **ערוץ ההומור הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## ערוצי אוכל (Food Channels)
 
-🍳 13 ערוצים
+🍳 15 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -489,6 +538,8 @@
 | 407 | <img src="https://i.imgur.com/prMkTsZ.png" width="56" alt=""> | **מטבח המבחן (Test Kitchen)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 408 | <img src="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" width="56" alt=""> | **אוכל קוריאני (K-FOOD)** | 🇰🇷 דרום קוריאה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 420 | <img src="https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png" width="56" alt=""> | **Hell's Kitchen (גורדון רמזי)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 736 | <img src="assets/logos/food_network_il.png" width="56" alt=""> | **ערוץ האוכל Food Network ישראל FHD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 737 | <img src="assets/logos/food_channel.png" width="56" alt=""> | **ערוץ האוכל הישראלי פלוס HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## ילדים מהעולם (Kids World)
 
@@ -524,7 +575,7 @@
 
 ## טבע ודוקו (Documentary & Nature)
 
-🌍 16 ערוצים
+🌍 18 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -544,6 +595,8 @@
 | 358 | <img src="https://i.imgur.com/OGyeLLR.png" width="56" alt=""> | **דוקו עולמי (DocuBay)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 359 | <img src="https://i.imgur.com/x57klfS.png" width="56" alt=""> | **דוקומנטרי+ (Documentary+)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 360 | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" width="56" alt=""> | **טיולים בעולם (INTRAVEL)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
+| 740 | <img src="assets/logos/history_il.png" width="56" alt=""> | **ערוץ ההיסטוריה HD (History Israel)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 741 | <img src="assets/logos/hot_8.png" width="56" alt=""> | **HOT 8 דוקו HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## טיולים והרפתקאות (Travel)
 
@@ -578,7 +631,7 @@
 
 ## לייף סטייל ובידור
 
-🍿 9 ערוצים
+🍿 13 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -591,6 +644,10 @@
 | 415 | <img src="https://i.imgur.com/UDeCRW1.png" width="56" alt=""> | **ווייפאאוט אקסטרים (Wipeout)** | 🇬🇧 בריטניה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 416 | <img src="https://i.imgur.com/GFTAN5Q.png" width="56" alt=""> | **ערוץ האופנה פריז (FashionTV)** | 🇫🇷 צרפת | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 417 | <img src="https://i.imgur.com/J5YJ3r3.png" width="56" alt=""> | **עיצוב ואדריכלות (Design Network)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 738 | <img src="assets/logos/good_life_israel.png" width="56" alt=""> | **ערוץ החיים הטובים HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 739 | <img src="assets/logos/health_channel_il.png" width="56" alt=""> | **ערוץ הבריאות HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 745 | <img src="assets/logos/game_show_channel_il.png" width="56" alt=""> | **ערוץ השעשועונים HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 746 | <img src="assets/logos/love_channel_il.png" width="56" alt=""> | **ערוץ האהבה הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## ילדים ונוער (מהעולם)
 
@@ -655,14 +712,6 @@
 | 463 |  | **Arirang Radio (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 | 464 |  | **Arirang TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 
-## סרטים (Movies)
-
-📺 1 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 421 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-
 ## סדרות לצפייה ישירה (VOD)
 
 📺 8 ערוצים
@@ -677,6 +726,14 @@
 | 320 | <img src="assets/logos/vod_zehu_ze.jpg" width="56" alt=""> | **זהו זה! FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 321 | <img src="assets/logos/vod_rehearsals.jpg" width="56" alt=""> | **חזרות FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 322 | <img src="assets/logos/vod_valley_of_tears.jpg" width="56" alt=""> | **שעת נעילה FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
+
+## סרטים (Movies)
+
+📺 1 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 421 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## ערוצי עולם פופולריים (World TV)
 

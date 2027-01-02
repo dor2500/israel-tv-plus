@@ -2,7 +2,7 @@
   "id": "org.israeltvplus.addon",
   "version": "4.11.0",
   "name": "ישראל TV+ Live",
-  "description": "677 ערוצי טלוויזיה ישראליים ובינלאומיים בשידור חי, תחנות רדיו, שרתי גיבוי ומספור שלט נוח.",
+  "description": "734 ערוצי טלוויזיה ישראליים ובינלאומיים בשידור חי, תחנות רדיו, שרתי גיבוי ומספור שלט נוח.",
   "logo": "https://dor2500.github.io/israel-tv-plus/assets/app/icon-512.png",
   "background": "https://dor2500.github.io/israel-tv-plus/splash.png",
   "types": [
@@ -114,7 +114,15 @@
       "type": "tv",
       "id": "itv_comedy",
       "name": "קומדיה",
-      "extra": []
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "ארה״ב",
+            "ישראל"
+          ]
+        }
+      ]
     },
     {
       "type": "tv",
@@ -200,6 +208,7 @@
             "ארה״ב",
             "בריטניה",
             "גרמניה",
+            "ישראל",
             "צרפת"
           ]
         }

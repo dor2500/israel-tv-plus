@@ -2,17 +2,17 @@
   "meta": {
     "id": "itv_teennick_il_official",
     "type": "tv",
-    "name": "81. טין ניק ישראל (רשמי)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg",
+    "name": "81. ערוץ טין ניק ישראל HD (TeenNick)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/teennick.png",
     "posterShape": "landscape",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TeenNick_2023_logo.svg",
-    "description": "ערוץ טין ניק ישראל – נפתח ב-NEXT TV / באתר הרשמי\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/teennick.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/teennick.png",
+    "description": "ערוץ טין ניק ישראל – קומדיות נוער, דרמות ואנימציה בעברית מבית ניקלודיאון.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
     "genres": [
       "ילדים ונוער",
       "ישראל"
     ],
-    "releaseInfo": "אפליקציה",
+    "releaseInfo": "LIVE",
     "country": "ישראל"
   }
 }
