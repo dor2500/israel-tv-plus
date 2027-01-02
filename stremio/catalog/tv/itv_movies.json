@@ -851,6 +851,270 @@
         "סרטים וסדרות",
         "ישראל"
       ]
+    },
+    {
+      "id": "itv_bollywood_series_il",
+      "type": "tv",
+      "name": "779. ערוץ בוליווד סדרות HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_classic_hd.png",
+      "posterShape": "landscape",
+      "description": "ערוץ סדרות הודיות בוליווד – דרמות וסדרות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_manayek",
+      "type": "tv",
+      "name": "780. כאן 11 – מנאייכ HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/manayek.jpg",
+      "posterShape": "landscape",
+      "description": "דרמת מתח משטרתית זוכת פרסי האקדמיה. חוקר מח\"ש איזי בכר יוצא לחקור פרשת שחיתות שמובילה לחברו הטוב ביותר במשטרה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_tehran",
+      "type": "tv",
+      "name": "781. כאן 11 – טהרן HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/tehran.jpg",
+      "posterShape": "landscape",
+      "description": "תמר רביניאן, האקרית מבריקה של המוסד, נשלחת בזהות בדויה ללב טהרן למשימה חשאית ומסוכנת.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_valley_of_tears",
+      "type": "tv",
+      "name": "783. כאן 11 – שעת נעילה HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/valley_of_tears.jpg",
+      "posterShape": "landscape",
+      "description": "דרמת המלחמה העוצמתית על הקרבות בחזית רמת הגולן ומוצב החרמון במלחמת יום הכיפורים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_538817",
+      "type": "tv",
+      "name": "784. כאן 11 – המזח HD",
+      "poster": "https://mobapi.kan.org.il/media/dsph2bhg/%D7%9E%D7%96%D7%97-1.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "דרמת מלחמה מרגשת המבוססת על סיפורם האמיתי של לוחמי מעוז המזח על שפת תעלת סואץ במלחמת יום הכיפורים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_11332",
+      "type": "tv",
+      "name": "786. כאן 11 – איסט סייד HD",
+      "poster": "https://mobapi.kan.org.il/media/ak3pozv2/2023-2-1-imgid-92809_b.jpeg?width=480",
+      "posterShape": "landscape",
+      "description": "מומי (יהודה לוי), סוחר נדל\"ן במזרח ירושלים ואב יחידני לבת על הרצף האוטיסטי, נסחף לעסקה מסוכנת שמעמידה הכל במבחן.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_829567",
+      "type": "tv",
+      "name": "787. כאן 11 – מגרש הרוסים HD",
+      "poster": "https://mobapi.kan.org.il/media/5xjnelze/%D7%A4%D7%A8%D7%A7-1-%D7%9C%D7%90%D7%AA%D7%A8_.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "דרמת מתח בלשית בירושלים של שנות ה-90 בעקבות גל העלייה הגדול מברית המועצות וחקירת סדרת פשעים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_hachamam",
+      "type": "tv",
+      "name": "788. כאן 11 – החמאם HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/hachamam.jpg",
+      "posterShape": "landscape",
+      "description": "בבסיס צבאי מבודד בבקעת הירדן מתגלה חמאם עתיק שמעורר מתחים וסודות אפלים בקרב החיילים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_huligans",
+      "type": "tv",
+      "name": "789. כאן 11 – חוליגנים HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/huligans.jpg",
+      "posterShape": "landscape",
+      "description": "דרמה סוחפת על עולם אוהדי הכדורגל השרופים, הנאמנות הקיצונית והמאבקים ביציעים ומחוצה להם.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_yafa",
+      "type": "tv",
+      "name": "790. כאן 11 – יאפא HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/yafa.jpg",
+      "posterShape": "landscape",
+      "description": "דרמת פשע ומשפחה ביפו העכשווית בין מסורת, נאמנות ומאבקי כוח.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_12657",
+      "type": "tv",
+      "name": "793. כאן 11 – שעת אפס HD",
+      "poster": "https://mobapi.kan.org.il/media/xgtiowyd/https-kanstaticazureedgenet-download-pictures-2021-12-7-imgid-65512_aa.jpeg?width=480",
+      "posterShape": "landscape",
+      "description": "דרמה עטורת פרסים (זוכת פסטיבל קאן לסדרות) על עימות סוער בין מורה לאזרחות לתלמידה בתיכון שיוצא משליטה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_13038",
+      "type": "tv",
+      "name": "794. כאן 11 – פמת\"א HD",
+      "poster": "https://mobapi.kan.org.il/media/wxudn20c/https-kanstaticazureedgenet-download-pictures-2021-6-3-imgid-54392_aa.jpeg?width=480",
+      "posterShape": "landscape",
+      "description": "דרמה משפטית מרתקת המלווה את פרקליטי מחוז תל אביב בתיקי פשע ושחיתות מורכבים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_710233",
+      "type": "tv",
+      "name": "798. כאן 11 – הצבי HD",
+      "poster": "https://mobapi.kan.org.il/media/fhyggfde/hatzvi_ep01_260224_t.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "דרמה תקופתית מרהיבה בירושלים של סוף המאה ה-19 בהשראת סיפור חייו ומשפחתו של אליעזר בן-יהודה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_535919",
+      "type": "tv",
+      "name": "799. כאן 11 – האמת HD",
+      "poster": "https://mobapi.kan.org.il/media/fzjlbk1y/vlcsnap-2024-06-20-14h22m41s288.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "רצח מסתורי מתרחש בדיוק עשור אחרי פרשת רצח מפורסמת ומטלטל מחדש את החוקרים והחשודים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_612692",
+      "type": "tv",
+      "name": "800. כאן 11 – מחוננת HD",
+      "poster": "https://mobapi.kan.org.il/media/bl3jqb51/%D7%A25%D7%A41-%D7%9E%D7%95%D7%A7%D7%98%D7%9F.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "נערה מחוננת מאופקים מגלה סוד משפחתי שמטלטל את עולמה ואת יחסיה עם סביבתה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_936955",
+      "type": "tv",
+      "name": "801. כאן 11 – התנתקות HD",
+      "poster": "https://mobapi.kan.org.il/media/jsollljy/%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "דרמה ישראלית מרגשת סביב אירועי קיץ 2005 והשסע המשפחתי והלאומי.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_983439",
+      "type": "tv",
+      "name": "804. כאן 11 – בהסתורה HD",
+      "poster": "https://mobapi.kan.org.il/media/nkrlwbt4/fa9aea5d-dd4e-4ef7-a3d6-0fd32e16feb4.jpeg?width=480",
+      "posterShape": "landscape",
+      "description": "דרמה אינטימית ונוגעת ללב על חיים כפולים וסודות בקהילה סגורה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_11247",
+      "type": "tv",
+      "name": "805. כאן 11 – מלאך משחית HD",
+      "poster": "https://mobapi.kan.org.il/media/ginh5jby/2023-2-8-imgid-93458_b.jpeg?width=480",
+      "posterShape": "landscape",
+      "description": "מותחן על-טבעי פסיכולוגי בשכונת מאה שערים בירושלים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_1033206",
+      "type": "tv",
+      "name": "806. כאן 11 – לא לריב HD",
+      "poster": "https://mobapi.kan.org.il/media/eqvgjg0t/1920x1080_no-logo_%D7%9C%D7%90-%D7%9C%D7%A8%D7%99%D7%91.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "שלושה אחים מנסים להחזיר לעצמם את הבית שאביהם הוריש לנערת ליווי | 14+\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_578430",
+      "type": "tv",
+      "name": "807. כאן 11 – האיש שרצה לדעת הכול HD",
+      "poster": "https://mobapi.kan.org.il/media/r4slef0e/1920x1080_no-logo_%D7%94%D7%90%D7%99%D7%A9-%D7%A9%D7%A8%D7%A6%D7%94-%D7%9C%D7%93%D7%A2%D7%AA-%D7%94%D7%9B%D7%9C.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "זוג חוקרים מנסה לפענח את מניעיו של תוקף מסתורי שדורש לדעת הכל\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_13688",
+      "type": "tv",
+      "name": "808. כאן 11 – מתיר עגונות HD",
+      "poster": "https://mobapi.kan.org.il/media/1hibahvm/https-kanwebblobcorewindowsnet-download-pictures-2022-10-24-imgid-83942_aa.jpeg?width=480",
+      "posterShape": "landscape",
+      "description": "אביב אלוש מגלם רב-בלש שמסייע לנשים מסורבות גט להשתחרר מן הכלא ההלכתי\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_kan_ch_kan_13815",
+      "type": "tv",
+      "name": "809. כאן 11 – תיק נעדר HD",
+      "poster": "https://mobapi.kan.org.il/media/wpodez4c/https-cdnbackstage-apicom-key-backstage-cms-production-uploads-1920x1080-1653bcb0-f2c7-11ec-87e7-b1d975722ca7-assets-images-dab6bad0-e2f1-474d-aad5-ef16c6055d21.jpg?width=480",
+      "posterShape": "landscape",
+      "description": "סדרת דרמה בלשית, המבוססת על ספריו של דרור משעני\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
     }
   ]
 }

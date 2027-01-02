@@ -1520,3 +1520,67 @@ http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32134/index.m3u8
 http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32135/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ בוליווד סרטים הודיים HD" tvg-chno="777" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_hd.png" group-title="סרטים וסדרות",ערוץ בוליווד סרטים הודיים HD
 http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12267/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ העיצוב הישראלי HD" tvg-chno="778" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/cellcom_home_design_il.png" group-title="לייף סטייל ובידור",ערוץ העיצוב הישראלי HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32124/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ בוליווד סדרות HD" tvg-chno="779" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_classic_hd.png" group-title="סרטים וסדרות",ערוץ בוליווד סדרות HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32125/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – מנאייכ HD" tvg-chno="780" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/manayek.jpg" group-title="סרטים וסדרות",כאן 11 – מנאייכ HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_4a6kir7n/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – טהרן HD" tvg-chno="781" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/tehran.jpg" group-title="סרטים וסדרות",כאן 11 – טהרן HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_5kuznpwi/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – המפקדת HD" tvg-chno="782" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/hamefakedet.jpg" group-title="קומדיה",כאן 11 – המפקדת HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0ri1dbs7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – שעת נעילה HD" tvg-chno="783" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/valley_of_tears.jpg" group-title="סרטים וסדרות",כאן 11 – שעת נעילה HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ajaped1u/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – המזח HD" tvg-chno="784" tvg-logo="https://mobapi.kan.org.il/media/dsph2bhg/%D7%9E%D7%96%D7%97-1.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – המזח HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_kx1e31tw/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – שישה אפסים HD" tvg-chno="785" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/shisha_afasim.jpg" group-title="קומדיה",כאן 11 – שישה אפסים HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_q2ybozkc/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – איסט סייד HD" tvg-chno="786" tvg-logo="https://mobapi.kan.org.il/media/ak3pozv2/2023-2-1-imgid-92809_b.jpeg?width=480" group-title="סרטים וסדרות",כאן 11 – איסט סייד HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2bwu4ljw/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – מגרש הרוסים HD" tvg-chno="787" tvg-logo="https://mobapi.kan.org.il/media/5xjnelze/%D7%A4%D7%A8%D7%A7-1-%D7%9C%D7%90%D7%AA%D7%A8_.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – מגרש הרוסים HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_g9r1iy0w/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – החמאם HD" tvg-chno="788" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/hachamam.jpg" group-title="סרטים וסדרות",כאן 11 – החמאם HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_g1xt2wu8/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – חוליגנים HD" tvg-chno="789" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/huligans.jpg" group-title="סרטים וסדרות",כאן 11 – חוליגנים HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_gyb847em/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – יאפא HD" tvg-chno="790" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/yafa.jpg" group-title="סרטים וסדרות",כאן 11 – יאפא HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_41jb598t/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – חזרות HD" tvg-chno="791" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/chazarot.jpg" group-title="קומדיה",כאן 11 – חזרות HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_817geznm/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – זהו זה! HD" tvg-chno="792" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/vod/zehu_ze.jpg" group-title="קומדיה",כאן 11 – זהו זה! HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2261425/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – שעת אפס HD" tvg-chno="793" tvg-logo="https://mobapi.kan.org.il/media/xgtiowyd/https-kanstaticazureedgenet-download-pictures-2021-12-7-imgid-65512_aa.jpeg?width=480" group-title="סרטים וסדרות",כאן 11 – שעת אפס HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_jki5w0f8/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – פמת"א HD" tvg-chno="794" tvg-logo="https://mobapi.kan.org.il/media/wxudn20c/https-kanstaticazureedgenet-download-pictures-2021-6-3-imgid-54392_aa.jpeg?width=480" group-title="סרטים וסדרות",כאן 11 – פמת"א HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8jl7bngv/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – מותק בול באמצע HD" tvg-chno="795" tvg-logo="https://mobapi.kan.org.il/media/jrkfkyv0/1.jpg?width=480" group-title="קומדיה",כאן 11 – מותק בול באמצע HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_zarmqpvs/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – אבירם כץ HD" tvg-chno="796" tvg-logo="https://mobapi.kan.org.il/media/m1gpppvd/2023-1-19-imgid-91625_b.jpeg?width=480" group-title="קומדיה",כאן 11 – אבירם כץ HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_c2frjc2y/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – סובייצקה HD" tvg-chno="797" tvg-logo="https://mobapi.kan.org.il/media/kuqhottu/%D7%A4%D7%A8%D7%A7-1-%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" group-title="קומדיה",כאן 11 – סובייצקה HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_j3m0510k/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – הצבי HD" tvg-chno="798" tvg-logo="https://mobapi.kan.org.il/media/fhyggfde/hatzvi_ep01_260224_t.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – הצבי HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_jxo65s0a/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – האמת HD" tvg-chno="799" tvg-logo="https://mobapi.kan.org.il/media/fzjlbk1y/vlcsnap-2024-06-20-14h22m41s288.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – האמת HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_mniu8l17/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – מחוננת HD" tvg-chno="800" tvg-logo="https://mobapi.kan.org.il/media/bl3jqb51/%D7%A25%D7%A41-%D7%9E%D7%95%D7%A7%D7%98%D7%9F.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – מחוננת HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2026628/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – התנתקות HD" tvg-chno="801" tvg-logo="https://mobapi.kan.org.il/media/jsollljy/%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – התנתקות HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_rqrz51v5/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – מקום שמח HD" tvg-chno="802" tvg-logo="https://mobapi.kan.org.il/media/3ouahgan/%D7%97%D7%93%D7%A9-%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" group-title="קומדיה",כאן 11 – מקום שמח HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1890934/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – כל האימהות משקרות HD" tvg-chno="803" tvg-logo="https://mobapi.kan.org.il/media/j5aj1ova/%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" group-title="קומדיה",כאן 11 – כל האימהות משקרות HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2104131/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – בהסתורה HD" tvg-chno="804" tvg-logo="https://mobapi.kan.org.il/media/nkrlwbt4/fa9aea5d-dd4e-4ef7-a3d6-0fd32e16feb4.jpeg?width=480" group-title="סרטים וסדרות",כאן 11 – בהסתורה HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2067094/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – מלאך משחית HD" tvg-chno="805" tvg-logo="https://mobapi.kan.org.il/media/ginh5jby/2023-2-8-imgid-93458_b.jpeg?width=480" group-title="סרטים וסדרות",כאן 11 – מלאך משחית HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1891552/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – לא לריב HD" tvg-chno="806" tvg-logo="https://mobapi.kan.org.il/media/eqvgjg0t/1920x1080_no-logo_%D7%9C%D7%90-%D7%9C%D7%A8%D7%99%D7%91.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – לא לריב HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194031/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – האיש שרצה לדעת הכול HD" tvg-chno="807" tvg-logo="https://mobapi.kan.org.il/media/r4slef0e/1920x1080_no-logo_%D7%94%D7%90%D7%99%D7%A9-%D7%A9%D7%A8%D7%A6%D7%94-%D7%9C%D7%93%D7%A2%D7%AA-%D7%94%D7%9B%D7%9C.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – האיש שרצה לדעת הכול HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_6ee94am7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – מתיר עגונות HD" tvg-chno="808" tvg-logo="https://mobapi.kan.org.il/media/1hibahvm/https-kanwebblobcorewindowsnet-download-pictures-2022-10-24-imgid-83942_aa.jpeg?width=480" group-title="סרטים וסדרות",כאן 11 – מתיר עגונות HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_w9792wpt/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – תיק נעדר HD" tvg-chno="809" tvg-logo="https://mobapi.kan.org.il/media/wpodez4c/https-cdnbackstage-apicom-key-backstage-cms-production-uploads-1920x1080-1653bcb0-f2c7-11ec-87e7-b1d975722ca7-assets-images-dab6bad0-e2f1-474d-aad5-ef16c6055d21.jpg?width=480" group-title="סרטים וסדרות",כאן 11 – תיק נעדר HD
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_yqmgqpz1/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4

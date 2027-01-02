@@ -83,6 +83,18 @@
         "לייף סטייל ובידור",
         "ישראל"
       ]
+    },
+    {
+      "id": "itv_design_channel_il",
+      "type": "tv",
+      "name": "778. ערוץ העיצוב הישראלי HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/cellcom_home_design_il.png",
+      "posterShape": "landscape",
+      "description": "ערוץ העיצוב הישראלי – אדריכלות, עיצוב פנים, שיפוצים והום סטיילינג בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "לייף סטייל ובידור",
+        "ישראל"
+      ]
     }
   ]
 }

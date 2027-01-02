@@ -1,19 +1,23 @@
 {
-  "version": "4.11.1",
-  "code": 202701020050,
-  "app": 41101,
+  "version": "4.11.2",
+  "code": 202701020056,
+  "app": 41102,
   "shell": 3,
   "date": "2027-01-02",
   "notes": [
-    "🧒 +122 ערוצים ישראליים חדשים ומאומתים (763 פריטים סה״כ, 0 ערוצי 18+):",
-    "שדרוג ערוצי הילדים הישראליים לשידור חי ישיר בנגן (ZOOM TOON, לולי, הופ!, דיסני ישראל, טין ניק ישראל, ניק ג׳וניור ישראל) + הוספת WIZ!, yes קולנוע ילדים HD, HOT סינמה פמילי HD, ו-61 ערוצי כאן חינוכית רשמיים (פרפר נחמד, הדרדסים, הנסיך הקטן, שקשוקה, מיוחדת, מדרסה, ילדי בית העץ, שלי הכובשת ועוד).",
-    "הוספת ערוצי אוכל, לייף-סטייל, דוקו ובידור ישראליים: Food Network ישראל FHD, ערוץ האוכל פלוס HD, ערוץ החיים הטובים HD, ערוץ הבריאות HD, ערוץ השעשועונים HD, ערוץ האהבה HD, HOT 8 דוקו, ערוץ ההיסטוריה, נשיונל ג׳יאוגרפיק, דיסקברי, E! ישראל, ערוצי HOT/yes וסרטים ישראליים, ו-16 תחנות רדיו ישראליות חדשות.",
-    "תיקון שידורים חיים ל-ערוץ 16, ערוץ 24, סברי מרנן והוספת גיבויי Redge / CloudFront פתוחים.",
-    "🍿 שדרוג קטלוג ה-VOD (70 סדרות) + פיצ׳רים חדשים בנגן ובפיצול המסך:",
-    "נוספו 15 סדרות כאן 11 / כאן דוקו חדשות ל-[vod_data.json](vod_data.json), כפתור \"▶ המשך צפייה\" מהנקודה שנעצרת ומעבר אוטומטי לפרק הבא בסיום פרק.",
-    "פריסטים מהירים בלחיצה אחת בפיצול מסך (📰 חדשות 11–14, ⚽ ספורט חי, 🧸 ילדים), והסרת כפתורי ה-AI ממסך הצפייה."
+    "🧹 הסרת כפתור ה-AI הצף (#wai-fab) שהופיע בפינה השמאלית התחתונה בזמן צפייה בטלוויזיה ובדפדפן.",
+    "🇮🇱 +32 ערוצים ישראליים נוספים ומאומתים (795 פריטים סה״כ, 0 ערוצי 18+):",
+    "נוספו ערוץ העיצוב הישראלי HD, ערוץ בוליווד סדרות HD, ו-30 ערוצי סדרות ודוקו רשמיים של כאן 11 (מנאייכ, טהרן, המפקדת, שעת נעילה, המזח, שישה אפסים, איסט סייד, מגרש הרוסים, החמאם, חוליגנים, חזרות, זהו זה!, פמת״א, סובייצקה, הצבי, האמת, התנתקות ועוד), לצד גיבויים חיים ל-ויוה טלנובלות ול-ONE DOCO."
   ],
   "history": [
+    {
+      "version": "4.11.2",
+      "notes": [
+        "🧹 הסרת כפתור ה-AI הצף (#wai-fab) שהופיע בפינה השמאלית התחתונה בזמן צפייה בטלוויזיה ובדפדפן.",
+        "🇮🇱 +32 ערוצים ישראליים נוספים ומאומתים (795 פריטים סה״כ, 0 ערוצי 18+):",
+        "נוספו ערוץ העיצוב הישראלי HD, ערוץ בוליווד סדרות HD, ו-30 ערוצי סדרות ודוקו רשמיים של כאן 11 (מנאייכ, טהרן, המפקדת, שעת נעילה, המזח, שישה אפסים, איסט סייד, מגרש הרוסים, החמאם, חוליגנים, חזרות, זהו זה!, פמת״א, סובייצקה, הצבי, האמת, התנתקות ועוד), לצד גיבויים חיים ל-ויוה טלנובלות ול-ONE DOCO."
+      ]
+    },
     {
       "version": "4.11.1",
       "notes": [
@@ -232,53 +236,44 @@
       "notes": [
         "🤖 חדש! עוזר AI חכם לטלוויזיה (Israel TV+ AI Concierge) בכל הפלטפורמות (Windows, Android, Android TV, דפדפן, webOS, Tizen):"
       ]
-    },
-    {
-      "version": "4.8.101",
-      "notes": [
-        "🔍 בדיקת ערוצים מלאה (406 ערוצים) ותיקונים ממוקדים:",
-        "צ'רלטון ספורט 1–4 (sport1_israel–sport4_israel): החלפת סדר השרתים כך ש-2lacasaba.site (hamalsport.tv, שהיה זמין ומהיר בבדיקה החיה) הוא השרת הראשי לטעינה מיידית, ו-chunk.tvnow247.today נשמר כשרת גיבוי חי אוטומטי.",
-        "קבלה לעם (ערוץ 66, kabbalah_66_hd): עדכון לכתובת השידור הפעילה (edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8).",
-        "i24NEWS עברית ו-i24NEWS צרפתית: הוספת שרתי גיבוי חיים מ-FreeTV CloudFront (d1zqtf09wb8nt5.cloudfront.net)."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.11.1",
-      "app": 41101,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-android.apk"
+      "version": "4.11.2",
+      "app": 41102,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.2/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.11.1",
-      "app": 41101,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-windows-setup.exe"
+      "version": "4.11.2",
+      "app": 41102,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.2/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.11.1",
-      "app": 41101,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/com.israeltv.plus_all.ipk",
+      "version": "4.11.2",
+      "app": 41102,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.2/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.11.1",
-      "app": 41101,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-tizen-project.zip"
+      "version": "4.11.2",
+      "app": 41102,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.2/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.11.1",
-      "app": 41101,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.11.2",
+      "app": 41102,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.2/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.11.1",
-      "app": 41101,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-linux-x64.zip"
+      "version": "4.11.2",
+      "app": 41102,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.2/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.11.1",
-      "app": 1041101,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-wearos.apk"
+      "version": "4.11.2",
+      "app": 1041102,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.2/IsraelTVPlus-wearos.apk"
     }
   }
 }

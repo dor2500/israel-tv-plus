@@ -5528,18 +5528,6 @@
     if (TVUI) atvWatch(pick.ch); else openPlayer(pick.ch);
   }
 
-  // Floating AI button for instant 1-tap access on Web / Mobile
-  (function initAiFab() {
-    if (TVUI || document.getElementById('wai-fab')) return;
-    var fab = document.createElement('button');
-    fab.id = 'wai-fab';
-    fab.className = 'wai-fab';
-    fab.title = 'עוזר AI חכם';
-    fab.innerHTML = '✨<span>AI</span>';
-    fab.onclick = openAiConciergeOverlay;
-    document.body.appendChild(fab);
-  })();
-
   // B. Neon Vegas Slot-Machine Jackpot Spinner
   function openJackpotSlotOverlay() {
     var pool = (state.all || []).filter(function (c) { return c && c.url && !isRadioCh(c) && !isApp(c); });

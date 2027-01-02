@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_kan_ch_rehearsals",
+    "type": "tv",
+    "name": "791. כאן 11 – חזרות HD",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/chazarot.jpg",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/vod/chazarot.jpg",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/vod/chazarot.jpg",
+    "description": "איריס ותומר, זוג יוצרי תיאטרון שנפרדים בדיוק כשהמחזה המשותף שלהם מתקבל להפקה בתיאטרון הגדול.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+    "genres": [
+      "קומדיה",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

@@ -1,6 +1,6 @@
 # 📺 כל הערוצים – ישראל TV+
 
-נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **763** פריטים: **609** ערוצי טלוויזיה, **151** תחנות רדיו ו-**3** שירותי מנויים, מ-**21** מדינות. 695 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
+נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **795** פריטים: **641** ערוצי טלוויזיה, **151** תחנות רדיו ו-**3** שירותי מנויים, מ-**21** מדינות. 725 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
 
 **▶ צפייה:** https://dor2500.github.io/israel-tv-plus/ · **🎬 Stremio:** https://dor2500.github.io/israel-tv-plus/stremio/ · **📋 מקור כל שידור:** [SOURCES.md](SOURCES.md)
 
@@ -13,19 +13,19 @@
 - ⚽ [ספורט (Sports)](#ספורט-sports) – 31
 - 📰 [חדשות מהעולם (News)](#חדשות-מהעולם-news) – 21
 - 📈 [כלכלה ועסקים (Business)](#כלכלה-ועסקים-business) – 4
-- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 71
-- 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 7
+- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 93
+- 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 16
 - 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 15
 - 🎈 [ילדים מהעולם (Kids World)](#ילדים-מהעולם-kids-world) – 25
 - 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 20
 - ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 1
 - 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 16
-- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 16
-- 📺 [ילדים ונוער (מהעולם)](#ילדים-ונוער-מהעולם) – 10
+- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 17
 - 📺 [ערוצים בינלאומיים (World TV)](#ערוצים-בינלאומיים-world-tv) – 39
-- 📺 [סרטים (Movies)](#סרטים-movies) – 1
 - 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
 - 📺 [ערוצי עולם פופולריים (World TV)](#ערוצי-עולם-פופולריים-world-tv) – 159
+- 📺 [סרטים (Movies)](#סרטים-movies) – 1
+- 📺 [ילדים ונוער (מהעולם)](#ילדים-ונוער-מהעולם) – 10
 
 ## ערוצי ישראל - שידור חי
 
@@ -453,7 +453,7 @@
 
 ## סרטים וסדרות (Movies & Series)
 
-🎬 71 ערוצים
+🎬 93 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -528,10 +528,32 @@
 | 775 | <img src="assets/logos/indian_series_1.png" width="56" alt=""> | **ערוץ הדרמות ההודיות 1 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 776 | <img src="assets/logos/indian_series_2.png" width="56" alt=""> | **ערוץ הדרמות ההודיות 2 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 777 | <img src="assets/logos/bollywood_hd.png" width="56" alt=""> | **ערוץ בוליווד סרטים הודיים HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 779 | <img src="assets/logos/bollywood_classic_hd.png" width="56" alt=""> | **ערוץ בוליווד סדרות HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 780 | <img src="assets/vod/manayek.jpg" width="56" alt=""> | **כאן 11 – מנאייכ HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 781 | <img src="assets/vod/tehran.jpg" width="56" alt=""> | **כאן 11 – טהרן HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 783 | <img src="assets/vod/valley_of_tears.jpg" width="56" alt=""> | **כאן 11 – שעת נעילה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 784 | <img src="https://mobapi.kan.org.il/media/dsph2bhg/%D7%9E%D7%96%D7%97-1.jpg?width=480" width="56" alt=""> | **כאן 11 – המזח HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 786 | <img src="https://mobapi.kan.org.il/media/ak3pozv2/2023-2-1-imgid-92809_b.jpeg?width=480" width="56" alt=""> | **כאן 11 – איסט סייד HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 787 | <img src="https://mobapi.kan.org.il/media/5xjnelze/%D7%A4%D7%A8%D7%A7-1-%D7%9C%D7%90%D7%AA%D7%A8_.jpg?width=480" width="56" alt=""> | **כאן 11 – מגרש הרוסים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 788 | <img src="assets/vod/hachamam.jpg" width="56" alt=""> | **כאן 11 – החמאם HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 789 | <img src="assets/vod/huligans.jpg" width="56" alt=""> | **כאן 11 – חוליגנים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 790 | <img src="assets/vod/yafa.jpg" width="56" alt=""> | **כאן 11 – יאפא HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 793 | <img src="https://mobapi.kan.org.il/media/xgtiowyd/https-kanstaticazureedgenet-download-pictures-2021-12-7-imgid-65512_aa.jpeg?width=480" width="56" alt=""> | **כאן 11 – שעת אפס HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 794 | <img src="https://mobapi.kan.org.il/media/wxudn20c/https-kanstaticazureedgenet-download-pictures-2021-6-3-imgid-54392_aa.jpeg?width=480" width="56" alt=""> | **כאן 11 – פמת"א HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 798 | <img src="https://mobapi.kan.org.il/media/fhyggfde/hatzvi_ep01_260224_t.jpg?width=480" width="56" alt=""> | **כאן 11 – הצבי HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 799 | <img src="https://mobapi.kan.org.il/media/fzjlbk1y/vlcsnap-2024-06-20-14h22m41s288.jpg?width=480" width="56" alt=""> | **כאן 11 – האמת HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 800 | <img src="https://mobapi.kan.org.il/media/bl3jqb51/%D7%A25%D7%A41-%D7%9E%D7%95%D7%A7%D7%98%D7%9F.jpg?width=480" width="56" alt=""> | **כאן 11 – מחוננת HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 801 | <img src="https://mobapi.kan.org.il/media/jsollljy/%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" width="56" alt=""> | **כאן 11 – התנתקות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 804 | <img src="https://mobapi.kan.org.il/media/nkrlwbt4/fa9aea5d-dd4e-4ef7-a3d6-0fd32e16feb4.jpeg?width=480" width="56" alt=""> | **כאן 11 – בהסתורה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 805 | <img src="https://mobapi.kan.org.il/media/ginh5jby/2023-2-8-imgid-93458_b.jpeg?width=480" width="56" alt=""> | **כאן 11 – מלאך משחית HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 806 | <img src="https://mobapi.kan.org.il/media/eqvgjg0t/1920x1080_no-logo_%D7%9C%D7%90-%D7%9C%D7%A8%D7%99%D7%91.jpg?width=480" width="56" alt=""> | **כאן 11 – לא לריב HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 807 | <img src="https://mobapi.kan.org.il/media/r4slef0e/1920x1080_no-logo_%D7%94%D7%90%D7%99%D7%A9-%D7%A9%D7%A8%D7%A6%D7%94-%D7%9C%D7%93%D7%A2%D7%AA-%D7%94%D7%9B%D7%9C.jpg?width=480" width="56" alt=""> | **כאן 11 – האיש שרצה לדעת הכול HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 808 | <img src="https://mobapi.kan.org.il/media/1hibahvm/https-kanwebblobcorewindowsnet-download-pictures-2022-10-24-imgid-83942_aa.jpeg?width=480" width="56" alt=""> | **כאן 11 – מתיר עגונות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 809 | <img src="https://mobapi.kan.org.il/media/wpodez4c/https-cdnbackstage-apicom-key-backstage-cms-production-uploads-1920x1080-1653bcb0-f2c7-11ec-87e7-b1d975722ca7-assets-images-dab6bad0-e2f1-474d-aad5-ef16c6055d21.jpg?width=480" width="56" alt=""> | **כאן 11 – תיק נעדר HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## קומדיה (Comedy)
 
-😂 7 ערוצים
+😂 16 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -542,6 +564,15 @@
 | 744 | <img src="assets/logos/humor_channel_il.png" width="56" alt=""> | **ערוץ ההומור הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 752 | <img src="assets/logos/hot_comedy.png" width="56" alt=""> | **HOT קומדי HD (HOT Comedy)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 760 | <img src="assets/logos/yes_tv_comedy.png" width="56" alt=""> | **yes TV קומדיה HD (yes TV Comedy)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 782 | <img src="assets/vod/hamefakedet.jpg" width="56" alt=""> | **כאן 11 – המפקדת HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 785 | <img src="assets/vod/shisha_afasim.jpg" width="56" alt=""> | **כאן 11 – שישה אפסים HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 791 | <img src="assets/vod/chazarot.jpg" width="56" alt=""> | **כאן 11 – חזרות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 792 | <img src="assets/vod/zehu_ze.jpg" width="56" alt=""> | **כאן 11 – זהו זה! HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 795 | <img src="https://mobapi.kan.org.il/media/jrkfkyv0/1.jpg?width=480" width="56" alt=""> | **כאן 11 – מותק בול באמצע HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 796 | <img src="https://mobapi.kan.org.il/media/m1gpppvd/2023-1-19-imgid-91625_b.jpeg?width=480" width="56" alt=""> | **כאן 11 – אבירם כץ HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 797 | <img src="https://mobapi.kan.org.il/media/kuqhottu/%D7%A4%D7%A8%D7%A7-1-%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" width="56" alt=""> | **כאן 11 – סובייצקה HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 802 | <img src="https://mobapi.kan.org.il/media/3ouahgan/%D7%97%D7%93%D7%A9-%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" width="56" alt=""> | **כאן 11 – מקום שמח HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
+| 803 | <img src="https://mobapi.kan.org.il/media/j5aj1ova/%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480" width="56" alt=""> | **כאן 11 – כל האימהות משקרות HD** | 🇮🇱 ישראל | עברית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## ערוצי אוכל (Food Channels)
 
@@ -657,7 +688,7 @@
 
 ## לייף סטייל ובידור
 
-🍿 16 ערוצים
+🍿 17 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -677,23 +708,7 @@
 | 753 | <img src="assets/logos/hot_bidur.png" width="56" alt=""> | **HOT בידור ישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 755 | <img src="assets/logos/hot_real.png" width="56" alt=""> | **HOT ריאל HD (HOT Real)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 766 | <img src="assets/logos/e_entertainment_il.png" width="56" alt=""> | **ערוץ הבידור E! ישראל HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
-
-## ילדים ונוער (מהעולם)
-
-📺 10 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 100 |  | **דורה וחברים 24/7 (Dora TV)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 101 |  | **קלאסיקות ניק שנות ה-90 (90s Kids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 102 |  | **ניק רטרו לילדים 2 (90s Kids 2)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 103 |  | **מועדון ניק גוניור (Nick Jr. Club)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 619 |  | **ילדים לנצח (Forever Kids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 621 |  | **מועדון סרטי הילדים (Kids Movie Club)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 623 |  | **האפי קידס HD (HappyKids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 625 |  | **קרטון קרטונס HD (Cartoon Cartoons)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 627 |  | **אפיק קידס HD (Epic Kids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
-| 629 |  | **קידספליקס HD (KidsFlix)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 778 | <img src="assets/logos/cellcom_home_design_il.png" width="56" alt=""> | **ערוץ העיצוב הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## ערוצים בינלאומיים (World TV)
 
@@ -740,14 +755,6 @@
 | 462 |  | **ABN TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 | 463 |  | **Arirang Radio (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 | 464 |  | **Arirang TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
-
-## סרטים (Movies)
-
-📺 1 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 421 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## סדרות לצפייה ישירה (VOD)
 
@@ -929,6 +936,31 @@
 | 639 |  | **Camera dei Deputati (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 640 |  | **Canale 5 HD (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 641 |  | **Casa Italia 53 (איטליה)** | 🇮🇹 איטליה | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+
+## סרטים (Movies)
+
+📺 1 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 421 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+
+## ילדים ונוער (מהעולם)
+
+📺 10 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 100 |  | **דורה וחברים 24/7 (Dora TV)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 101 |  | **קלאסיקות ניק שנות ה-90 (90s Kids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 102 |  | **ניק רטרו לילדים 2 (90s Kids 2)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 103 |  | **מועדון ניק גוניור (Nick Jr. Club)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 619 |  | **ילדים לנצח (Forever Kids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 621 |  | **מועדון סרטי הילדים (Kids Movie Club)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 623 |  | **האפי קידס HD (HappyKids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 625 |  | **קרטון קרטונס HD (Cartoon Cartoons)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 627 |  | **אפיק קידס HD (Epic Kids)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+| 629 |  | **קידספליקס HD (KidsFlix)** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ---
 

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_bollywood_series_il",
+    "type": "tv",
+    "name": "779. ערוץ בוליווד סדרות HD",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_classic_hd.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_classic_hd.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_classic_hd.png",
+    "description": "ערוץ סדרות הודיות בוליווד – דרמות וסדרות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+    "genres": [
+      "סרטים וסדרות",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

@@ -5067,16 +5067,6 @@ body.phone #live-clock-badge {
 .wbrief-foot { display: flex; gap: 8px; justify-content: flex-end; margin-top: 12px; }
 .wbrief-foot .wai-send-btn { padding: 9px 16px; }
 
-.wai-fab {
-  position: fixed; left: 16px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 8800;
-  display: inline-flex; align-items: center; gap: 6px; padding: 10px 15px; border-radius: 999px;
-  border: 1.5px solid rgba(125,211,252,0.65); color: #fff; font-weight: 800; font-size: 0.9rem;
-  background: linear-gradient(135deg, rgba(16,185,129,0.92), rgba(56,189,248,0.92), rgba(139,92,246,0.92));
-  box-shadow: 0 10px 28px rgba(14,165,233,0.45); cursor: pointer;
-  transition: transform .18s ease, box-shadow .18s ease;
-}
-.wai-fab:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 14px 34px rgba(56,189,248,0.6); }
-body.playing .wai-fab, body.kids-mode .wai-fab { display: none; }
 @media (max-width: 600px) {
   .wai-box { width: 100%; height: 92vh; border-radius: 22px; padding: 14px; }
   .wbrief-box { height: auto; }
