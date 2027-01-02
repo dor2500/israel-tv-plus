@@ -7916,6 +7916,7 @@
     Guide = window.ITVGuide({
       state: state, S: S, osdEl: el.osd, isBack: isBack, isFav: isFav, toggleFav: toggleFav, toast: toast, showOsd: showOsd, playerMenu: playerMenu, markFocus: markFocus,
       recordLive: function () { if (state.playing) startLiveRecordingDialog(state.playing); },
+      recordingState: function () { return window.GDrive && window.GDrive.getRecordingState ? window.GDrive.getRecordingState() : null; },
       hasReminder: hasReminder, toggleReminder: toggleReminder,
       playable: function (ch) { return !isApp(ch) && !appOnly(ch); },
       catchupHours: function (ch) { return ch && CATCHUP[ch.id] ? CATCHUP[ch.id].hours : (hasArchiveCatchup(ch) ? (ch.catchupDays ? ch.catchupDays * 24 : 24) : 0); },
@@ -8099,6 +8100,16 @@
   }
 
 
+  function fmtRecTime(sec) {
+    sec = Math.max(0, sec | 0);
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  window.onRecordingStateChange = function () {
+    if (Guide && Guide.refreshRec) Guide.refreshRec();
+  };
+
   function startLiveRecordingDialog(ch) {
     if (!ch) return;
     if (!window.GDrive) return;
@@ -8108,13 +8119,31 @@
       return;
     }
 
+    if (window.GDrive.isRecording && window.GDrive.isRecording()) {
+      var st = window.GDrive.getRecordingState ? window.GDrive.getRecordingState() : null;
+      var elapsedTxt = st ? fmtRecTime(st.elapsed) : '';
+      openDialog({
+        ico: '⏹️',
+        title: 'הקלטה פעילה כעת',
+        html: '<p style="font-size:1.2rem;">מקליט כעת את <b>' + esc((st && st.channelName) || ch.name) + '</b>' +
+          (elapsedTxt ? (' (' + elapsedTxt + ')') : '') + '.</p>' +
+          '<p style="color:var(--muted);">אפשר לעצור בכל רגע וההקלטה שהוקלטה עד עכשיו תישמר מיד ב-Google Drive שלך.</p>',
+        buttons: [
+          { label: '⏹️ עצור ושמור הקלטה עכשיו', primary: true, act: function () { window.GDrive.stopActiveRecording(); } },
+          { label: 'המשך להקליט' }
+        ]
+      });
+      return;
+    }
+
     var html = '<div style="padding:1rem;">' +
-      '<p style="font-size:1.1rem;margin-bottom:1rem;">בחרו משך זמן להקלטת השידור החי של <b>' + esc(ch.name) + '</b> ישירות ל-Google Drive שלכם:</p>' +
+      '<p style="font-size:1.1rem;margin-bottom:1rem;">בחרו משך זמן להקלטת השידור החי של <b>' + esc(ch.name) + '</b> ל-Google Drive (אפשר לעצור בכל רגע באמצע):</p>' +
       '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;">' +
-      '<button class="btn rec-dur-btn" data-sec="900" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ 15 דקות</button>' +
-      '<button class="btn primary rec-dur-btn" data-sec="1800" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ 30 דקות</button>' +
-      '<button class="btn rec-dur-btn" data-sec="3600" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ שעה אחת</button>' +
-      '<button class="btn rec-dur-btn" data-sec="7200" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ שעתיים</button>' +
+      '<button class="btn primary dlg-focus rec-dur-btn" data-sec="0" style="grid-column:1 / -1;padding:1rem;font-size:1.15rem;font-weight:700;">🔴 הקלט מעכשיו (עד שאעצור ידנית)</button>' +
+      '<button class="btn dlg-focus rec-dur-btn" data-sec="900" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ 15 דקות</button>' +
+      '<button class="btn dlg-focus rec-dur-btn" data-sec="1800" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ 30 דקות</button>' +
+      '<button class="btn dlg-focus rec-dur-btn" data-sec="3600" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ שעה אחת</button>' +
+      '<button class="btn dlg-focus rec-dur-btn" data-sec="7200" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ שעתיים</button>' +
       '</div></div>';
 
     openDialog({
@@ -8127,36 +8156,18 @@
     setTimeout(function () {
       var d = $('dialog');
       if (!d) return;
-      var tabs = d.querySelectorAll('.season-tab-btn');
-      var epCards = d.querySelectorAll('.vod-ep-card');
-      for (var ti = 0; ti < tabs.length; ti++) {
-        tabs[ti].addEventListener('click', function (e) {
-          e.stopPropagation();
-          var selS = this.getAttribute('data-season');
-          for (var tj = 0; tj < tabs.length; tj++) {
-            tabs[tj].style.background = 'rgba(255,255,255,0.1)';
-            tabs[tj].style.border = '1px solid rgba(255,255,255,0.15)';
-          }
-          this.style.background = '#3b82f6';
-          this.style.border = 'none';
-          for (var ci = 0; ci < epCards.length; ci++) {
-            var card = epCards[ci];
-            var cSeason = card.getAttribute('data-ep-season');
-            if (selS === 'all' || !selS || cSeason === selS) {
-              card.style.display = 'flex';
-            } else {
-              card.style.display = 'none';
-            }
-          }
-        });
-      }
       var btns = d.querySelectorAll('.rec-dur-btn');
       for (var b = 0; b < btns.length; b++) {
-        btns[b].addEventListener('click', function () {
-          var sec = parseInt(this.getAttribute('data-sec'), 10) || 1800;
-          closeDialog();
-          window.GDrive.recordLiveStream(ch, sec);
-        });
+        (function (btn) {
+          var go = function () {
+            var sec = parseInt(btn.getAttribute('data-sec'), 10);
+            if (isNaN(sec)) sec = 0;
+            closeDialog();
+            window.GDrive.recordLiveStream(ch, sec);
+          };
+          btn.onclickAction = go;
+          btn.addEventListener('click', go);
+        })(btns[b]);
       }
     }, 50);
   }
@@ -8431,7 +8442,14 @@
         act: switchPreviousChannel
       });
     }
-    if (ch.isVod && ch.series) {
+    if (window.GDrive && window.GDrive.isRecording && window.GDrive.isRecording()) {
+      var recSt = window.GDrive.getRecordingState ? window.GDrive.getRecordingState() : null;
+      items.push({
+        ico: '⏹️',
+        label: 'עצור ושמור הקלטה פעילה (' + fmtRecTime((recSt && recSt.elapsed) || 0) + ')',
+        act: function () { window.GDrive.stopActiveRecording(); }
+      });
+    } else if (ch.isVod && ch.series) {
       items.push({
         ico: '💾', label: 'הקלט פרק זה ל-Google Drive', act: function () {
           var ep = ch.currentEpisode || ch.vodEp;

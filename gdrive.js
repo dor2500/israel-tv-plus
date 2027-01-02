@@ -533,10 +533,28 @@
     },
 
     // ------------------------------------------------------------- Live Broadcast Recording
+    isRecording: function () {
+      return !!(activeRecording && activeRecording.recorder && activeRecording.recorder.state === 'recording');
+    },
+
+    getRecordingState: function () {
+      if (!GDrive.isRecording()) return null;
+      return {
+        channelName: activeRecording.channelName || '',
+        elapsed: Math.max(0, Math.floor((Date.now() - activeRecording.startedAt) / 1000)),
+        durationSec: activeRecording.durationSec || 0,
+        fileName: activeRecording.fileName || ''
+      };
+    },
+
     recordLiveStream: function (channel, durationSec, onProgress, onDone, onError) {
+      if (GDrive.isRecording()) {
+        if (window.toast) window.toast('⚠️ כבר פועלת הקלטה כעת – לחצו על הקלטה כדי לעצור');
+        return;
+      }
       var user = GDrive.getUser();
       if (!user || !user.access_token) {
-        GDrive.signInWeb(function () {
+        GDrive.signIn(function () {
           GDrive.recordLiveStream(channel, durationSec, onProgress, onDone, onError);
         }, onError);
         return;
@@ -558,48 +576,87 @@
       } catch (e) {}
 
       var d = new Date();
-      var dateStr = d.toLocaleDateString('he-IL').replace(/\//g, '-') + '_' + d.getHours() + '-' + d.getMinutes();
+      var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+      var dateStr = d.toLocaleDateString('he-IL').replace(/\//g, '-') + '_' + pad(d.getHours()) + '-' + pad(d.getMinutes());
       var fileName = channel.name + ' - ' + dateStr + '.webm';
 
       if (window.toast) {
-        window.toast('🔴 התחילה הקלטת ענן ל-Google Drive: ' + channel.name + ' (' + Math.round(durationSec / 60) + ' דקות)');
+        var durLabel = durationSec > 0 ? (' (' + Math.round(durationSec / 60) + ' דקות)') : ' (עד עצירה ידנית)';
+        window.toast('🔴 התחילה הקלטה ל-Google Drive: ' + channel.name + durLabel);
       }
 
       if (stream && typeof MediaRecorder !== 'undefined') {
         var recordedChunks = [];
-        var recorder = new MediaRecorder(stream, { mimeType: 'video/webm;codecs=vp8,opus' });
+        var mime = '';
+        var candidates = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+        for (var ci = 0; ci < candidates.length; ci++) {
+          if (MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(candidates[ci])) {
+            mime = candidates[ci];
+            break;
+          }
+        }
+        var recorder = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
 
         recorder.ondataavailable = function (e) {
           if (e.data && e.data.size > 0) recordedChunks.push(e.data);
         };
 
         recorder.onstop = function () {
-          var blob = new Blob(recordedChunks, { type: 'video/webm' });
+          if (activeRecording && activeRecording.intv) clearInterval(activeRecording.intv);
+          activeRecording = null;
+          if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(false);
+          var blob = new Blob(recordedChunks, { type: mime || 'video/webm' });
           if (window.toast) window.toast('☁️ מעלה הקלטה ל-Google Drive...');
-          GDrive.ensureFolder(user.access_token, function (fErr, folderId) {
-            if (fErr || !folderId) {
-              if (onError) onError(fErr);
+          GDrive.ensureToken(function (tokErr) {
+            if (tokErr) {
+              if (window.toast) window.toast('⚠️ שגיאה בהתחברות ל-Google: ' + tokErr.message);
+              if (onError) onError(tokErr);
               return;
             }
-            GDrive.uploadFileToDrive(user.access_token, folderId, fileName, blob, onProgress, onDone, onError);
+            var curUser = GDrive.getUser();
+            if (!curUser || !curUser.access_token) return;
+            GDrive.ensureFolder(curUser.access_token, function (fErr, folderId) {
+              if (fErr || !folderId) {
+                if (window.toast) window.toast('⚠️ שגיאה ביצירת תיקייה ב-Drive');
+                if (onError) onError(fErr);
+                return;
+              }
+              GDrive.uploadFileToDrive(curUser.access_token, folderId, fileName, blob, onProgress, function (res) {
+                if (window.toast) window.toast('✅ ההקלטה נשמרה ב-Google Drive: ' + fileName);
+                if (onDone) onDone(res);
+              }, function (upErr) {
+                if (window.toast) window.toast('⚠️ שגיאה בשמירה ב-Drive: ' + ((upErr && upErr.message) || ''));
+                if (onError) onError(upErr);
+              });
+            });
           });
         };
-
-        recorder.start(1000);
-        activeRecording = recorder;
 
         var elapsed = 0;
         var intv = setInterval(function () {
           elapsed++;
           if (onProgress) {
-            var pct = Math.round((elapsed / durationSec) * 100);
-            onProgress(pct, 'מקליט: ' + elapsed + ' / ' + durationSec + ' שניות');
+            var pct = durationSec > 0 ? Math.round((elapsed / durationSec) * 100) : 0;
+            onProgress(pct, durationSec > 0 ? ('מקליט: ' + elapsed + ' / ' + durationSec + ' שניות') : ('מקליט: ' + elapsed + ' שניות'));
           }
-          if (elapsed >= durationSec) {
+          if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(true);
+          if (durationSec > 0 && elapsed >= durationSec) {
             clearInterval(intv);
             if (recorder.state === 'recording') recorder.stop();
           }
         }, 1000);
+
+        activeRecording = {
+          recorder: recorder,
+          intv: intv,
+          channelName: channel.name || '',
+          startedAt: Date.now(),
+          durationSec: durationSec || 0,
+          fileName: fileName
+        };
+
+        recorder.start(1000);
+        if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(true);
       } else {
         // Fallback: direct stream capture & metadata saving
         GDrive.ensureFolder(user.access_token, function (fErr, folderId) {
@@ -613,11 +670,18 @@
     },
 
     stopActiveRecording: function () {
-      if (activeRecording && activeRecording.state === 'recording') {
-        activeRecording.stop();
-        activeRecording = null;
-        if (window.toast) window.toast('⏹️ ההקלטה הופסקה ונשמרת כעת ב-Google Drive');
+      if (activeRecording && activeRecording.intv) {
+        clearInterval(activeRecording.intv);
+        activeRecording.intv = null;
       }
+      if (activeRecording && activeRecording.recorder && activeRecording.recorder.state === 'recording') {
+        if (window.toast) window.toast('⏹️ עוצר הקלטה ושומר ב-Google Drive...');
+        activeRecording.recorder.stop();
+        return true;
+      }
+      activeRecording = null;
+      if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(false);
+      return false;
     },
 
     // ------------------------------------------------------------- Resumable Google Drive Upload

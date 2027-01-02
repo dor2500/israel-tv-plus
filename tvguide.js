@@ -191,6 +191,7 @@ window.ITVGuide = function (api) {
 
     o.opts.classList.toggle('focus', osd.zone === 'opts');
     if (o.rec) o.rec.classList.toggle('focus', osd.zone === 'rec');
+    refreshRec();
     o.live.classList.remove('focus');
     o.next.style.visibility = next ? '' : 'hidden';
     o.go.className = next && osd.offset < MAX_OFFSET ? '' : 'none';
@@ -222,6 +223,18 @@ window.ITVGuide = function (api) {
     o.opts.classList.toggle('focus', osd.zone === 'opts');
     o.live.classList.toggle('focus', osd.zone === 'live');
     progress();
+  }
+  function refreshRec() {
+    if (!o.rec) return;
+    var st = api.recordingState ? api.recordingState() : null;
+    if (st) {
+      var m = Math.floor(st.elapsed / 60), s = st.elapsed % 60;
+      o.rec.textContent = '⏹️ עצור הקלטה (' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s + ')';
+      o.rec.classList.add('recording');
+    } else {
+      o.rec.textContent = '🔴 הקלטה';
+      o.rec.classList.remove('recording');
+    }
   }
   function progress() {
     if (api.inCatchup()) {
@@ -569,6 +582,7 @@ window.ITVGuide = function (api) {
 
   return {
     fill: function () { resetOsd(); renderOsd(true); },
+    refreshRec: refreshRec,
     onHide: function () { resetOsd(); renderOsd(); },
     ok: ok,
     playerKey: playerKey,
