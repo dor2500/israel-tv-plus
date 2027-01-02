@@ -3046,6 +3046,9 @@ body:not(.phone) #settings.overlay {
   -webkit-backdrop-filter: blur(36px);
   z-index: 60;
 }
+#dialog.overlay {
+  z-index: 65;
+}
 body:not(.phone) .settings-box {
   width: 90vw;
   max-width: 124rem;

@@ -1,14 +1,21 @@
 {
-  "version": "4.11.8",
-  "code": 202701021055,
-  "app": 41108,
+  "version": "4.11.9",
+  "code": 202701021100,
+  "app": 41109,
   "shell": 3,
   "date": "2027-01-02",
   "notes": [
-    "☁️ תיקון התחברות ל-Google Drive בטלוויזיה (gdrive.js):",
-    "מומשה קריאת קונפיגורציית OAuth גם מתוך localStorage (itv_gdrive_config) בנוסף ל-window.__ITV_GDRIVE_CONFIG__ (כפי שתועד במודול), בלי לכלול מפתחות סודיים בקוד הריפו."
+    "🪟 תיקון הצגת חלון ההתחברות של Google (ודיאלוגים מתוך ההגדרות):",
+    "הוגדל z-index של #dialog.overlay ל-65 (מעל #settings.overlay שב-60), כך שחלון ה-QR והקוד של Google Drive (וכל דיאלוג שנפתח ממסך ההגדרות) מופיע כעת בחזית המסך במקום להיות מוסתר מאחורי מסך ההגדרות."
   ],
   "history": [
+    {
+      "version": "4.11.9",
+      "notes": [
+        "🪟 תיקון הצגת חלון ההתחברות של Google (ודיאלוגים מתוך ההגדרות):",
+        "הוגדל z-index של #dialog.overlay ל-65 (מעל #settings.overlay שב-60), כך שחלון ה-QR והקוד של Google Drive (וכל דיאלוג שנפתח ממסך ההגדרות) מופיע כעת בחזית המסך במקום להיות מוסתר מאחורי מסך ההגדרות."
+      ]
+    },
     {
       "version": "4.11.8",
       "notes": [
@@ -224,54 +231,44 @@
         "הוחזרו ואומתו בשידור חי 83 ערוצי פרטנר TV / סלקום / HOT / yes (HOT 3, HOT HBO, HOT סינמה 1–5, yes TV אקשן/דרמה/קומדיה, yes קולנוע ישראלי/אקשן/דרמה/קומדיה/ילדים, HOT בידור, HOT 8, yes דוקו, ערוץ ההומור, ערוץ הריאליטי, הופ!, לולי, דיסני, ניקלודיאון, ניק ג׳וניור, טין ניק, זום, ויוה פרימיום, הערוץ הים תיכוני, נשיונל ג׳יאוגרפיק, דיסקברי, היסטוריה, ספורט 6 ועוד).",
         "נוספו עוד 4 ערוצים ישראליים חיים: ספורט 5 מקס HD (5MAX), ONE Edge אקסטרים HD, ערוץ 16 ישראל HD ו-i24NEWS ערבית FHD."
       ]
-    },
-    {
-      "version": "4.8.108",
-      "notes": [
-        "🌍 כדור הארץ 3D פוטוריאליסטי (WebGL + תמונת לוויין NASA):",
-        "מנוע תלת-ממד אמיתי ב-WebGL עם טקסטורת לוויין של כדור הארץ, קו יום ולילה בזמן אמת, תאורת ערים בלילה, השתקפות שמש על האוקיינוסים, עננים נעים, הילת אטמוספרה וכוכבים, גרירה עם אינרציה וזום.",
-        "🩺 דשבורד בריאות שידורים NOC AI + ⚽ רדאר ספורט AI:",
-        "בהשראת מפרט הניטור ההנדסי: שדרוג ai_channel_guardian.py לבדיקה רב-שכבתית (Connectivity, HLS Continuity, זיהוי HTML כוזב, FFprobe Media, Incident State Machine וטשטוש טוקנים).",
-        "מסך NOC AI בתוך האפליקציה עם מדדי זמינות, כרטיסי צ'רלטון 1–4, סינון, בדיקה חיה מהדפדפן (⚡ בדוק) ויומן תקלות, וכן רדאר ספורט AI ועוזר AI שיודע לדווח על תקינות השידורים."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.11.8",
-      "app": 41108,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-android.apk"
+      "version": "4.11.9",
+      "app": 41109,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.9/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.11.8",
-      "app": 41108,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-windows-setup.exe"
+      "version": "4.11.9",
+      "app": 41109,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.9/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.11.8",
-      "app": 41108,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/com.israeltv.plus_all.ipk",
+      "version": "4.11.9",
+      "app": 41109,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.9/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.11.8",
-      "app": 41108,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-tizen-project.zip"
+      "version": "4.11.9",
+      "app": 41109,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.9/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.11.8",
-      "app": 41108,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.11.9",
+      "app": 41109,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.9/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.11.8",
-      "app": 41108,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-linux-x64.zip"
+      "version": "4.11.9",
+      "app": 41109,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.9/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.11.8",
-      "app": 1041108,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-wearos.apk"
+      "version": "4.11.9",
+      "app": 1041109,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.9/IsraelTVPlus-wearos.apk"
     }
   }
 }
