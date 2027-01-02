@@ -3,7 +3,7 @@
     {
       "id": "itv_world_ae_ajman_tv",
       "type": "tv",
-      "name": "453. Ajman TV (אמירויות)",
+      "name": "475. Ajman TV (אמירויות)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאמירויות (Ajman TV)\n\n📡 מקור השידור: iptv-org AE Verified Live",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_ae_al_arabiya",
       "type": "tv",
-      "name": "454. Al Arabiya (אמירויות)",
+      "name": "476. Al Arabiya (אמירויות)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאמירויות (Al Arabiya)\n\n📡 מקור השידור: iptv-org AE Verified Live",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_ae_al_arabiya_business",
       "type": "tv",
-      "name": "455. Al Arabiya Business (אמירויות)",
+      "name": "477. Al Arabiya Business (אמירויות)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאמירויות (Al Arabiya Business)\n\n📡 מקור השידור: iptv-org AE Verified Live",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_ae_al_arabiya_programs",
       "type": "tv",
-      "name": "456. Al Arabiya Programs (אמירויות)",
+      "name": "478. Al Arabiya Programs (אמירויות)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאמירויות (Al Arabiya Programs)\n\n📡 מקור השידור: iptv-org AE Verified Live",

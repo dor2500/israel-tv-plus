@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_ninja_kidz_tv",
+    "type": "tv",
+    "name": "103. נינג'ה קידז TV HD (Ninja Kidz)",
+    "poster": "https://i.imgur.com/7EngqUi.png",
+    "posterShape": "landscape",
+    "logo": "https://i.imgur.com/7EngqUi.png",
+    "background": "https://i.imgur.com/7EngqUi.png",
+    "description": "ערוץ נינג׳ה קידז לילדים ונוער – אקרובטיקה והרפתקאות\n\n📡 מקור השידור: playworksdigital-ninjakidztv-1-us.vizio.wurl.tv\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ילדים מהעולם",
+      "ארצות הברית"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ארצות הברית"
+  }
+}

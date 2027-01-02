@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "טום וג'רי – בומרנג HD (Tom & Jerry)\n📡 183.giatvcdn.com\n⚠️ ממסר צד שלישי",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     {
       "id": "itv_vevo_pop_live_fhd",
       "type": "tv",
-      "name": "298. Vevo Pop Music Hits FHD",
+      "name": "320. Vevo Pop Music Hits FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/vevo_pop_live_fhd.png",
       "posterShape": "landscape",
       "description": "קליפים ולהיטי פופ עולמיים מבית Vevo ב-Full HD.\n\n📡 מקור השידור: amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_mtv_biggest_pop",
       "type": "tv",
-      "name": "372. MTV להיטי פופ (MTV Pop)",
+      "name": "394. MTV להיטי פופ (MTV Pop)",
       "poster": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_mtv_spankin_new",
       "type": "tv",
-      "name": "373. MTV שירים חדשים (MTV New)",
+      "name": "395. MTV שירים חדשים (MTV New)",
       "poster": "https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_now_rock_tv",
       "type": "tv",
-      "name": "374. ערוץ הרוק (NOW Rock)",
+      "name": "396. ערוץ הרוק (NOW Rock)",
       "poster": "https://i.imgur.com/GuM4GnX.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_clubbing_tv_uk",
       "type": "tv",
-      "name": "375. מוזיקה אלקטרונית (Clubbing TV)",
+      "name": "397. מוזיקה אלקטרונית (Clubbing TV)",
       "poster": "https://i.imgur.com/MyiA92q.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_stingray_movie_music",
       "type": "tv",
-      "name": "376. פסקולים מסרטים (Movie Music)",
+      "name": "398. פסקולים מסרטים (Movie Music)",
       "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_classica_music",
       "type": "tv",
-      "name": "377. מוזיקה קלאסית (Classica)",
+      "name": "399. מוזיקה קלאסית (Classica)",
       "poster": "https://i.imgur.com/bLjmQTU.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",

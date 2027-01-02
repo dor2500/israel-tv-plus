@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "itv_rai_yoyo_kids",
+      "type": "tv",
+      "name": "110. ראי יויו – לפעוטות HD (Rai Yoyo)",
+      "poster": "https://i.imgur.com/9gCxiDy.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הילדים והפעוטות האיטלקי ללא פרסומות\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ילדים מהעולם",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_super_kids_it",
+      "type": "tv",
+      "name": "112. סופר! – ילדים ונוער HD (Super!)",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הילדים והנוער Super! מאיטליה\n\n📡 מקור השידור: 495c5a85d9074f29acffeaea9e0215eb.msvdn.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ילדים מהעולם",
+        "איטליה"
+      ]
+    }
+  ]
+}

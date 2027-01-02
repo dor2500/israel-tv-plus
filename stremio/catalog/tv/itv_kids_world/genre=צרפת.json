@@ -1,0 +1,40 @@
+{
+  "metas": [
+    {
+      "id": "itv_nickelodeon_eu_hd",
+      "type": "tv",
+      "name": "80. ניקלודיאון HD (Nickelodeon)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/nickelodeon.png",
+      "posterShape": "landscape",
+      "description": "ערוץ ניקלודיאון – בובספוג, הבית של הרעשנים וסדרות ניק 24/7\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ילדים מהעולם",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_nicktoons_eu_hd",
+      "type": "tv",
+      "name": "81. ניקטונס HD (Nicktoons)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/teennick.png",
+      "posterShape": "landscape",
+      "description": "ערוץ האנימציה של ניקלודיאון – מרתון מצוירים 24/7\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ילדים מהעולם",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_nick_jr_eu_hd",
+      "type": "tv",
+      "name": "82. ניק ג'וניור HD (Nick Jr.)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/nick_jr.png",
+      "posterShape": "landscape",
+      "description": "ערוץ ניק ג׳וניור לפעוטות – מפרץ ההרפתקאות, דורה ועוד\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ילדים מהעולם",
+        "צרפת"
+      ]
+    }
+  ]
+}

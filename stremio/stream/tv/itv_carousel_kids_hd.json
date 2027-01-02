@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "קרוסל – מצוירים לילדים HD (Carousel)\n📡 stream.russian-tv.com\n⚠️ ממסר צד שלישי",
+      "url": "https://stream.russian-tv.com/stream?channel=karusel",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

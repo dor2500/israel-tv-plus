@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_kika_kids_hd",
+    "type": "tv",
+    "name": "109. קיקה – ערוץ הילדים HD (KiKA)",
+    "poster": "https://i.imgur.com/vZdNp5S.png",
+    "posterShape": "landscape",
+    "logo": "https://i.imgur.com/vZdNp5S.png",
+    "background": "https://i.imgur.com/vZdNp5S.png",
+    "description": "ערוץ הילדים והנוער הציבורי בגרמניה (ARD/ZDF)\n\n📡 מקור השידור: dash4.antik.sk\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ילדים מהעולם",
+      "גרמניה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "גרמניה"
+  }
+}

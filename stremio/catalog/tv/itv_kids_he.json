@@ -49,120 +49,12 @@
       ]
     },
     {
-      "id": "itv_hot_buzz_official",
-      "type": "tv",
-      "name": "73. ערוץ באזז HOT (רשמי)",
-      "poster": "https://upload.wikimedia.org/wikipedia/he/9/9b/HOT_Buzz_logo.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הנוער והרשת באזז HOT – נפתח באפליקציית NEXT TV / באתר הרשמי\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_zoom_toon_official",
-      "type": "tv",
-      "name": "74. ZOOM TOON ישראל HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/zoom_kids.png",
-      "posterShape": "landscape",
-      "description": "ערוץ זום טון ZOOM TOON לילדים – סדרות אנימציה והרפתקאות בעברית בשידור חי.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_zoom_official",
-      "type": "tv",
-      "name": "75. ערוץ ZOOM (רשמי)",
-      "poster": "https://upload.wikimedia.org/wikipedia/he/3/3c/Zoom_Israel_logo.svg",
-      "posterShape": "landscape",
-      "description": "ערוץ הילדים והנוער ZOOM – נפתח ב-NEXT TV / באתר הרשמי של ZOOM\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_luli_il_official",
-      "type": "tv",
-      "name": "76. ערוץ לולי לפעוטות HD (Luli)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/luli_tv.png",
-      "posterShape": "landscape",
-      "description": "ערוץ לולי לפעוטות מבית הופ! – שירים, סיפורים והפעלות בעברית בשידור חי.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hop_il_official",
-      "type": "tv",
-      "name": "77. ערוץ הופ! ילדים HD (Hop!)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hop.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הופ! לילדים בעברית – סדרות ותכנים לגיל הרך בשידור חי 24/7.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
       "id": "itv_disney_jr_il",
       "type": "tv",
       "name": "78. ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney_junior.png",
       "posterShape": "landscape",
       "description": "ערוץ דיסני ג'וניור ישראל – שידור חי ישיר 24/7 ללא לופים\n\n📡 מקור השידור: 88.212.15.50\n⚠️ ממסר צד שלישי",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_disney_il_official",
-      "type": "tv",
-      "name": "79. ערוץ דיסני ישראל HD (Disney Channel)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney.png",
-      "posterShape": "landscape",
-      "description": "ערוץ דיסני ישראל – סדרות דיסני, אנימציה ותכניות נוער עם תרגום ודיבוב לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_nickelodeon_il_official",
-      "type": "tv",
-      "name": "80. ניקלודיאון ישראל (רשמי)",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nickelodeon_2023_logo.svg",
-      "posterShape": "landscape",
-      "description": "ערוץ ניקלודיאון ישראל – נפתח ב-NEXT TV / באתר הרשמי nick.co.il\n\nשירות מנויים – נפתח באתר / באפליקציה הרשמית (צפייה עם מנוי).",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_teennick_il_official",
-      "type": "tv",
-      "name": "81. ערוץ טין ניק ישראל HD (TeenNick)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/teennick.png",
-      "posterShape": "landscape",
-      "description": "ערוץ טין ניק ישראל – קומדיות נוער, דרמות ואנימציה בעברית מבית ניקלודיאון.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_nick_jr_il_official",
-      "type": "tv",
-      "name": "82. ערוץ ניק ג'וניור ישראל HD (Nick Jr.)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/nick_jr.png",
-      "posterShape": "landscape",
-      "description": "ערוץ ניק ג'וניור ישראל לגיל הרך – מפרץ ההרפתקאות, דורה, בלייז וחברים בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
       "genres": [
         "ילדים ונוער",
         "ישראל"
@@ -279,7 +171,7 @@
     {
       "id": "itv_radios_disney",
       "type": "tv",
-      "name": "109. רדיוס 100% שירי דיסני",
+      "name": "131. רדיוס 100% שירי דיסני",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radios_disney.png",
       "posterShape": "landscape",
       "description": "שירים מסרטי דיסני\n\n📡 מקור השידור: StreamGates – ערוצי רדיוס 100FM\n✅ שידור רשמי ישיר",
@@ -291,7 +183,7 @@
     {
       "id": "itv_radios_kids",
       "type": "tv",
-      "name": "110. רדיוס 100% ילדים",
+      "name": "132. רדיוס 100% ילדים",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radios_kids.png",
       "posterShape": "landscape",
       "description": "שירי ילדים ברצף\n\n📡 מקור השידור: StreamGates – ערוצי רדיוס 100FM\n✅ שידור רשמי ישיר",
@@ -303,7 +195,7 @@
     {
       "id": "itv_radios_stars",
       "type": "tv",
-      "name": "111. רדיוס 100% ערוץ הכוכבים",
+      "name": "133. רדיוס 100% ערוץ הכוכבים",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radios_stars.png",
       "posterShape": "landscape",
       "description": "שירי ילדים וכוכבי ילדים\n\n📡 מקור השידור: StreamGates – ערוצי רדיוס 100FM\n✅ שידור רשמי ישיר",
@@ -315,7 +207,7 @@
     {
       "id": "itv_hinuchit_kaytana_hd",
       "type": "tv",
-      "name": "642. כאן חינוכית – קייטנה של החיים HD",
+      "name": "664. כאן חינוכית – קייטנה של החיים HD",
       "poster": "https://www.kan.org.il/media/tw5krhhu/%d7%a7%d7%99%d7%99%d7%98%d7%a0%d7%94-%d7%a9%d7%9c-%d7%94%d7%97%d7%99%d7%99%d7%9d_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "&lt;p&gt;ארי, יעל וניתאי הם החברים הכי טובים, שנפגשים בכל קיץ בקייטנה ייחודית ליתומי צה&quot;ל. השנה, הדברים משתנים עם הצטרפותו של פאדי, שמתקשה להשתתף בפעילויות השונות וליהנות. שותפות הגורל של הילדים, מאפשרת להם להתמודד עם הקשיים השונים, להשלים עם האבדן ולצמוח&lt;/p&gt;\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -327,7 +219,7 @@
     {
       "id": "itv_hinuchit_bentz_hd",
       "type": "tv",
-      "name": "643. כאן חינוכית – האחיין שלי בנץ HD",
+      "name": "665. כאן חינוכית – האחיין שלי בנץ HD",
       "poster": "https://www.kan.org.il/media/zwynhhp3/share_1200_630_%d7%94%d7%90%d7%97%d7%99%d7%99%d7%9f-%d7%a9%d7%9c%d7%99-%d7%91%d7%a0%d7%a5.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "הסדרה האהובה מבית כאן חינוכית: &#xA;מורה תיכון מתוסכל מזמן את השטן אליו הביתה ומשם דברים רק הולכים ומסתבכים. היכנסו לצפייה פרקים החדשים&#xA;&#xA;&#xA;\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -339,7 +231,7 @@
     {
       "id": "itv_hinuchit_shmartafim_hd",
       "type": "tv",
-      "name": "644. כאן חינוכית – השמרטפים HD",
+      "name": "666. כאן חינוכית – השמרטפים HD",
       "poster": "https://www.kan.org.il/media/ra2d1y44/2023-1-4-imgid-90436_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "הכירו את השמרטפים החדשים של ילדי ישראל! בכל פרק נכיר את עולמו של ילד\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -351,7 +243,7 @@
     {
       "id": "itv_hinuchit_ulpan_bentz_hd",
       "type": "tv",
-      "name": "645. כאן חינוכית – האולפן שלי בנץ HD",
+      "name": "667. כאן חינוכית – האולפן שלי בנץ HD",
       "poster": "https://www.kan.org.il/media/4zpfdr5e/1200x630_share_%d7%94%d7%90%d7%95%d7%9c%d7%a4%d7%9f-%d7%a9%d7%9c%d7%99-%d7%9c%d7%99%d7%99%d7%91_%d7%91%d7%a0%d7%a5.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "&lt;p dir=&quot;RTL&quot; class=&quot;Action&quot;&gt;&lt;span&gt;&lt;/span&gt;&quot;האולפן שלי בנץ&quot; חוזרת במופע מיוחד עם שירים, פספוסים וסיפורים מאחורי הקלעים בהשתתפות שחקני הסדרה והשלד ג&#x27;ון ובהנחיית שרון טייכר&lt;/p&gt;\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -363,7 +255,7 @@
     {
       "id": "itv_hinuchit_milano_hd",
       "type": "tv",
-      "name": "646. כאן חינוכית – מקיף מילאנו HD",
+      "name": "668. כאן חינוכית – מקיף מילאנו HD",
       "poster": "https://www.kan.org.il/media/dhmb3pcp/%d7%9e%d7%a7%d7%99%d7%a3-%d7%9e%d7%99%d7%9c%d7%90%d7%a0%d7%954_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "מה קורה כשמגמת עיצוב אופנה זוהרת נוחתת בבית ספר מקצועי מחוספס?\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -375,7 +267,7 @@
     {
       "id": "itv_hinuchit_habeer_hd",
       "type": "tv",
-      "name": "647. כאן חינוכית – הבאר HD",
+      "name": "669. כאן חינוכית – הבאר HD",
       "poster": "https://www.kan.org.il/media/zqrprrzv/2022-2-2-imgid-68599_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "ארבעה ילדים פותחים באר מסתורית שתשנה את חייהם ואת גורל המושב שלהם\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -387,7 +279,7 @@
     {
       "id": "itv_hinuchit_beluga_hd",
       "type": "tv",
-      "name": "648. כאן חינוכית – בלוגה בלוז HD",
+      "name": "670. כאן חינוכית – בלוגה בלוז HD",
       "poster": "https://www.kan.org.il/media/wx0jwi5h/2021-10-18-imgid-62717_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "קומדיה על מחנה הקיץ הכי קרוע בארץ ואוסף הדמויות שהופכות אותו למה שהוא\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -399,7 +291,7 @@
     {
       "id": "itv_hinuchit_mi_haboss_hd",
       "type": "tv",
-      "name": "649. כאן חינוכית – מי פה הבוס? HD",
+      "name": "671. כאן חינוכית – מי פה הבוס? HD",
       "poster": "https://www.kan.org.il/media/qq1hjlnj/2021-7-20-imgid-57465_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "שש רגליים היא חברת פרסום חדשנית, אבל מי הם אלו שעומדים מאחוריה...?\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -411,7 +303,7 @@
     {
       "id": "itv_hinuchit_shuster_hd",
       "type": "tv",
-      "name": "650. כאן חינוכית – שוסטר ושוסטר HD",
+      "name": "672. כאן חינוכית – שוסטר ושוסטר HD",
       "poster": "https://www.kan.org.il/media/uxaf30y2/2021-5-18-imgid-53298_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "צמד הסוכנים האחים שוסטר ושוסטר יוצאים לחקור מגוון רחב של נושאים בתחומי מדע ותרבות. תכנית לימודית קומית בכיכובם של מיכאל הנגבי ושירה נאור.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -423,7 +315,7 @@
     {
       "id": "itv_hinuchit_bnei_mitzva_hd",
       "type": "tv",
-      "name": "651. כאן חינוכית – בני מצווה HD",
+      "name": "673. כאן חינוכית – בני מצווה HD",
       "poster": "https://www.kan.org.il/media/evif0llb/share_1200_630_%d7%91%d7%a0%d7%99-%d7%9e%d7%a6%d7%95%d7%95%d7%94.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "&lt;p&gt;טוהר ויהודה יוצאים לחקירה בעקבות היומנים הסודיים של סבא אליהו ונחשפים לתעלומה מסתורית בחיפוש אחר מנורה עתיקה ומיוחדת&lt;/p&gt;\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -435,7 +327,7 @@
     {
       "id": "itv_hinuchit_cramel_hd",
       "type": "tv",
-      "name": "652. כאן חינוכית – כראמל HD",
+      "name": "674. כאן חינוכית – כראמל HD",
       "poster": "https://www.kan.org.il/media/vcbowwfc/share_1200_630_%d7%9b%d7%a8%d7%90%d7%9e%d7%9c-%d7%a2%d7%95%d7%a0%d7%945-1.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "כראמל חוזר בעונה חמישית ואחרונה. האם משפחת ג&#x27;רום תצליח להציל אותו? הסדרה מבוססת על  סדרת הספרים המצליחה של הסופרת מאירה ברנע גולדברג. \n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -447,7 +339,7 @@
     {
       "id": "itv_hinuchit_levad_babait_hd",
       "type": "tv",
-      "name": "653. כאן חינוכית – לבד בבית HD",
+      "name": "675. כאן חינוכית – לבד בבית HD",
       "poster": "https://www.kan.org.il/media/w3olla1n/%d7%9c%d7%91%d7%93-%d7%91%d7%91%d7%99%d7%aa-5_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "סדרה ישראלית לילדים ונוער מבית היוצר של כאן חינוכית: &#xA;כשההורים שלך נוסעים לחופשה של כמה ימים בחו&quot;ל ו...נתקעים שם&#xA;נתי מקבלת הצעת עבודה בדרום אמריקה, והילדים (וזעתר) נשארים שוב לבד בבית&#xA;\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -459,7 +351,7 @@
     {
       "id": "itv_hinuchit_area25_hd",
       "type": "tv",
-      "name": "654. כאן חינוכית – המתחם ה-25 HD",
+      "name": "676. כאן חינוכית – המתחם ה-25 HD",
       "poster": "https://www.kan.org.il/media/2orexht2/2022-8-27-imgid-80505_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "הסדרה הפופולרית מבית היוצר של כאן חינוכית: &#xA;חקירה מותחת ומסעירה סוחפת את כל חברי הצוות בגן החיות המקראי בירושלים\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -471,7 +363,7 @@
     {
       "id": "itv_hinuchit_yetzira_hd",
       "type": "tv",
-      "name": "655. כאן חינוכית – אתגר היצירה HD",
+      "name": "677. כאן חינוכית – אתגר היצירה HD",
       "poster": "https://www.kan.org.il/media/dm5cbhz0/1200x630_share.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
       "posterShape": "landscape",
       "description": "&lt;p&gt;דמיינו שהייתם מקבלים ארגז ובו כל מיני חומרי יצירה אבל גם כמה דברים מפתיעים כמו מוצץ או פתיתים על מנת להכין יצירה מקורית.&lt;br /&gt;נשמע מאתגר? אנחנו קוראים לזה אתגר היצירה!&lt;/p&gt;\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -483,7 +375,7 @@
     {
       "id": "itv_hinuchit_exceptional_hd",
       "type": "tv",
-      "name": "656. כאן חינוכית – מיוחדת HD",
+      "name": "678. כאן חינוכית – מיוחדת HD",
       "poster": "https://www.kan.org.il/media/3nolsscc/share_1200_630_%d7%9e%d7%99%d7%95%d7%97%d7%93%d7%aa-%d7%a2%d7%95%d7%a0%d7%942.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרת דרמה לנוער מה קורה כשיוטיוברית מצליחה מתמודדת עם חייה של אחותה, נערה עם אוטיזם\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -495,7 +387,7 @@
     {
       "id": "itv_hinuchit_its_me_hd",
       "type": "tv",
-      "name": "657. כאן חינוכית – והילד הזה הוא אני HD",
+      "name": "679. כאן חינוכית – והילד הזה הוא אני HD",
       "poster": "https://www.kan.org.il/media/fl1nlbdx/%d7%95%d7%94%d7%99%d7%9c%d7%93-%d7%94%d7%96%d7%94-%d7%94%d7%95%d7%90-%d7%90%d7%a0%d7%99_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה אשר מתעדת את חייהם של ילדים בישראל. כל ילד וה\"אני\" שלו\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -507,7 +399,7 @@
     {
       "id": "itv_hinuchit_lost_things_hd",
       "type": "tv",
-      "name": "658. כאן חינוכית – הדברים שהלכו לאיבוד HD",
+      "name": "680. כאן חינוכית – הדברים שהלכו לאיבוד HD",
       "poster": "https://www.kan.org.il/media/r2mjeffc/%d7%94%d7%93%d7%91%d7%a8%d7%99%d7%9d-%d7%a9%d7%94%d7%9c%d7%9b%d7%95-%d7%9c%d7%90%d7%99%d7%91%d7%95%d7%93_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "רונה, שאחותה הגדולה נרצחה במסיבת הנובה, מלאה בכאב וזעם. לקראת יום הזיכרון הראשון אחרי השבעה באוקטובר היא חוברת במפתיע לאורן, ילד שכול שונה ממנה לחלוטין, בתכנית סודית שתסכן את הטקס בבית הספר\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -519,7 +411,7 @@
     {
       "id": "itv_hinuchit_madrase_hd",
       "type": "tv",
-      "name": "659. כאן חינוכית – מדרסה HD",
+      "name": "681. כאן חינוכית – מדרסה HD",
       "poster": "https://www.kan.org.il/media/odkpnbcc/2022-12-21-imgid-89419_x.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "דרמה קומית מצליחה של כאן חינוכית, העוסקת בבית ספר דו-לשוני, בתלמידיו ובדילמות והאתגרים שהם ובני משפחתם מתמודדים איתם\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -531,7 +423,7 @@
     {
       "id": "itv_hinuchit_suchard_hd",
       "type": "tv",
-      "name": "660. כאן חינוכית – סושרד הצעיר HD",
+      "name": "682. כאן חינוכית – סושרד הצעיר HD",
       "poster": "https://www.kan.org.il/media/sqzl1ztq/share_1200_630_%d7%a1%d7%95%d7%a9%d7%a8%d7%93-%d7%94%d7%a6%d7%a2%d7%99%d7%a8.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "מסעו הלא ייאמן של ליאור סושרד, המנטליסט המפורסם בעולם, עוד מהתקופה בה היה נער חסר ביטחון אי שם בחיפה ועד לכוכב שכבש כל פסגה אפשרית. איך המסע קשור למחברת מסתורית ולבית אבות מטורלל?\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -543,7 +435,7 @@
     {
       "id": "itv_hinuchit_dudu_hd",
       "type": "tv",
-      "name": "661. כאן חינוכית – דודו HD",
+      "name": "683. כאן חינוכית – דודו HD",
       "poster": "https://www.kan.org.il/media/obujm1sl/%d7%93%d7%95%d7%93%d7%95_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה קומית על ג'ו, נער שעולה לחטיבה וחווה כל רגע יומיומי כדרמת ענק. בליווי קריין אירוני ומצחיק, ג'ו מנווט בין פדיחות חברתיות, חברים חדשים, פחדים ודמיון פרוע שמתפרץ ללא שליטה\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -555,7 +447,7 @@
     {
       "id": "itv_hinuchit_ken_hasganit_hd",
       "type": "tv",
-      "name": "662. כאן חינוכית – כן הסגנית HD",
+      "name": "684. כאן חינוכית – כן הסגנית HD",
       "poster": "https://www.kan.org.il/media/r5yhmrc2/%d7%9b%d7%9f-%d7%94%d7%a1%d7%92%d7%a0%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "גלי הופכת לסגנית המנהל הראשונה שהיא תלמידה. מה כבר יכול להשתבש?&nbsp;\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -567,7 +459,7 @@
     {
       "id": "itv_hinuchit_polin_hd",
       "type": "tv",
-      "name": "663. כאן חינוכית – מסע לפולין HD",
+      "name": "685. כאן חינוכית – מסע לפולין HD",
       "poster": "https://www.kan.org.il/media/ycicapsh/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "5 שחקניות ושחקנים יוצאים למסע בפולין, שהופך לחוויה עוצמתית שלא ישכחו\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -579,7 +471,7 @@
     {
       "id": "itv_hinuchit_kol_od_balevav_hd",
       "type": "tv",
-      "name": "664. כאן חינוכית – כל עוד בלבב HD",
+      "name": "686. כאן חינוכית – כל עוד בלבב HD",
       "poster": "https://www.kan.org.il/media/pkynb3yh/2022-4-4-imgid-72122_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "חבורת תיכוניסטים ישראלים יוצאים למסע לפולין, בניסיון להבין מקרוב את הבלתי נתפס. דווקא שם, במקום ובזמן הלא נכון, ניצת רומן בין שני וקובי, למגינת רוחו של מדריך הקבוצה\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -591,7 +483,7 @@
     {
       "id": "itv_hinuchit_lama_ze_tov_hd",
       "type": "tv",
-      "name": "665. כאן חינוכית – למה זה טוב? HD",
+      "name": "687. כאן חינוכית – למה זה טוב? HD",
       "poster": "https://www.kan.org.il/media/ghpjew5p/2022-3-17-imgid-71084_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "האם יכול להיות שלטעות זה דבר טוב? איך בלגן יכול לעזור לנו? ומתי דווקא כדאי לשבור את החוקים? בסדרה דוקומנטרית מצחיקה וצבעונית, אודי ואביעד בודקים איך מה שנתפס אצלנו שלילי יכול להיות גם חיובי ומועיל\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -603,7 +495,7 @@
     {
       "id": "itv_hinuchit_slicha_yeladim_hd",
       "type": "tv",
-      "name": "666. כאן חינוכית – סליחה על השאלה ילדים HD",
+      "name": "688. כאן חינוכית – סליחה על השאלה ילדים HD",
       "poster": "https://www.kan.org.il/media/pj1jzd1h/%d7%a1%d7%9c%d7%99%d7%97%d7%94-%d7%a2%d7%9c-%d7%94%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%9c%d7%93%d7%99%d7%9d_4_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "התכנית ששבתה את לבבות הצופים ממשיכה לגעת בנקודות החשופות של החברה הישראלית בעונה מיוחדת בהשתתפות ילדים ונוער, ומביאה למסך שאלות ישירות ותשובות אמיתיות מהלב\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -615,7 +507,7 @@
     {
       "id": "itv_hinuchit_galileo_hd",
       "type": "tv",
-      "name": "667. כאן חינוכית – גלילאו HD",
+      "name": "689. כאן חינוכית – גלילאו HD",
       "poster": "https://www.kan.org.il/media/hg4dzdzr/2020-11-19-imgid-42352_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תכנית מדע לכל המשפחה שחושפת בפני הצופים תופעות, המצאות ותשובות לשאלות בשלל נושאים כגון מדע פופולרי, רפואה, ספורט, תזונה, טכנולוגיה ועוד.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -627,7 +519,7 @@
     {
       "id": "itv_hinuchit_hamuflaa_hd",
       "type": "tv",
-      "name": "668. כאן חינוכית – המופלאה HD",
+      "name": "690. כאן חינוכית – המופלאה HD",
       "poster": "https://www.kan.org.il/media/wkzn1lhp/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "מרינט הייתה יכולה להיות עוד נערה רגילה שמנסה לתמרן בין עבודות הבית ללימודי עיצוב האופנה ואהבתה הסודית לבן כיתתה, אדריאן, אלא שלמרינט יש סוד: כשכוחות הרשע מאיימים על פריז, היא נעזרת בחברתה השדונית המופלאה טיקי, כדי לשנות צורה ולהפוך לחיפושית - גיבורת-העל של פריז, ובעזרת גיבור אחר - החתול השחור (שהוא למעשה אדריאן) הם מצילים את פריז פעם אחר פעם מזעמו של עש-לילה המרושע, החומד את כוחות-העל שלהם.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -639,7 +531,7 @@
     {
       "id": "itv_hinuchit_pets_hd",
       "type": "tv",
-      "name": "669. כאן חינוכית – להציל את חיות הבית HD",
+      "name": "691. כאן חינוכית – להציל את חיות הבית HD",
       "poster": "https://www.kan.org.il/media/cscd2jo2/%d7%9c%d7%94%d7%a6%d7%99%d7%9c-%d7%90%d7%aa-%d7%97%d7%99%d7%95%d7%aa-%d7%94%d7%91%d7%99%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה תיעודית לכל המשפחה על ביה\"ח הוטרינרי בבית דגן, חיות בית ומשפחותיהן\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -651,7 +543,7 @@
     {
       "id": "itv_hinuchit_shakshuka_hd",
       "type": "tv",
-      "name": "670. כאן חינוכית – שקשוקה HD",
+      "name": "692. כאן חינוכית – שקשוקה HD",
       "poster": "https://www.kan.org.il/media/qopipvcd/%d7%a9%d7%a7%d7%a9%d7%95%d7%a7%d7%94-%d7%a2%d7%95%d7%a0%d7%947_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "כמו בחיים עצמם, הילדים לא מושלמים, ההורים לא מושלמים והמורים לא מושלמים. כולם מנסים ולא תמיד מצליחים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -663,7 +555,7 @@
     {
       "id": "itv_hinuchit_shelly_hd",
       "type": "tv",
-      "name": "671. כאן חינוכית – שלי הכובשת HD",
+      "name": "693. כאן חינוכית – שלי הכובשת HD",
       "poster": "https://www.kan.org.il/media/wemnqxbi/%d7%94%d7%90%d7%a8%d7%99%d7%95%d7%aa-%d7%a9%d7%9c-%d7%a9%d7%9c%d7%99-%d7%94%d7%9b%d7%95%d7%91%d7%a9%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": ":סדרת טלוויזיה ישראלית לילדים ונוער שלי יוצאת למסע להקמת קבוצת כדורגל במטרה לזכות באליפות המדינה. היכנסו לצפייה בפרקי הסדרה מבית היוצר של כאן\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -675,7 +567,7 @@
     {
       "id": "itv_hinuchit_amatzia_hd",
       "type": "tv",
-      "name": "672. כאן חינוכית – סטודיו אמציה HD",
+      "name": "694. כאן חינוכית – סטודיו אמציה HD",
       "poster": "https://www.kan.org.il/media/l4rebzj5/%d7%a1%d7%98%d7%95%d7%93%d7%99%d7%95-%d7%90%d7%9e%d7%a6%d7%99%d7%94_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סטודיו האנימציה המשפחתי הכי פחות מתפקד ברחובות, חוזר לעשות היסטוריה - עם חברי צוות חדשים, עלילות מטורללות ואנימה היסטרית! סיפורי האנימציה מבוססים על \"היסטוריה לילדים\" של יובל מלחי, שגם מקריין\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -687,7 +579,7 @@
     {
       "id": "itv_hinuchit_ze_yoni_hd",
       "type": "tv",
-      "name": "673. כאן חינוכית – זה יוני HD",
+      "name": "695. כאן חינוכית – זה יוני HD",
       "poster": "https://www.kan.org.il/media/ou1hflu3/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "יוני ידוע בתור הרבה דברים - מי שיודע לפתור כל בעיה, התלמיד הכי גרוע בבית הספר, אלוף המתיחות, ומי שיעשה הכל בשביל החברים הכי טובים שלו. הדמיון המפותח שלו מכניס אותו לצרות באופן יומיומי, אבל בעזרת החברים שלו, יולי ואסי, הוא יצליח לצאת מכל מצב בעייתי, ולנווט בהצלחה בין עולם הילדים למבוגרים. זה יוני!\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -699,7 +591,7 @@
     {
       "id": "itv_hinuchit_hasidratim_hd",
       "type": "tv",
-      "name": "674. כאן חינוכית – הסדרתיים HD",
+      "name": "696. כאן חינוכית – הסדרתיים HD",
       "poster": "https://www.kan.org.il/media/wkeig1uk/share_1200_630-%d7%94%d7%a1%d7%93%d7%a8%d7%aa%d7%99%d7%99%d7%9d.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "אירוע קוונטי מוזר מכריח את רון וגאיה לחזור לתוך הטלוויזיה לסדרה \"נווה עלומים\". מהר מאוד רון וגאיה מגלים שהסדרה שהם הכירו השתנתה לגמרי ושום דבר לא עובד לפי התסריט לכל השירים של הסדרתיים\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -711,7 +603,7 @@
     {
       "id": "itv_hinuchit_beit_haetz_hd",
       "type": "tv",
-      "name": "675. כאן חינוכית – ילדי בית העץ HD",
+      "name": "697. כאן חינוכית – ילדי בית העץ HD",
       "poster": "https://www.kan.org.il/media/y1njndt1/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה קומית לילדים המשלבת בכל פרק בין העלילות אומנים אורחים המתארחים בשיר שקשור לעלילת אותו פרק. כל הפרקים זמינים עכשיו לצפייה ישירה באתר.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -721,45 +613,9 @@
       ]
     },
     {
-      "id": "itv_wiz_kids_il",
-      "type": "tv",
-      "name": "692. ערוץ WIZ! לילדים ונוער HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/wiz.png",
-      "posterShape": "landscape",
-      "description": "ערוץ WIZ! לילדים ונוער – תוכניות מדע, יצירה, משחקים והרפתקאות בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_yes_movies_kids_il",
-      "type": "tv",
-      "name": "693. yes קולנוע ילדים HD (yes Movies Kids)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_kids_il.png",
-      "posterShape": "landscape",
-      "description": "ערוץ סרטי הילדים והמשפחה של yes – סרטי אנימציה ומשפחה מדובבים ומתורגמים לעברית 24/7.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_cinema_family_il",
-      "type": "tv",
-      "name": "694. HOT סינמה פמילי HD (סרטי ילדים ומשפחה)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_family_il.png",
-      "posterShape": "landscape",
-      "description": "ערוץ סרטי המשפחה והילדים של HOT – להיטי קולנוע ואנימציה לכל המשפחה בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "ילדים ונוער",
-        "ישראל"
-      ]
-    },
-    {
       "id": "itv_hinuchit_p_11716_hd",
       "type": "tv",
-      "name": "695. כאן חינוכית – מהצד שלנו HD",
+      "name": "714. כאן חינוכית – מהצד שלנו HD",
       "poster": "https://www.kan.org.il/media/xeecg5sw/2022-10-27-imgid-84212_x.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "מהצד שלנו בהנחיית מיקה צור ורועי הראל מתווכת לילדים אירועי אקטואליה\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -771,7 +627,7 @@
     {
       "id": "itv_hinuchit_p_11948_hd",
       "type": "tv",
-      "name": "696. כאן חינוכית – משחקי המוח - בהנחיית מירב פלדמן ואיתי הרמן HD",
+      "name": "715. כאן חינוכית – משחקי המוח - בהנחיית מירב פלדמן ואיתי הרמן HD",
       "poster": "https://www.kan.org.il/media/onsffefb/2019-12-17-imgid-25182_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "שעשועון טריוויה חדש לילדים בהנחייתם של מירב פלדמן ואיתי הרמן (הצ'ייסר), אלוף הטריוויה הבלתי מעורער\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -783,7 +639,7 @@
     {
       "id": "itv_hinuchit_p_11999_hd",
       "type": "tv",
-      "name": "697. כאן חינוכית – חיות שטח HD",
+      "name": "716. כאן חינוכית – חיות שטח HD",
       "poster": "https://www.kan.org.il/media/5xjng04z/2020-11-29-imgid-42841_x.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה תיעודית על עולם החי והצומח בישראל, שמלווה את המנחים חובבי הטבע\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -795,7 +651,7 @@
     {
       "id": "itv_hinuchit_p_12050_hd",
       "type": "tv",
-      "name": "698. כאן חינוכית – אבודים בריבוע - עם נעמי לבוב ויובל סגל HD",
+      "name": "717. כאן חינוכית – אבודים בריבוע - עם נעמי לבוב ויובל סגל HD",
       "poster": "https://www.kan.org.il/media/opanqut5/2019-12-17-imgid-25294_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תכנית מערכונים לילדים בכיכובם של נעמי לבוב ויובל סגל המסייעת לילדים ללמוד פיזיקה ומתמטיקה\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -807,7 +663,7 @@
     {
       "id": "itv_hinuchit_p_12308_hd",
       "type": "tv",
-      "name": "699. כאן חינוכית – החפרנים HD",
+      "name": "718. כאן חינוכית – החפרנים HD",
       "poster": "https://www.kan.org.il/media/hmdhcf03/cat1333_img_share275184360.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תכנית מדע קומית המוגשת בפורמט של תכנית תחקירים פיקטיבית בהנחייתו של דודו ארז. בכל פרק הצופים שולחים אל החפרנים שאלות, וצוות החפרנים נשלח לברר את התשובות.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -819,7 +675,7 @@
     {
       "id": "itv_hinuchit_p_12324_hd",
       "type": "tv",
-      "name": "700. כאן חינוכית – השופטת ליטל HD",
+      "name": "719. כאן חינוכית – השופטת ליטל HD",
       "poster": "https://www.kan.org.il/media/g0uhdb41/2019-12-17-imgid-25171_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "ליטל שוורץ היא שופטת בבית משפט בו המקרים אמיתיים אבל עורכי הדין הם סטנדאפיסטים\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -831,7 +687,7 @@
     {
       "id": "itv_hinuchit_p_12390_hd",
       "type": "tv",
-      "name": "701. כאן חינוכית – חיות רשת HD",
+      "name": "720. כאן חינוכית – חיות רשת HD",
       "poster": "https://www.kan.org.il/media/padfhvrr/2020-11-20-imgid-8336_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "דרור גלוברמן ושישה ילדים סקרנים מארחים את כוכבי הרשת האהובים בישראל\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -843,7 +699,7 @@
     {
       "id": "itv_hinuchit_p_12451_hd",
       "type": "tv",
-      "name": "702. כאן חינוכית – האוצר שלנו HD",
+      "name": "721. כאן חינוכית – האוצר שלנו HD",
       "poster": "https://www.kan.org.il/media/tqablej0/2020-11-20-imgid-13163_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרת אקשן דרמטית אודות חבורת נוער בלשית המתנדבת ברשות העתיקות. בכל פרק הם יוצאים להרפתקה מסחררת המוליכה אותם לאתר ארכאולוגי מרתק בארץ ישראל.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -855,7 +711,7 @@
     {
       "id": "itv_hinuchit_p_12483_hd",
       "type": "tv",
-      "name": "703. כאן חינוכית – מתחת לעור בהגשת הילה קורח, דובדבני וקובץ HD",
+      "name": "722. כאן חינוכית – מתחת לעור בהגשת הילה קורח, דובדבני וקובץ HD",
       "poster": "https://www.kan.org.il/media/gjdacgwy/2020-11-21-imgid-13168_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תכנית מדע לכל המשפחה המתמקדת בעיקר בתופעות הקשורות לגוף אדם. מדי פרק המנחה הילה קורח שולחת את צמד הקומיקאים דובדבני וקובץ' לבצע ניסויים הקשורים לגוף האדם\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -867,7 +723,7 @@
     {
       "id": "itv_hinuchit_p_12507_hd",
       "type": "tv",
-      "name": "704. כאן חינוכית – רק בהצבעה - בהנחיית לוסי אהריש HD",
+      "name": "723. כאן חינוכית – רק בהצבעה - בהנחיית לוסי אהריש HD",
       "poster": "https://www.kan.org.il/media/wdzn5shs/2019-12-17-imgid-25183_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תוכנית בהנחיית לוסי אהריש המבוססת על סקרים אמיתיים על השאלות הבוערות\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -879,7 +735,7 @@
     {
       "id": "itv_hinuchit_p_12515_hd",
       "type": "tv",
-      "name": "705. כאן חינוכית – המחלקה לחפצים מיוחדים עם אודי ואביעד HD",
+      "name": "724. כאן חינוכית – המחלקה לחפצים מיוחדים עם אודי ואביעד HD",
       "poster": "https://www.kan.org.il/media/ecwborp3/2020-11-21-imgid-21126_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרת העשרה קומית עם הצמד אודי ואביעד, המתרחשת ב\"מחלקה הסודית בארכיון הציוני\", ומגוללת את סיפורם של חפצים בהיסטוריה של המפעל הציוני. זמין לצפייה ישירה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -891,7 +747,7 @@
     {
       "id": "itv_hinuchit_p_12535_hd",
       "type": "tv",
-      "name": "706. כאן חינוכית – מתויגים HD",
+      "name": "725. כאן חינוכית – מתויגים HD",
       "poster": "https://www.kan.org.il/media/wozknixb/2020-11-21-imgid-14215_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "ההכנות למסיבת סיום כיתה י\"ב מכניסות את חמשת גיבורי הסדרה לאווירה תחרותית, וכל אחד מהם מנסה להגשים את חלומו ויחד עם זה להתמודד עם המכשולים שבדרך\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -903,7 +759,7 @@
     {
       "id": "itv_hinuchit_p_12567_hd",
       "type": "tv",
-      "name": "707. כאן חינוכית – חיות במה צוחקות HD",
+      "name": "726. כאן חינוכית – חיות במה צוחקות HD",
       "poster": "https://www.kan.org.il/media/z1mjbos5/cat1318_img_share741683967.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "מיכאל הנגבי וחבורת ילדים משתנה מארחים את מיטב הקומיקאים של ישראל אל מאחורי הקלעים של עולם הקומדיה עם תכניות שעוסקות בסטנד אפ, חיקויים ועוד.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -915,7 +771,7 @@
     {
       "id": "itv_hinuchit_p_12571_hd",
       "type": "tv",
-      "name": "708. כאן חינוכית – חיות במה בהופעה - שאנן סטריט מארח מוזיקאים HD",
+      "name": "727. כאן חינוכית – חיות במה בהופעה - שאנן סטריט מארח מוזיקאים HD",
       "poster": "https://www.kan.org.il/media/akhl3sy4/2020-11-21-imgid-21135_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סולן להקת \"הדג נחש\", שאנן סטריט ועוזריו הצעירים, מארחים מוזיקאים ויוצרים שונים המייצגים את המוזיקה הישראלית העכשווית. כל הפרקים זמינים באתר לצפייה ישירה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -927,7 +783,7 @@
     {
       "id": "itv_hinuchit_p_12586_hd",
       "type": "tv",
-      "name": "709. כאן חינוכית – חיות במה יוצרות בהגשת תם אהרון HD",
+      "name": "728. כאן חינוכית – חיות במה יוצרות בהגשת תם אהרון HD",
       "poster": "https://www.kan.org.il/media/g3caqaxh/2020-11-21-imgid-21137_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תם אהרון ופאנל של בני נוער מארחים יוצרים ממגוון תחומים לשיחה אינטליגנטית וקלילה שבמרכזה עומדת היצירה של האורח. כל הפרקים זמינים באתר לצפייה ישירה\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -939,7 +795,7 @@
     {
       "id": "itv_hinuchit_p_12606_hd",
       "type": "tv",
-      "name": "710. כאן חינוכית – חיות מסך בהנחיית דאנה איבגי HD",
+      "name": "729. כאן חינוכית – חיות מסך בהנחיית דאנה איבגי HD",
       "poster": "https://www.kan.org.il/media/jg3nddxz/cat1317_img_share669579336.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תכנית קולנוע לילדים בהנחיית דאנה איבגי ובהשתתפות פאנל של שמונה ילדים. בכל פרק מתארח באולפן חוקר או יוצר קולנוע ויחד איתו צופים הילדים בקטעים מסרטים\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -951,7 +807,7 @@
     {
       "id": "itv_hinuchit_p_12610_hd",
       "type": "tv",
-      "name": "711. כאן חינוכית – כאן ואומן בהנחיית טל פרידמן HD",
+      "name": "730. כאן חינוכית – כאן ואומן בהנחיית טל פרידמן HD",
       "poster": "https://www.kan.org.il/media/bhmha1wk/2020-11-21-imgid-21149_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תכנית אירוח קומית בהנחיית טל פרידמן, המארח בכל פרק אמן מיתולוגי חשוב (דה וינצ'י, ואן-גוך,) המגולם על ידי השחקן מעיין בלום. כל הפרקים זמינים לצפייה ישירה\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -963,7 +819,7 @@
     {
       "id": "itv_hinuchit_p_12641_hd",
       "type": "tv",
-      "name": "712. כאן חינוכית – אחת שיודעת בהנחיית שני כהן HD",
+      "name": "731. כאן חינוכית – אחת שיודעת בהנחיית שני כהן HD",
       "poster": "https://www.kan.org.il/media/c0com05h/2020-11-21-imgid-21150_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "פרודיה על תכניות אירוח בהנחיית שני כהן המגלמת את ירדנה גושן, המנחה שמתפארת בעברה כזמרת ושחקנית מצליחה, שמארחת בכל תכנית דמויות נשיות שהטביעו את חותמן\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -975,7 +831,7 @@
     {
       "id": "itv_hinuchit_p_12653_hd",
       "type": "tv",
-      "name": "713. כאן חינוכית – תריץ אחורה HD",
+      "name": "732. כאן חינוכית – תריץ אחורה HD",
       "poster": "https://www.kan.org.il/media/b40nzyxo/2020-11-21-imgid-21147_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה קומית בכיכובם של אלי פיניש, יעל שרון ואביעד בנטוב, המציגה בצורה הומוריסטית אירועים בולטים בהיסטוריה של עם ישראל במסווה של תכנית דוקומנטרית.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -987,7 +843,7 @@
     {
       "id": "itv_hinuchit_p_12669_hd",
       "type": "tv",
-      "name": "714. כאן חינוכית – הפסקת אוכל עם רותי רוסו HD",
+      "name": "733. כאן חינוכית – הפסקת אוכל עם רותי רוסו HD",
       "poster": "https://www.kan.org.il/media/e1zfpl4y/2020-11-21-imgid-21154_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "תכנית העשרה בנושא אוכל ותזונה בהנחיית רותי רוסו. בכל תכנית מתארח שף או מומחה תזונה לשיחה עם רותי ועם פאנל של 4 ילדים סקרנים לשיחה על אוכל, תזונה ובישול.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -999,7 +855,7 @@
     {
       "id": "itv_hinuchit_p_12697_hd",
       "type": "tv",
-      "name": "715. כאן חינוכית – בין השורות: דמוקרטיה HD",
+      "name": "734. כאן חינוכית – בין השורות: דמוקרטיה HD",
       "poster": "https://www.kan.org.il/media/2t0hr02f/2019-2-5-imgid-4101_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "גל גבאי וקבוצת ילדים משוחחים על מושגי יסוד בדמוקרטיה הישראלית.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1011,7 +867,7 @@
     {
       "id": "itv_hinuchit_p_12744_hd",
       "type": "tv",
-      "name": "716. כאן חינוכית – מה הדיבור עם אילן פלד HD",
+      "name": "735. כאן חינוכית – מה הדיבור עם אילן פלד HD",
       "poster": "https://www.kan.org.il/media/ngod010d/2020-11-21-imgid-21151_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "כל תכנית תעסוק בנושא מסוים באמצעות שיחה באולפן, ראיון עם אורח מומחה ומערכונים שכתב ומשחק אילן פלד, בהם מוצג מבט נוסף, שנון וביקורתי על נושא התכנית.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1023,7 +879,7 @@
     {
       "id": "itv_hinuchit_p_12752_hd",
       "type": "tv",
-      "name": "717. כאן חינוכית – אפסילון HD",
+      "name": "736. כאן חינוכית – אפסילון HD",
       "poster": "https://www.kan.org.il/media/1hqn0uga/2020-11-21-imgid-21153_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה לימודית לילדים שעוסקת בתחומי המתמטיקה והמדעים בדרך עכשווית וקלילה, אך גם נכנסת לעומקן של התיאוריות השונות שבהן עוסק כל פרק. \"פרויקט אפסילון\" בנוי כסדר\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1035,7 +891,7 @@
     {
       "id": "itv_hinuchit_we_are_here_hd",
       "type": "tv",
-      "name": "718. כאן חינוכית – אנחנו כאן HD",
+      "name": "737. כאן חינוכית – אנחנו כאן HD",
       "poster": "https://www.kan.org.il/media/fcvhcwuq/share-image_1200x630_%d7%90%d7%a0%d7%97%d7%a0%d7%95-%d7%9b%d7%90%d7%9f_%d7%a2%d7%9d-%d7%aa%d7%9e%d7%95%d7%a0%d7%94.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "<p><span>קטעים מאולפן \"אנחנו כאן\" שנפתח לאור המצב הבטחוני, עם מירב פלדמן ואביעד בנטוב עם דיווחים מותאמים, משחקים ופעילויות למהלך השהייה בבית</span></p>\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1047,7 +903,7 @@
     {
       "id": "itv_hinuchit_p_11101_hd",
       "type": "tv",
-      "name": "719. כאן חינוכית – עיר המספרים HD",
+      "name": "738. כאן חינוכית – עיר המספרים HD",
       "poster": "https://www.kan.org.il/media/xl5grvrb/2020-8-6-imgid-37017_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרת הרפתקאות מתמטית על עיר שכל תושביה הם מספרים ומכל הרפתקה מתחברים\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1059,7 +915,7 @@
     {
       "id": "itv_hinuchit_p_11195_hd",
       "type": "tv",
-      "name": "720. כאן חינוכית – קפה עמליה HD",
+      "name": "739. כאן חינוכית – קפה עמליה HD",
       "poster": "https://www.kan.org.il/media/wuyd4znj/2021-3-21-imgid-49452_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "משפחת לוצאטו, משפחה של בובות, הם הבעלים של \"קפה עמליה\". מבוסס על המופע המצליח \"שירים לעמליה\". בהשתתפות: אלון נוימן, עלמה זק ואיילת רובינסון\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1071,7 +927,7 @@
     {
       "id": "itv_hinuchit_p_11267_hd",
       "type": "tv",
-      "name": "721. כאן חינוכית – דן ומוזלי HD",
+      "name": "740. כאן חינוכית – דן ומוזלי HD",
       "poster": "https://www.kan.org.il/media/hgilvqc5/2020-11-21-imgid-21139_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "דןדן השובב לומד להתנהג בעזרת הבובה מוזלי עם ירדן בר כוכבא ועידן אלתרמן\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1083,7 +939,7 @@
     {
       "id": "itv_hinuchit_p_11279_hd",
       "type": "tv",
-      "name": "722. כאן חינוכית – משפחה באוטו HD",
+      "name": "741. כאן חינוכית – משפחה באוטו HD",
       "poster": "https://www.kan.org.il/media/qeopzpep/2020-11-21-imgid-38708_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "בכל חג נרגשים, מצפים ושרים נוסעים יעלי ויויו עם הוריהם לחגוג את החג\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1095,7 +951,7 @@
     {
       "id": "itv_hinuchit_p_11425_hd",
       "type": "tv",
-      "name": "723. כאן חינוכית – בחצר של פופיק HD",
+      "name": "742. כאן חינוכית – בחצר של פופיק HD",
       "poster": "https://www.kan.org.il/media/yfmfo2rl/2020-11-21-imgid-14225_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "בעולם דמיוני וקסום, חיים להם בנחת פופיק וליבי, אח ואחות צעירים וחבריהם\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1107,7 +963,7 @@
     {
       "id": "itv_hinuchit_p_11429_hd",
       "type": "tv",
-      "name": "724. כאן חינוכית – הפלנטונים - סדרת אנימציה לילדים HD",
+      "name": "743. כאן חינוכית – הפלנטונים - סדרת אנימציה לילדים HD",
       "poster": "https://www.kan.org.il/media/ofclhkoe/2019-7-22-imgid-16428_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרת אנימציה לילדים העוסקת בארבעה עולמות שונים שבהם מגוון רחב של יצורים: תלולית הגעש, אוקיינוס השלולית, גינת הג'ונגל, וארמון החול. כל הפרקים זמינים לצפייה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1119,7 +975,7 @@
     {
       "id": "itv_hinuchit_p_11482_hd",
       "type": "tv",
-      "name": "725. כאן חינוכית – אולי פיל HD",
+      "name": "744. כאן חינוכית – אולי פיל HD",
       "poster": "https://www.kan.org.il/media/kbjbbx5w/cat1314_img_share805957258.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "דרמה מוסיקלית משולבת אנימציה, העוקבת בעלילותיהן של איילת וגלי, שתי אחיות שחולקות חדר ותחביבים משותפים אך שונות מאוד באופיין\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1131,7 +987,7 @@
     {
       "id": "itv_hinuchit_p_11548_hd",
       "type": "tv",
-      "name": "726. כאן חינוכית – עולם הבובות של גלי HD",
+      "name": "745. כאן חינוכית – עולם הבובות של גלי HD",
       "poster": "https://www.kan.org.il/media/fanhjbfy/2020-11-21-imgid-21142_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה לילדים אשר מביאה בכל פרק אגדה ממקום אחר בעולם המוצגת על ידי גלי הבובנאית, אותה מגלמת אניה בוקשטיין. מקום ההתרחשות העיקרי בסדרה הוא הסטודיו של גלי, שעו\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1143,7 +999,7 @@
     {
       "id": "itv_hinuchit_p_11598_hd",
       "type": "tv",
-      "name": "727. כאן חינוכית – שרגא בישגדא HD",
+      "name": "746. כאן חינוכית – שרגא בישגדא HD",
       "poster": "https://www.kan.org.il/media/kxafhjvp/2020-11-21-imgid-21140_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרה קומית-חינוכית לילדים בכיכובו של מוני מושונוב\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1155,7 +1011,7 @@
     {
       "id": "itv_hinuchit_p_11610_hd",
       "type": "tv",
-      "name": "728. כאן חינוכית – העיפרון הכי מחודד עם אורי פינק HD",
+      "name": "747. כאן חינוכית – העיפרון הכי מחודד עם אורי פינק HD",
       "poster": "https://www.kan.org.il/media/hm2phueh/2020-11-21-imgid-21155_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "אורי פינק ואייבי העיפרון המדבר, עובדים יחדיו בסטודיו של אורי ולומדים מהם מאפייני דמות, תקריב, קווי תנועה ועוד, תוך שהם מציירים ציורים שמומלץ לנסות גם בבית.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1167,7 +1023,7 @@
     {
       "id": "itv_hinuchit_p_11660_hd",
       "type": "tv",
-      "name": "729. כאן חינוכית – פילו וסופי HD",
+      "name": "748. כאן חינוכית – פילו וסופי HD",
       "poster": "https://www.kan.org.il/media/tajcypk3/2020-11-21-imgid-21144_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סדרת העשרה לילדים העוסקת בנושאים פילוסופיים. בכל פרק נתקלים החברים בבעיה שמעוררת אצלם שאלות שמעודדות חשיבה מחוץ לקופסא והפעלת הדמיון בדרך לפתרונות\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1179,7 +1035,7 @@
     {
       "id": "itv_hinuchit_p_11689_hd",
       "type": "tv",
-      "name": "730. כאן חינוכית – צמר ויעלי HD",
+      "name": "749. כאן חינוכית – צמר ויעלי HD",
       "poster": "https://www.kan.org.il/media/awcdtjy0/2020-11-21-imgid-21145_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "סידרה לעידוד קריאה, שמתרחשת בבניין בו גרים הילדה יעלי, הכלב שלה צמר, השכנה והמורה לפסנתר טלי, והשכן בועז. כל הפרקים זמינים באתר לצפייה ישירה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1191,7 +1047,7 @@
     {
       "id": "itv_hinuchit_p_11732_hd",
       "type": "tv",
-      "name": "731. כאן חינוכית – בית ספר לקוסמים HD",
+      "name": "750. כאן חינוכית – בית ספר לקוסמים HD",
       "poster": "https://www.kan.org.il/media/d0adqstk/2020-11-21-imgid-21156_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "דיקו הקוסם ויואב שולייתו, בכירי מורי הקסמים בארץ, מלמדים את סודות הקסמים המקצועיים והגדולים בעולם\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1203,7 +1059,7 @@
     {
       "id": "itv_hinuchit_p_11778_hd",
       "type": "tv",
-      "name": "732. כאן חינוכית – חלם בהלם HD",
+      "name": "751. כאן חינוכית – חלם בהלם HD",
       "poster": "https://www.kan.org.il/media/m2qo2rxk/2020-11-21-imgid-21146_d.jpeg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "רונה מספרת לאחיה גיא סיפורים על הרשל'ה וחכמי חלם, ודרך הפתרונות המשעשעים שמוצאים לכל בעיה, הם לומדים מהם שיעור לחיים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1215,7 +1071,7 @@
     {
       "id": "itv_hinuchit_p_390426_hd",
       "type": "tv",
-      "name": "733. כאן חינוכית – הדרדסים HD",
+      "name": "752. כאן חינוכית – הדרדסים HD",
       "poster": "https://www.kan.org.il/media/yexhoiwg/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "<p>סדרת האנימציה האהובה חוזרת בעונה כחולה</p>\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1227,7 +1083,7 @@
     {
       "id": "itv_hinuchit_p_727908_hd",
       "type": "tv",
-      "name": "734. כאן חינוכית – הנסיך הקטן וחברים HD",
+      "name": "753. כאן חינוכית – הנסיך הקטן וחברים HD",
       "poster": "https://www.kan.org.il/media/iftorgys/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "<p>סדרה בהשראת רב המכר של אנטואן דה סנט-אכזופרי. הנסיך הקטן וחבריו יוצאים למסעות בין כוכבים ולומדים יחד לקחים חשובים לחיים. הצטרפו אל שרלוט ואלישע לביקוריהם את הנסיך הקטן, השועל והשושנה, ולהרפתקאותיהם בחלל.</p>\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1239,7 +1095,7 @@
     {
       "id": "itv_hinuchit_parpar_nehmad_hd",
       "type": "tv",
-      "name": "735. כאן חינוכית – פרפר נחמד HD",
+      "name": "754. כאן חינוכית – פרפר נחמד HD",
       "poster": "https://www.kan.org.il/media/a2scspks/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630",
       "posterShape": "landscape",
       "description": "אוזה,שבי,בץ ונולי חוזרים בסדרת בובות חכמה ומוסיקלית לילדי הגן\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",

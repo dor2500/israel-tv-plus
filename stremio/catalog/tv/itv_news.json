@@ -3,7 +3,7 @@
     {
       "id": "itv_i24_english_world_hd",
       "type": "tv",
-      "name": "138. i24NEWS English World HD",
+      "name": "160. i24NEWS English World HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_en.png",
       "posterShape": "landscape",
       "description": "שידורי מהדורת החדשות הבינלאומית של i24NEWS מנמל יפו באנגלית באיכות FHD\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -15,7 +15,7 @@
     {
       "id": "itv_sky_news_uk",
       "type": "tv",
-      "name": "139. Sky News UK FHD",
+      "name": "161. Sky News UK FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות הבינלאומי המוביל של רשת Sky מבריטניה בשידור חי 24/7 באיכות FHD\n\n📡 מקור השידור: linear901-oo-hls0-prd-gtm.delivery.skycdp.com\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_sky_news_au_extra1",
       "type": "tv",
-      "name": "140. Sky News Australia Extra 1 HD",
+      "name": "162. Sky News Australia Extra 1 HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png",
       "posterShape": "landscape",
       "description": "ערוץ שידורי החדשות והאירועים החיים Sky News Australia Extra 1 מבית סקיי\n\n📡 מקור השידור: skynewsau-live.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_sky_news_au_extra2",
       "type": "tv",
-      "name": "141. Sky News Australia Extra 2 HD",
+      "name": "163. Sky News Australia Extra 2 HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png",
       "posterShape": "landscape",
       "description": "ערוץ שידורי החדשות והאירועים החיים Sky News Australia Extra 2 מבית סקיי\n\n📡 מקור השידור: skynewsau-live.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_sky_news_au_extra3",
       "type": "tv",
-      "name": "142. Sky News Australia Extra 3 HD",
+      "name": "164. Sky News Australia Extra 3 HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png",
       "posterShape": "landscape",
       "description": "ערוץ שידורי החדשות והאירועים החיים Sky News Australia Extra 3 מבית סקיי\n\n📡 מקור השידור: skynewsau-live.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_dw_english",
       "type": "tv",
-      "name": "143. DW News English HD",
+      "name": "165. DW News English HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/dw_english.png",
       "posterShape": "landscape",
       "description": "רשת השידור הגרמנית הבינלאומית באנגלית - סיקור עולמי אובייקטיבי\n\n📡 מקור השידור: DW – Akamai (רשמי)\n✅ שידור רשמי ישיר",
@@ -75,7 +75,7 @@
     {
       "id": "itv_bfmtv",
       "type": "tv",
-      "name": "144. BFM TV HD (France)",
+      "name": "166. BFM TV HD (France)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bfmtv.png",
       "posterShape": "landscape",
       "description": "רשת החדשות המובילה בצרפת\n\n📡 מקור השידור: live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_bfm_tech",
       "type": "tv",
-      "name": "145. BFM Tech & Co HD",
+      "name": "167. BFM Tech & Co HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bfm_tech.png",
       "posterShape": "landscape",
       "description": "ערוץ טכנולוגיה, גאדג'טים, AI והיי-טק\n\n📡 מקור השידור: BFM – SFR (רשמי)\n✅ שידור רשמי ישיר",
@@ -99,7 +99,7 @@
     {
       "id": "itv_bbc_news_hd",
       "type": "tv",
-      "name": "146. BBC News World FHD",
+      "name": "168. BBC News World FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bbc_news_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות הבינלאומי BBC News בשידור חי FHD מלונדון 24/7\n\n📡 מקור השידור: vs-hls-push-ww-live.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_cnn_intl_hd",
       "type": "tv",
-      "name": "147. CNN International HD",
+      "name": "169. CNN International HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/cnn_intl_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות העולמי CNN International בשידור חי 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_fox_livenow_hd",
       "type": "tv",
-      "name": "148. FOX LiveNOW News HD",
+      "name": "170. FOX LiveNOW News HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/fox_livenow_hd.png",
       "posterShape": "landscape",
       "description": "שידורי חדשות מתפרצות ואירועים חיים מארה״ב ומהעולם מבית FOX\n\n📡 מקור השידור: cdn-uw2-prod.tsv2.amagi.tv\n⚠️ ממסר צד שלישי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_cbs_news_hd",
       "type": "tv",
-      "name": "149. CBS News 24/7 FHD",
+      "name": "171. CBS News 24/7 FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/cbs_news_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות האמריקאי CBS News 24/7 בשידור חי מניו יורק\n\n📡 מקור השידור: cbsn-us.cbsnstream.cbsnews.com\n⚠️ ממסר צד שלישי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_bloomberg_tv_hd",
       "type": "tv",
-      "name": "150. Bloomberg TV+ Business FHD",
+      "name": "172. Bloomberg TV+ Business FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bloomberg_tv_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ הכלכלה, שוק ההון והחדשות העולמי Bloomberg TV+\n\n📡 מקור השידור: www.bloomberg.com\n⚠️ ממסר צד שלישי",
@@ -159,7 +159,7 @@
     {
       "id": "itv_newsmax_hd",
       "type": "tv",
-      "name": "151. Newsmax TV HD",
+      "name": "173. Newsmax TV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/newsmax_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות והאקטואליה האמריקאי Newsmax TV בשידור חי 24/7\n\n📡 מקור השידור: amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv\n⚠️ ממסר צד שלישי",
@@ -171,7 +171,7 @@
     {
       "id": "itv_trt_world_hd",
       "type": "tv",
-      "name": "152. TRT World News FHD",
+      "name": "174. TRT World News FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/trt_world_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות הבינלאומי בשפה האנגלית TRT World\n\n📡 מקור השידור: tv-trtworld.medya.trt.com.tr\n⚠️ ממסר צד שלישי",
@@ -183,7 +183,7 @@
     {
       "id": "itv_cgtn_news_hd",
       "type": "tv",
-      "name": "153. CGTN News English FHD",
+      "name": "175. CGTN News English FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/cgtn_news_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות הבינלאומי בשפה האנגלית CGTN News\n\n📡 מקור השידור: english-livetx.cgtn.com\n⚠️ ממסר צד שלישי",
@@ -195,7 +195,7 @@
     {
       "id": "itv_i24news_arabic_hd",
       "type": "tv",
-      "name": "324. ערוץ i24NEWS ערבית HD",
+      "name": "346. ערוץ i24NEWS ערבית HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_ar.png",
       "posterShape": "landscape",
       "description": "חדשות ואקטואליה ישראלית ובינלאומית בערבית מאולפני נמל יפו.\n\n📡 מקור השידור: i24NEWS – שרת רשמי\n✅ שידור רשמי ישיר",
@@ -207,7 +207,7 @@
     {
       "id": "itv_abc_news_live",
       "type": "tv",
-      "name": "378. ABC News Live HD",
+      "name": "400. ABC News Live HD",
       "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "posterShape": "landscape",
       "description": "ABC News Live HD — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -219,7 +219,7 @@
     {
       "id": "itv_cbs_news_247",
       "type": "tv",
-      "name": "379. CBS News 24/7 HD",
+      "name": "401. CBS News 24/7 HD",
       "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
       "posterShape": "landscape",
       "description": "CBS News 24/7 HD — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -231,7 +231,7 @@
     {
       "id": "itv_aljazeera_en_hd",
       "type": "tv",
-      "name": "380. Al Jazeera English HD",
+      "name": "402. Al Jazeera English HD",
       "poster": "https://i.imgur.com/7bRVpnu.png",
       "posterShape": "landscape",
       "description": "Al Jazeera English HD — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: אל-ג'זירה – שרת רשמי\n✅ שידור רשמי ישיר",
@@ -243,7 +243,7 @@
     {
       "id": "itv_nhk_world_prem",
       "type": "tv",
-      "name": "381. NHK World יפן HD",
+      "name": "403. NHK World יפן HD",
       "poster": "https://i.imgur.com/4ESi2La.png",
       "posterShape": "landscape",
       "description": "NHK World יפן HD — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",

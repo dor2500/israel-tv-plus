@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_smile_tv_kids",
+    "type": "tv",
+    "name": "119. סמייל TV – לילדים HD (Smile TV)",
+    "poster": "https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png",
+    "posterShape": "landscape",
+    "logo": "https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png",
+    "background": "https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png",
+    "description": "ערוץ יצירה, משחקים וסדרות ילדים 24/7\n\n📡 מקור השידור: 5d23269b3ec0c.streamlock.net\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ילדים מהעולם",
+      "רוסיה"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "רוסיה"
+  }
+}

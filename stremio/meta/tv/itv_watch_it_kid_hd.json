@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_watch_it_kid_hd",
+    "type": "tv",
+    "name": "104. ערוץ הילדים Watch It KID HD",
+    "poster": "https://i.imgur.com/YNx0j1b.png",
+    "posterShape": "landscape",
+    "logo": "https://i.imgur.com/YNx0j1b.png",
+    "background": "https://i.imgur.com/YNx0j1b.png",
+    "description": "סדרות מצוירות לכל הגילאים 24/7\n\n📡 מקור השידור: stream-us-east-1.getpublica.com\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ילדים מהעולם",
+      "ארצות הברית"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ארצות הברית"
+  }
+}

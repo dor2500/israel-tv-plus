@@ -483,7 +483,7 @@
     {
       "id": "itv_radio_891_video_il",
       "type": "tv",
-      "name": "104. הרדיו הראשון 89.1FM – וידאו חי",
+      "name": "126. הרדיו הראשון 89.1FM – וידאו חי",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radio_891_video_il.png",
       "posterShape": "landscape",
       "description": "שידור וידאו חי מאולפן הרדיו הראשון 89.1FM (Первое Радио)\n\n📡 מקור השידור: CyberCDN – ה-CDN של תחנות הרדיו עצמן\n✅ שידור רשמי ישיר",
@@ -495,7 +495,7 @@
     {
       "id": "itv_radio_91fm_video_il",
       "type": "tv",
-      "name": "105. רדיו לב המדינה 91FM – וידאו חי",
+      "name": "127. רדיו לב המדינה 91FM – וידאו חי",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radio_91fm_video_il.png",
       "posterShape": "landscape",
       "description": "שידור וידאו חי מאולפן רדיו לב המדינה 91FM\n\n📡 מקור השידור: CyberCDN – ה-CDN של תחנות הרדיו עצמן\n✅ שידור רשמי ישיר",
@@ -507,7 +507,7 @@
     {
       "id": "itv_daystar_freetv_il",
       "type": "tv",
-      "name": "106. Daystar TV (FreeTV ישראל)",
+      "name": "128. Daystar TV (FreeTV ישראל)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/daystar_freetv_il.png",
       "posterShape": "landscape",
       "description": "ערוץ Daystar בשידור חי מישראל בהפצת FreeTV\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -519,7 +519,7 @@
     {
       "id": "itv_jltv_channel",
       "type": "tv",
-      "name": "107. JLTV טלוויזיה יהודית HD",
+      "name": "129. JLTV טלוויזיה יהודית HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/jltv.png",
       "posterShape": "landscape",
       "description": "ערוץ החיים והתרבות היהודית – תוכניות מישראל, היסטוריה, אוכל ואקטואליה\n\n📡 מקור השידור: JLTV – Ottera / Xumo FAST\n✅ ערוץ FAST רשמי",
@@ -531,7 +531,7 @@
     {
       "id": "itv_iltv_fr",
       "type": "tv",
-      "name": "108. ILTV ישראל בצרפתית",
+      "name": "130. ILTV ישראל בצרפתית",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/iltv_fr.png",
       "posterShape": "landscape",
       "description": "ערוץ ישראלי בצרפתית - חדשות, אקטואליה, תרבות ואוכל מישראל\n\n📡 מקור השידור: ILTV – CreaCast (רשמי)\n✅ שידור רשמי ישיר",
@@ -543,7 +543,7 @@
     {
       "id": "itv_comedy_channel_freetv",
       "type": "tv",
-      "name": "303. ערוץ הקומדיה הישראלי HD",
+      "name": "325. ערוץ הקומדיה הישראלי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/comedy_channel.png",
       "posterShape": "landscape",
       "description": "מיטב הקומדיות, המערכונים והסטנדאפ הישראלי 24/7\n\n📡 מקור השידור: ערוץ FAST ישראלי – AWS CloudFront\n✅ ערוץ FAST רשמי",
@@ -555,7 +555,7 @@
     {
       "id": "itv_kabbalah_tv_direct",
       "type": "tv",
-      "name": "304. ערוץ קבלה לעם שידור חי HD",
+      "name": "326. ערוץ קבלה לעם שידור חי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png",
       "posterShape": "landscape",
       "description": "ערוץ קבלה לעם בשידור חי ישיר בעברית – תוכניות, שיעורים ומסורת\n\n📡 מקור השידור: קבלה לעם – שרת רשמי\n✅ שידור רשמי ישיר",
@@ -567,7 +567,7 @@
     {
       "id": "itv_ch16_immergo_il",
       "type": "tv",
-      "name": "310. ערוץ 16 ישראל HD",
+      "name": "332. ערוץ 16 ישראל HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/ch16_immergo_il.png",
       "posterShape": "landscape",
       "description": "ערוץ 16 לשידורים ישירים ותרבות ישראלית\n\n📡 מקור השידור: ערוץ 16 – שרת רשמי\n✅ שידור רשמי ישיר",
@@ -579,7 +579,7 @@
     {
       "id": "itv_i24news_hebrew_hd",
       "type": "tv",
-      "name": "311. ערוץ i24NEWS עברית HD",
+      "name": "333. ערוץ i24NEWS עברית HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_he.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות והאקטואליה הבינלאומי i24NEWS בשידור חי בעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -591,7 +591,7 @@
     {
       "id": "itv_hala_tv_hd",
       "type": "tv",
-      "name": "314. ערוץ הלא TV HD (Hala TV)",
+      "name": "336. ערוץ הלא TV HD (Hala TV)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hala_tv_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הלא TV – הערוץ הטלוויזיוני המסחרי המוביל המשדר מישראל לציבור הערבי-ישראלי.\n\n📡 מקור השידור: פאנט – הלא TV (רשמי)\n✅ שידור רשמי ישיר",
@@ -603,7 +603,7 @@
     {
       "id": "itv_channel_9_israel_hd",
       "type": "tv",
-      "name": "323. ערוץ 9 ישראל HD",
+      "name": "345. ערוץ 9 ישראל HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/ch9.png",
       "posterShape": "landscape",
       "description": "ערוץ 9 הישראלי המשדר חדשות, אקטואליה, תרבות ותוכן ישראלי ורוסי.\n\n📡 מקור השידור: GoStreaming – ספק השידור של ערוץ 9\n✅ שידור רשמי ישיר",
@@ -615,7 +615,7 @@
     {
       "id": "itv_karaoke_il",
       "type": "tv",
-      "name": "326. ערוץ הקריוקי הישראלי HD",
+      "name": "348. ערוץ הקריוקי הישראלי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/karaoke_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הקריוקי הישראלי – להיטים ישראליים ובינלאומיים עם מילים לשירה בסלון 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -627,7 +627,7 @@
     {
       "id": "itv_the_israeli_network",
       "type": "tv",
-      "name": "331. הרשת הישראלית – The Israeli Network HD",
+      "name": "353. הרשת הישראלית – The Israeli Network HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ הטלוויזיה הישראלי הבינלאומי (TIN) – תכניות מובחרות מישראל, חדשות, תרבות ובידור 24/7\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -639,7 +639,7 @@
     {
       "id": "itv_channel_16_il",
       "type": "tv",
-      "name": "465. ערוץ 16 ישראל HD",
+      "name": "487. ערוץ 16 ישראל HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ 16 הישראלי בשידור חי.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -651,7 +651,7 @@
     {
       "id": "itv_i24news_ar_il",
       "type": "tv",
-      "name": "466. i24NEWS ערבית ישראל FHD",
+      "name": "488. i24NEWS ערבית ישראל FHD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ החדשות הבינלאומי i24NEWS מישראל בשפה הערבית.\n\n📡 מקור השידור: i24NEWS – CDN Akamai של השידור הרשמי\n✅ שידור רשמי ישיר",

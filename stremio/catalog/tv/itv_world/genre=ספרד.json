@@ -3,7 +3,7 @@
     {
       "id": "itv_world_es_burrianateve",
       "type": "tv",
-      "name": "533. BurrianaTeVe (ספרד)",
+      "name": "555. BurrianaTeVe (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: stream.burrianateve.com\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_es_7_televalencia",
       "type": "tv",
-      "name": "534. 7 TeleValencia (ספרד)",
+      "name": "556. 7 TeleValencia (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: play.cdn.enetres.net\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_es_7tv",
       "type": "tv",
-      "name": "535. 7TV (ספרד)",
+      "name": "557. 7TV (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: especial7tv.gestec-video.com\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_es_8_la_marina_tv",
       "type": "tv",
-      "name": "536. 8 La Marina TV (ספרד)",
+      "name": "558. 8 La Marina TV (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streaming005.gestec-video.com\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_es_24_horas",
       "type": "tv",
-      "name": "537. 24 Horas (ספרד)",
+      "name": "559. 24 Horas (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: n-5-2.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_es_28_kanala",
       "type": "tv",
-      "name": "538. 28 kanala (ספרד)",
+      "name": "560. 28 kanala (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streaming.28kanala.eus\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_es_a_punt",
       "type": "tv",
-      "name": "539. A Punt (ספרד)",
+      "name": "561. A Punt (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: fastly.live.brightcove.com\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_world_es_activa_tv",
       "type": "tv",
-      "name": "540. Activa TV (ספרד)",
+      "name": "562. Activa TV (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streamtv.mediasector.es\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_world_es_arab_tv",
       "type": "tv",
-      "name": "541. Arabí TV (ספרד)",
+      "name": "563. Arabí TV (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streamtv2.elitecomunicacion.cloud\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_world_es_atlantico_television",
       "type": "tv",
-      "name": "542. Atlantico Television (ספרד)",
+      "name": "564. Atlantico Television (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: live.atlanticotelevision.com\n⚠️ ממסר צד שלישי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_world_es_bcn_gospel_tv_hd",
       "type": "tv",
-      "name": "543. BCN Gospel TV HD (ספרד)",
+      "name": "565. BCN Gospel TV HD (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: live1.ovalcast.com\n⚠️ ממסר צד שלישי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_world_es_bon_dia_tv",
       "type": "tv",
-      "name": "544. Bon Dia TV (ספרד)",
+      "name": "566. Bon Dia TV (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: directes-tv-int.3catdirectes.cat\n⚠️ ממסר צד שלישי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_world_es_almeria_24h_tv",
       "type": "tv",
-      "name": "631. Almeria 24h TV (ספרד)",
+      "name": "653. Almeria 24h TV (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: broadcast1.radioponiente.org\n⚠️ ממסר צד שלישי",
@@ -159,7 +159,7 @@
     {
       "id": "itv_world_es_afortunadas_tv",
       "type": "tv",
-      "name": "632. Afortunadas TV (ספרד)",
+      "name": "654. Afortunadas TV (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: cloudvideo.servers10.com\n⚠️ ממסר צד שלישי",
@@ -171,7 +171,7 @@
     {
       "id": "itv_world_es_ahora_tv_tenerife",
       "type": "tv",
-      "name": "633. Ahora TV Tenerife (ספרד)",
+      "name": "655. Ahora TV Tenerife (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: tv.mediacp.eu\n⚠️ ממסר צד שלישי",
@@ -183,7 +183,7 @@
     {
       "id": "itv_world_es_canal_4_tenerife",
       "type": "tv",
-      "name": "634. Canal 4 Tenerife (ספרד)",
+      "name": "656. Canal 4 Tenerife (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: videoserver.tmcreativos.com\n⚠️ ממסר צד שלישי",
@@ -195,7 +195,7 @@
     {
       "id": "itv_world_es_canal_24_horas_canarias",
       "type": "tv",
-      "name": "635. Canal 24 Horas Canarias (ספרד)",
+      "name": "657. Canal 24 Horas Canarias (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: rtvelivestream.rtve.es\n⚠️ ממסר צד שלישי",
@@ -207,7 +207,7 @@
     {
       "id": "itv_world_es_canal_24_horas_catalunya",
       "type": "tv",
-      "name": "636. Canal 24 Horas Catalunya (ספרד)",
+      "name": "658. Canal 24 Horas Catalunya (ספרד)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: rtvelivestream.rtve.es\n⚠️ ממסר צד שלישי",

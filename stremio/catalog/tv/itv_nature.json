@@ -3,7 +3,7 @@
     {
       "id": "itv_teva_israel_hd",
       "type": "tv",
-      "name": "154. ערוץ הטבע הישראלי HD (Teva)",
+      "name": "176. ערוץ הטבע הישראלי HD (Teva)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/teva_israel_hd.png",
       "posterShape": "landscape",
       "description": "ערוץ הטבע הישראלי – עולם החי, נופים, שמורות טבע ותיעוד מרהיב בעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -15,7 +15,7 @@
     {
       "id": "itv_bbc_earth_us_hd",
       "type": "tv",
-      "name": "336. BBC Earth HD (טבע ומדע)",
+      "name": "358. BBC Earth HD (טבע ומדע)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ הטבע והמדע של BBC – סדרות דוקומנטריות מרהיבות באיכות Full HD\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_history_hit_hd",
       "type": "tv",
-      "name": "337. History Hit HD (היסטוריה)",
+      "name": "359. History Hit HD (היסטוריה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ ההיסטוריה והתעודה History Hit – מלחמות, ארכיאולוגיה והיסטוריה עולמית\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_nature_time_hd",
       "type": "tv",
-      "name": "338. NatureTime HD (עולם הטבע)",
+      "name": "360. NatureTime HD (עולם הטבע)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ טבע ובעלי חיים מבית Rakuten באיכות Full HD 24/7\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_love_the_planet_hd",
       "type": "tv",
-      "name": "339. Love The Planet HD (כדור הארץ)",
+      "name": "361. Love The Planet HD (כדור הארץ)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ סביבה, טבע ואקולוגיה מרהיב באיכות HD\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_love_pets_hd",
       "type": "tv",
-      "name": "340. Love Pets HD (חיות מחמד וטבע)",
+      "name": "362. Love Pets HD (חיות מחמד וטבע)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ חיות מחמד, וטרינריה וסיפורים מרגשים על בעלי חיים\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_inwild_hd",
       "type": "tv",
-      "name": "341. INWILD HD (חיות בר)",
+      "name": "363. INWILD HD (חיות בר)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ חיות הבר והטבע הפראי INWILD באיכות Full HD\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_space_live_4k",
       "type": "tv",
-      "name": "352. חלל בשידור חי (Space Live 4K)",
+      "name": "374. חלל בשידור חי (Space Live 4K)",
       "poster": "https://static.frequency.com/studio/itv/channels/1224-400x200.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_wildearth_safari",
       "type": "tv",
-      "name": "353. ספארי חי באפריקה (WildEarth)",
+      "name": "375. ספארי חי באפריקה (WildEarth)",
       "poster": "https://i.imgur.com/Vhv5gjN.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_zenlife_ambient",
       "type": "tv",
-      "name": "354. אווירה ורגיעה (ZenLIFE)",
+      "name": "376. אווירה ורגיעה (ZenLIFE)",
       "poster": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_better_life_nature",
       "type": "tv",
-      "name": "355. טבע ונופים (Better Life)",
+      "name": "377. טבע ונופים (Better Life)",
       "poster": "https://i.imgur.com/D8Vuw6I.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_smithsonian_selects",
       "type": "tv",
-      "name": "356. סמית׳סוניאן דוקו (Smithsonian)",
+      "name": "378. סמית׳סוניאן דוקו (Smithsonian)",
       "poster": "https://i.imgur.com/Kt5j8Vr.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_pluto_science",
       "type": "tv",
-      "name": "357. ערוץ המדע (Pluto Science)",
+      "name": "379. ערוץ המדע (Pluto Science)",
       "poster": "https://i.imgur.com/uhunRoU.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -159,7 +159,7 @@
     {
       "id": "itv_docubay_tv",
       "type": "tv",
-      "name": "358. דוקו עולמי (DocuBay)",
+      "name": "380. דוקו עולמי (DocuBay)",
       "poster": "https://i.imgur.com/OGyeLLR.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -171,7 +171,7 @@
     {
       "id": "itv_documentary_plus",
       "type": "tv",
-      "name": "359. דוקומנטרי+ (Documentary+)",
+      "name": "381. דוקומנטרי+ (Documentary+)",
       "poster": "https://i.imgur.com/x57klfS.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -183,61 +183,13 @@
     {
       "id": "itv_intravel_fast",
       "type": "tv",
-      "name": "360. טיולים בעולם (INTRAVEL)",
+      "name": "382. טיולים בעולם (INTRAVEL)",
       "poster": "https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
       "genres": [
         "טבע ודוקו",
         "עולם"
-      ]
-    },
-    {
-      "id": "itv_history_il",
-      "type": "tv",
-      "name": "740. ערוץ ההיסטוריה HD (History Israel)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/history_il.png",
-      "posterShape": "landscape",
-      "description": "ערוץ ההיסטוריה ישראל – סדרות תיעודיות, היסטוריה עולמית ומדע עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "טבע ודוקו",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_8_hd",
-      "type": "tv",
-      "name": "741. HOT 8 דוקו HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_8.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדוקו והתרבות HOT 8 – סרטים תיעודיים, סדרות דוקו ויצירה ישראלית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "טבע ודוקו",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_nat_geo_il",
-      "type": "tv",
-      "name": "764. נשיונל ג'יאוגרפיק ישראל HD (Nat Geo)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/nat_geo_il.png",
-      "posterShape": "landscape",
-      "description": "נשיונל ג'יאוגרפיק ישראל – טבע, מדע, חלל וגאוגרפיה עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "טבע ודוקו",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_discovery_il",
-      "type": "tv",
-      "name": "765. דיסקברי ישראל HD (Discovery)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/discovery_il.png",
-      "posterShape": "landscape",
-      "description": "ערוץ Discovery ישראל – מדע, הנדסה, רכב וטבע בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "טבע ודוקו",
-        "ישראל"
       ]
     }
   ]

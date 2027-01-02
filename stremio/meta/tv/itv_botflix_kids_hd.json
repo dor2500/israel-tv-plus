@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_botflix_kids_hd",
+    "type": "tv",
+    "name": "106. בוטפליקס ילדים HD (Botflix Kids)",
+    "poster": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+    "posterShape": "landscape",
+    "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+    "background": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+    "description": "תכנים חינוכיים, מתיחות ושירים לילדים 24/7\n\n📡 מקור השידור: hls.botflix.tv\n⚠️ ממסר צד שלישי",
+    "genres": [
+      "ילדים מהעולם",
+      "ארצות הברית"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ארצות הברית"
+  }
+}

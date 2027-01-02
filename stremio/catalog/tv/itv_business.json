@@ -3,7 +3,7 @@
     {
       "id": "itv_bloomberg_tv_plus",
       "type": "tv",
-      "name": "382. Bloomberg TV+ כלכלה ועסקים",
+      "name": "404. Bloomberg TV+ כלכלה ועסקים",
       "poster": "https://i.imgur.com/OuogLHx.png",
       "posterShape": "landscape",
       "description": "Bloomberg TV+ כלכלה ועסקים — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_bloomberg_originals",
       "type": "tv",
-      "name": "383. Bloomberg Originals דוקו ועסקים",
+      "name": "405. Bloomberg Originals דוקו ועסקים",
       "poster": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png",
       "posterShape": "landscape",
       "description": "Bloomberg Originals דוקו ועסקים — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_bloomberg_europe",
       "type": "tv",
-      "name": "384. Bloomberg Europe שוק ההון",
+      "name": "406. Bloomberg Europe שוק ההון",
       "poster": "https://i.imgur.com/OuogLHx.png",
       "posterShape": "landscape",
       "description": "Bloomberg Europe שוק ההון — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_cgtn_global_biz",
       "type": "tv",
-      "name": "385. CGTN Global Business",
+      "name": "407. CGTN Global Business",
       "poster": "https://i.imgur.com/qBmomnF.png",
       "posterShape": "landscape",
       "description": "CGTN Global Business — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",

@@ -81,20 +81,8 @@ https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/kids_channel/live.
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ הופ! פלא HD (Hop Pele)" tvg-chno="72" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hop_pele_tv.png" group-title="ילדים ונוער (בעברית)",ערוץ הופ! פלא HD (Hop Pele)
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZOOM TOON ישראל HD" tvg-chno="74" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/zoom_kids.png" group-title="ילדים ונוער (בעברית)",ZOOM TOON ישראל HD
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2359/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ לולי לפעוטות HD (Luli)" tvg-chno="76" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/luli_tv.png" group-title="ילדים ונוער (בעברית)",ערוץ לולי לפעוטות HD (Luli)
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2364/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הופ! ילדים HD (Hop!)" tvg-chno="77" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hop.png" group-title="ילדים ונוער (בעברית)",ערוץ הופ! ילדים HD (Hop!)
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2338/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.il" tvg-name="ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)" tvg-chno="78" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/disney_junior.png" group-title="ילדים ונוער (בעברית)",ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.il" tvg-name="ערוץ דיסני ישראל HD (Disney Channel)" tvg-chno="79" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/disney.png" group-title="ילדים ונוער (בעברית)",ערוץ דיסני ישראל HD (Disney Channel)
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2382/index.m3u8
-#EXTINF:-1 tvg-id="TeenNick.il" tvg-name="ערוץ טין ניק ישראל HD (TeenNick)" tvg-chno="81" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/teennick.png" group-title="ילדים ונוער (בעברית)",ערוץ טין ניק ישראל HD (TeenNick)
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32148/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.il" tvg-name="ערוץ ניק ג'וניור ישראל HD (Nick Jr.)" tvg-chno="82" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/nick_jr.png" group-title="ילדים ונוער (בעברית)",ערוץ ניק ג'וניור ישראל HD (Nick Jr.)
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2337/index.m3u8
 #EXTINF:-1 tvg-id="Junior.il" tvg-name="ערוץ ג'וניור HD (Junior)" tvg-chno="83" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/junior.png" group-title="ילדים ונוער (בעברית)",ערוץ ג'וניור HD (Junior)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ ילדותי ישראלי HD (FreeTV Yalduti)" tvg-chno="84" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/yalduti_tv.png" group-title="ילדים ונוער (בעברית)",ערוץ ילדותי ישראלי HD (FreeTV Yalduti)
@@ -121,549 +109,543 @@ https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all
 https://kneset.gostreaming.tv/p2-Accessibility/_definst_/myStream/index.m3u8
 #EXTINF:-1 tvg-id="KnessetChannel.il" tvg-name="ערוץ הכנסת 99 HD" tvg-chno="99" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/knesset.png" group-title="ערוצי ישראל",ערוץ הכנסת 99 HD
 https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="הרדיו הראשון 89.1FM – וידאו חי" tvg-chno="104" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_891_video_il.png" group-title="ערוצי ישראל",הרדיו הראשון 89.1FM – וידאו חי
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו הראשון 89.1FM – וידאו חי" tvg-chno="126" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_891_video_il.png" group-title="ערוצי ישראל",הרדיו הראשון 89.1FM – וידאו חי
 https://cdn.cybercdn.live/Pervoia/Video/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיו לב המדינה 91FM – וידאו חי" tvg-chno="105" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_91fm_video_il.png" group-title="ערוצי ישראל",רדיו לב המדינה 91FM – וידאו חי
+#EXTINF:-1 tvg-id="" tvg-name="רדיו לב המדינה 91FM – וידאו חי" tvg-chno="127" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_91fm_video_il.png" group-title="ערוצי ישראל",רדיו לב המדינה 91FM – וידאו חי
 https://cdn.cybercdn.live/Lev_Hamedina/Video/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Daystar TV (FreeTV ישראל)" tvg-chno="106" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/daystar_freetv_il.png" group-title="ערוצי ישראל",Daystar TV (FreeTV ישראל)
+#EXTINF:-1 tvg-id="" tvg-name="Daystar TV (FreeTV ישראל)" tvg-chno="128" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/daystar_freetv_il.png" group-title="ערוצי ישראל",Daystar TV (FreeTV ישראל)
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/daystar/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="JLTV טלוויזיה יהודית HD" tvg-chno="107" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jltv.png" group-title="ערוצי ישראל",JLTV טלוויזיה יהודית HD
+#EXTINF:-1 tvg-id="" tvg-name="JLTV טלוויזיה יהודית HD" tvg-chno="129" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jltv.png" group-title="ערוצי ישראל",JLTV טלוויזיה יהודית HD
 https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8
-#EXTINF:-1 tvg-id="ILTV.fr" tvg-name="ILTV ישראל בצרפתית" tvg-chno="108" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/iltv_fr.png" group-title="ערוצי ישראל",ILTV ישראל בצרפתית
+#EXTINF:-1 tvg-id="ILTV.fr" tvg-name="ILTV ישראל בצרפתית" tvg-chno="130" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/iltv_fr.png" group-title="ערוצי ישראל",ILTV ישראל בצרפתית
 https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שירי דיסני" tvg-chno="109" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_disney.png" group-title="ילדים ונוער (בעברית)" radio="true",רדיוס 100% שירי דיסני
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שירי דיסני" tvg-chno="131" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_disney.png" group-title="ילדים ונוער (בעברית)" radio="true",רדיוס 100% שירי דיסני
 https://gb25.streamgates.net/radios-audio/100Disney/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ילדים" tvg-chno="110" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_kids.png" group-title="ילדים ונוער (בעברית)" radio="true",רדיוס 100% ילדים
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ילדים" tvg-chno="132" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_kids.png" group-title="ילדים ונוער (בעברית)" radio="true",רדיוס 100% ילדים
 https://gb25.streamgates.net/radios-audio/100Kids/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ערוץ הכוכבים" tvg-chno="111" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_stars.png" group-title="ילדים ונוער (בעברית)" radio="true",רדיוס 100% ערוץ הכוכבים
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ערוץ הכוכבים" tvg-chno="133" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_stars.png" group-title="ילדים ונוער (בעברית)" radio="true",רדיוס 100% ערוץ הכוכבים
 https://gb25.streamgates.net/radios-audio/100Stars/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="סברי מרנן 24/7 – קשת / FreeTV" tvg-chno="114" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/keshet12.png" group-title="סרטים וסדרות",סברי מרנן 24/7 – קשת / FreeTV
+#EXTINF:-1 tvg-id="" tvg-name="סברי מרנן 24/7 – קשת / FreeTV" tvg-chno="136" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/keshet12.png" group-title="סרטים וסדרות",סברי מרנן 24/7 – קשת / FreeTV
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמה – קשת / FreeTV" tvg-chno="115" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_drama.png" group-title="סרטים וסדרות",ערוץ הדרמה – קשת / FreeTV
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמה – קשת / FreeTV" tvg-chno="137" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_drama.png" group-title="סרטים וסדרות",ערוץ הדרמה – קשת / FreeTV
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הקומדיה – קשת / FreeTV" tvg-chno="116" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_comedy.png" group-title="סרטים וסדרות",ערוץ הקומדיה – קשת / FreeTV
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הקומדיה – קשת / FreeTV" tvg-chno="138" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_comedy.png" group-title="סרטים וסדרות",ערוץ הקומדיה – קשת / FreeTV
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים ישראלי HD" tvg-chno="117" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_israeli_movies.png" group-title="סרטים וסדרות",FreeTV סרטים ישראלי HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים ישראלי HD" tvg-chno="139" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_israeli_movies.png" group-title="סרטים וסדרות",FreeTV סרטים ישראלי HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים פעולה HD" tvg-chno="118" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_action.png" group-title="סרטים וסדרות",FreeTV סרטים פעולה HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים פעולה HD" tvg-chno="140" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_action.png" group-title="סרטים וסדרות",FreeTV סרטים פעולה HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים קומדיה HD" tvg-chno="119" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_comedy.png" group-title="סרטים וסדרות",FreeTV סרטים קומדיה HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים קומדיה HD" tvg-chno="141" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_comedy.png" group-title="סרטים וסדרות",FreeTV סרטים קומדיה HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים דרמה HD" tvg-chno="120" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_drama.png" group-title="סרטים וסדרות",FreeTV סרטים דרמה HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים דרמה HD" tvg-chno="142" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_drama.png" group-title="סרטים וסדרות",FreeTV סרטים דרמה HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים מתח HD" tvg-chno="121" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_thriller.png" group-title="סרטים וסדרות",FreeTV סרטים מתח HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים מתח HD" tvg-chno="143" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_thriller.png" group-title="סרטים וסדרות",FreeTV סרטים מתח HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים אימה HD" tvg-chno="122" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_horror.png" group-title="סרטים וסדרות",FreeTV סרטים אימה HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים אימה HD" tvg-chno="144" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_horror.png" group-title="סרטים וסדרות",FreeTV סרטים אימה HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים רומנטי HD" tvg-chno="123" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_romance.png" group-title="סרטים וסדרות",FreeTV סרטים רומנטי HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים רומנטי HD" tvg-chno="145" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_romance.png" group-title="סרטים וסדרות",FreeTV סרטים רומנטי HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים פיל גוד HD" tvg-chno="124" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_feelgood.png" group-title="סרטים וסדרות",FreeTV סרטים פיל גוד HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים פיל גוד HD" tvg-chno="146" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_feelgood.png" group-title="סרטים וסדרות",FreeTV סרטים פיל גוד HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8?bitrate=5628000&audioId=1&videoId=0
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים משפחה HD" tvg-chno="125" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_family.png" group-title="סרטים וסדרות",FreeTV סרטים משפחה HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סרטים משפחה HD" tvg-chno="147" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_family.png" group-title="סרטים וסדרות",FreeTV סרטים משפחה HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV 10 Stars סרטים HD" tvg-chno="126" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_10stars.png" group-title="סרטים וסדרות",FreeTV 10 Stars סרטים HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV 10 Stars סרטים HD" tvg-chno="148" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_10stars.png" group-title="סרטים וסדרות",FreeTV 10 Stars סרטים HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8?bitrate=5628000&audioId=1&videoId=0
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV סדרות קומדיה 2 HD" tvg-chno="127" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_series_comedy2.png" group-title="סרטים וסדרות",FreeTV סדרות קומדיה 2 HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV סדרות קומדיה 2 HD" tvg-chno="149" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_series_comedy2.png" group-title="סרטים וסדרות",FreeTV סדרות קומדיה 2 HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות היומיות HD" tvg-chno="128" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/daily_drama_il.png" group-title="סרטים וסדרות",ערוץ הדרמות היומיות HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות היומיות HD" tvg-chno="150" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/daily_drama_il.png" group-title="סרטים וסדרות",ערוץ הדרמות היומיות HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ וואמוס HD (Vamos)" tvg-chno="129" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vamos_telenovela_il.png" group-title="סרטים וסדרות",ערוץ וואמוס HD (Vamos)
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ וואמוס HD (Vamos)" tvg-chno="151" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vamos_telenovela_il.png" group-title="סרטים וסדרות",ערוץ וואמוס HD (Vamos)
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FreeTV גלובל סדרות HD" tvg-chno="130" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_global_il.png" group-title="סרטים וסדרות",FreeTV גלובל סדרות HD
+#EXTINF:-1 tvg-id="" tvg-name="FreeTV גלובל סדרות HD" tvg-chno="152" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_global_il.png" group-title="סרטים וסדרות",FreeTV גלובל סדרות HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הטבע הישראלי HD (Teva)" tvg-chno="154" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/teva_israel_hd.png" group-title="טבע ודוקו",ערוץ הטבע הישראלי HD (Teva)
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הטבע הישראלי HD (Teva)" tvg-chno="176" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/teva_israel_hd.png" group-title="טבע ודוקו",ערוץ הטבע הישראלי HD (Teva)
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Hidabroot.il" tvg-name="ערוץ הידברות 97 HD" tvg-chno="157" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hidabroot.png" group-title="מסורת וקהילה",ערוץ הידברות 97 HD
+#EXTINF:-1 tvg-id="Hidabroot.il" tvg-name="ערוץ הידברות 97 HD" tvg-chno="179" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hidabroot.png" group-title="מסורת וקהילה",ערוץ הידברות 97 HD
 https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
-#EXTINF:-1 tvg-id="KabbalahTV.il" tvg-name="ערוץ קבלה לעם 66 HD" tvg-chno="158" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="מסורת וקהילה",ערוץ קבלה לעם 66 HD
+#EXTINF:-1 tvg-id="KabbalahTV.il" tvg-name="ערוץ קבלה לעם 66 HD" tvg-chno="180" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="מסורת וקהילה",ערוץ קבלה לעם 66 HD
 https://edge1.il.kab.tv/live/tv66-heb-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – צרפתית HD" tvg-chno="159" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_fr_il.png" group-title="מסורת וקהילה",קבלה לעם – צרפתית HD
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – צרפתית HD" tvg-chno="181" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_fr_il.png" group-title="מסורת וקהילה",קבלה לעם – צרפתית HD
 https://edge1.il.kab.tv/live/fre-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – גרמנית HD" tvg-chno="160" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_de_il.png" group-title="מסורת וקהילה",קבלה לעם – גרמנית HD
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – גרמנית HD" tvg-chno="182" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_de_il.png" group-title="מסורת וקהילה",קבלה לעם – גרמנית HD
 https://edge1.il.kab.tv/live/ger-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – איטלקית HD" tvg-chno="161" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_it_il.png" group-title="מסורת וקהילה",קבלה לעם – איטלקית HD
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – איטלקית HD" tvg-chno="183" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_it_il.png" group-title="מסורת וקהילה",קבלה לעם – איטלקית HD
 https://edge1.il.kab.tv/live/ita-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Jai TV – טלוויזיה יהודית וישראלית" tvg-chno="162" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jaitv_il.png" group-title="מסורת וקהילה",Jai TV – טלוויזיה יהודית וישראלית
+#EXTINF:-1 tvg-id="" tvg-name="Jai TV – טלוויזיה יהודית וישראלית" tvg-chno="184" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jaitv_il.png" group-title="מסורת וקהילה",Jai TV – טלוויזיה יהודית וישראלית
 https://vivo.solumedia.com:19360/jaitv/jaitv.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ברסלב: הלכות ודף יומי" tvg-chno="163" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_halachot.png" group-title="מסורת וקהילה" radio="true",ברסלב: הלכות ודף יומי
+#EXTINF:-1 tvg-id="" tvg-name="ברסלב: הלכות ודף יומי" tvg-chno="185" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_halachot.png" group-title="מסורת וקהילה" radio="true",ברסלב: הלכות ודף יומי
 https://cast.breslevforyou.co.il/listen/halachot/radio.mp3
-#EXTINF:-1 tvg-id="" tvg-name="ברסלב: ספרי ברסלב" tvg-chno="164" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_books.png" group-title="מסורת וקהילה" radio="true",ברסלב: ספרי ברסלב
+#EXTINF:-1 tvg-id="" tvg-name="ברסלב: ספרי ברסלב" tvg-chno="186" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_books.png" group-title="מסורת וקהילה" radio="true",ברסלב: ספרי ברסלב
 https://cast.breslevforyou.co.il/listen/books/radio.mp3
-#EXTINF:-1 tvg-id="" tvg-name="ברסלב: קצר וקולע" tvg-chno="165" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_shorts.png" group-title="מסורת וקהילה" radio="true",ברסלב: קצר וקולע
+#EXTINF:-1 tvg-id="" tvg-name="ברסלב: קצר וקולע" tvg-chno="187" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_shorts.png" group-title="מסורת וקהילה" radio="true",ברסלב: קצר וקולע
 https://cast.breslevforyou.co.il/listen/shorts/radio.mp3
-#EXTINF:-1 tvg-id="" tvg-name="ברסלב: תורה וזימרה" tvg-chno="166" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_torah.png" group-title="מסורת וקהילה" radio="true",ברסלב: תורה וזימרה
+#EXTINF:-1 tvg-id="" tvg-name="ברסלב: תורה וזימרה" tvg-chno="188" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/breslev_torah.png" group-title="מסורת וקהילה" radio="true",ברסלב: תורה וזימרה
 https://cast.breslevforyou.co.il/listen/music-toravezimra/radio.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן ב - רשת ב" tvg-chno="167" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_bet.png" group-title="רדיו ישראלי" radio="true",כאן ב - רשת ב
+#EXTINF:-1 tvg-id="" tvg-name="כאן ב - רשת ב" tvg-chno="189" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_bet.png" group-title="רדיו ישראלי" radio="true",כאן ב - רשת ב
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן גימל" tvg-chno="168" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_gimel.png" group-title="רדיו ישראלי" radio="true",כאן גימל
+#EXTINF:-1 tvg-id="" tvg-name="כאן גימל" tvg-chno="190" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_gimel.png" group-title="רדיו ישראלי" radio="true",כאן גימל
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן 88" tvg-chno="169" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_88.png" group-title="רדיו ישראלי" radio="true",כאן 88
+#EXTINF:-1 tvg-id="" tvg-name="כאן 88" tvg-chno="191" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_88.png" group-title="רדיו ישראלי" radio="true",כאן 88
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן תרבות" tvg-chno="170" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_tarbut.png" group-title="רדיו ישראלי" radio="true",כאן תרבות
+#EXTINF:-1 tvg-id="" tvg-name="כאן תרבות" tvg-chno="192" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_tarbut.png" group-title="רדיו ישראלי" radio="true",כאן תרבות
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן מורשת" tvg-chno="171" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_moreshet.png" group-title="רדיו ישראלי" radio="true",כאן מורשת
+#EXTINF:-1 tvg-id="" tvg-name="כאן מורשת" tvg-chno="193" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_moreshet.png" group-title="רדיו ישראלי" radio="true",כאן מורשת
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_MORESHET.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן רקע" tvg-chno="172" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_reka.png" group-title="רדיו ישראלי" radio="true",כאן רקע
+#EXTINF:-1 tvg-id="" tvg-name="כאן רקע" tvg-chno="194" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_reka.png" group-title="רדיו ישראלי" radio="true",כאן רקע
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן קול המוזיקה" tvg-chno="173" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_kol_hamusica.png" group-title="רדיו ישראלי" radio="true",כאן קול המוזיקה
+#EXTINF:-1 tvg-id="" tvg-name="כאן קול המוזיקה" tvg-chno="195" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_kol_hamusica.png" group-title="רדיו ישראלי" radio="true",כאן קול המוזיקה
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="גלגלצ" tvg-chno="174" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/galgalatz_live.png" group-title="רדיו ישראלי" radio="true",גלגלצ
+#EXTINF:-1 tvg-id="" tvg-name="גלגלצ" tvg-chno="196" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/galgalatz_live.png" group-title="רדיו ישראלי" radio="true",גלגלצ
 https://glzwizzlv.bynetcdn.com/glglz_mp3
-#EXTINF:-1 tvg-id="" tvg-name="גלי צה"ל" tvg-chno="175" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glz_live.png" group-title="רדיו ישראלי" radio="true",גלי צה"ל
+#EXTINF:-1 tvg-id="" tvg-name="גלי צה"ל" tvg-chno="197" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glz_live.png" group-title="רדיו ישראלי" radio="true",גלי צה"ל
 https://glzwizzlv.bynetcdn.com/glz_mp3
-#EXTINF:-1 tvg-id="" tvg-name="גלגלצ להיטים" tvg-chno="176" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/galgalatz_hits_live.png" group-title="רדיו ישראלי" radio="true",גלגלצ להיטים
+#EXTINF:-1 tvg-id="" tvg-name="גלגלצ להיטים" tvg-chno="198" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/galgalatz_hits_live.png" group-title="רדיו ישראלי" radio="true",גלגלצ להיטים
 https://glzwizzlv.bynetcdn.com/glglz_hits_mp3
-#EXTINF:-1 tvg-id="" tvg-name="eco99fm" tvg-chno="177" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/eco99fm.png" group-title="רדיו ישראלי" radio="true",eco99fm
+#EXTINF:-1 tvg-id="" tvg-name="eco99fm" tvg-chno="199" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/eco99fm.png" group-title="רדיו ישראלי" radio="true",eco99fm
 https://eco-live.mediacast.co.il/99fm_aac
-#EXTINF:-1 tvg-id="" tvg-name="103FM" tvg-chno="178" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_103fm.png" group-title="רדיו ישראלי" radio="true",103FM
+#EXTINF:-1 tvg-id="" tvg-name="103FM" tvg-chno="200" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_103fm.png" group-title="רדיו ישראלי" radio="true",103FM
 https://cdn.cybercdn.live/103FM/Live/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM" tvg-chno="179" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_100fm.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM" tvg-chno="201" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_100fm.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM
 https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="לב המדינה 91FM" tvg-chno="180" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/lev_hamedina.png" group-title="רדיו ישראלי" radio="true",לב המדינה 91FM
+#EXTINF:-1 tvg-id="" tvg-name="לב המדינה 91FM" tvg-chno="202" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/lev_hamedina.png" group-title="רדיו ישראלי" radio="true",לב המדינה 91FM
 https://cdn.cybercdn.live/Lev_Hamedina/Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="102FM רדיו תל אביב" tvg-chno="181" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_102fm.png" group-title="רדיו ישראלי" radio="true",102FM רדיו תל אביב
+#EXTINF:-1 tvg-id="" tvg-name="102FM רדיו תל אביב" tvg-chno="203" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_102fm.png" group-title="רדיו ישראלי" radio="true",102FM רדיו תל אביב
 https://102.livecdn.biz/102fm_aac
-#EXTINF:-1 tvg-id="" tvg-name="רדיו חיפה 107.5FM" tvg-chno="182" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_haifa.png" group-title="רדיו ישראלי" radio="true",רדיו חיפה 107.5FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו חיפה 107.5FM" tvg-chno="204" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_haifa.png" group-title="רדיו ישראלי" radio="true",רדיו חיפה 107.5FM
 https://1075.livecdn.biz/radiohaifa
-#EXTINF:-1 tvg-id="" tvg-name="101FM רדיו ירושלים" tvg-chno="183" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_101fm.png" group-title="רדיו ישראלי" radio="true",101FM רדיו ירושלים
+#EXTINF:-1 tvg-id="" tvg-name="101FM רדיו ירושלים" tvg-chno="205" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_101fm.png" group-title="רדיו ישראלי" radio="true",101FM רדיו ירושלים
 https://radio.streamgates.net/stream/101fm
-#EXTINF:-1 tvg-id="" tvg-name="90FM אמצע הדרך" tvg-chno="184" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_90fm.png" group-title="רדיו ישראלי" radio="true",90FM אמצע הדרך
+#EXTINF:-1 tvg-id="" tvg-name="90FM אמצע הדרך" tvg-chno="206" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_90fm.png" group-title="רדיו ישראלי" radio="true",90FM אמצע הדרך
 https://cdn.cybercdn.live/Emtza_Haderech/Live_Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו דרום 101.5FM" tvg-chno="185" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_darom_live.png" group-title="רדיו ישראלי" radio="true",רדיו דרום 101.5FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו דרום 101.5FM" tvg-chno="207" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_darom_live.png" group-title="רדיו ישראלי" radio="true",רדיו דרום 101.5FM
 https://cdn.cybercdn.live/Darom_1015FM/Live/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו דרום 97FM" tvg-chno="186" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_darom_97.png" group-title="רדיו ישראלי" radio="true",רדיו דרום 97FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו דרום 97FM" tvg-chno="208" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_darom_97.png" group-title="רדיו ישראלי" radio="true",רדיו דרום 97FM
 https://cdn.cybercdn.live/Darom_97FM/Live/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="104.5FM רדיו צפון" tvg-chno="187" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_1045fm.png" group-title="רדיו ישראלי" radio="true",104.5FM רדיו צפון
+#EXTINF:-1 tvg-id="" tvg-name="104.5FM רדיו צפון" tvg-chno="209" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_1045fm.png" group-title="רדיו ישראלי" radio="true",104.5FM רדיו צפון
 https://radio.streamgates.net/stream/1045fm
-#EXTINF:-1 tvg-id="" tvg-name="קול רגע 96FM" tvg-chno="188" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_rega.png" group-title="רדיו ישראלי" radio="true",קול רגע 96FM
+#EXTINF:-1 tvg-id="" tvg-name="קול רגע 96FM" tvg-chno="210" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_rega.png" group-title="רדיו ישראלי" radio="true",קול רגע 96FM
 https://cdn.cybercdn.live/Kol_Rega/Live_Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="102FM קול הים האדום" tvg-chno="189" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_eilat.png" group-title="רדיו ישראלי" radio="true",102FM קול הים האדום
+#EXTINF:-1 tvg-id="" tvg-name="102FM קול הים האדום" tvg-chno="211" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_eilat.png" group-title="רדיו ישראלי" radio="true",102FM קול הים האדום
 https://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="גלי ישראל 94FM" tvg-chno="190" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/galei_israel.png" group-title="רדיו ישראלי" radio="true",גלי ישראל 94FM
+#EXTINF:-1 tvg-id="" tvg-name="גלי ישראל 94FM" tvg-chno="212" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/galei_israel.png" group-title="רדיו ישראלי" radio="true",גלי ישראל 94FM
 https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="קול חי 93FM" tvg-chno="191" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_chai.png" group-title="רדיו ישראלי" radio="true",קול חי 93FM
+#EXTINF:-1 tvg-id="" tvg-name="קול חי 93FM" tvg-chno="213" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_chai.png" group-title="רדיו ישראלי" radio="true",קול חי 93FM
 https://media2.93fm.co.il/live-new
-#EXTINF:-1 tvg-id="" tvg-name="קול חי מיוזיק" tvg-chno="192" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_chai_music.png" group-title="רדיו ישראלי" radio="true",קול חי מיוזיק
+#EXTINF:-1 tvg-id="" tvg-name="קול חי מיוזיק" tvg-chno="214" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_chai_music.png" group-title="רדיו ישראלי" radio="true",קול חי מיוזיק
 https://media2.93fm.co.il/livemusic
-#EXTINF:-1 tvg-id="" tvg-name="קול ברמה" tvg-chno="193" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_barama_live.png" group-title="רדיו ישראלי" radio="true",קול ברמה
+#EXTINF:-1 tvg-id="" tvg-name="קול ברמה" tvg-chno="215" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_barama_live.png" group-title="רדיו ישראלי" radio="true",קול ברמה
 https://cdn.cybercdn.live/Kol_Barama/Live_Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="קול ברמה מוזיקה (קול פליי)" tvg-chno="194" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_barama_music_live.png" group-title="רדיו ישראלי" radio="true",קול ברמה מוזיקה (קול פליי)
+#EXTINF:-1 tvg-id="" tvg-name="קול ברמה מוזיקה (קול פליי)" tvg-chno="216" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_barama_music_live.png" group-title="רדיו ישראלי" radio="true",קול ברמה מוזיקה (קול פליי)
 https://cdn.cybercdn.live/Kol_Barama/Music/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו 2000" tvg-chno="195" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_2000_live.png" group-title="רדיו ישראלי" radio="true",רדיו 2000
+#EXTINF:-1 tvg-id="" tvg-name="רדיו 2000" tvg-chno="217" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_2000_live.png" group-title="רדיו ישראלי" radio="true",רדיו 2000
 https://cdn.cybercdn.live/Radio2000/MP3/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו ברסלב" tvg-chno="196" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_breslev.png" group-title="רדיו ישראלי" radio="true",רדיו ברסלב
+#EXTINF:-1 tvg-id="" tvg-name="רדיו ברסלב" tvg-chno="218" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_breslev.png" group-title="רדיו ישראלי" radio="true",רדיו ברסלב
 https://cast.breslevforyou.co.il/listen/radiobreslev/radio.mp3
-#EXTINF:-1 tvg-id="" tvg-name="מזרחית FM" tvg-chno="197" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/mizrahit_fm.png" group-title="רדיו ישראלי" radio="true",מזרחית FM
+#EXTINF:-1 tvg-id="" tvg-name="מזרחית FM" tvg-chno="219" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/mizrahit_fm.png" group-title="רדיו ישראלי" radio="true",מזרחית FM
 http://rs.mizrahit.fm:7777/arabellavie
-#EXTINF:-1 tvg-id="" tvg-name="נושמים מזרחית" tvg-chno="198" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/noshmim_mizrahit.png" group-title="רדיו ישראלי" radio="true",נושמים מזרחית
+#EXTINF:-1 tvg-id="" tvg-name="נושמים מזרחית" tvg-chno="220" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/noshmim_mizrahit.png" group-title="רדיו ישראלי" radio="true",נושמים מזרחית
 http://www.rs.mizrahit.fm:7777/
-#EXTINF:-1 tvg-id="" tvg-name="רדיו עברי 6 (מוזיקה ישראלית)" tvg-chno="199" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ivri6.png" group-title="רדיו ישראלי" radio="true",רדיו עברי 6 (מוזיקה ישראלית)
+#EXTINF:-1 tvg-id="" tvg-name="רדיו עברי 6 (מוזיקה ישראלית)" tvg-chno="221" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ivri6.png" group-title="רדיו ישראלי" radio="true",רדיו עברי 6 (מוזיקה ישראלית)
 https://streaming.radio.co/sa06221901/listen
-#EXTINF:-1 tvg-id="" tvg-name="רדיו הקצה KZ" tvg-chno="200" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kz_radio_live.png" group-title="רדיו ישראלי" radio="true",רדיו הקצה KZ
+#EXTINF:-1 tvg-id="" tvg-name="רדיו הקצה KZ" tvg-chno="222" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kz_radio_live.png" group-title="רדיו ישראלי" radio="true",רדיו הקצה KZ
 https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו ספורט 5" tvg-chno="201" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_sport5.png" group-title="רדיו ישראלי" radio="true",רדיו ספורט 5
+#EXTINF:-1 tvg-id="" tvg-name="רדיו ספורט 5" tvg-chno="223" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_sport5.png" group-title="רדיו ישראלי" radio="true",רדיו ספורט 5
 https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="99.5FM רדיו" tvg-chno="202" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_995.png" group-title="רדיו ישראלי" radio="true",99.5FM רדיו
+#EXTINF:-1 tvg-id="" tvg-name="99.5FM רדיו" tvg-chno="224" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_995.png" group-title="רדיו ישראלי" radio="true",99.5FM רדיו
 https://995.livecdn.biz/995fm
-#EXTINF:-1 tvg-id="" tvg-name="Israeli Voice Radio" tvg-chno="203" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/israeli_voice.png" group-title="רדיו ישראלי" radio="true",Israeli Voice Radio
+#EXTINF:-1 tvg-id="" tvg-name="Israeli Voice Radio" tvg-chno="225" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/israeli_voice.png" group-title="רדיו ישראלי" radio="true",Israeli Voice Radio
 https://icecast.live/ivr
-#EXTINF:-1 tvg-id="" tvg-name="TIMBR רדיו" tvg-chno="204" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/timbr_radio.png" group-title="רדיו ישראלי" radio="true",TIMBR רדיו
+#EXTINF:-1 tvg-id="" tvg-name="TIMBR רדיו" tvg-chno="226" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/timbr_radio.png" group-title="רדיו ישראלי" radio="true",TIMBR רדיו
 https://radio.betteradio.live/listen/better_radio/live
-#EXTINF:-1 tvg-id="" tvg-name="Up2Dance רדיו" tvg-chno="205" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/up2dance.png" group-title="רדיו ישראלי" radio="true",Up2Dance רדיו
+#EXTINF:-1 tvg-id="" tvg-name="Up2Dance רדיו" tvg-chno="227" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/up2dance.png" group-title="רדיו ישראלי" radio="true",Up2Dance רדיו
 https://icecast.live/up2dance
-#EXTINF:-1 tvg-id="" tvg-name="yStream" tvg-chno="206" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ystream.png" group-title="רדיו ישראלי" radio="true",yStream
+#EXTINF:-1 tvg-id="" tvg-name="yStream" tvg-chno="228" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ystream.png" group-title="רדיו ישראלי" radio="true",yStream
 https://ystream.live/ystream-mp3
-#EXTINF:-1 tvg-id="" tvg-name="ג'וינט רדיו בלוז רוק" tvg-chno="207" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/joint_blues.png" group-title="רדיו ישראלי" radio="true",ג'וינט רדיו בלוז רוק
+#EXTINF:-1 tvg-id="" tvg-name="ג'וינט רדיו בלוז רוק" tvg-chno="229" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/joint_blues.png" group-title="רדיו ישראלי" radio="true",ג'וינט רדיו בלוז רוק
 https://jointil.com/stream-blues
-#EXTINF:-1 tvg-id="" tvg-name="ג'וינט רדיו טראנס" tvg-chno="208" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/joint_beat.png" group-title="רדיו ישראלי" radio="true",ג'וינט רדיו טראנס
+#EXTINF:-1 tvg-id="" tvg-name="ג'וינט רדיו טראנס" tvg-chno="230" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/joint_beat.png" group-title="רדיו ישראלי" radio="true",ג'וינט רדיו טראנס
 https://jointil.com/stream-beat
-#EXTINF:-1 tvg-id="" tvg-name="ג'וינט רדיו רגאיי" tvg-chno="209" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/joint_reggae.png" group-title="רדיו ישראלי" radio="true",ג'וינט רדיו רגאיי
+#EXTINF:-1 tvg-id="" tvg-name="ג'וינט רדיו רגאיי" tvg-chno="231" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/joint_reggae.png" group-title="רדיו ישראלי" radio="true",ג'וינט רדיו רגאיי
 https://jointil.com/stream-reggae
-#EXTINF:-1 tvg-id="" tvg-name="גלגלצ עשורים" tvg-chno="210" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glglz_decades.png" group-title="רדיו ישראלי" radio="true",גלגלצ עשורים
+#EXTINF:-1 tvg-id="" tvg-name="גלגלצ עשורים" tvg-chno="232" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glglz_decades.png" group-title="רדיו ישראלי" radio="true",גלגלצ עשורים
 https://glzwizzlv.bynetcdn.com/glglz_alt_mp3
-#EXTINF:-1 tvg-id="" tvg-name="גלגלצ רגוע" tvg-chno="211" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glglz_weekend.png" group-title="רדיו ישראלי" radio="true",גלגלצ רגוע
+#EXTINF:-1 tvg-id="" tvg-name="גלגלצ רגוע" tvg-chno="233" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glglz_weekend.png" group-title="רדיו ישראלי" radio="true",גלגלצ רגוע
 https://glzwizzlv.bynetcdn.com/glglz_sofshavua_mp3
-#EXTINF:-1 tvg-id="" tvg-name="גלגלצ רוק" tvg-chno="212" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glglz_rock.png" group-title="רדיו ישראלי" radio="true",גלגלצ רוק
+#EXTINF:-1 tvg-id="" tvg-name="גלגלצ רוק" tvg-chno="234" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/glglz_rock.png" group-title="רדיו ישראלי" radio="true",גלגלצ רוק
 https://glzwizzlv.bynetcdn.com/glglz_rock_mp3
-#EXTINF:-1 tvg-id="" tvg-name="סטאר 33 רדיו" tvg-chno="213" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/star33.png" group-title="רדיו ישראלי" radio="true",סטאר 33 רדיו
+#EXTINF:-1 tvg-id="" tvg-name="סטאר 33 רדיו" tvg-chno="235" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/star33.png" group-title="רדיו ישראלי" radio="true",סטאר 33 רדיו
 https://online.star33radio.com:1115/stream
-#EXTINF:-1 tvg-id="" tvg-name="קול הצפון" tvg-chno="214" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_hatzafon.png" group-title="רדיו ישראלי" radio="true",קול הצפון
+#EXTINF:-1 tvg-id="" tvg-name="קול הצפון" tvg-chno="236" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_hatzafon.png" group-title="רדיו ישראלי" radio="true",קול הצפון
 https://live.ecast.co.il/stream/khz
-#EXTINF:-1 tvg-id="" tvg-name="רדיו CS קלאסי" tvg-chno="215" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_cs.png" group-title="רדיו ישראלי" radio="true",רדיו CS קלאסי
+#EXTINF:-1 tvg-id="" tvg-name="רדיו CS קלאסי" tvg-chno="237" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_cs.png" group-title="רדיו ישראלי" radio="true",רדיו CS קלאסי
 https://n0a.radiojar.com/0tpy1h0kxtzuv
-#EXTINF:-1 tvg-id="" tvg-name="רדיו אהבה – רומנטי" tvg-chno="216" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_love_romantic.png" group-title="רדיו ישראלי" radio="true",רדיו אהבה – רומנטי
+#EXTINF:-1 tvg-id="" tvg-name="רדיו אהבה – רומנטי" tvg-chno="238" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_love_romantic.png" group-title="רדיו ישראלי" radio="true",רדיו אהבה – רומנטי
 https://liveradio.co.il:9000/stream
-#EXTINF:-1 tvg-id="" tvg-name="רדיו התחנה 101.5" tvg-chno="217" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_hatahana.png" group-title="רדיו ישראלי" radio="true",רדיו התחנה 101.5
+#EXTINF:-1 tvg-id="" tvg-name="רדיו התחנה 101.5" tvg-chno="239" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_hatahana.png" group-title="רדיו ישראלי" radio="true",רדיו התחנה 101.5
 https://cdn.cybercdn.live/Hatahana_1015/Live_Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו נהריה" tvg-chno="218" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_nahariya.png" group-title="רדיו ישראלי" radio="true",רדיו נהריה
+#EXTINF:-1 tvg-id="" tvg-name="רדיו נהריה" tvg-chno="240" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_nahariya.png" group-title="רדיו ישראלי" radio="true",רדיו נהריה
 https://cast.radionahariya.com:8443/main.mp3
-#EXTINF:-1 tvg-id="" tvg-name="רדיו סהר" tvg-chno="219" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_sahar.png" group-title="רדיו ישראלי" radio="true",רדיו סהר
+#EXTINF:-1 tvg-id="" tvg-name="רדיו סהר" tvg-chno="241" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_sahar.png" group-title="רדיו ישראלי" radio="true",רדיו סהר
 https://live.ecast.co.il/stream/sahar/stream
-#EXTINF:-1 tvg-id="" tvg-name="רדיו שירי דיכאון" tvg-chno="220" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_diki.png" group-title="רדיו ישראלי" radio="true",רדיו שירי דיכאון
+#EXTINF:-1 tvg-id="" tvg-name="רדיו שירי דיכאון" tvg-chno="242" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_diki.png" group-title="רדיו ישראלי" radio="true",רדיו שירי דיכאון
 https://radio.diki-mizrahit.co.il
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% K-Pop" tvg-chno="221" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_kpop.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% K-Pop
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% K-Pop" tvg-chno="243" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_kpop.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% K-Pop
 https://gb25.streamgates.net/radios-audio/100kpop/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אגדות" tvg-chno="222" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_legends.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אגדות
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אגדות" tvg-chno="244" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_legends.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אגדות
 https://gb25.streamgates.net/radios-audio/100Legends/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אהבה" tvg-chno="223" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_love.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אהבה
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אהבה" tvg-chno="245" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_love.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אהבה
 https://gb25.streamgates.net/radios-audio/100Love/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אולדיז" tvg-chno="224" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_oldies.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אולדיז
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אולדיז" tvg-chno="246" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_oldies.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אולדיז
 https://gb25.streamgates.net/radios-audio/100Oldies/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אימון" tvg-chno="225" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_workout.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אימון
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אימון" tvg-chno="247" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_workout.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אימון
 https://gb25.streamgates.net/radios-audio/100Workout/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אירוויזיון" tvg-chno="226" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_eurovision.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אירוויזיון
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% אירוויזיון" tvg-chno="248" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_eurovision.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% אירוויזיון
 https://gb25.streamgates.net/radios-audio/100Special/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% בלוז" tvg-chno="227" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_blues.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% בלוז
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% בלוז" tvg-chno="249" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_blues.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% בלוז
 https://gb25.streamgates.net/radios-audio/100Blues/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% בריטפופ" tvg-chno="228" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_britpop.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% בריטפופ
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% בריטפופ" tvg-chno="250" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_britpop.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% בריטפופ
 https://gb25.streamgates.net/radios-audio/100Britpop/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ג'אז" tvg-chno="229" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_jazz.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% ג'אז
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ג'אז" tvg-chno="251" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_jazz.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% ג'אז
 https://gb25.streamgates.net/radios-audio/100Jazz/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% גיימר" tvg-chno="230" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_gamer.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% גיימר
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% גיימר" tvg-chno="252" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_gamer.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% גיימר
 https://gb25.streamgates.net/radios-audio/100Gamer/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% טופ 40" tvg-chno="231" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_top40.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% טופ 40
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% טופ 40" tvg-chno="253" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_top40.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% טופ 40
 https://gb25.streamgates.net/radios-audio/100Top40/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% טיקטוק" tvg-chno="232" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_tiktok.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% טיקטוק
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% טיקטוק" tvg-chno="254" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_tiktok.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% טיקטוק
 https://gb25.streamgates.net/radios-audio/100Tiktok/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% יהודי" tvg-chno="233" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_yehudi.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% יהודי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% יהודי" tvg-chno="255" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_yehudi.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% יהודי
 https://gb25.streamgates.net/radios-audio/100yehudi/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% להיטים" tvg-chno="234" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_hits.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% להיטים
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% להיטים" tvg-chno="256" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_hits.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% להיטים
 https://gb25.streamgates.net/radios-audio/100Hits/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% לטינו" tvg-chno="235" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_latin.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% לטינו
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% לטינו" tvg-chno="257" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_latin.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% לטינו
 https://gb25.streamgates.net/radios-audio/100Latin/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% מוזיקת עולם" tvg-chno="236" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_world.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% מוזיקת עולם
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% מוזיקת עולם" tvg-chno="258" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_world.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% מוזיקת עולם
 https://gb25.streamgates.net/radios-audio/100World/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% מזרחית" tvg-chno="237" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_mizrahit.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% מזרחית
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% מזרחית" tvg-chno="259" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_mizrahit.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% מזרחית
 https://gb25.streamgates.net/radios-audio/100Mizrachit/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סטנדאפ" tvg-chno="238" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_standup.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סטנדאפ
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סטנדאפ" tvg-chno="260" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_standup.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סטנדאפ
 https://gb25.streamgates.net/radios-audio/100StandUp/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סלפי" tvg-chno="239" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_selfie.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סלפי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סלפי" tvg-chno="261" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_selfie.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סלפי
 https://gb25.streamgates.net/radios-audio/100Selfie/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סרטים" tvg-chno="240" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_movies.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סרטים
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סרטים" tvg-chno="262" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_movies.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סרטים
 https://gb25.streamgates.net/radios-audio/100Movies/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% צ'ילאאוט" tvg-chno="241" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_chillout.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% צ'ילאאוט
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% צ'ילאאוט" tvg-chno="263" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_chillout.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% צ'ילאאוט
 https://gb25.streamgates.net/radios-audio/100Chillout/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קאברים" tvg-chno="242" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_covers.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קאברים
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קאברים" tvg-chno="264" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_covers.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קאברים
 https://gb25.streamgates.net/radios-audio/100Covers/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קאנטרי" tvg-chno="243" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_country.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קאנטרי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קאנטרי" tvg-chno="265" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_country.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קאנטרי
 https://gb25.streamgates.net/radios-audio/100Country/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קלאב" tvg-chno="244" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_club.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קלאב
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קלאב" tvg-chno="266" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_club.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קלאב
 https://gb25.streamgates.net/radios-audio/100Club/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קלאסית" tvg-chno="245" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_classic.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קלאסית
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קלאסית" tvg-chno="267" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_classic.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קלאסית
 https://gb25.streamgates.net/radios-audio/100Classic/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רגוע" tvg-chno="246" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_relax.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רגוע
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רגוע" tvg-chno="268" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_relax.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רגוע
 https://gb25.streamgates.net/radios-audio/100Relax/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רוק" tvg-chno="247" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_rock.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רוק
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רוק" tvg-chno="269" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_rock.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רוק
 https://gb25.streamgates.net/radios-audio/100Rock/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רוק קלאסי" tvg-chno="248" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_classic_rock.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רוק קלאסי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רוק קלאסי" tvg-chno="270" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_classic_rock.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רוק קלאסי
 https://gb25.streamgates.net/radios-audio/100ClassicRock/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רטרו" tvg-chno="249" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_retro.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רטרו
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רטרו" tvg-chno="271" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_retro.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% רטרו
 https://gb25.streamgates.net/radios-audio/100Retro/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-80" tvg-chno="250" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_80s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-80
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-80" tvg-chno="272" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_80s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-80
 https://gb25.streamgates.net/radios-audio/10080s/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-90" tvg-chno="251" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_90s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-90
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-90" tvg-chno="273" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_90s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-90
 https://gb25.streamgates.net/radios-audio/10090s/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס נוסטלגי 96.3" tvg-chno="252" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_nostalgia.png" group-title="רדיו ישראלי" radio="true",רדיוס נוסטלגי 96.3
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס נוסטלגי 96.3" tvg-chno="274" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_nostalgia.png" group-title="רדיו ישראלי" radio="true",רדיוס נוסטלגי 96.3
 https://cdna.streamgates.net/radios-audio/Nostalgia_963fm/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רק מוזיקה (Rak Musica)" tvg-chno="253" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/rak_musica.png" group-title="רדיו ישראלי" radio="true",רק מוזיקה (Rak Musica)
+#EXTINF:-1 tvg-id="" tvg-name="רק מוזיקה (Rak Musica)" tvg-chno="275" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/rak_musica.png" group-title="רדיו ישראלי" radio="true",רק מוזיקה (Rak Musica)
 https://play.radioking.io/rak-musica/670240
-#EXTINF:-1 tvg-id="" tvg-name="AudioVersity רדיו אוניברסיטת רייכמן" tvg-chno="254" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/audioversity_live.png" group-title="רדיו ישראלי" radio="true",AudioVersity רדיו אוניברסיטת רייכמן
+#EXTINF:-1 tvg-id="" tvg-name="AudioVersity רדיו אוניברסיטת רייכמן" tvg-chno="276" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/audioversity_live.png" group-title="רדיו ישראלי" radio="true",AudioVersity רדיו אוניברסיטת רייכמן
 https://1062onair.runi.ac.il/idc123.mp3
-#EXTINF:-1 tvg-id="" tvg-name="Radio Angelika תל אביב" tvg-chno="255" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_angelika_live.png" group-title="רדיו ישראלי" radio="true",Radio Angelika תל אביב
+#EXTINF:-1 tvg-id="" tvg-name="Radio Angelika תל אביב" tvg-chno="277" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_angelika_live.png" group-title="רדיו ישראלי" radio="true",Radio Angelika תל אביב
 https://radioangelika.com/stream
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קווליטה (Radio Qualita)" tvg-chno="256" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_qualita.png" group-title="רדיו ישראלי" radio="true",רדיו קווליטה (Radio Qualita)
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קווליטה (Radio Qualita)" tvg-chno="278" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_qualita.png" group-title="רדיו ישראלי" radio="true",רדיו קווליטה (Radio Qualita)
 https://listen.radioking.com/radio/345145/stream/393862
-#EXTINF:-1 tvg-id="" tvg-name="Radio Plus ישראל" tvg-chno="257" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_plus_il.png" group-title="רדיו ישראלי" radio="true",Radio Plus ישראל
+#EXTINF:-1 tvg-id="" tvg-name="Radio Plus ישראל" tvg-chno="279" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_plus_il.png" group-title="רדיו ישראלי" radio="true",Radio Plus ישראל
 https://s3.yesstreaming.net:17049/stream
-#EXTINF:-1 tvg-id="" tvg-name="Jewish Music Stream (מוזיקה יהודית)" tvg-chno="258" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jewish_music_stream_live.png" group-title="רדיו ישראלי" radio="true",Jewish Music Stream (מוזיקה יהודית)
+#EXTINF:-1 tvg-id="" tvg-name="Jewish Music Stream (מוזיקה יהודית)" tvg-chno="280" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jewish_music_stream_live.png" group-title="רדיו ישראלי" radio="true",Jewish Music Stream (מוזיקה יהודית)
 https://stream.jewishmusicstream.com:8000/;
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שלמה ארצי" tvg-chno="259" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_shlomo_artzi.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שלמה ארצי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שלמה ארצי" tvg-chno="281" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_shlomo_artzi.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שלמה ארצי
 https://gb25.streamgates.net/radios-audio/100Shlomo/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ישראלי" tvg-chno="260" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_israeli.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% ישראלי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ישראלי" tvg-chno="282" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_israeli.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% ישראלי
 https://gb25.streamgates.net/radios-audio/100Israeli/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% חפלה" tvg-chno="261" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_hafla.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% חפלה
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% חפלה" tvg-chno="283" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_hafla.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% חפלה
 https://gb25.streamgates.net/radios-audio/91fm_digital_Hafla/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ים תיכוני לוהט" tvg-chno="262" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_91_hot.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% ים תיכוני לוהט
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% ים תיכוני לוהט" tvg-chno="284" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_91_hot.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% ים תיכוני לוהט
 https://gb25.streamgates.net/radios-audio/91Hot/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% נוסטלגיה" tvg-chno="263" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_100_nostalgia.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% נוסטלגיה
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% נוסטלגיה" tvg-chno="285" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_100_nostalgia.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% נוסטלגיה
 https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – עושים היסטוריה" tvg-chno="264" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_history.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – עושים היסטוריה
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – עושים היסטוריה" tvg-chno="286" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_history.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – עושים היסטוריה
 https://gb25.streamgates.net/radios-audio/100History/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-70" tvg-chno="265" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_70s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-70
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-70" tvg-chno="287" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_70s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-70
 https://gb25.streamgates.net/radios-audio/10070s/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-2000" tvg-chno="266" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_2000s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-2000
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% שנות ה-2000" tvg-chno="288" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_2000s.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% שנות ה-2000
 https://gb25.streamgates.net/radios-audio/1002000s/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% טראנס" tvg-chno="267" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_trance.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% טראנס
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% טראנס" tvg-chno="289" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_trance.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% טראנס
 https://gb25.streamgates.net/radios-audio/100Trance/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% דאנס" tvg-chno="268" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_dance.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% דאנס
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% דאנס" tvg-chno="290" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_dance.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% דאנס
 https://gb25.streamgates.net/radios-audio/100Dance/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% היפ הופ" tvg-chno="269" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_hiphop.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% היפ הופ
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% היפ הופ" tvg-chno="291" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_hiphop.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% היפ הופ
 https://gb25.streamgates.net/radios-audio/100Hiphop/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% דיפ (Deep)" tvg-chno="270" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_deep.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% דיפ (Deep)
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% דיפ (Deep)" tvg-chno="292" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_deep.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% דיפ (Deep)
 https://gb25.streamgates.net/radios-audio/100Deep/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סט די-ג'יי" tvg-chno="271" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_djset.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סט די-ג'יי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% סט די-ג'יי" tvg-chno="293" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_djset.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% סט די-ג'יי
 https://gb25.streamgates.net/radios-audio/100Djset/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קריוקי" tvg-chno="272" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_karaoke.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קריוקי
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קריוקי" tvg-chno="294" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_karaoke.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קריוקי
 https://gb25.streamgates.net/radios-audio/100karaoke/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קפה (Café)" tvg-chno="273" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_cafe.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קפה (Café)
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% קפה (Café)" tvg-chno="295" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_cafe.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% קפה (Café)
 https://gb25.streamgates.net/radios-audio/100Cafe/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% דרייב טיים" tvg-chno="274" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_drivetime.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% דרייב טיים
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% דרייב טיים" tvg-chno="296" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_drivetime.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% דרייב טיים
 https://gb25.streamgates.net/radios-audio/100Drivetime/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% מקום ראשון (No.1)" tvg-chno="275" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_number1.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% מקום ראשון (No.1)
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% מקום ראשון (No.1)" tvg-chno="297" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_number1.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% מקום ראשון (No.1)
 https://gb25.streamgates.net/radios-audio/100Number1/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% הופעות חיות" tvg-chno="276" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_live_perf.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% הופעות חיות
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% הופעות חיות" tvg-chno="298" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_live_perf.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% הופעות חיות
 https://gb25.streamgates.net/radios-audio/100Live/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% יוונית" tvg-chno="277" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_greek.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% יוונית
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% יוונית" tvg-chno="299" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_greek.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% יוונית
 https://gb25.streamgates.net/radios-audio/100Greek/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% איטלקית" tvg-chno="278" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_italian.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% איטלקית
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% איטלקית" tvg-chno="300" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_italian.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% איטלקית
 https://gb25.streamgates.net/radios-audio/100Italian/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% צרפתית" tvg-chno="279" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_french.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% צרפתית
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% צרפתית" tvg-chno="301" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_french.png" group-title="רדיו ישראלי" radio="true",רדיוס 100% צרפתית
 https://gb25.streamgates.net/radios-audio/100France/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – תומר מייזנר" tvg-chno="280" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_tomer_maizner.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – תומר מייזנר
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – תומר מייזנר" tvg-chno="302" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_tomer_maizner.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – תומר מייזנר
 https://gb25.streamgates.net/radios-audio/100Tomer/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – VIP Digital" tvg-chno="281" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_vip_digital.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – VIP Digital
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – VIP Digital" tvg-chno="303" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_vip_digital.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – VIP Digital
 https://gb25.streamgates.net/radios-audio/100Vip/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – בית לוינשטיין" tvg-chno="282" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_loewenstein.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – בית לוינשטיין
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – בית לוינשטיין" tvg-chno="304" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_loewenstein.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – בית לוינשטיין
 https://gb25.streamgates.net/radios-audio/100Hospital/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – התקליטייה" tvg-chno="283" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_taklitia.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – התקליטייה
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – התקליטייה" tvg-chno="305" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_taklitia.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – התקליטייה
 https://gb25.streamgates.net/radios-audio/100Taklitia/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – מבזק חדשות 12" tvg-chno="284" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_news12_flash.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – מבזק חדשות 12
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – מבזק חדשות 12" tvg-chno="306" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_news12_flash.png" group-title="רדיו ישראלי" radio="true",רדיוס 100FM – מבזק חדשות 12
 http://ff_engine.streamgates.net/Ch10News.mp3
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – רדיו ילדים" tvg-chno="285" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_kids_radio.png" group-title="רדיו ישראלי" radio="true",כאן חינוכית – רדיו ילדים
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – רדיו ילדים" tvg-chno="307" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_kids_radio.png" group-title="רדיו ישראלי" radio="true",כאן חינוכית – רדיו ילדים
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/radio_kan_hinuchit/live.livx/playlist.m3u8?renditions
-#EXTINF:-1 tvg-id="" tvg-name="רדיו חב"ד – מוזיקה יהודית" tvg-chno="286" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/chabad_music_radio.png" group-title="רדיו ישראלי" radio="true",רדיו חב"ד – מוזיקה יהודית
+#EXTINF:-1 tvg-id="" tvg-name="רדיו חב"ד – מוזיקה יהודית" tvg-chno="308" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/chabad_music_radio.png" group-title="רדיו ישראלי" radio="true",רדיו חב"ד – מוזיקה יהודית
 https://stream.radio.co/sdfd68a101/listen
-#EXTINF:-1 tvg-id="" tvg-name="רדיו חב"ד – שיעורי תורה" tvg-chno="287" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/chabad_torah_radio.png" group-title="רדיו ישראלי" radio="true",רדיו חב"ד – שיעורי תורה
+#EXTINF:-1 tvg-id="" tvg-name="רדיו חב"ד – שיעורי תורה" tvg-chno="309" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/chabad_torah_radio.png" group-title="רדיו ישראלי" radio="true",רדיו חב"ד – שיעורי תורה
 https://streams.radio.co/s9f35c3afc/listen
-#EXTINF:-1 tvg-id="" tvg-name="קול רדיו (Kol Radio)" tvg-chno="288" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_radio_il.png" group-title="רדיו ישראלי" radio="true",קול רדיו (Kol Radio)
+#EXTINF:-1 tvg-id="" tvg-name="קול רדיו (Kol Radio)" tvg-chno="310" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kol_radio_il.png" group-title="רדיו ישראלי" radio="true",קול רדיו (Kol Radio)
 http://uksoutha.streaming.broadcast.radio:20691/kolradio
-#EXTINF:-1 tvg-id="" tvg-name="Imsostablee Radio ישראל" tvg-chno="289" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/imsostablee_radio_il.png" group-title="רדיו ישראלי" radio="true",Imsostablee Radio ישראל
+#EXTINF:-1 tvg-id="" tvg-name="Imsostablee Radio ישראל" tvg-chno="311" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/imsostablee_radio_il.png" group-title="רדיו ישראלי" radio="true",Imsostablee Radio ישראל
 https://c44.radioboss.fm:8178/stream
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הקומדיה הישראלי HD" tvg-chno="303" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/comedy_channel.png" group-title="ערוצי ישראל",ערוץ הקומדיה הישראלי HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הקומדיה הישראלי HD" tvg-chno="325" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/comedy_channel.png" group-title="ערוצי ישראל",ערוץ הקומדיה הישראלי HD
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ קבלה לעם שידור חי HD" tvg-chno="304" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="ערוצי ישראל",ערוץ קבלה לעם שידור חי HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ קבלה לעם שידור חי HD" tvg-chno="326" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="ערוצי ישראל",ערוץ קבלה לעם שידור חי HD
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ 16 ישראל HD" tvg-chno="310" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ch16_immergo_il.png" group-title="ערוצי ישראל",ערוץ 16 ישראל HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ 16 ישראל HD" tvg-chno="332" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ch16_immergo_il.png" group-title="ערוצי ישראל",ערוץ 16 ישראל HD
 https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ i24NEWS עברית HD" tvg-chno="311" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_he.png" group-title="ערוצי ישראל",ערוץ i24NEWS עברית HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ i24NEWS עברית HD" tvg-chno="333" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_he.png" group-title="ערוצי ישראל",ערוץ i24NEWS עברית HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הלא TV HD (Hala TV)" tvg-chno="314" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hala_tv_il.png" group-title="ערוצי ישראל",ערוץ הלא TV HD (Hala TV)
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הלא TV HD (Hala TV)" tvg-chno="336" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hala_tv_il.png" group-title="ערוצי ישראל",ערוץ הלא TV HD (Hala TV)
 https://stream.panet.com/edge/halaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ 9 ישראל HD" tvg-chno="323" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ch9.png" group-title="ערוצי ישראל",ערוץ 9 ישראל HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ 9 ישראל HD" tvg-chno="345" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ch9.png" group-title="ערוצי ישראל",ערוץ 9 ישראל HD
 https://contact.gostreaming.tv/Con-11/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ קבלה לעם ברוסית HD" tvg-chno="325" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_ru_il.png" group-title="מסורת וקהילה",ערוץ קבלה לעם ברוסית HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ קבלה לעם ברוסית HD" tvg-chno="347" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_ru_il.png" group-title="מסורת וקהילה",ערוץ קבלה לעם ברוסית HD
 https://edge3.uk.kab.tv/live/tv66-rus-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ הקריוקי הישראלי HD" tvg-chno="326" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/karaoke_il.png" group-title="ערוצי ישראל",ערוץ הקריוקי הישראלי HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הקריוקי הישראלי HD" tvg-chno="348" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/karaoke_il.png" group-title="ערוצי ישראל",ערוץ הקריוקי הישראלי HD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="הרדיו הטוב 106.4FM (The Best Radio)" tvg-chno="328" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_best_1064.png" group-title="רדיו ישראלי",הרדיו הטוב 106.4FM (The Best Radio)
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו הטוב 106.4FM (The Best Radio)" tvg-chno="350" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_best_1064.png" group-title="רדיו ישראלי",הרדיו הטוב 106.4FM (The Best Radio)
 https://cdna.streamgates.net/TheBest/live/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="הרדיו הראשון 89.1FM (Первое радио)" tvg-chno="329" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/pervoe_radio.png" group-title="רדיו ישראלי",הרדיו הראשון 89.1FM (Первое радио)
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו הראשון 89.1FM (Первое радио)" tvg-chno="351" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/pervoe_radio.png" group-title="רדיו ישראלי",הרדיו הראשון 89.1FM (Первое радио)
 https://cdn.cybercdn.live/Pervoia/Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רוסית 89.1 (Radios Russian)" tvg-chno="330" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_russian_891.png" group-title="רדיו ישראלי",רדיוס 100% רוסית 89.1 (Radios Russian)
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רוסית 89.1 (Radios Russian)" tvg-chno="352" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_russian_891.png" group-title="רדיו ישראלי",רדיוס 100% רוסית 89.1 (Radios Russian)
 https://gb25.streamgates.net/radios-audio/891Digital/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="הרשת הישראלית – The Israeli Network HD" tvg-chno="331" tvg-logo="" group-title="ערוצי ישראל",הרשת הישראלית – The Israeli Network HD
+#EXTINF:-1 tvg-id="" tvg-name="הרשת הישראלית – The Israeli Network HD" tvg-chno="353" tvg-logo="" group-title="ערוצי ישראל",הרשת הישראלית – The Israeli Network HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="רדיו זה רוק (Ze Rock Radio)" tvg-chno="332" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו זה רוק (Ze Rock Radio)
+#EXTINF:-1 tvg-id="" tvg-name="רדיו זה רוק (Ze Rock Radio)" tvg-chno="354" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו זה רוק (Ze Rock Radio)
 https://rocky.kupernet.com/stream
-#EXTINF:-1 tvg-id="" tvg-name="רדיו א-שמס 101FM (A-Shams)" tvg-chno="348" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו א-שמס 101FM (A-Shams)
+#EXTINF:-1 tvg-id="" tvg-name="רדיו א-שמס 101FM (A-Shams)" tvg-chno="370" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו א-שמס 101FM (A-Shams)
 https://cdna.streamgates.net/Ashams/Live/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו נאס ישראל (Radio Nas)" tvg-chno="349" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו נאס ישראל (Radio Nas)
+#EXTINF:-1 tvg-id="" tvg-name="רדיו נאס ישראל (Radio Nas)" tvg-chno="371" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו נאס ישראל (Radio Nas)
 https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו אנג'ליקה ישראל (Radio Angelika)" tvg-chno="350" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו אנג'ליקה ישראל (Radio Angelika)
+#EXTINF:-1 tvg-id="" tvg-name="רדיו אנג'ליקה ישראל (Radio Angelika)" tvg-chno="372" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו אנג'ליקה ישראל (Radio Angelika)
 https://radioangelika.com:8443/live
-#EXTINF:-1 tvg-id="" tvg-name="רדיו אלי ניסמן ישראל (Eli Nisman)" tvg-chno="351" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו אלי ניסמן ישראל (Eli Nisman)
+#EXTINF:-1 tvg-id="" tvg-name="רדיו אלי ניסמן ישראל (Eli Nisman)" tvg-chno="373" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו אלי ניסמן ישראל (Eli Nisman)
 https://listen6.myradio24.com/25715
-#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם (ערוץ 66) HD" tvg-chno="419" tvg-logo="" group-title="מסורת וקהילה",קבלה לעם (ערוץ 66) HD
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם (ערוץ 66) HD" tvg-chno="441" tvg-logo="" group-title="מסורת וקהילה",קבלה לעם (ערוץ 66) HD
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ 16 ישראל HD" tvg-chno="465" tvg-logo="" group-title="ערוצי ישראל",ערוץ 16 ישראל HD
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ 16 ישראל HD" tvg-chno="487" tvg-logo="" group-title="ערוצי ישראל",ערוץ 16 ישראל HD
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="i24NEWS ערבית ישראל FHD" tvg-chno="466" tvg-logo="" group-title="ערוצי ישראל",i24NEWS ערבית ישראל FHD
+#EXTINF:-1 tvg-id="" tvg-name="i24NEWS ערבית ישראל FHD" tvg-chno="488" tvg-logo="" group-title="ערוצי ישראל",i24NEWS ערבית ישראל FHD
 https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – קייטנה של החיים HD" tvg-chno="642" tvg-logo="https://www.kan.org.il/media/tw5krhhu/%d7%a7%d7%99%d7%99%d7%98%d7%a0%d7%94-%d7%a9%d7%9c-%d7%94%d7%97%d7%99%d7%99%d7%9d_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – קייטנה של החיים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – קייטנה של החיים HD" tvg-chno="664" tvg-logo="https://www.kan.org.il/media/tw5krhhu/%d7%a7%d7%99%d7%99%d7%98%d7%a0%d7%94-%d7%a9%d7%9c-%d7%94%d7%97%d7%99%d7%99%d7%9d_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – קייטנה של החיים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1954680/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – האחיין שלי בנץ HD" tvg-chno="643" tvg-logo="https://www.kan.org.il/media/zwynhhp3/share_1200_630_%d7%94%d7%90%d7%97%d7%99%d7%99%d7%9f-%d7%a9%d7%9c%d7%99-%d7%91%d7%a0%d7%a5.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – האחיין שלי בנץ HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – האחיין שלי בנץ HD" tvg-chno="665" tvg-logo="https://www.kan.org.il/media/zwynhhp3/share_1200_630_%d7%94%d7%90%d7%97%d7%99%d7%99%d7%9f-%d7%a9%d7%9c%d7%99-%d7%91%d7%a0%d7%a5.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – האחיין שלי בנץ HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_lfalftpw/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – השמרטפים HD" tvg-chno="644" tvg-logo="https://www.kan.org.il/media/ra2d1y44/2023-1-4-imgid-90436_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – השמרטפים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – השמרטפים HD" tvg-chno="666" tvg-logo="https://www.kan.org.il/media/ra2d1y44/2023-1-4-imgid-90436_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – השמרטפים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_g6opbth9/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – האולפן שלי בנץ HD" tvg-chno="645" tvg-logo="https://www.kan.org.il/media/4zpfdr5e/1200x630_share_%d7%94%d7%90%d7%95%d7%9c%d7%a4%d7%9f-%d7%a9%d7%9c%d7%99-%d7%9c%d7%99%d7%99%d7%91_%d7%91%d7%a0%d7%a5.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – האולפן שלי בנץ HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – האולפן שלי בנץ HD" tvg-chno="667" tvg-logo="https://www.kan.org.il/media/4zpfdr5e/1200x630_share_%d7%94%d7%90%d7%95%d7%9c%d7%a4%d7%9f-%d7%a9%d7%9c%d7%99-%d7%9c%d7%99%d7%99%d7%91_%d7%91%d7%a0%d7%a5.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – האולפן שלי בנץ HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ncthzx74/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מקיף מילאנו HD" tvg-chno="646" tvg-logo="https://www.kan.org.il/media/dhmb3pcp/%d7%9e%d7%a7%d7%99%d7%a3-%d7%9e%d7%99%d7%9c%d7%90%d7%a0%d7%954_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מקיף מילאנו HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מקיף מילאנו HD" tvg-chno="668" tvg-logo="https://www.kan.org.il/media/dhmb3pcp/%d7%9e%d7%a7%d7%99%d7%a3-%d7%9e%d7%99%d7%9c%d7%90%d7%a0%d7%954_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מקיף מילאנו HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2264822/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הבאר HD" tvg-chno="647" tvg-logo="https://www.kan.org.il/media/zqrprrzv/2022-2-2-imgid-68599_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הבאר HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הבאר HD" tvg-chno="669" tvg-logo="https://www.kan.org.il/media/zqrprrzv/2022-2-2-imgid-68599_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הבאר HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_7w2l8tow/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בלוגה בלוז HD" tvg-chno="648" tvg-logo="https://www.kan.org.il/media/wx0jwi5h/2021-10-18-imgid-62717_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בלוגה בלוז HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בלוגה בלוז HD" tvg-chno="670" tvg-logo="https://www.kan.org.il/media/wx0jwi5h/2021-10-18-imgid-62717_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בלוגה בלוז HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_rg4y6whc/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מי פה הבוס? HD" tvg-chno="649" tvg-logo="https://www.kan.org.il/media/qq1hjlnj/2021-7-20-imgid-57465_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מי פה הבוס? HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מי פה הבוס? HD" tvg-chno="671" tvg-logo="https://www.kan.org.il/media/qq1hjlnj/2021-7-20-imgid-57465_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מי פה הבוס? HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_x87yur4s/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שוסטר ושוסטר HD" tvg-chno="650" tvg-logo="https://www.kan.org.il/media/uxaf30y2/2021-5-18-imgid-53298_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שוסטר ושוסטר HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שוסטר ושוסטר HD" tvg-chno="672" tvg-logo="https://www.kan.org.il/media/uxaf30y2/2021-5-18-imgid-53298_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שוסטר ושוסטר HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2iap6qrx/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בני מצווה HD" tvg-chno="651" tvg-logo="https://www.kan.org.il/media/evif0llb/share_1200_630_%d7%91%d7%a0%d7%99-%d7%9e%d7%a6%d7%95%d7%95%d7%94.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בני מצווה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בני מצווה HD" tvg-chno="673" tvg-logo="https://www.kan.org.il/media/evif0llb/share_1200_630_%d7%91%d7%a0%d7%99-%d7%9e%d7%a6%d7%95%d7%95%d7%94.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בני מצווה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_4fm88q3x/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כראמל HD" tvg-chno="652" tvg-logo="https://www.kan.org.il/media/vcbowwfc/share_1200_630_%d7%9b%d7%a8%d7%90%d7%9e%d7%9c-%d7%a2%d7%95%d7%a0%d7%945-1.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כראמל HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כראמל HD" tvg-chno="674" tvg-logo="https://www.kan.org.il/media/vcbowwfc/share_1200_630_%d7%9b%d7%a8%d7%90%d7%9e%d7%9c-%d7%a2%d7%95%d7%a0%d7%945-1.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כראמל HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_snee0u6a/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – לבד בבית HD" tvg-chno="653" tvg-logo="https://www.kan.org.il/media/w3olla1n/%d7%9c%d7%91%d7%93-%d7%91%d7%91%d7%99%d7%aa-5_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – לבד בבית HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – לבד בבית HD" tvg-chno="675" tvg-logo="https://www.kan.org.il/media/w3olla1n/%d7%9c%d7%91%d7%93-%d7%91%d7%91%d7%99%d7%aa-5_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – לבד בבית HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2173490/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – המתחם ה-25 HD" tvg-chno="654" tvg-logo="https://www.kan.org.il/media/2orexht2/2022-8-27-imgid-80505_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – המתחם ה-25 HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – המתחם ה-25 HD" tvg-chno="676" tvg-logo="https://www.kan.org.il/media/2orexht2/2022-8-27-imgid-80505_d.jpeg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – המתחם ה-25 HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_k45zea0x/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אתגר היצירה HD" tvg-chno="655" tvg-logo="https://www.kan.org.il/media/dm5cbhz0/1200x630_share.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אתגר היצירה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אתגר היצירה HD" tvg-chno="677" tvg-logo="https://www.kan.org.il/media/dm5cbhz0/1200x630_share.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אתגר היצירה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_v81tw4d1/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מיוחדת HD" tvg-chno="656" tvg-logo="https://www.kan.org.il/media/3nolsscc/share_1200_630_%d7%9e%d7%99%d7%95%d7%97%d7%93%d7%aa-%d7%a2%d7%95%d7%a0%d7%942.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מיוחדת HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מיוחדת HD" tvg-chno="678" tvg-logo="https://www.kan.org.il/media/3nolsscc/share_1200_630_%d7%9e%d7%99%d7%95%d7%97%d7%93%d7%aa-%d7%a2%d7%95%d7%a0%d7%942.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מיוחדת HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_v81juhk4/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – והילד הזה הוא אני HD" tvg-chno="657" tvg-logo="https://www.kan.org.il/media/fl1nlbdx/%d7%95%d7%94%d7%99%d7%9c%d7%93-%d7%94%d7%96%d7%94-%d7%94%d7%95%d7%90-%d7%90%d7%a0%d7%99_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – והילד הזה הוא אני HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – והילד הזה הוא אני HD" tvg-chno="679" tvg-logo="https://www.kan.org.il/media/fl1nlbdx/%d7%95%d7%94%d7%99%d7%9c%d7%93-%d7%94%d7%96%d7%94-%d7%94%d7%95%d7%90-%d7%90%d7%a0%d7%99_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – והילד הזה הוא אני HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2252091/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הדברים שהלכו לאיבוד HD" tvg-chno="658" tvg-logo="https://www.kan.org.il/media/r2mjeffc/%d7%94%d7%93%d7%91%d7%a8%d7%99%d7%9d-%d7%a9%d7%94%d7%9c%d7%9b%d7%95-%d7%9c%d7%90%d7%99%d7%91%d7%95%d7%93_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הדברים שהלכו לאיבוד HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הדברים שהלכו לאיבוד HD" tvg-chno="680" tvg-logo="https://www.kan.org.il/media/r2mjeffc/%d7%94%d7%93%d7%91%d7%a8%d7%99%d7%9d-%d7%a9%d7%94%d7%9c%d7%9b%d7%95-%d7%9c%d7%90%d7%99%d7%91%d7%95%d7%93_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הדברים שהלכו לאיבוד HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_yit8faja/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מדרסה HD" tvg-chno="659" tvg-logo="https://www.kan.org.il/media/odkpnbcc/2022-12-21-imgid-89419_x.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מדרסה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מדרסה HD" tvg-chno="681" tvg-logo="https://www.kan.org.il/media/odkpnbcc/2022-12-21-imgid-89419_x.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מדרסה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_uagjtmiy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – סושרד הצעיר HD" tvg-chno="660" tvg-logo="https://www.kan.org.il/media/sqzl1ztq/share_1200_630_%d7%a1%d7%95%d7%a9%d7%a8%d7%93-%d7%94%d7%a6%d7%a2%d7%99%d7%a8.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – סושרד הצעיר HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – סושרד הצעיר HD" tvg-chno="682" tvg-logo="https://www.kan.org.il/media/sqzl1ztq/share_1200_630_%d7%a1%d7%95%d7%a9%d7%a8%d7%93-%d7%94%d7%a6%d7%a2%d7%99%d7%a8.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – סושרד הצעיר HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2202032/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – דודו HD" tvg-chno="661" tvg-logo="https://www.kan.org.il/media/obujm1sl/%d7%93%d7%95%d7%93%d7%95_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – דודו HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – דודו HD" tvg-chno="683" tvg-logo="https://www.kan.org.il/media/obujm1sl/%d7%93%d7%95%d7%93%d7%95_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – דודו HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2230835/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כן הסגנית HD" tvg-chno="662" tvg-logo="https://www.kan.org.il/media/r5yhmrc2/%d7%9b%d7%9f-%d7%94%d7%a1%d7%92%d7%a0%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כן הסגנית HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כן הסגנית HD" tvg-chno="684" tvg-logo="https://www.kan.org.il/media/r5yhmrc2/%d7%9b%d7%9f-%d7%94%d7%a1%d7%92%d7%a0%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כן הסגנית HD
 https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2275680/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מסע לפולין HD" tvg-chno="663" tvg-logo="https://www.kan.org.il/media/ycicapsh/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מסע לפולין HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מסע לפולין HD" tvg-chno="685" tvg-logo="https://www.kan.org.il/media/ycicapsh/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מסע לפולין HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ks5i5fl7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כל עוד בלבב HD" tvg-chno="664" tvg-logo="https://www.kan.org.il/media/pkynb3yh/2022-4-4-imgid-72122_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כל עוד בלבב HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כל עוד בלבב HD" tvg-chno="686" tvg-logo="https://www.kan.org.il/media/pkynb3yh/2022-4-4-imgid-72122_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כל עוד בלבב HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9e7r2b93/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – למה זה טוב? HD" tvg-chno="665" tvg-logo="https://www.kan.org.il/media/ghpjew5p/2022-3-17-imgid-71084_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – למה זה טוב? HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – למה זה טוב? HD" tvg-chno="687" tvg-logo="https://www.kan.org.il/media/ghpjew5p/2022-3-17-imgid-71084_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – למה זה טוב? HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tset1p2x/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – סליחה על השאלה ילדים HD" tvg-chno="666" tvg-logo="https://www.kan.org.il/media/pj1jzd1h/%d7%a1%d7%9c%d7%99%d7%97%d7%94-%d7%a2%d7%9c-%d7%94%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%9c%d7%93%d7%99%d7%9d_4_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – סליחה על השאלה ילדים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – סליחה על השאלה ילדים HD" tvg-chno="688" tvg-logo="https://www.kan.org.il/media/pj1jzd1h/%d7%a1%d7%9c%d7%99%d7%97%d7%94-%d7%a2%d7%9c-%d7%94%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%9c%d7%93%d7%99%d7%9d_4_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – סליחה על השאלה ילדים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_p4znjwaw/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – גלילאו HD" tvg-chno="667" tvg-logo="https://www.kan.org.il/media/hg4dzdzr/2020-11-19-imgid-42352_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – גלילאו HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – גלילאו HD" tvg-chno="689" tvg-logo="https://www.kan.org.il/media/hg4dzdzr/2020-11-19-imgid-42352_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – גלילאו HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ov3upr41/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – המופלאה HD" tvg-chno="668" tvg-logo="https://www.kan.org.il/media/wkzn1lhp/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – המופלאה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – המופלאה HD" tvg-chno="690" tvg-logo="https://www.kan.org.il/media/wkzn1lhp/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – המופלאה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_z1tr51ci/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – להציל את חיות הבית HD" tvg-chno="669" tvg-logo="https://www.kan.org.il/media/cscd2jo2/%d7%9c%d7%94%d7%a6%d7%99%d7%9c-%d7%90%d7%aa-%d7%97%d7%99%d7%95%d7%aa-%d7%94%d7%91%d7%99%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – להציל את חיות הבית HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – להציל את חיות הבית HD" tvg-chno="691" tvg-logo="https://www.kan.org.il/media/cscd2jo2/%d7%9c%d7%94%d7%a6%d7%99%d7%9c-%d7%90%d7%aa-%d7%97%d7%99%d7%95%d7%aa-%d7%94%d7%91%d7%99%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – להציל את חיות הבית HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2212797/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שקשוקה HD" tvg-chno="670" tvg-logo="https://www.kan.org.il/media/qopipvcd/%d7%a9%d7%a7%d7%a9%d7%95%d7%a7%d7%94-%d7%a2%d7%95%d7%a0%d7%947_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שקשוקה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שקשוקה HD" tvg-chno="692" tvg-logo="https://www.kan.org.il/media/qopipvcd/%d7%a9%d7%a7%d7%a9%d7%95%d7%a7%d7%94-%d7%a2%d7%95%d7%a0%d7%947_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שקשוקה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_u220skb6/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שלי הכובשת HD" tvg-chno="671" tvg-logo="https://www.kan.org.il/media/wemnqxbi/%d7%94%d7%90%d7%a8%d7%99%d7%95%d7%aa-%d7%a9%d7%9c-%d7%a9%d7%9c%d7%99-%d7%94%d7%9b%d7%95%d7%91%d7%a9%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שלי הכובשת HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שלי הכובשת HD" tvg-chno="693" tvg-logo="https://www.kan.org.il/media/wemnqxbi/%d7%94%d7%90%d7%a8%d7%99%d7%95%d7%aa-%d7%a9%d7%9c-%d7%a9%d7%9c%d7%99-%d7%94%d7%9b%d7%95%d7%91%d7%a9%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שלי הכובשת HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0061ncib/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – סטודיו אמציה HD" tvg-chno="672" tvg-logo="https://www.kan.org.il/media/l4rebzj5/%d7%a1%d7%98%d7%95%d7%93%d7%99%d7%95-%d7%90%d7%9e%d7%a6%d7%99%d7%94_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – סטודיו אמציה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – סטודיו אמציה HD" tvg-chno="694" tvg-logo="https://www.kan.org.il/media/l4rebzj5/%d7%a1%d7%98%d7%95%d7%93%d7%99%d7%95-%d7%90%d7%9e%d7%a6%d7%99%d7%94_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – סטודיו אמציה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2229495/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – זה יוני HD" tvg-chno="673" tvg-logo="https://www.kan.org.il/media/ou1hflu3/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – זה יוני HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – זה יוני HD" tvg-chno="695" tvg-logo="https://www.kan.org.il/media/ou1hflu3/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – זה יוני HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ooy25c2p/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הסדרתיים HD" tvg-chno="674" tvg-logo="https://www.kan.org.il/media/wkeig1uk/share_1200_630-%d7%94%d7%a1%d7%93%d7%a8%d7%aa%d7%99%d7%99%d7%9d.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הסדרתיים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הסדרתיים HD" tvg-chno="696" tvg-logo="https://www.kan.org.il/media/wkeig1uk/share_1200_630-%d7%94%d7%a1%d7%93%d7%a8%d7%aa%d7%99%d7%99%d7%9d.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הסדרתיים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2257357/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – ילדי בית העץ HD" tvg-chno="675" tvg-logo="https://www.kan.org.il/media/y1njndt1/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – ילדי בית העץ HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – ילדי בית העץ HD" tvg-chno="697" tvg-logo="https://www.kan.org.il/media/y1njndt1/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – ילדי בית העץ HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1v8iyo3t/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קסם 106FM" tvg-chno="676" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kessem_106fm.png" group-title="רדיו ישראלי" radio="true",רדיו קסם 106FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קסם 106FM" tvg-chno="698" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kessem_106fm.png" group-title="רדיו ישראלי" radio="true",רדיו קסם 106FM
 https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו מהות החיים" tvg-chno="677" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/mahut_hahaim.png" group-title="רדיו ישראלי" radio="true",רדיו מהות החיים
+#EXTINF:-1 tvg-id="" tvg-name="רדיו מהות החיים" tvg-chno="699" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/mahut_hahaim.png" group-title="רדיו ישראלי" radio="true",רדיו מהות החיים
 https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קצב מזרחית" tvg-chno="678" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/ketzev_mizrahit.png" group-title="רדיו ישראלי" radio="true",רדיו קצב מזרחית
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קצב מזרחית" tvg-chno="700" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/ketzev_mizrahit.png" group-title="רדיו ישראלי" radio="true",רדיו קצב מזרחית
 https://liveradio.co.il:9040/stream
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הגליל העליון 105.3FM" tvg-chno="679" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hagalil.png" group-title="רדיו ישראלי" radio="true",רדיו קול הגליל העליון 105.3FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הגליל העליון 105.3FM" tvg-chno="701" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hagalil.png" group-title="רדיו ישראלי" radio="true",רדיו קול הגליל העליון 105.3FM
 https://radio.streamgates.net/stream/galil
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הכנרת 106FM" tvg-chno="680" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hakinneret.png" group-title="רדיו ישראלי" radio="true",רדיו קול הכנרת 106FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הכנרת 106FM" tvg-chno="702" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hakinneret.png" group-title="רדיו ישראלי" radio="true",רדיו קול הכנרת 106FM
 https://radio.streamgates.net/stream/kinneret
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קול השפלה 103.6FM" tvg-chno="681" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hashfela.png" group-title="רדיו ישראלי" radio="true",רדיו קול השפלה 103.6FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול השפלה 103.6FM" tvg-chno="703" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hashfela.png" group-title="רדיו ישראלי" radio="true",רדיו קול השפלה 103.6FM
 https://radio.streamgates.net/stream/1036kh
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קול יזרעאל 106FM" tvg-chno="682" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_yizrael.png" group-title="רדיו ישראלי" radio="true",רדיו קול יזרעאל 106FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול יזרעאל 106FM" tvg-chno="704" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_yizrael.png" group-title="רדיו ישראלי" radio="true",רדיו קול יזרעאל 106FM
 https://radio.streamgates.net/stream/yezreel
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קול גלים 106FM" tvg-chno="683" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_galim.png" group-title="רדיו ישראלי" radio="true",רדיו קול גלים 106FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול גלים 106FM" tvg-chno="705" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_galim.png" group-title="רדיו ישראלי" radio="true",רדיו קול גלים 106FM
 https://live.ecast.co.il/stream/galimlive
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הגולן" tvg-chno="684" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hagolan.png" group-title="רדיו ישראלי" radio="true",רדיו קול הגולן
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הגולן" tvg-chno="706" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hagolan.png" group-title="רדיו ישראלי" radio="true",רדיו קול הגולן
 https://liveradio.co.il/kolhagolan
-#EXTINF:-1 tvg-id="" tvg-name="טוקר FM (מוזיקה יהודית)" tvg-chno="685" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/toker_fm.png" group-title="רדיו ישראלי" radio="true",טוקר FM (מוזיקה יהודית)
+#EXTINF:-1 tvg-id="" tvg-name="טוקר FM (מוזיקה יהודית)" tvg-chno="707" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/toker_fm.png" group-title="רדיו ישראלי" radio="true",טוקר FM (מוזיקה יהודית)
 https://broadcast.adpronet.com/radio/6060/radio.mp3
-#EXTINF:-1 tvg-id="" tvg-name="רדיו כחול לבן" tvg-chno="686" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kahol_lavan.png" group-title="רדיו ישראלי" radio="true",רדיו כחול לבן
+#EXTINF:-1 tvg-id="" tvg-name="רדיו כחול לבן" tvg-chno="708" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kahol_lavan.png" group-title="רדיו ישראלי" radio="true",רדיו כחול לבן
 https://radiokahollavan.com/stream
-#EXTINF:-1 tvg-id="" tvg-name="רדיו מנטה" tvg-chno="687" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/radio_menta.png" group-title="רדיו ישראלי" radio="true",רדיו מנטה
+#EXTINF:-1 tvg-id="" tvg-name="רדיו מנטה" tvg-chno="709" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/radio_menta.png" group-title="רדיו ישראלי" radio="true",רדיו מנטה
 https://menta-fm.co.il/radio/
-#EXTINF:-1 tvg-id="" tvg-name="הרדיו החברתי הראשון" tvg-chno="688" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/radio_hevrati.png" group-title="רדיו ישראלי" radio="true",הרדיו החברתי הראשון
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו החברתי הראשון" tvg-chno="710" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/radio_hevrati.png" group-title="רדיו ישראלי" radio="true",הרדיו החברתי הראשון
 https://live.ecast.co.il/stream/hevrati
-#EXTINF:-1 tvg-id="" tvg-name="רדיו קול רמת השרון 106FM" tvg-chno="689" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_ramat_hasharon.png" group-title="רדיו ישראלי" radio="true",רדיו קול רמת השרון 106FM
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול רמת השרון 106FM" tvg-chno="711" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_ramat_hasharon.png" group-title="רדיו ישראלי" radio="true",רדיו קול רמת השרון 106FM
 https://radio.streamgates.net/stream/1036
-#EXTINF:-1 tvg-id="" tvg-name="רדיו פטפונה – ספרות ושירה" tvg-chno="690" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/patefona_literary.png" group-title="רדיו ישראלי" radio="true",רדיו פטפונה – ספרות ושירה
+#EXTINF:-1 tvg-id="" tvg-name="רדיו פטפונה – ספרות ושירה" tvg-chno="712" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/patefona_literary.png" group-title="רדיו ישראלי" radio="true",רדיו פטפונה – ספרות ושירה
 https://patefona.com/radio.mp3
-#EXTINF:-1 tvg-id="" tvg-name="רדיו פטפונה – לילדים 0+" tvg-chno="691" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/patefona_kids.png" group-title="רדיו ישראלי" radio="true",רדיו פטפונה – לילדים 0+
+#EXTINF:-1 tvg-id="" tvg-name="רדיו פטפונה – לילדים 0+" tvg-chno="713" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/patefona_kids.png" group-title="רדיו ישראלי" radio="true",רדיו פטפונה – לילדים 0+
 https://patefona.com/radio-kids.mp3
-#EXTINF:-1 tvg-id="" tvg-name="ערוץ WIZ! לילדים ונוער HD" tvg-chno="692" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/wiz.png" group-title="ילדים ונוער (בעברית)",ערוץ WIZ! לילדים ונוער HD
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12283/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="yes קולנוע ילדים HD (yes Movies Kids)" tvg-chno="693" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_kids_il.png" group-title="ילדים ונוער (בעברית)",yes קולנוע ילדים HD (yes Movies Kids)
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2365/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="HOT סינמה פמילי HD (סרטי ילדים ומשפחה)" tvg-chno="694" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_family_il.png" group-title="ילדים ונוער (בעברית)",HOT סינמה פמילי HD (סרטי ילדים ומשפחה)
-http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32146/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מהצד שלנו HD" tvg-chno="695" tvg-logo="https://www.kan.org.il/media/xeecg5sw/2022-10-27-imgid-84212_x.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מהצד שלנו HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מהצד שלנו HD" tvg-chno="714" tvg-logo="https://www.kan.org.il/media/xeecg5sw/2022-10-27-imgid-84212_x.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מהצד שלנו HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8ey4xrsh/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – משחקי המוח - בהנחיית מירב פלדמן ואיתי הרמן HD" tvg-chno="696" tvg-logo="https://www.kan.org.il/media/onsffefb/2019-12-17-imgid-25182_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – משחקי המוח - בהנחיית מירב פלדמן ואיתי הרמן HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – משחקי המוח - בהנחיית מירב פלדמן ואיתי הרמן HD" tvg-chno="715" tvg-logo="https://www.kan.org.il/media/onsffefb/2019-12-17-imgid-25182_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – משחקי המוח - בהנחיית מירב פלדמן ואיתי הרמן HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_nec8wvup/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות שטח HD" tvg-chno="697" tvg-logo="https://www.kan.org.il/media/5xjng04z/2020-11-29-imgid-42841_x.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות שטח HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות שטח HD" tvg-chno="716" tvg-logo="https://www.kan.org.il/media/5xjng04z/2020-11-29-imgid-42841_x.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות שטח HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_3te9dtia/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אבודים בריבוע - עם נעמי לבוב ויובל סגל HD" tvg-chno="698" tvg-logo="https://www.kan.org.il/media/opanqut5/2019-12-17-imgid-25294_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אבודים בריבוע - עם נעמי לבוב ויובל סגל HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אבודים בריבוע - עם נעמי לבוב ויובל סגל HD" tvg-chno="717" tvg-logo="https://www.kan.org.il/media/opanqut5/2019-12-17-imgid-25294_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אבודים בריבוע - עם נעמי לבוב ויובל סגל HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_v58zq21p/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – החפרנים HD" tvg-chno="699" tvg-logo="https://www.kan.org.il/media/hmdhcf03/cat1333_img_share275184360.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – החפרנים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – החפרנים HD" tvg-chno="718" tvg-logo="https://www.kan.org.il/media/hmdhcf03/cat1333_img_share275184360.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – החפרנים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1906626/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – השופטת ליטל HD" tvg-chno="700" tvg-logo="https://www.kan.org.il/media/g0uhdb41/2019-12-17-imgid-25171_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – השופטת ליטל HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – השופטת ליטל HD" tvg-chno="719" tvg-logo="https://www.kan.org.il/media/g0uhdb41/2019-12-17-imgid-25171_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – השופטת ליטל HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_vdrs5un9/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות רשת HD" tvg-chno="701" tvg-logo="https://www.kan.org.il/media/padfhvrr/2020-11-20-imgid-8336_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות רשת HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות רשת HD" tvg-chno="720" tvg-logo="https://www.kan.org.il/media/padfhvrr/2020-11-20-imgid-8336_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות רשת HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_5a5bmfmm/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – האוצר שלנו HD" tvg-chno="702" tvg-logo="https://www.kan.org.il/media/tqablej0/2020-11-20-imgid-13163_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – האוצר שלנו HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – האוצר שלנו HD" tvg-chno="721" tvg-logo="https://www.kan.org.il/media/tqablej0/2020-11-20-imgid-13163_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – האוצר שלנו HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_hzedzcsf/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מתחת לעור בהגשת הילה קורח, דובדבני וקובץ HD" tvg-chno="703" tvg-logo="https://www.kan.org.il/media/gjdacgwy/2020-11-21-imgid-13168_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מתחת לעור בהגשת הילה קורח  דובדבני וקובץ HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מתחת לעור בהגשת הילה קורח, דובדבני וקובץ HD" tvg-chno="722" tvg-logo="https://www.kan.org.il/media/gjdacgwy/2020-11-21-imgid-13168_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מתחת לעור בהגשת הילה קורח  דובדבני וקובץ HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_slu75m1h/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – רק בהצבעה - בהנחיית לוסי אהריש HD" tvg-chno="704" tvg-logo="https://www.kan.org.il/media/wdzn5shs/2019-12-17-imgid-25183_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – רק בהצבעה - בהנחיית לוסי אהריש HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – רק בהצבעה - בהנחיית לוסי אהריש HD" tvg-chno="723" tvg-logo="https://www.kan.org.il/media/wdzn5shs/2019-12-17-imgid-25183_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – רק בהצבעה - בהנחיית לוסי אהריש HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_m0876w14/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – המחלקה לחפצים מיוחדים עם אודי ואביעד HD" tvg-chno="705" tvg-logo="https://www.kan.org.il/media/ecwborp3/2020-11-21-imgid-21126_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – המחלקה לחפצים מיוחדים עם אודי ואביעד HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – המחלקה לחפצים מיוחדים עם אודי ואביעד HD" tvg-chno="724" tvg-logo="https://www.kan.org.il/media/ecwborp3/2020-11-21-imgid-21126_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – המחלקה לחפצים מיוחדים עם אודי ואביעד HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0wzm3qfr/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מתויגים HD" tvg-chno="706" tvg-logo="https://www.kan.org.il/media/wozknixb/2020-11-21-imgid-14215_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מתויגים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מתויגים HD" tvg-chno="725" tvg-logo="https://www.kan.org.il/media/wozknixb/2020-11-21-imgid-14215_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מתויגים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1r1377bp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות במה צוחקות HD" tvg-chno="707" tvg-logo="https://www.kan.org.il/media/z1mjbos5/cat1318_img_share741683967.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות במה צוחקות HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות במה צוחקות HD" tvg-chno="726" tvg-logo="https://www.kan.org.il/media/z1mjbos5/cat1318_img_share741683967.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות במה צוחקות HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_vxfpat77/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות במה בהופעה - שאנן סטריט מארח מוזיקאים HD" tvg-chno="708" tvg-logo="https://www.kan.org.il/media/akhl3sy4/2020-11-21-imgid-21135_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות במה בהופעה - שאנן סטריט מארח מוזיקאים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות במה בהופעה - שאנן סטריט מארח מוזיקאים HD" tvg-chno="727" tvg-logo="https://www.kan.org.il/media/akhl3sy4/2020-11-21-imgid-21135_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות במה בהופעה - שאנן סטריט מארח מוזיקאים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1hzzmigf/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות במה יוצרות בהגשת תם אהרון HD" tvg-chno="709" tvg-logo="https://www.kan.org.il/media/g3caqaxh/2020-11-21-imgid-21137_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות במה יוצרות בהגשת תם אהרון HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות במה יוצרות בהגשת תם אהרון HD" tvg-chno="728" tvg-logo="https://www.kan.org.il/media/g3caqaxh/2020-11-21-imgid-21137_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות במה יוצרות בהגשת תם אהרון HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_z46j7zgr/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות מסך בהנחיית דאנה איבגי HD" tvg-chno="710" tvg-logo="https://www.kan.org.il/media/jg3nddxz/cat1317_img_share669579336.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות מסך בהנחיית דאנה איבגי HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חיות מסך בהנחיית דאנה איבגי HD" tvg-chno="729" tvg-logo="https://www.kan.org.il/media/jg3nddxz/cat1317_img_share669579336.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חיות מסך בהנחיית דאנה איבגי HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_l7ha6tcm/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כאן ואומן בהנחיית טל פרידמן HD" tvg-chno="711" tvg-logo="https://www.kan.org.il/media/bhmha1wk/2020-11-21-imgid-21149_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כאן ואומן בהנחיית טל פרידמן HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – כאן ואומן בהנחיית טל פרידמן HD" tvg-chno="730" tvg-logo="https://www.kan.org.il/media/bhmha1wk/2020-11-21-imgid-21149_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – כאן ואומן בהנחיית טל פרידמן HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_v0xve3qr/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אחת שיודעת בהנחיית שני כהן HD" tvg-chno="712" tvg-logo="https://www.kan.org.il/media/c0com05h/2020-11-21-imgid-21150_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אחת שיודעת בהנחיית שני כהן HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אחת שיודעת בהנחיית שני כהן HD" tvg-chno="731" tvg-logo="https://www.kan.org.il/media/c0com05h/2020-11-21-imgid-21150_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אחת שיודעת בהנחיית שני כהן HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_igxv3kmz/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – תריץ אחורה HD" tvg-chno="713" tvg-logo="https://www.kan.org.il/media/b40nzyxo/2020-11-21-imgid-21147_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – תריץ אחורה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – תריץ אחורה HD" tvg-chno="732" tvg-logo="https://www.kan.org.il/media/b40nzyxo/2020-11-21-imgid-21147_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – תריץ אחורה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_02lp2aek/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הפסקת אוכל עם רותי רוסו HD" tvg-chno="714" tvg-logo="https://www.kan.org.il/media/e1zfpl4y/2020-11-21-imgid-21154_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הפסקת אוכל עם רותי רוסו HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הפסקת אוכל עם רותי רוסו HD" tvg-chno="733" tvg-logo="https://www.kan.org.il/media/e1zfpl4y/2020-11-21-imgid-21154_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הפסקת אוכל עם רותי רוסו HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_xxeif425/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בין השורות: דמוקרטיה HD" tvg-chno="715" tvg-logo="https://www.kan.org.il/media/2t0hr02f/2019-2-5-imgid-4101_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בין השורות: דמוקרטיה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בין השורות: דמוקרטיה HD" tvg-chno="734" tvg-logo="https://www.kan.org.il/media/2t0hr02f/2019-2-5-imgid-4101_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בין השורות: דמוקרטיה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_bj8pmaxt/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מה הדיבור עם אילן פלד HD" tvg-chno="716" tvg-logo="https://www.kan.org.il/media/ngod010d/2020-11-21-imgid-21151_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מה הדיבור עם אילן פלד HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – מה הדיבור עם אילן פלד HD" tvg-chno="735" tvg-logo="https://www.kan.org.il/media/ngod010d/2020-11-21-imgid-21151_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – מה הדיבור עם אילן פלד HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tf4oxfds/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אפסילון HD" tvg-chno="717" tvg-logo="https://www.kan.org.il/media/1hqn0uga/2020-11-21-imgid-21153_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אפסילון HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אפסילון HD" tvg-chno="736" tvg-logo="https://www.kan.org.il/media/1hqn0uga/2020-11-21-imgid-21153_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אפסילון HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_yq8c934c/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אנחנו כאן HD" tvg-chno="718" tvg-logo="https://www.kan.org.il/media/fcvhcwuq/share-image_1200x630_%d7%90%d7%a0%d7%97%d7%a0%d7%95-%d7%9b%d7%90%d7%9f_%d7%a2%d7%9d-%d7%aa%d7%9e%d7%95%d7%a0%d7%94.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אנחנו כאן HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אנחנו כאן HD" tvg-chno="737" tvg-logo="https://www.kan.org.il/media/fcvhcwuq/share-image_1200x630_%d7%90%d7%a0%d7%97%d7%a0%d7%95-%d7%9b%d7%90%d7%9f_%d7%a2%d7%9d-%d7%aa%d7%9e%d7%95%d7%a0%d7%94.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אנחנו כאן HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_kxqrslpb/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – עיר המספרים HD" tvg-chno="719" tvg-logo="https://www.kan.org.il/media/xl5grvrb/2020-8-6-imgid-37017_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – עיר המספרים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – עיר המספרים HD" tvg-chno="738" tvg-logo="https://www.kan.org.il/media/xl5grvrb/2020-8-6-imgid-37017_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – עיר המספרים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_wd4qek71/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – קפה עמליה HD" tvg-chno="720" tvg-logo="https://www.kan.org.il/media/wuyd4znj/2021-3-21-imgid-49452_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – קפה עמליה HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – קפה עמליה HD" tvg-chno="739" tvg-logo="https://www.kan.org.il/media/wuyd4znj/2021-3-21-imgid-49452_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – קפה עמליה HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_qshdfq0w/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – דן ומוזלי HD" tvg-chno="721" tvg-logo="https://www.kan.org.il/media/hgilvqc5/2020-11-21-imgid-21139_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – דן ומוזלי HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – דן ומוזלי HD" tvg-chno="740" tvg-logo="https://www.kan.org.il/media/hgilvqc5/2020-11-21-imgid-21139_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – דן ומוזלי HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_vcpbe42a/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – משפחה באוטו HD" tvg-chno="722" tvg-logo="https://www.kan.org.il/media/qeopzpep/2020-11-21-imgid-38708_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – משפחה באוטו HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – משפחה באוטו HD" tvg-chno="741" tvg-logo="https://www.kan.org.il/media/qeopzpep/2020-11-21-imgid-38708_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – משפחה באוטו HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_cikixdxj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בחצר של פופיק HD" tvg-chno="723" tvg-logo="https://www.kan.org.il/media/yfmfo2rl/2020-11-21-imgid-14225_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בחצר של פופיק HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בחצר של פופיק HD" tvg-chno="742" tvg-logo="https://www.kan.org.il/media/yfmfo2rl/2020-11-21-imgid-14225_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בחצר של פופיק HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_qek4yr8y/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הפלנטונים - סדרת אנימציה לילדים HD" tvg-chno="724" tvg-logo="https://www.kan.org.il/media/ofclhkoe/2019-7-22-imgid-16428_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הפלנטונים - סדרת אנימציה לילדים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הפלנטונים - סדרת אנימציה לילדים HD" tvg-chno="743" tvg-logo="https://www.kan.org.il/media/ofclhkoe/2019-7-22-imgid-16428_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הפלנטונים - סדרת אנימציה לילדים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_4lzvi5p0/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אולי פיל HD" tvg-chno="725" tvg-logo="https://www.kan.org.il/media/kbjbbx5w/cat1314_img_share805957258.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אולי פיל HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – אולי פיל HD" tvg-chno="744" tvg-logo="https://www.kan.org.il/media/kbjbbx5w/cat1314_img_share805957258.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – אולי פיל HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_r9thj5im/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – עולם הבובות של גלי HD" tvg-chno="726" tvg-logo="https://www.kan.org.il/media/fanhjbfy/2020-11-21-imgid-21142_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – עולם הבובות של גלי HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – עולם הבובות של גלי HD" tvg-chno="745" tvg-logo="https://www.kan.org.il/media/fanhjbfy/2020-11-21-imgid-21142_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – עולם הבובות של גלי HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_61igix3x/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שרגא בישגדא HD" tvg-chno="727" tvg-logo="https://www.kan.org.il/media/kxafhjvp/2020-11-21-imgid-21140_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שרגא בישגדא HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – שרגא בישגדא HD" tvg-chno="746" tvg-logo="https://www.kan.org.il/media/kxafhjvp/2020-11-21-imgid-21140_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – שרגא בישגדא HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_frk407go/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – העיפרון הכי מחודד עם אורי פינק HD" tvg-chno="728" tvg-logo="https://www.kan.org.il/media/hm2phueh/2020-11-21-imgid-21155_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – העיפרון הכי מחודד עם אורי פינק HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – העיפרון הכי מחודד עם אורי פינק HD" tvg-chno="747" tvg-logo="https://www.kan.org.il/media/hm2phueh/2020-11-21-imgid-21155_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – העיפרון הכי מחודד עם אורי פינק HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_yace0qqt/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – פילו וסופי HD" tvg-chno="729" tvg-logo="https://www.kan.org.il/media/tajcypk3/2020-11-21-imgid-21144_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – פילו וסופי HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – פילו וסופי HD" tvg-chno="748" tvg-logo="https://www.kan.org.il/media/tajcypk3/2020-11-21-imgid-21144_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – פילו וסופי HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_wiaeitgg/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – צמר ויעלי HD" tvg-chno="730" tvg-logo="https://www.kan.org.il/media/awcdtjy0/2020-11-21-imgid-21145_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – צמר ויעלי HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – צמר ויעלי HD" tvg-chno="749" tvg-logo="https://www.kan.org.il/media/awcdtjy0/2020-11-21-imgid-21145_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – צמר ויעלי HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_skqv1lx9/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בית ספר לקוסמים HD" tvg-chno="731" tvg-logo="https://www.kan.org.il/media/d0adqstk/2020-11-21-imgid-21156_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בית ספר לקוסמים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – בית ספר לקוסמים HD" tvg-chno="750" tvg-logo="https://www.kan.org.il/media/d0adqstk/2020-11-21-imgid-21156_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – בית ספר לקוסמים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_6vpjwbbb/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חלם בהלם HD" tvg-chno="732" tvg-logo="https://www.kan.org.il/media/m2qo2rxk/2020-11-21-imgid-21146_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חלם בהלם HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – חלם בהלם HD" tvg-chno="751" tvg-logo="https://www.kan.org.il/media/m2qo2rxk/2020-11-21-imgid-21146_d.jpeg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – חלם בהלם HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1lst17h7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הדרדסים HD" tvg-chno="733" tvg-logo="https://www.kan.org.il/media/yexhoiwg/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הדרדסים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הדרדסים HD" tvg-chno="752" tvg-logo="https://www.kan.org.il/media/yexhoiwg/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הדרדסים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2219777/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הנסיך הקטן וחברים HD" tvg-chno="734" tvg-logo="https://www.kan.org.il/media/iftorgys/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הנסיך הקטן וחברים HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – הנסיך הקטן וחברים HD" tvg-chno="753" tvg-logo="https://www.kan.org.il/media/iftorgys/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – הנסיך הקטן וחברים HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_mb7snu3y/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
-#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – פרפר נחמד HD" tvg-chno="735" tvg-logo="https://www.kan.org.il/media/a2scspks/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – פרפר נחמד HD
+#EXTINF:-1 tvg-id="" tvg-name="כאן חינוכית – פרפר נחמד HD" tvg-chno="754" tvg-logo="https://www.kan.org.il/media/a2scspks/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630" group-title="ילדים ונוער (בעברית)",כאן חינוכית – פרפר נחמד HD
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_3ablrjv0/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4

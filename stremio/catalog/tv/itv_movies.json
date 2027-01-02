@@ -27,7 +27,7 @@
     {
       "id": "itv_savri_maranan",
       "type": "tv",
-      "name": "114. סברי מרנן 24/7 – קשת / FreeTV",
+      "name": "136. סברי מרנן 24/7 – קשת / FreeTV",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet12.png",
       "posterShape": "landscape",
       "description": "כל העונות והפרקים של סברי מרנן ברצף 24/7 – ערוץ חינמי של קשת ו-FreeTV\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -39,7 +39,7 @@
     {
       "id": "itv_keshet_drama",
       "type": "tv",
-      "name": "115. ערוץ הדרמה – קשת / FreeTV",
+      "name": "137. ערוץ הדרמה – קשת / FreeTV",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_drama.png",
       "posterShape": "landscape",
       "description": "דרמות וסדרות ישראליות של קשת 24/7 – ערוץ חינמי של קשת ו-FreeTV\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -51,7 +51,7 @@
     {
       "id": "itv_keshet_comedy",
       "type": "tv",
-      "name": "116. ערוץ הקומדיה – קשת / FreeTV",
+      "name": "138. ערוץ הקומדיה – קשת / FreeTV",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/keshet_comedy.png",
       "posterShape": "landscape",
       "description": "קומדיות ישראליות של קשת 24/7 – ערוץ חינמי של קשת ו-FreeTV\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -63,7 +63,7 @@
     {
       "id": "itv_freetv_israeli_movies",
       "type": "tv",
-      "name": "117. FreeTV סרטים ישראלי HD",
+      "name": "139. FreeTV סרטים ישראלי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_israeli_movies.png",
       "posterShape": "landscape",
       "description": "ערוץ הסרטים הישראליים של FreeTV – קלאסיקות קולנוע ישראלי, קומדיות ודרמות 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -75,7 +75,7 @@
     {
       "id": "itv_freetv_movies_action",
       "type": "tv",
-      "name": "118. FreeTV סרטים פעולה HD",
+      "name": "140. FreeTV סרטים פעולה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_action.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי הפעולה והאקשן של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -87,7 +87,7 @@
     {
       "id": "itv_freetv_movies_comedy",
       "type": "tv",
-      "name": "119. FreeTV סרטים קומדיה HD",
+      "name": "141. FreeTV סרטים קומדיה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_comedy.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי הקומדיה של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -99,7 +99,7 @@
     {
       "id": "itv_freetv_movies_drama",
       "type": "tv",
-      "name": "120. FreeTV סרטים דרמה HD",
+      "name": "142. FreeTV סרטים דרמה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_drama.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי הדרמה של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -111,7 +111,7 @@
     {
       "id": "itv_freetv_movies_thriller",
       "type": "tv",
-      "name": "121. FreeTV סרטים מתח HD",
+      "name": "143. FreeTV סרטים מתח HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_thriller.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי המתח והמסתורין של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -123,7 +123,7 @@
     {
       "id": "itv_freetv_movies_horror",
       "type": "tv",
-      "name": "122. FreeTV סרטים אימה HD",
+      "name": "144. FreeTV סרטים אימה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_horror.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי האימה של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -135,7 +135,7 @@
     {
       "id": "itv_freetv_movies_romance",
       "type": "tv",
-      "name": "123. FreeTV סרטים רומנטי HD",
+      "name": "145. FreeTV סרטים רומנטי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_romance.png",
       "posterShape": "landscape",
       "description": "ערוץ הסרטים הרומנטיים של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -147,7 +147,7 @@
     {
       "id": "itv_freetv_movies_feelgood",
       "type": "tv",
-      "name": "124. FreeTV סרטים פיל גוד HD",
+      "name": "146. FreeTV סרטים פיל גוד HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_feelgood.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי Feel Good מחממי לב של FreeTV עם תרגום לעברית 24/7\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -159,7 +159,7 @@
     {
       "id": "itv_freetv_movies_family",
       "type": "tv",
-      "name": "125. FreeTV סרטים משפחה HD",
+      "name": "147. FreeTV סרטים משפחה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_family.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי המשפחה וההרפתקאות של FreeTV לכל המשפחה\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -171,7 +171,7 @@
     {
       "id": "itv_freetv_movies_10stars",
       "type": "tv",
-      "name": "126. FreeTV 10 Stars סרטים HD",
+      "name": "148. FreeTV 10 Stars סרטים HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_movies_10stars.png",
       "posterShape": "landscape",
       "description": "ערוץ 10 כוכבים – סרטי קולנוע שוברי קופות בהזרמת FHD נקייה\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -183,7 +183,7 @@
     {
       "id": "itv_freetv_series_comedy2",
       "type": "tv",
-      "name": "127. FreeTV סדרות קומדיה 2 HD",
+      "name": "149. FreeTV סדרות קומדיה 2 HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_series_comedy2.png",
       "posterShape": "landscape",
       "description": "ערוץ הקומדיה הנוסף של FreeTV – קומדיות אהובות 24 שעות ביממה\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -195,7 +195,7 @@
     {
       "id": "itv_daily_drama_il",
       "type": "tv",
-      "name": "128. ערוץ הדרמות היומיות HD",
+      "name": "150. ערוץ הדרמות היומיות HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/daily_drama_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הדרמות היומיות (Daily Drama) – סדרות דרמה וטלנובלות אהובות ברצף\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -207,7 +207,7 @@
     {
       "id": "itv_vamos_telenovela_il",
       "type": "tv",
-      "name": "129. ערוץ וואמוס HD (Vamos)",
+      "name": "151. ערוץ וואמוס HD (Vamos)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/vamos_telenovela_il.png",
       "posterShape": "landscape",
       "description": "ערוץ וואמוס (Vamos) – דרמות ספרדיות ולטיניות עם תרגום לעברית\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -219,7 +219,7 @@
     {
       "id": "itv_freetv_global_il",
       "type": "tv",
-      "name": "130. FreeTV גלובל סדרות HD",
+      "name": "152. FreeTV גלובל סדרות HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/freetv_global_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הסדרות הבינלאומיות של FreeTV עם תרגום לעברית\n\n📡 מקור השידור: FreeTV – השידור הרשמי (AWS CloudFront)\n✅ שידור רשמי ישיר",
@@ -231,7 +231,7 @@
     {
       "id": "itv_partner_reality_il",
       "type": "tv",
-      "name": "327. ערוץ הריאליטי הישראלי HD",
+      "name": "349. ערוץ הריאליטי הישראלי HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/partner_reality_il.png",
       "posterShape": "landscape",
       "description": "ערוץ הריאליטי הישראלי – כל תוכניות הריאליטי המובילות, התחרויות והדרמות ברצף שידורים HD\n\n📡 מקור השידור: ערוץ FAST ישראלי – AWS CloudFront\n✅ ערוץ FAST רשמי",
@@ -243,7 +243,7 @@
     {
       "id": "itv_amc_thrillers_hd",
       "type": "tv",
-      "name": "342. AMC Thrillers HD (סרטי מתח)",
+      "name": "364. AMC Thrillers HD (סרטי מתח)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי המתח והאקשן של רשת AMC 24/7\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -255,7 +255,7 @@
     {
       "id": "itv_artflix_classics_hd",
       "type": "tv",
-      "name": "343. ARTFLIX Movie Classics HD (קלאסיקות)",
+      "name": "365. ARTFLIX Movie Classics HD (קלאסיקות)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ סרטי הקולנוע הקלאסיים של כל הזמנים\n\n📡 מקור השידור: FAST Official\n✅ ערוץ FAST רשמי",
@@ -267,7 +267,7 @@
     {
       "id": "itv_pluto_70s_cinema",
       "type": "tv",
-      "name": "344. 70s Cinema (קולנוע שנות ה-70)",
+      "name": "366. 70s Cinema (קולנוע שנות ה-70)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "מיטב סרטי הקולנוע משנות ה-70 ברצף 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -279,7 +279,7 @@
     {
       "id": "itv_pluto_80s_rewind",
       "type": "tv",
-      "name": "345. 80s Rewind (קולנוע שנות ה-80)",
+      "name": "367. 80s Rewind (קולנוע שנות ה-80)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי הקאלט והלהיטים של שנות ה-80 ברצף\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -291,7 +291,7 @@
     {
       "id": "itv_pluto_90s_throwback",
       "type": "tv",
-      "name": "346. 90s Throwback (קולנוע שנות ה-90)",
+      "name": "368. 90s Throwback (קולנוע שנות ה-90)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "הסרטים הגדולים של שנות ה-90 ברצף\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -303,7 +303,7 @@
     {
       "id": "itv_pluto_00s_replay",
       "type": "tv",
-      "name": "347. 00s Replay (קולנוע שנות ה-2000)",
+      "name": "369. 00s Replay (קולנוע שנות ה-2000)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "להיטי הקולנוע של שנות ה-2000 ברצף 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -315,7 +315,7 @@
     {
       "id": "itv_cc_south_park",
       "type": "tv",
-      "name": "367. סאות׳ פארק 24/7 (South Park)",
+      "name": "389. סאות׳ פארק 24/7 (South Park)",
       "poster": "https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -327,7 +327,7 @@
     {
       "id": "itv_cc_roast",
       "type": "tv",
-      "name": "368. קומדי סנטרל רוסט (CC Roast)",
+      "name": "390. קומדי סנטרל רוסט (CC Roast)",
       "poster": "https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -339,7 +339,7 @@
     {
       "id": "itv_dry_bar_comedy",
       "type": "tv",
-      "name": "369. סטנדאפ נקי (Dry Bar Comedy)",
+      "name": "391. סטנדאפ נקי (Dry Bar Comedy)",
       "poster": "https://i.imgur.com/3N2C60N.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -351,7 +351,7 @@
     {
       "id": "itv_british_comedy",
       "type": "tv",
-      "name": "370. קומדיה בריטית (British Comedy)",
+      "name": "392. קומדיה בריטית (British Comedy)",
       "poster": "https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -363,7 +363,7 @@
     {
       "id": "itv_action_50cent",
       "type": "tv",
-      "name": "371. סרטי אקשן (50 Cent Action)",
+      "name": "393. סרטי אקשן (50 Cent Action)",
       "poster": "https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png",
       "posterShape": "landscape",
       "description": "📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -375,7 +375,7 @@
     {
       "id": "itv_csi_las_vegas_247",
       "type": "tv",
-      "name": "396. זירת הפשע 24/7 (CSI)",
+      "name": "418. זירת הפשע 24/7 (CSI)",
       "poster": "https://i.imgur.com/xLLNEfA.png",
       "posterShape": "landscape",
       "description": "זירת הפשע 24/7 (CSI) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -387,7 +387,7 @@
     {
       "id": "itv_csi_miami_247",
       "type": "tv",
-      "name": "397. זירת הפשע מיאמי (CSI: Miami)",
+      "name": "419. זירת הפשע מיאמי (CSI: Miami)",
       "poster": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "זירת הפשע מיאמי (CSI: Miami) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -399,7 +399,7 @@
     {
       "id": "itv_csi_ny_247",
       "type": "tv",
-      "name": "398. זירת הפשע ניו יורק (CSI: NY)",
+      "name": "420. זירת הפשע ניו יורק (CSI: NY)",
       "poster": "https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoPNG_1731837277521.png",
       "posterShape": "landscape",
       "description": "זירת הפשע ניו יורק (CSI: NY) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -411,7 +411,7 @@
     {
       "id": "itv_doctor_who_classic",
       "type": "tv",
-      "name": "399. דוקטור הו קלאסי (Doctor Who)",
+      "name": "421. דוקטור הו קלאסי (Doctor Who)",
       "poster": "https://i.imgur.com/JIqJQQM.png",
       "posterShape": "landscape",
       "description": "דוקטור הו קלאסי (Doctor Who) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -423,7 +423,7 @@
     {
       "id": "itv_pluto_sherlock",
       "type": "tv",
-      "name": "400. שרלוק הולמס 24/7 (Sherlock)",
+      "name": "422. שרלוק הולמס 24/7 (Sherlock)",
       "poster": "https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png",
       "posterShape": "landscape",
       "description": "שרלוק הולמס 24/7 (Sherlock) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -435,7 +435,7 @@
     {
       "id": "itv_bbc_drama_fast",
       "type": "tv",
-      "name": "401. דרמות בריטיות (BBC Drama)",
+      "name": "423. דרמות בריטיות (BBC Drama)",
       "poster": "https://i.imgur.com/HctHhLL.png",
       "posterShape": "landscape",
       "description": "דרמות בריטיות (BBC Drama) — שידור ישיר חינמי מסביב לשעון (FAST 24/7).\n\n📡 מקור השידור: FAST Public CDN\n✅ ערוץ FAST רשמי",
@@ -447,7 +447,7 @@
     {
       "id": "itv_freetv_feel_good_il",
       "type": "tv",
-      "name": "579. ערוץ סרטי Feel Good HD",
+      "name": "601. ערוץ סרטי Feel Good HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי קולנוע קלילים ומעודדים 24/7 ב-FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -459,7 +459,7 @@
     {
       "id": "itv_freetv_movies_10_il",
       "type": "tv",
-      "name": "580. ערוץ סרטי 10 Stars HD",
+      "name": "602. ערוץ סרטי 10 Stars HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי קולנוע מובילים בערוץ 10 Stars של FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -471,7 +471,7 @@
     {
       "id": "itv_freetv_movies_action_il",
       "type": "tv",
-      "name": "581. ערוץ סרטי אקשן FreeTV HD",
+      "name": "603. ערוץ סרטי אקשן FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי פעולה ואקשן ללא הפסקה בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -483,7 +483,7 @@
     {
       "id": "itv_freetv_movies_comedy_il",
       "type": "tv",
-      "name": "582. ערוץ סרטי קומדיה FreeTV HD",
+      "name": "604. ערוץ סרטי קומדיה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי קומדיה וצחוק 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -495,7 +495,7 @@
     {
       "id": "itv_freetv_movies_drama_il",
       "type": "tv",
-      "name": "583. ערוץ סרטי דרמה FreeTV HD",
+      "name": "605. ערוץ סרטי דרמה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי דרמה מרגשים ואיכותיים 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -507,7 +507,7 @@
     {
       "id": "itv_freetv_movies_family_il",
       "type": "tv",
-      "name": "584. ערוץ סרטי משפחה FreeTV HD",
+      "name": "606. ערוץ סרטי משפחה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי משפחה והרפתקאות לכל הגילאים בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -519,7 +519,7 @@
     {
       "id": "itv_freetv_movies_romance_il",
       "type": "tv",
-      "name": "585. ערוץ סרטי רומנטיקה FreeTV HD",
+      "name": "607. ערוץ סרטי רומנטיקה FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי אהבה ורומנטיקה 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -531,7 +531,7 @@
     {
       "id": "itv_freetv_movies_thriller_il",
       "type": "tv",
-      "name": "586. ערוץ סרטי מתח FreeTV HD",
+      "name": "608. ערוץ סרטי מתח FreeTV HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "סרטי מתח ומסתורין 24/7 בערוץ FreeTV.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -543,7 +543,7 @@
     {
       "id": "itv_vamos_telenovelas_il",
       "type": "tv",
-      "name": "587. ערוץ ואמוס טלנובלות HD (Vamos)",
+      "name": "609. ערוץ ואמוס טלנובלות HD (Vamos)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ הטלנובלות והדרמות הלטיניות ואמוס בשידור חי.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -553,321 +553,9 @@
       ]
     },
     {
-      "id": "itv_hot_israeli_cinema_il",
-      "type": "tv",
-      "name": "742. HOT קולנוע ישראלי HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_israeli_cinema.png",
-      "posterShape": "landscape",
-      "description": "HOT קולנוע ישראלי – סרטים ישראליים קלאסיים ועכשוויים 24/7.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_mediterranean_movies_1",
-      "type": "tv",
-      "name": "747. ערוץ הסרטים הים תיכוני 1 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הסרטים הים תיכוני 1 – קולנוע טורקי וים-תיכוני מתורגם לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_mediterranean_movies_2",
-      "type": "tv",
-      "name": "748. ערוץ הסרטים הים תיכוני 2 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_2.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הסרטים הים תיכוני 2 – סרטים ודרמות ים-תיכוניות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_3_fhd",
-      "type": "tv",
-      "name": "749. HOT 3 ערוץ הדגל FHD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_3_fhd.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הבידור והסדרות המרכזי של HOT – הפקות מקור ורכש מובחר.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_hbo_hd",
-      "type": "tv",
-      "name": "750. HOT HBO FHD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_hbo_hd.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הסדרות היוקרתי של HBO ו-HOT עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_zone_hd",
-      "type": "tv",
-      "name": "751. HOT ZONE אקשן ומתח HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_zone.png",
-      "posterShape": "landscape",
-      "description": "ערוץ האקשן, המתח והמשטרה של HOT עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_drama_hd",
-      "type": "tv",
-      "name": "754. HOT דרמה HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_drama.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדרמות והסדרות האיכותיות של HOT.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_cinema_1_hd",
-      "type": "tv",
-      "name": "756. HOT סינמה 1 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_1.png",
-      "posterShape": "landscape",
-      "description": "ערוץ שוברי הקופות והבכורות של HOT סינמה.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_cinema_4_hd",
-      "type": "tv",
-      "name": "757. HOT סינמה 4 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_4.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הקומדיה והרומנטיקה של HOT סינמה.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_hot_romantic_cinema",
-      "type": "tv",
-      "name": "758. HOT קולנוע רומנטי HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_romantic_cinema.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הסרטים הרומנטיים של HOT בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_yes_tv_action_hd",
-      "type": "tv",
-      "name": "759. yes TV אקשן HD (yes TV Action)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_tv_action.png",
-      "posterShape": "landscape",
-      "description": "ערוץ סדרות האקשן והמתח של yes עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_yes_movies_action_il",
-      "type": "tv",
-      "name": "761. yes קולנוע אקשן FHD (yes Movies Action)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_action.png",
-      "posterShape": "landscape",
-      "description": "ערוץ סרטי האקשן והפעולה של yes.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_yes_movies_comedy_il",
-      "type": "tv",
-      "name": "762. yes קולנוע קומדיה FHD (yes Movies Comedy)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_comedy.png",
-      "posterShape": "landscape",
-      "description": "ערוץ סרטי הקומדיה של yes.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_yes_movies_drama_il",
-      "type": "tv",
-      "name": "763. yes קולנוע דרמה FHD (yes Movies Drama)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_drama.png",
-      "posterShape": "landscape",
-      "description": "ערוץ סרטי הדרמה והאיכות של yes.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_viva_premium_il",
-      "type": "tv",
-      "name": "767. ערוץ ויוה פרימיום HD (Viva Premium)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/viva_premium_il.png",
-      "posterShape": "landscape",
-      "description": "ערוץ ויוה פרימיום – טלנובלות וסדרות דרמה חדשות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_yam_tichoni_plus_il",
-      "type": "tv",
-      "name": "768. הערוץ הים תיכוני+ HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png",
-      "posterShape": "landscape",
-      "description": "הערוץ הים תיכוני+ – סרטים וסדרות מהים התיכון בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_turkish_dramas_2",
-      "type": "tv",
-      "name": "769. ערוץ הדרמות הטורקיות 2 FHD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/turkish_dramas_2.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדרמות הטורקיות 2 – סדרות טורקיות פופולריות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_turkish_dramas_3",
-      "type": "tv",
-      "name": "770. ערוץ הדרמות הטורקיות 3 FHD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/turkish_dramas_3.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדרמות הטורקיות 3 – מרתון דרמות טורקיות בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_global_action_1",
-      "type": "tv",
-      "name": "771. ערוץ האקשן העולמי 1 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_action.png",
-      "posterShape": "landscape",
-      "description": "ערוץ האקשן העולמי 1 – סדרות וסרטי פעולה מתורגמים לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_global_action_2",
-      "type": "tv",
-      "name": "772. ערוץ האקשן העולמי 2 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_action.png",
-      "posterShape": "landscape",
-      "description": "ערוץ האקשן העולמי 2 – דרמות מתח ופעולה בינלאומיות בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_spanish_dramas_1",
-      "type": "tv",
-      "name": "773. ערוץ הדרמות הספרדיות 1 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/viva_israel.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדרמות הספרדיות 1 – טלנובלות וסדרות מספרדית בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_spanish_dramas_2",
-      "type": "tv",
-      "name": "774. ערוץ הדרמות הספרדיות 2 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/viva_israel.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדרמות הספרדיות 2 – דרמות תקופתיות ורומנטיות מתורגמות.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_indian_series_1",
-      "type": "tv",
-      "name": "775. ערוץ הדרמות ההודיות 1 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/indian_series_1.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדרמות ההודיות 1 – סדרות דרמה הודיות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_indian_series_2",
-      "type": "tv",
-      "name": "776. ערוץ הדרמות ההודיות 2 HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/indian_series_2.png",
-      "posterShape": "landscape",
-      "description": "ערוץ הדרמות ההודיות 2 – סדרות משפחה ודרמה מהודו בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_bollywood_hd_il",
-      "type": "tv",
-      "name": "777. ערוץ בוליווד סרטים הודיים HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_hd.png",
-      "posterShape": "landscape",
-      "description": "ערוץ בוליווד – סרטי קולנוע הודיים עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
-      "id": "itv_bollywood_series_il",
-      "type": "tv",
-      "name": "779. ערוץ בוליווד סדרות HD",
-      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_classic_hd.png",
-      "posterShape": "landscape",
-      "description": "ערוץ סדרות הודיות בוליווד – דרמות וסדרות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
-      "genres": [
-        "סרטים וסדרות",
-        "ישראל"
-      ]
-    },
-    {
       "id": "itv_kan_ch_manayek",
       "type": "tv",
-      "name": "780. כאן 11 – מנאייכ HD",
+      "name": "755. כאן 11 – מנאייכ HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/manayek.jpg",
       "posterShape": "landscape",
       "description": "דרמת מתח משטרתית זוכת פרסי האקדמיה. חוקר מח\"ש איזי בכר יוצא לחקור פרשת שחיתות שמובילה לחברו הטוב ביותר במשטרה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -879,7 +567,7 @@
     {
       "id": "itv_kan_ch_tehran",
       "type": "tv",
-      "name": "781. כאן 11 – טהרן HD",
+      "name": "756. כאן 11 – טהרן HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/tehran.jpg",
       "posterShape": "landscape",
       "description": "תמר רביניאן, האקרית מבריקה של המוסד, נשלחת בזהות בדויה ללב טהרן למשימה חשאית ומסוכנת.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -891,7 +579,7 @@
     {
       "id": "itv_kan_ch_valley_of_tears",
       "type": "tv",
-      "name": "783. כאן 11 – שעת נעילה HD",
+      "name": "758. כאן 11 – שעת נעילה HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/valley_of_tears.jpg",
       "posterShape": "landscape",
       "description": "דרמת המלחמה העוצמתית על הקרבות בחזית רמת הגולן ומוצב החרמון במלחמת יום הכיפורים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -903,7 +591,7 @@
     {
       "id": "itv_kan_ch_kan_538817",
       "type": "tv",
-      "name": "784. כאן 11 – המזח HD",
+      "name": "759. כאן 11 – המזח HD",
       "poster": "https://mobapi.kan.org.il/media/dsph2bhg/%D7%9E%D7%96%D7%97-1.jpg?width=480",
       "posterShape": "landscape",
       "description": "דרמת מלחמה מרגשת המבוססת על סיפורם האמיתי של לוחמי מעוז המזח על שפת תעלת סואץ במלחמת יום הכיפורים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -915,7 +603,7 @@
     {
       "id": "itv_kan_ch_kan_11332",
       "type": "tv",
-      "name": "786. כאן 11 – איסט סייד HD",
+      "name": "761. כאן 11 – איסט סייד HD",
       "poster": "https://mobapi.kan.org.il/media/ak3pozv2/2023-2-1-imgid-92809_b.jpeg?width=480",
       "posterShape": "landscape",
       "description": "מומי (יהודה לוי), סוחר נדל\"ן במזרח ירושלים ואב יחידני לבת על הרצף האוטיסטי, נסחף לעסקה מסוכנת שמעמידה הכל במבחן.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -927,7 +615,7 @@
     {
       "id": "itv_kan_ch_kan_829567",
       "type": "tv",
-      "name": "787. כאן 11 – מגרש הרוסים HD",
+      "name": "762. כאן 11 – מגרש הרוסים HD",
       "poster": "https://mobapi.kan.org.il/media/5xjnelze/%D7%A4%D7%A8%D7%A7-1-%D7%9C%D7%90%D7%AA%D7%A8_.jpg?width=480",
       "posterShape": "landscape",
       "description": "דרמת מתח בלשית בירושלים של שנות ה-90 בעקבות גל העלייה הגדול מברית המועצות וחקירת סדרת פשעים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -939,7 +627,7 @@
     {
       "id": "itv_kan_ch_hachamam",
       "type": "tv",
-      "name": "788. כאן 11 – החמאם HD",
+      "name": "763. כאן 11 – החמאם HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/hachamam.jpg",
       "posterShape": "landscape",
       "description": "בבסיס צבאי מבודד בבקעת הירדן מתגלה חמאם עתיק שמעורר מתחים וסודות אפלים בקרב החיילים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -951,7 +639,7 @@
     {
       "id": "itv_kan_ch_huligans",
       "type": "tv",
-      "name": "789. כאן 11 – חוליגנים HD",
+      "name": "764. כאן 11 – חוליגנים HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/huligans.jpg",
       "posterShape": "landscape",
       "description": "דרמה סוחפת על עולם אוהדי הכדורגל השרופים, הנאמנות הקיצונית והמאבקים ביציעים ומחוצה להם.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -963,7 +651,7 @@
     {
       "id": "itv_kan_ch_yafa",
       "type": "tv",
-      "name": "790. כאן 11 – יאפא HD",
+      "name": "765. כאן 11 – יאפא HD",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/vod/yafa.jpg",
       "posterShape": "landscape",
       "description": "דרמת פשע ומשפחה ביפו העכשווית בין מסורת, נאמנות ומאבקי כוח.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -975,7 +663,7 @@
     {
       "id": "itv_kan_ch_kan_12657",
       "type": "tv",
-      "name": "793. כאן 11 – שעת אפס HD",
+      "name": "768. כאן 11 – שעת אפס HD",
       "poster": "https://mobapi.kan.org.il/media/xgtiowyd/https-kanstaticazureedgenet-download-pictures-2021-12-7-imgid-65512_aa.jpeg?width=480",
       "posterShape": "landscape",
       "description": "דרמה עטורת פרסים (זוכת פסטיבל קאן לסדרות) על עימות סוער בין מורה לאזרחות לתלמידה בתיכון שיוצא משליטה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -987,7 +675,7 @@
     {
       "id": "itv_kan_ch_kan_13038",
       "type": "tv",
-      "name": "794. כאן 11 – פמת\"א HD",
+      "name": "769. כאן 11 – פמת\"א HD",
       "poster": "https://mobapi.kan.org.il/media/wxudn20c/https-kanstaticazureedgenet-download-pictures-2021-6-3-imgid-54392_aa.jpeg?width=480",
       "posterShape": "landscape",
       "description": "דרמה משפטית מרתקת המלווה את פרקליטי מחוז תל אביב בתיקי פשע ושחיתות מורכבים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -999,7 +687,7 @@
     {
       "id": "itv_kan_ch_kan_710233",
       "type": "tv",
-      "name": "798. כאן 11 – הצבי HD",
+      "name": "773. כאן 11 – הצבי HD",
       "poster": "https://mobapi.kan.org.il/media/fhyggfde/hatzvi_ep01_260224_t.jpg?width=480",
       "posterShape": "landscape",
       "description": "דרמה תקופתית מרהיבה בירושלים של סוף המאה ה-19 בהשראת סיפור חייו ומשפחתו של אליעזר בן-יהודה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1011,7 +699,7 @@
     {
       "id": "itv_kan_ch_kan_535919",
       "type": "tv",
-      "name": "799. כאן 11 – האמת HD",
+      "name": "774. כאן 11 – האמת HD",
       "poster": "https://mobapi.kan.org.il/media/fzjlbk1y/vlcsnap-2024-06-20-14h22m41s288.jpg?width=480",
       "posterShape": "landscape",
       "description": "רצח מסתורי מתרחש בדיוק עשור אחרי פרשת רצח מפורסמת ומטלטל מחדש את החוקרים והחשודים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1023,7 +711,7 @@
     {
       "id": "itv_kan_ch_kan_612692",
       "type": "tv",
-      "name": "800. כאן 11 – מחוננת HD",
+      "name": "775. כאן 11 – מחוננת HD",
       "poster": "https://mobapi.kan.org.il/media/bl3jqb51/%D7%A25%D7%A41-%D7%9E%D7%95%D7%A7%D7%98%D7%9F.jpg?width=480",
       "posterShape": "landscape",
       "description": "נערה מחוננת מאופקים מגלה סוד משפחתי שמטלטל את עולמה ואת יחסיה עם סביבתה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1035,7 +723,7 @@
     {
       "id": "itv_kan_ch_kan_936955",
       "type": "tv",
-      "name": "801. כאן 11 – התנתקות HD",
+      "name": "776. כאן 11 – התנתקות HD",
       "poster": "https://mobapi.kan.org.il/media/jsollljy/%D7%9C%D7%90%D7%AA%D7%A8.jpg?width=480",
       "posterShape": "landscape",
       "description": "דרמה ישראלית מרגשת סביב אירועי קיץ 2005 והשסע המשפחתי והלאומי.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1047,7 +735,7 @@
     {
       "id": "itv_kan_ch_kan_983439",
       "type": "tv",
-      "name": "804. כאן 11 – בהסתורה HD",
+      "name": "779. כאן 11 – בהסתורה HD",
       "poster": "https://mobapi.kan.org.il/media/nkrlwbt4/fa9aea5d-dd4e-4ef7-a3d6-0fd32e16feb4.jpeg?width=480",
       "posterShape": "landscape",
       "description": "דרמה אינטימית ונוגעת ללב על חיים כפולים וסודות בקהילה סגורה.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1059,7 +747,7 @@
     {
       "id": "itv_kan_ch_kan_11247",
       "type": "tv",
-      "name": "805. כאן 11 – מלאך משחית HD",
+      "name": "780. כאן 11 – מלאך משחית HD",
       "poster": "https://mobapi.kan.org.il/media/ginh5jby/2023-2-8-imgid-93458_b.jpeg?width=480",
       "posterShape": "landscape",
       "description": "מותחן על-טבעי פסיכולוגי בשכונת מאה שערים בירושלים.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1071,7 +759,7 @@
     {
       "id": "itv_kan_ch_kan_1033206",
       "type": "tv",
-      "name": "806. כאן 11 – לא לריב HD",
+      "name": "781. כאן 11 – לא לריב HD",
       "poster": "https://mobapi.kan.org.il/media/eqvgjg0t/1920x1080_no-logo_%D7%9C%D7%90-%D7%9C%D7%A8%D7%99%D7%91.jpg?width=480",
       "posterShape": "landscape",
       "description": "שלושה אחים מנסים להחזיר לעצמם את הבית שאביהם הוריש לנערת ליווי | 14+\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1083,7 +771,7 @@
     {
       "id": "itv_kan_ch_kan_578430",
       "type": "tv",
-      "name": "807. כאן 11 – האיש שרצה לדעת הכול HD",
+      "name": "782. כאן 11 – האיש שרצה לדעת הכול HD",
       "poster": "https://mobapi.kan.org.il/media/r4slef0e/1920x1080_no-logo_%D7%94%D7%90%D7%99%D7%A9-%D7%A9%D7%A8%D7%A6%D7%94-%D7%9C%D7%93%D7%A2%D7%AA-%D7%94%D7%9B%D7%9C.jpg?width=480",
       "posterShape": "landscape",
       "description": "זוג חוקרים מנסה לפענח את מניעיו של תוקף מסתורי שדורש לדעת הכל\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1095,7 +783,7 @@
     {
       "id": "itv_kan_ch_kan_13688",
       "type": "tv",
-      "name": "808. כאן 11 – מתיר עגונות HD",
+      "name": "783. כאן 11 – מתיר עגונות HD",
       "poster": "https://mobapi.kan.org.il/media/1hibahvm/https-kanwebblobcorewindowsnet-download-pictures-2022-10-24-imgid-83942_aa.jpeg?width=480",
       "posterShape": "landscape",
       "description": "אביב אלוש מגלם רב-בלש שמסייע לנשים מסורבות גט להשתחרר מן הכלא ההלכתי\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
@@ -1107,7 +795,7 @@
     {
       "id": "itv_kan_ch_kan_13815",
       "type": "tv",
-      "name": "809. כאן 11 – תיק נעדר HD",
+      "name": "784. כאן 11 – תיק נעדר HD",
       "poster": "https://mobapi.kan.org.il/media/wpodez4c/https-cdnbackstage-apicom-key-backstage-cms-production-uploads-1920x1080-1653bcb0-f2c7-11ec-87e7-b1d975722ca7-assets-images-dab6bad0-e2f1-474d-aad5-ef16c6055d21.jpg?width=480",
       "posterShape": "landscape",
       "description": "סדרת דרמה בלשית, המבוססת על ספריו של דרור משעני\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
