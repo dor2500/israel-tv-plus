@@ -10,6 +10,7 @@ tvguide.js
 app.js
 gdrive.js
 vod_data.json
+alert_areas.json
 dub.js
 dub-local-worker.js
 channels.js
