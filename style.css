@@ -1298,9 +1298,34 @@ body.platform-webos .atv-item.focused .atv-card {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
   padding: calc(var(--sat, 0px) + .65rem) 1.25rem .65rem;
   background: rgba(12, 14, 22, 0.85);
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.mv-presets {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+.mv-pbtn {
+  appearance: none;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  font-size: .86rem;
+  padding: .36rem .82rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+.mv-pbtn:hover, .mv-pbtn.on {
+  background: rgba(56, 189, 248, 0.25);
+  border-color: var(--accent, #38bdf8);
 }
 .mv-title {
   display: flex;

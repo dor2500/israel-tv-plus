@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_kol_hagolan",
+    "type": "tv",
+    "name": "684. רדיו קול הגולן",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/kol_hagolan.svg",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/kol_hagolan.svg",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/kol_hagolan.svg",
+    "description": "רדיו קול הגולן — שידורי מוזיקה וקהילה מרמת הגולן.\n\n📡 מקור השידור: radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+    "genres": [
+      "רדיו ישראלי",
+      "ישראל"
+    ],
+    "releaseInfo": "רדיו",
+    "country": "ישראל"
+  }
+}

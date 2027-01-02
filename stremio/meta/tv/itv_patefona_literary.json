@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_patefona_literary",
+    "type": "tv",
+    "name": "690. רדיו פטפונה – ספרות ושירה",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/patefona_literary.svg",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/patefona_literary.svg",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/patefona_literary.svg",
+    "description": "תחנת רדיו תרבותית של פטפונה — מוזיקה קלאסית, ג׳אז והקראות ספרות.\n\n📡 מקור השידור: radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+    "genres": [
+      "רדיו ישראלי",
+      "ישראל"
+    ],
+    "releaseInfo": "רדיו",
+    "country": "ישראל"
+  }
+}

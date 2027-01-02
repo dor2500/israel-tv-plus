@@ -294,7 +294,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ חדשות 16 ישראל – חדשות, אקטואליה ושידור חי HD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
   "logo": "assets/logos/channel16.png",
   "badge": "FHD",
   "desc": "ערוץ חדשות 16 בשידור חי 24/7 – חדשות, עדכונים שוטפים, אקטואליה ותוכניות מקור מישראל",
@@ -302,21 +302,25 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "Channel16.il",
   "src": {
-   "by": "ערוץ 16 – שרת רשמי",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "ch16israel-cdn.encoders.immergo.tv",
+   "host": "r.il.cdn-redge.media",
    "found": "iptv-org (Channel16.il)",
    "web": "✅"
   },
   "backups": [
+   "https://vod2live.univtec.com/manifest/3a2d8c0f-b192-46fe-bf19-776c38952fc1.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8?fmp4&renditions",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
+   "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
+   "https://vod2live.univtec.com/manifest/3a2d8c0f-b192-46fe-bf19-776c38952fc1.m3u8",
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8?fmp4&renditions",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
+   "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
   ],
   "isIsraeli": true,
   "kind": "tv"
@@ -503,7 +507,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ 24 הישראלי החדש HD",
   "category": "ערוצי ישראל - שידור חי",
   "categoryEn": "israel",
-  "url": "https://mako-streaming.akamaized.net/direct/hls/live/2035340/ch24live/index.m3u8?as=1",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8",
   "logo": "assets/logos/ch24.png",
   "badge": "HD",
   "desc": "ערוץ 24 – מוזיקה ישראלית, בידור, סדרות ואירוח",
@@ -511,9 +515,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "iptv": "Channel24.il",
   "src": {
-   "by": "קשת – ה-CDN של mako (עם הרשאת צפייה של mako)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "mako-streaming.akamaized.net",
+   "host": "r.il.cdn-redge.media",
    "found": "iptv-org (Channel24.il)",
    "web": "✅"
   },
@@ -521,7 +525,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch24/live.livx/playlist.m3u8",
    "https://mako-streaming.akamaized.net/stream/hls/live/2035897/ch24/index.m3u8",
    "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8",
+   "https://mako-streaming.akamaized.net/direct/hls/live/2035340/ch24live/index.m3u8?as=1"
   ],
   "country": "IL",
   "countryHe": "ישראל",
@@ -529,7 +534,8 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/ch24/live.livx/playlist.m3u8",
    "https://mako-streaming.akamaized.net/stream/hls/live/2035897/ch24/index.m3u8",
    "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8",
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8",
+   "https://mako-streaming.akamaized.net/direct/hls/live/2035340/ch24live/index.m3u8?as=1"
   ]
  },
  {
@@ -2700,26 +2706,28 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "title": "ערוץ סברי מרנן (FreeTV)",
   "category": "סרטים וסדרות (Movies & Series)",
   "categoryEn": "israel",
-  "url": "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8",
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8",
   "lang": "he",
   "badge": "FHD",
   "desc": "כל העונות והפרקים של סברי מרנן ברצף 24/7 – ערוץ חינמי של קשת ו-FreeTV",
   "logo": "assets/logos/keshet12.png",
   "number": 114,
   "src": {
-   "by": "קשת – ה-CDN של mako (עם הרשאת צפייה של mako)",
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
    "kind": "official",
-   "host": "mako-streaming.akamaized.net",
+   "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
   "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8",
+   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8"
   ],
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8",
+   "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8"
   ]
  },
  {
@@ -3790,10 +3798,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "IL",
   "countryHe": "ישראל",
   "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/hidabroot/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/hidabroot/live.livx/playlist.m3u8",
+   "https://htv-live.cybercdn.live/HidabrootIL/Live97/playlist.m3u8"
   ],
   "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/hidabroot/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/hidabroot/live.livx/playlist.m3u8",
+   "https://htv-live.cybercdn.live/HidabrootIL/Live97/playlist.m3u8"
   ]
  },
  {
@@ -16371,6 +16381,782 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "kind": "official",
    "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_exceptional_hd",
+  "number": 656,
+  "name": "כאן חינוכית – מיוחדת HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_v81juhk4/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/3nolsscc/share_1200_630_%d7%9e%d7%99%d7%95%d7%97%d7%93%d7%aa-%d7%a2%d7%95%d7%a0%d7%942.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "סדרת דרמה לנוער מה קורה כשיוטיוברית מצליחה מתמודדת עם חייה של אחותה, נערה עם אוטיזם",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_its_me_hd",
+  "number": 657,
+  "name": "כאן חינוכית – והילד הזה הוא אני HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2252091/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/fl1nlbdx/%d7%95%d7%94%d7%99%d7%9c%d7%93-%d7%94%d7%96%d7%94-%d7%94%d7%95%d7%90-%d7%90%d7%a0%d7%99_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "סדרה אשר מתעדת את חייהם של ילדים בישראל. כל ילד וה\"אני\" שלו",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_lost_things_hd",
+  "number": 658,
+  "name": "כאן חינוכית – הדברים שהלכו לאיבוד HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_yit8faja/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/r2mjeffc/%d7%94%d7%93%d7%91%d7%a8%d7%99%d7%9d-%d7%a9%d7%94%d7%9c%d7%9b%d7%95-%d7%9c%d7%90%d7%99%d7%91%d7%95%d7%93_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "רונה, שאחותה הגדולה נרצחה במסיבת הנובה, מלאה בכאב וזעם. לקראת יום הזיכרון הראשון אחרי השבעה באוקטובר היא חוברת במפתיע לאורן, ילד שכול שונה ממנה לחלוטין, בתכנית סודית שתסכן את הטקס בבית הספר",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_madrase_hd",
+  "number": 659,
+  "name": "כאן חינוכית – מדרסה HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_uagjtmiy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/odkpnbcc/2022-12-21-imgid-89419_x.jpeg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "דרמה קומית מצליחה של כאן חינוכית, העוסקת בבית ספר דו-לשוני, בתלמידיו ובדילמות והאתגרים שהם ובני משפחתם מתמודדים איתם",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_suchard_hd",
+  "number": 660,
+  "name": "כאן חינוכית – סושרד הצעיר HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2202032/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/sqzl1ztq/share_1200_630_%d7%a1%d7%95%d7%a9%d7%a8%d7%93-%d7%94%d7%a6%d7%a2%d7%99%d7%a8.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "מסעו הלא ייאמן של ליאור סושרד, המנטליסט המפורסם בעולם, עוד מהתקופה בה היה נער חסר ביטחון אי שם בחיפה ועד לכוכב שכבש כל פסגה אפשרית. איך המסע קשור למחברת מסתורית ולבית אבות מטורלל?",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_dudu_hd",
+  "number": 661,
+  "name": "כאן חינוכית – דודו HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2230835/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/obujm1sl/%d7%93%d7%95%d7%93%d7%95_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "סדרה קומית על ג'ו, נער שעולה לחטיבה וחווה כל רגע יומיומי כדרמת ענק. בליווי קריין אירוני ומצחיק, ג'ו מנווט בין פדיחות חברתיות, חברים חדשים, פחדים ודמיון פרוע שמתפרץ ללא שליטה",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_ken_hasganit_hd",
+  "number": 662,
+  "name": "כאן חינוכית – כן הסגנית HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2275680/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/r5yhmrc2/%d7%9b%d7%9f-%d7%94%d7%a1%d7%92%d7%a0%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "גלי הופכת לסגנית המנהל הראשונה שהיא תלמידה. מה כבר יכול להשתבש?&nbsp;",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "kancdn.cdns.avcom-bezeq.tv",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_polin_hd",
+  "number": 663,
+  "name": "כאן חינוכית – מסע לפולין HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ks5i5fl7/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/ycicapsh/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "5 שחקניות ושחקנים יוצאים למסע בפולין, שהופך לחוויה עוצמתית שלא ישכחו",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_kol_od_balevav_hd",
+  "number": 664,
+  "name": "כאן חינוכית – כל עוד בלבב HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_9e7r2b93/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/pkynb3yh/2022-4-4-imgid-72122_d.jpeg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "חבורת תיכוניסטים ישראלים יוצאים למסע לפולין, בניסיון להבין מקרוב את הבלתי נתפס. דווקא שם, במקום ובזמן הלא נכון, ניצת רומן בין שני וקובי, למגינת רוחו של מדריך הקבוצה",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_lama_ze_tov_hd",
+  "number": 665,
+  "name": "כאן חינוכית – למה זה טוב? HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tset1p2x/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/ghpjew5p/2022-3-17-imgid-71084_d.jpeg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "האם יכול להיות שלטעות זה דבר טוב? איך בלגן יכול לעזור לנו? ומתי דווקא כדאי לשבור את החוקים? בסדרה דוקומנטרית מצחיקה וצבעונית, אודי ואביעד בודקים איך מה שנתפס אצלנו שלילי יכול להיות גם חיובי ומועיל",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_slicha_yeladim_hd",
+  "number": 666,
+  "name": "כאן חינוכית – סליחה על השאלה ילדים HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_p4znjwaw/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/pj1jzd1h/%d7%a1%d7%9c%d7%99%d7%97%d7%94-%d7%a2%d7%9c-%d7%94%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%9c%d7%93%d7%99%d7%9d_4_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "התכנית ששבתה את לבבות הצופים ממשיכה לגעת בנקודות החשופות של החברה הישראלית בעונה מיוחדת בהשתתפות ילדים ונוער, ומביאה למסך שאלות ישירות ותשובות אמיתיות מהלב",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_galileo_hd",
+  "number": 667,
+  "name": "כאן חינוכית – גלילאו HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ov3upr41/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/hg4dzdzr/2020-11-19-imgid-42352_d.jpeg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "תכנית מדע לכל המשפחה שחושפת בפני הצופים תופעות, המצאות ותשובות לשאלות בשלל נושאים כגון מדע פופולרי, רפואה, ספורט, תזונה, טכנולוגיה ועוד.",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_hamuflaa_hd",
+  "number": 668,
+  "name": "כאן חינוכית – המופלאה HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_z1tr51ci/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/wkzn1lhp/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "מרינט הייתה יכולה להיות עוד נערה רגילה שמנסה לתמרן בין עבודות הבית ללימודי עיצוב האופנה ואהבתה הסודית לבן כיתתה, אדריאן, אלא שלמרינט יש סוד: כשכוחות הרשע מאיימים על פריז, היא נעזרת בחברתה השדונית המופלאה טיקי, כדי לשנות צורה ולהפוך לחיפושית - גיבורת-העל של פריז, ובעזרת גיבור אחר - החתול השחור (שהוא למעשה אדריאן) הם מצילים את פריז פעם אחר פעם מזעמו של עש-לילה המרושע, החומד את כוחות-העל שלהם.",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_pets_hd",
+  "number": 669,
+  "name": "כאן חינוכית – להציל את חיות הבית HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2212797/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/cscd2jo2/%d7%9c%d7%94%d7%a6%d7%99%d7%9c-%d7%90%d7%aa-%d7%97%d7%99%d7%95%d7%aa-%d7%94%d7%91%d7%99%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "סדרה תיעודית לכל המשפחה על ביה\"ח הוטרינרי בבית דגן, חיות בית ומשפחותיהן",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_shakshuka_hd",
+  "number": 670,
+  "name": "כאן חינוכית – שקשוקה HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_u220skb6/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/qopipvcd/%d7%a9%d7%a7%d7%a9%d7%95%d7%a7%d7%94-%d7%a2%d7%95%d7%a0%d7%947_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "כמו בחיים עצמם, הילדים לא מושלמים, ההורים לא מושלמים והמורים לא מושלמים. כולם מנסים ולא תמיד מצליחים.",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_shelly_hd",
+  "number": 671,
+  "name": "כאן חינוכית – שלי הכובשת HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0061ncib/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/wemnqxbi/%d7%94%d7%90%d7%a8%d7%99%d7%95%d7%aa-%d7%a9%d7%9c-%d7%a9%d7%9c%d7%99-%d7%94%d7%9b%d7%95%d7%91%d7%a9%d7%aa_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": ":סדרת טלוויזיה ישראלית לילדים ונוער שלי יוצאת למסע להקמת קבוצת כדורגל במטרה לזכות באליפות המדינה. היכנסו לצפייה בפרקי הסדרה מבית היוצר של כאן",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_amatzia_hd",
+  "number": 672,
+  "name": "כאן חינוכית – סטודיו אמציה HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2229495/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/l4rebzj5/%d7%a1%d7%98%d7%95%d7%93%d7%99%d7%95-%d7%90%d7%9e%d7%a6%d7%99%d7%94_%d7%aa%d7%9e%d7%95%d7%a0%d7%aa-%d7%a9%d7%99%d7%aa%d7%95%d7%a3.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "סטודיו האנימציה המשפחתי הכי פחות מתפקד ברחובות, חוזר לעשות היסטוריה - עם חברי צוות חדשים, עלילות מטורללות ואנימה היסטרית! סיפורי האנימציה מבוססים על \"היסטוריה לילדים\" של יובל מלחי, שגם מקריין",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_ze_yoni_hd",
+  "number": 673,
+  "name": "כאן חינוכית – זה יוני HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ooy25c2p/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/ou1hflu3/share_1200_630.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "יוני ידוע בתור הרבה דברים - מי שיודע לפתור כל בעיה, התלמיד הכי גרוע בבית הספר, אלוף המתיחות, ומי שיעשה הכל בשביל החברים הכי טובים שלו. הדמיון המפותח שלו מכניס אותו לצרות באופן יומיומי, אבל בעזרת החברים שלו, יולי ואסי, הוא יצליח לצאת מכל מצב בעייתי, ולנווט בהצלחה בין עולם הילדים למבוגרים. זה יוני!",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_hasidratim_hd",
+  "number": 674,
+  "name": "כאן חינוכית – הסדרתיים HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2257357/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/wkeig1uk/share_1200_630-%d7%94%d7%a1%d7%93%d7%a8%d7%aa%d7%99%d7%99%d7%9d.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "אירוע קוונטי מוזר מכריח את רון וגאיה לחזור לתוך הטלוויזיה לסדרה \"נווה עלומים\". מהר מאוד רון וגאיה מגלים שהסדרה שהם הכירו השתנתה לגמרי ושום דבר לא עובד לפי התסריט לכל השירים של הסדרתיים",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "hinuchit_beit_haetz_hd",
+  "number": 675,
+  "name": "כאן חינוכית – ילדי בית העץ HD",
+  "category": "ילדים ונוער (בעברית)",
+  "categoryEn": "kids",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_1v8iyo3t/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "logo": "https://www.kan.org.il/media/y1njndt1/1200x630_share.jpg?app=true&rmode=pad&width=1200&height=630",
+  "desc": "סדרה קומית לילדים המשלבת בכל פרק בין העלילות אומנים אורחים המתארחים בשיר שקשור לעלילת אותו פרק. כל הפרקים זמינים עכשיו לצפייה ישירה באתר.",
+  "src": {
+   "by": "Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10",
+   "kind": "official",
+   "host": "r.il.cdn-redge.media",
+   "found": "kankids.org.il (מאומת רשמי)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kessem_106fm",
+  "number": 676,
+  "name": "רדיו קסם 106FM",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio",
+  "logo": "assets/logos/kessem_106fm.svg",
+  "desc": "תחנת הרדיו החינוכית-קהילתית קסם 106FM מחולון — מוזיקה, תרבות ואקטואליה.",
+  "src": {
+   "by": "CyberCDN – ה-CDN של תחנות הרדיו עצמן",
+   "kind": "official",
+   "host": "cdn.cybercdn.live",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "mahut_hahaim",
+  "number": 677,
+  "name": "רדיו מהות החיים",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio",
+  "logo": "assets/logos/mahut_hahaim.svg",
+  "desc": "תחנת הרדיו של מהות החיים — מוזיקה רגועה, תרבות, רוח ואיכות חיים.",
+  "src": {
+   "by": "radio-browser.info (תחנה מאומתת)",
+   "kind": "official",
+   "host": "eol-live.cdnwiz.com",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "ketzev_mizrahit",
+  "number": 678,
+  "name": "רדיו קצב מזרחית",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://liveradio.co.il:9040/stream",
+  "logo": "assets/logos/ketzev_mizrahit.svg",
+  "desc": "שידור רצוף של מוזיקה מזרחית וים-תיכונית חמה 24/7.",
+  "src": {
+   "by": "liveradio.co.il",
+   "kind": "official",
+   "host": "liveradio.co.il",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kol_hagalil",
+  "number": 679,
+  "name": "רדיו קול הגליל העליון 105.3FM",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://radio.streamgates.net/stream/galil",
+  "logo": "assets/logos/kol_hagalil.svg",
+  "desc": "רדיו קול הגליל העליון 105.3FM — מוזיקה ישראלית, אקטואליה וחדשות הצפון.",
+  "src": {
+   "by": "StreamGates – ה-CDN של התחנה",
+   "kind": "official",
+   "host": "radio.streamgates.net",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kol_hakinneret",
+  "number": 680,
+  "name": "רדיו קול הכנרת 106FM",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://radio.streamgates.net/stream/kinneret",
+  "logo": "assets/logos/kol_hakinneret.svg",
+  "desc": "רדיו קול הכנרת 106FM — שידורים מעמק הירדן והכנרת.",
+  "src": {
+   "by": "StreamGates – ה-CDN של התחנה",
+   "kind": "official",
+   "host": "radio.streamgates.net",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kol_hashfela",
+  "number": 681,
+  "name": "רדיו קול השפלה 103.6FM",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://radio.streamgates.net/stream/1036kh",
+  "logo": "assets/logos/kol_hashfela.svg",
+  "desc": "רדיו קול השפלה 103.6FM — תחנת רדיו אזורית במרכז ובשפלה.",
+  "src": {
+   "by": "StreamGates – ה-CDN של התחנה",
+   "kind": "official",
+   "host": "radio.streamgates.net",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kol_yizrael",
+  "number": 682,
+  "name": "רדיו קול יזרעאל 106FM",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://radio.streamgates.net/stream/yezreel",
+  "logo": "assets/logos/kol_yizrael.svg",
+  "desc": "רדיו קול יזרעאל 106FM מעמק יזרעאל — מוזיקה איכותית ותוכניות אולפן.",
+  "src": {
+   "by": "StreamGates – ה-CDN של התחנה",
+   "kind": "official",
+   "host": "radio.streamgates.net",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kol_galim",
+  "number": 683,
+  "name": "רדיו קול גלים 106FM",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://live.ecast.co.il/stream/galimlive",
+  "logo": "assets/logos/kol_galim.svg",
+  "desc": "רדיו קול גלים 106FM — שידורי תרבות, מוזיקה וצעירים.",
+  "src": {
+   "by": "eCast – שרת התחנה",
+   "kind": "official",
+   "host": "live.ecast.co.il",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kol_hagolan",
+  "number": 684,
+  "name": "רדיו קול הגולן",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://liveradio.co.il/kolhagolan",
+  "logo": "assets/logos/kol_hagolan.svg",
+  "desc": "רדיו קול הגולן — שידורי מוזיקה וקהילה מרמת הגולן.",
+  "src": {
+   "by": "radio-browser.info (תחנה מאומתת)",
+   "kind": "official",
+   "host": "liveradio.co.il",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "toker_fm",
+  "number": 685,
+  "name": "טוקר FM (מוזיקה יהודית)",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://broadcast.adpronet.com/radio/6060/radio.mp3",
+  "logo": "assets/logos/toker_fm.svg",
+  "desc": "טוקר FM — מוזיקה יהודית וחסידית, ראיונות ותוכניות בידור 24/7.",
+  "src": {
+   "by": "radio-browser.info (תחנה מאומתת)",
+   "kind": "official",
+   "host": "broadcast.adpronet.com",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kahol_lavan",
+  "number": 686,
+  "name": "רדיו כחול לבן",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://radiokahollavan.com/stream",
+  "logo": "assets/logos/kahol_lavan.svg",
+  "desc": "רדיו כחול לבן — מוזיקה ישראלית וים-תיכונית מסביב לשעון.",
+  "src": {
+   "by": "radio-browser.info (תחנה מאומתת)",
+   "kind": "official",
+   "host": "radiokahollavan.com",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "radio_menta",
+  "number": 687,
+  "name": "רדיו מנטה",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://menta-fm.co.il/radio/",
+  "logo": "assets/logos/radio_menta.svg",
+  "desc": "רדיו מנטה — להיטים ישראליים, ים-תיכוני ומסיבות.",
+  "src": {
+   "by": "radio-browser.info (תחנה מאומתת)",
+   "kind": "official",
+   "host": "menta-fm.co.il",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "radio_hevrati",
+  "number": 688,
+  "name": "הרדיו החברתי הראשון",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://live.ecast.co.il/stream/hevrati",
+  "logo": "assets/logos/radio_hevrati.svg",
+  "desc": "הרדיו החברתי הראשון — תוכניות שיח, חברה, תרבות ומוזיקה.",
+  "src": {
+   "by": "eCast – שרת התחנה",
+   "kind": "official",
+   "host": "live.ecast.co.il",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "kol_ramat_hasharon",
+  "number": 689,
+  "name": "רדיו קול רמת השרון 106FM",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://radio.streamgates.net/stream/1036",
+  "logo": "assets/logos/kol_ramat_hasharon.svg",
+  "desc": "רדיו קול רמת השרון 106FM — תחנת רדיו קהילתית מוזיקלית.",
+  "src": {
+   "by": "StreamGates – ה-CDN של התחנה",
+   "kind": "official",
+   "host": "radio.streamgates.net",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "patefona_literary",
+  "number": 690,
+  "name": "רדיו פטפונה – ספרות ושירה",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://patefona.com/radio.mp3",
+  "logo": "assets/logos/patefona_literary.svg",
+  "desc": "תחנת רדיו תרבותית של פטפונה — מוזיקה קלאסית, ג׳אז והקראות ספרות.",
+  "src": {
+   "by": "radio-browser.info (תחנה מאומתת)",
+   "kind": "official",
+   "host": "patefona.com",
+   "found": "radio-browser.info (IL)",
+   "web": "✅"
+  }
+ },
+ {
+  "id": "patefona_kids",
+  "number": 691,
+  "name": "רדיו פטפונה – לילדים 0+",
+  "category": "רדיו ישראלי (Israeli Radio)",
+  "categoryEn": "radio",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "kind": "radio",
+  "url": "https://patefona.com/radio-kids.mp3",
+  "logo": "assets/logos/patefona_kids.svg",
+  "desc": "תחנת רדיו ייעודית לילדים של פטפונה — שירים, מנגינות וסיפורים לילדים.",
+  "src": {
+   "by": "radio-browser.info (תחנה מאומתת)",
+   "kind": "official",
+   "host": "patefona.com",
+   "found": "radio-browser.info (IL)",
    "web": "✅"
   }
  }

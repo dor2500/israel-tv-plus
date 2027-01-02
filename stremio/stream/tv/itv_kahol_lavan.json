@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "רדיו כחול לבן\n📡 radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+      "url": "https://radiokahollavan.com/stream",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

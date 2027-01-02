@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "רדיו מהות החיים\n📡 radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+      "url": "https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

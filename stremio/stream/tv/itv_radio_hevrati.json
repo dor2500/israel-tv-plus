@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "הרדיו החברתי הראשון\n📡 eCast – שרת התחנה\n✅ שידור רשמי ישיר",
+      "url": "https://live.ecast.co.il/stream/hevrati",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

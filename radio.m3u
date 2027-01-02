@@ -269,3 +269,35 @@ https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio
 https://radioangelika.com:8443/live
 #EXTINF:-1 tvg-id="" tvg-name="רדיו אלי ניסמן ישראל (Eli Nisman)" tvg-chno="351" tvg-logo="" group-title="רדיו ישראלי" radio="true",רדיו אלי ניסמן ישראל (Eli Nisman)
 https://listen6.myradio24.com/25715
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קסם 106FM" tvg-chno="676" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kessem_106fm.png" group-title="רדיו ישראלי" radio="true",רדיו קסם 106FM
+https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio
+#EXTINF:-1 tvg-id="" tvg-name="רדיו מהות החיים" tvg-chno="677" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/mahut_hahaim.png" group-title="רדיו ישראלי" radio="true",רדיו מהות החיים
+https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קצב מזרחית" tvg-chno="678" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/ketzev_mizrahit.png" group-title="רדיו ישראלי" radio="true",רדיו קצב מזרחית
+https://liveradio.co.il:9040/stream
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הגליל העליון 105.3FM" tvg-chno="679" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hagalil.png" group-title="רדיו ישראלי" radio="true",רדיו קול הגליל העליון 105.3FM
+https://radio.streamgates.net/stream/galil
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הכנרת 106FM" tvg-chno="680" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hakinneret.png" group-title="רדיו ישראלי" radio="true",רדיו קול הכנרת 106FM
+https://radio.streamgates.net/stream/kinneret
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול השפלה 103.6FM" tvg-chno="681" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hashfela.png" group-title="רדיו ישראלי" radio="true",רדיו קול השפלה 103.6FM
+https://radio.streamgates.net/stream/1036kh
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול יזרעאל 106FM" tvg-chno="682" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_yizrael.png" group-title="רדיו ישראלי" radio="true",רדיו קול יזרעאל 106FM
+https://radio.streamgates.net/stream/yezreel
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול גלים 106FM" tvg-chno="683" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_galim.png" group-title="רדיו ישראלי" radio="true",רדיו קול גלים 106FM
+https://live.ecast.co.il/stream/galimlive
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול הגולן" tvg-chno="684" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_hagolan.png" group-title="רדיו ישראלי" radio="true",רדיו קול הגולן
+https://liveradio.co.il/kolhagolan
+#EXTINF:-1 tvg-id="" tvg-name="טוקר FM (מוזיקה יהודית)" tvg-chno="685" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/toker_fm.png" group-title="רדיו ישראלי" radio="true",טוקר FM (מוזיקה יהודית)
+https://broadcast.adpronet.com/radio/6060/radio.mp3
+#EXTINF:-1 tvg-id="" tvg-name="רדיו כחול לבן" tvg-chno="686" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kahol_lavan.png" group-title="רדיו ישראלי" radio="true",רדיו כחול לבן
+https://radiokahollavan.com/stream
+#EXTINF:-1 tvg-id="" tvg-name="רדיו מנטה" tvg-chno="687" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/radio_menta.png" group-title="רדיו ישראלי" radio="true",רדיו מנטה
+https://menta-fm.co.il/radio/
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו החברתי הראשון" tvg-chno="688" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/radio_hevrati.png" group-title="רדיו ישראלי" radio="true",הרדיו החברתי הראשון
+https://live.ecast.co.il/stream/hevrati
+#EXTINF:-1 tvg-id="" tvg-name="רדיו קול רמת השרון 106FM" tvg-chno="689" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/kol_ramat_hasharon.png" group-title="רדיו ישראלי" radio="true",רדיו קול רמת השרון 106FM
+https://radio.streamgates.net/stream/1036
+#EXTINF:-1 tvg-id="" tvg-name="רדיו פטפונה – ספרות ושירה" tvg-chno="690" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/patefona_literary.png" group-title="רדיו ישראלי" radio="true",רדיו פטפונה – ספרות ושירה
+https://patefona.com/radio.mp3
+#EXTINF:-1 tvg-id="" tvg-name="רדיו פטפונה – לילדים 0+" tvg-chno="691" tvg-logo="https://dor2500.github.io/israel-tv-plus/playlist-logos/patefona_kids.png" group-title="רדיו ישראלי" radio="true",רדיו פטפונה – לילדים 0+
+https://patefona.com/radio-kids.mp3

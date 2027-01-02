@@ -1,14 +1,146 @@
 {
   "metas": [
     {
-      "id": "itv_world_de_3sat",
+      "id": "itv_world_de_adventure_earth",
       "type": "tv",
-      "name": "459. 3sat (גרמניה)",
+      "name": "524. Adventure Earth (גרמניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מגרמניה (3sat)\n\n📡 מקור השידור: iptv-org DE Verified Live",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_alex_berlin",
+      "type": "tv",
+      "name": "525. Alex Berlin (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: alex-stream.rosebud-media.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_allg_u_tv",
+      "type": "tv",
+      "name": "526. Allgäu TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: stream01.welocal.stream\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_ard_alpha",
+      "type": "tv",
+      "name": "527. ARD-alpha (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: mcdn.br.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_augsburg_tv",
+      "type": "tv",
+      "name": "528. Augsburg TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: stream02.welocal.stream\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_autentic_history",
+      "type": "tv",
+      "name": "529. Autentic History (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: 9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_autentic_travel",
+      "type": "tv",
+      "name": "530. Autentic Travel (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_bibel_tv",
+      "type": "tv",
+      "name": "531. Bibel TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: bibint01.iptv-playoutcenter.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_bibel_tv_impuls",
+      "type": "tv",
+      "name": "532. Bibel TV Impuls (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: bibeltv02.iptv-playoutcenter.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_bibel_tv_musik",
+      "type": "tv",
+      "name": "626. Bibel TV Musik (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: bibeltv03.iptv-playoutcenter.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_blk_regional_tv",
+      "type": "tv",
+      "name": "628. BLK Regional TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: 58bd5b7a98e04.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_br_fernsehen_nord",
+      "type": "tv",
+      "name": "630. BR Fernsehen Nord (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: mcdn.br.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
         "גרמניה"
       ]
     }

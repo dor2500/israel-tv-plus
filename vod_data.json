@@ -4526,5 +4526,857 @@
       }
     ],
     "totalEpisodes": 10
+  },
+  {
+    "id": "vod_kan_1071945",
+    "pid": 1071945,
+    "title": "להב 433",
+    "originalTitle": "להב 433",
+    "year": "2025-2026",
+    "rating": "9.0",
+    "genres": [
+      "דוקו",
+      "פשע",
+      "ישראלי"
+    ],
+    "desc": "להב 433 – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/3bzjvw0y/%d7%9e%d7%95%d7%91%d7%94%d7%a8-%d7%a0%d7%a7%d7%99.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/3bzjvw0y/%d7%9e%d7%95%d7%91%d7%94%d7%a8-%d7%a0%d7%a7%d7%99.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1071945_ep_1071947",
+        "title": "פרק 1 - תיק המיליארדרים",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/3bzjvw0y/מובהר-נקי.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2222139/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1071945_ep_1071954",
+        "title": "פרק 2 - תיק הפדופיל",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/ecbhubcg/אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2222140/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1071945_ep_1075816",
+        "title": "פרק 3 - תיק משפחות הפשע",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/umfhxskb/a0dcb4da-6a75-41ae-971c-b9b612045cc7.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2224817/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1071945_ep_1075819",
+        "title": "פרק 4 - תיק הסייבר",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/xtzg1lmt/8fc88f73-a2f6-4ec0-bc69-e1ac10e8b327.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2224818/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 5
+  },
+  {
+    "id": "vod_kan_1087076",
+    "pid": 1087076,
+    "title": "לנסקי - הגנגסטר הציוני",
+    "originalTitle": "לנסקי - הגנגסטר הציוני",
+    "year": "2025-2026",
+    "rating": "8.8",
+    "genres": [
+      "דוקו",
+      "פשע",
+      "היסטוריה"
+    ],
+    "desc": "לנסקי - הגנגסטר הציוני – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/ak2llnqc/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/ak2llnqc/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1087076_ep_1087081",
+        "title": "פרק 1 - איש גדול קטן",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/ak2llnqc/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2229692/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1087076_ep_1087091",
+        "title": "פרק 2 - הקשר היהודי",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/faadmm1d/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2229693/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1087076_ep_1087086",
+        "title": "פרק 3 - האזרח לנסקי",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/i3oh1dlu/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2229694/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 4
+  },
+  {
+    "id": "vod_kan_1056731",
+    "pid": 1056731,
+    "title": "זהב שחור - סיפורו של ההיפ הופ הישראלי",
+    "originalTitle": "זהב שחור - סיפורו של ההיפ הופ הישראלי",
+    "year": "2025-2026",
+    "rating": "8.9",
+    "genres": [
+      "מוזיקה",
+      "דוקו",
+      "תרבות"
+    ],
+    "desc": "זהב שחור - סיפורו של ההיפ הופ הישראלי – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/53dp040e/artboard-1.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/53dp040e/artboard-1.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1056731_ep_1056733",
+        "title": "פרק 1 - זה לא מוסיקה 1995-1985",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/53dp040e/artboard-1.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2213266/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1056731_ep_1056734",
+        "title": "פרק 2 - יהיה פיצוץ 2000-1995",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/iv3h1anq/אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2213273/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1056731_ep_1056737",
+        "title": "פרק 3 - ישראלים עצבניים 2001-1996",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/wpugvkmp/s0435678_100_06_38_13still001.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2213274/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1056731_ep_1056740",
+        "title": "פרק 4 - מי רצח את ההיפ הופ הישראלי? 2007-2002",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/yrajzcrd/s0435679_100_07_39_16still001.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2213275/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1056731_ep_1075797",
+        "title": "פרק 5 - מתוך הזוהמה 2004-2010",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/5rppjgz0/לאתר.jpeg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2224802/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1056731_ep_1075798",
+        "title": "פרק 6 - הארץ המובטחת 2010 - 2015",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/o3dlbbgm/שקל_אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2224803/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1056731_ep_1075800",
+        "title": "פרק 7 - שפת אם 2024-2016",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/3mrbmqlf/לאתר_רלוונטי.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2224804/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 8
+  },
+  {
+    "id": "vod_kan_1115517",
+    "pid": 1115517,
+    "title": "ברקוני - המדריך לאנושות",
+    "originalTitle": "ברקוני - המדריך לאנושות",
+    "year": "2026",
+    "rating": "8.7",
+    "genres": [
+      "דוקו",
+      "תרבות",
+      "קומדיה"
+    ],
+    "desc": "ברקוני - המדריך לאנושות – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/ocljxolr/%d7%98%d7%90%d7%9e%d7%91%d7%a0%d7%99%d7%99%d7%9c-%d7%90%d7%aa%d7%a8.png?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/ocljxolr/%d7%98%d7%90%d7%9e%d7%91%d7%a0%d7%99%d7%99%d7%9c-%d7%90%d7%aa%d7%a8.png?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1115517_ep_1115518",
+        "title": "דו״ח 001 - כסף",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/ocljxolr/טאמבנייל-אתר.png?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2261553/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1115517_ep_1115520",
+        "title": "דו״ח 002 - אומנות",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/d4xnjbcc/artboard-1.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261554/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1115517_ep_1115521",
+        "title": "דו״ח 003 - גוף",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/2siggqu5/artboard-1.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261555/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1115517_ep_1115522",
+        "title": "דו״ח 004 - זוגיות",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/yranfwt1/s0533805_youtube00_19_14_09still003jpg.jpeg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261556/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1115517_ep_1115523",
+        "title": "דו״ח 005 - מלחמה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/ncpfpjvb/barkuny-s01e05_clean_for_promo00_11_50_20still002.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261557/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1115517_ep_1115524",
+        "title": "דו״ח 006 - מוות",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/iwqdbsbe/barkuny-s01e06_151226_clean00_18_36_04still001.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261558/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 7
+  },
+  {
+    "id": "vod_kan_1117051",
+    "pid": 1117051,
+    "title": "תיקי בגדאד",
+    "originalTitle": "תיקי בגדאד",
+    "year": "2026",
+    "rating": "8.8",
+    "genres": [
+      "דוקו",
+      "היסטוריה",
+      "ישראלי"
+    ],
+    "desc": "תיקי בגדאד – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/1ibplpch/1920x1080-with-logo_%d7%aa%d7%99%d7%a7%d7%99-%d7%91%d7%92%d7%93%d7%90%d7%93.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/1ibplpch/1920x1080-with-logo_%d7%aa%d7%99%d7%a7%d7%99-%d7%91%d7%92%d7%93%d7%90%d7%93.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1117051_ep_1117055",
+        "title": "תיקי בגדאד",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/1ibplpch/1920x1080-with-logo_תיקי-בגדאד.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2263374/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "vod_kan_1117749",
+    "pid": 1117749,
+    "title": "דרעי",
+    "originalTitle": "דרעי",
+    "year": "2026",
+    "rating": "8.6",
+    "genres": [
+      "דוקו",
+      "פוליטיקה",
+      "ישראלי"
+    ],
+    "desc": "דרעי – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/nhen55qs/%d7%9c%d7%90%d7%aa%d7%a8.png?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/nhen55qs/%d7%9c%d7%90%d7%aa%d7%a8.png?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1117749_ep_1117750",
+        "title": "פרק 1 - המטאור",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/nhen55qs/לאתר.png?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2263718/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1117749_ep_1117751",
+        "title": "פרק 2 - הנרדף",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/gbme3k0w/לאתר.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2263719/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1117749_ep_1117753",
+        "title": "פרק 3 - ההחמצה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/rsqirzuh/לאתר.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2263720/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 4
+  },
+  {
+    "id": "vod_kan_1130239",
+    "pid": 1130239,
+    "title": "האחת - הדור הבא",
+    "originalTitle": "האחת - הדור הבא",
+    "year": "2026",
+    "rating": "9.1",
+    "genres": [
+      "דוקו",
+      "היסטוריה",
+      "צבא"
+    ],
+    "desc": "האחת - הדור הבא – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/vzxlbkxc/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/vzxlbkxc/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1130239_ep_1130240",
+        "title": "פרק 1 - המטרה: איראן",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/vzxlbkxc/לאתר.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274944/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1130239_ep_1130241",
+        "title": "פרק 2 - בוודאי שפחדתי",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/uvwmgx1i/לאתר.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274945/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1130239_ep_1130242",
+        "title": "פרק 3 - הולכים אל הלא נודע",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/ps3a2vct/לאתר.jpg?width=480",
+        "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274946/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 4
+  },
+  {
+    "id": "vod_kan_1073649",
+    "pid": 1073649,
+    "title": "הפשוטע",
+    "originalTitle": "הפשוטע",
+    "year": "2025-2026",
+    "rating": "8.5",
+    "genres": [
+      "קומדיה",
+      "סאטירה",
+      "דיגיטל"
+    ],
+    "desc": "הפשוטע – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/pxflhwx3/50563100_10_19_03still001.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/pxflhwx3/50563100_10_19_03still001.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1073649_ep_1073653",
+        "title": "פרק 1 - לא רק שחורדינית",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/pxflhwx3/50563100_10_19_03still001.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223252/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073657",
+        "title": "פרק 2 - ילדות עם רוע",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/tfhnn5td/אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223253/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073661",
+        "title": "פרק 3 - האלמלוחים",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/bgkhfswg/אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223254/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073666",
+        "title": "פרק 4 - בדרך לפאנג׳ויה עוצרים בבית קמה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/l21n1da1/אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223255/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073670",
+        "title": "פרק 5 - הלוקוס הלבן",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/d1gnr21y/50563500_05_33_07still001.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223256/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073674",
+        "title": "פרק 6 - אני יודע מה עשית בפאנג׳ויה האחרונה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/xzyfbafx/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223257/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073678",
+        "title": "פרק 7 - פריקי סבתא",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/qf3bvseo/אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223258/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073682",
+        "title": "פרק 8 - צעק לי בשמך",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/t0tlptzg/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223259/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1073649_ep_1073686",
+        "title": "פרק 9 - החתונה הורודה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/d33jzvyj/vlcsnap-2026-09-14-19h41m48s734.png?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2223260/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 10
+  },
+  {
+    "id": "vod_kan_1044383",
+    "pid": 1044383,
+    "title": "תלושים",
+    "originalTitle": "תלושים",
+    "year": "2025",
+    "rating": "8.4",
+    "genres": [
+      "קומדיה",
+      "דרמה",
+      "ישראלי"
+    ],
+    "desc": "תלושים – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/mvbfnqgk/s047747600_12_57_20.png?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/mvbfnqgk/s047747600_12_57_20.png?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1044383_ep_1044385",
+        "title": "פרק 1 - שוברים שתיקה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/mvbfnqgk/s047747600_12_57_20.png?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2203709/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1044383_ep_1045490",
+        "title": "פרק 2 - כושי ילד קט",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/tunhjmy4/אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2204978/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1044383_ep_1045836",
+        "title": "פרק 3 - טופאק פינת קריית משה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/neyhjf12/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2205226/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 3
+  },
+  {
+    "id": "vod_kan_1041110",
+    "pid": 1041110,
+    "title": "מלכת השכונה",
+    "originalTitle": "מלכת השכונה",
+    "year": "2025",
+    "rating": "8.6",
+    "genres": [
+      "דוקו",
+      "תרבות",
+      "ישראלי"
+    ],
+    "desc": "מלכת השכונה – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/x2tj2s4m/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/x2tj2s4m/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1041110_ep_1043996",
+        "title": "פרק 1 - אלירן תעלה אותנו ליגה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/x2tj2s4m/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2203172/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1041110_ep_1045155",
+        "title": "פרק 2 - תקווה חדשה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/wqqbpnfx/מלכת_השכונה_אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2205925/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1041110_ep_1048193",
+        "title": "פרק 3 - קבוצה לא מחליפים",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/arehuk0c/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2207385/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1041110_ep_1049753",
+        "title": "פרק 4 - חוזרים לשכונה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/ty0ouwmr/טאמב-אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2208697/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1041110_ep_1044591",
+        "title": "מה לא עובד?",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/3ogn3uup/מלכהת-השכונה.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2203731/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 5
+  },
+  {
+    "id": "vod_kan_1018959",
+    "pid": 1018959,
+    "title": "מאסטר בראנץ'",
+    "originalTitle": "מאסטר בראנץ'",
+    "year": "2025",
+    "rating": "8.5",
+    "genres": [
+      "אוכל ובישול",
+      "ריאליטי",
+      "ישראלי"
+    ],
+    "desc": "מאסטר בראנץ' – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/nvgfemvq/%d7%9c%d7%90%d7%aa%d7%a81.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/nvgfemvq/%d7%9c%d7%90%d7%aa%d7%a81.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1018959_ep_1018960",
+        "title": "פרק 1 - הבראנץ' של היום מייצג אתכם",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/nvgfemvq/לאתר1.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2181070/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018959_ep_1019046",
+        "title": "פרק 2 - בראנץ' היום שאחרי",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/qgifpbet/לאתר2.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2181072/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018959_ep_1033329",
+        "title": "פרק 3 - בראנץ' מהחווה לצלחת",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/bjbpmgqr/לאתר3.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194057/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018959_ep_1033331",
+        "title": "פרק 4 - בראנץ' של פחמימות",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/kn5ic415/לאתר4.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194050/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018959_ep_1033335",
+        "title": "פרק 5 - בראנץ' פיין דיינינג",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/zz4ayumd/לאתר5.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194061/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018959_ep_1033409",
+        "title": "פרק 6 - הבראנץ' הנחשק",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/dcvh5qni/לאתר6.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194064/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018959_ep_1033410",
+        "title": "פרק 7 - בראנץ' חגיגי",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/forf4d5h/vlcsnap-2026-04-28-17h33m39s521.png?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194065/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018959_ep_1034030",
+        "title": "פרק 8 - הגמר הגדול",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/vjypscxe/לאתר8.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194306/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 8
+  },
+  {
+    "id": "vod_kan_1018961",
+    "pid": 1018961,
+    "title": "מתי נתאהב?",
+    "originalTitle": "מתי נתאהב?",
+    "year": "2025",
+    "rating": "8.3",
+    "genres": [
+      "דוקו",
+      "יחסים",
+      "ישראלי"
+    ],
+    "desc": "מתי נתאהב? – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/fm4l4ivt/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/fm4l4ivt/%d7%9c%d7%90%d7%aa%d7%a8.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1018961_ep_1018963",
+        "title": "פרק 1 - אהבה און ליין",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/fm4l4ivt/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_f8hl5dfe/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018961_ep_1018964",
+        "title": "פרק 2 - איכותית או בררנית?",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/fjhax1fq/לאתר-ולעריכה-ליוטיוב.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_07ddat8t/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018961_ep_1018965",
+        "title": "פרק 3 - גברים",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/y2phctm2/לאתר-ולעריכה-ליוטיוב.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_8ncymehj/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018961_ep_1018962",
+        "title": "פרק 4 - אהבה פרק ב׳",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/bzycxllp/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_purpaz9s/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018961_ep_1019006",
+        "title": "פרק 5 - נשים שאוהבות נשים",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/gqyjejee/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2181087/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018961_ep_1018988",
+        "title": "פרק 6 - רווק וטוב לו",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/caybzm3i/ba042c7b-71c9-459d-9220-71eb3fc2b04c.jpeg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2181078/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1018961_ep_1018966",
+        "title": "פרק 7 - לנצח את האלגוריתם",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/hesjb4zk/לאתר-ולעריכה-ליוטיוב.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_25t8xoe0/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 8
+  },
+  {
+    "id": "vod_kan_1026927",
+    "pid": 1026927,
+    "title": "השופטים",
+    "originalTitle": "השופטים",
+    "year": "2025",
+    "rating": "8.4",
+    "genres": [
+      "דוקו",
+      "חברה",
+      "ישראלי"
+    ],
+    "desc": "השופטים – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/loppjsos/s0496659_100_20_03_12still001.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/loppjsos/s0496659_100_20_03_12still001.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1026927_ep_1027249",
+        "title": "פרק 1 - אמת משפטית מול אמת עובדתית",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/loppjsos/s0496659_100_20_03_12still001.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2192942/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1026927_ep_1031332",
+        "title": "פרק 2 - אמת הנתונה לפרשנות",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/mgdp5xva/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2192000/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1026927_ep_1033201",
+        "title": "פרק 3 - בעין הסערה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/dfxhae5a/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2194029/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1026927_ep_1037255",
+        "title": "פרק 4 - שעת הכרעה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/h3xjglcm/s0417862_100_29_56_24still001.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2196702/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 5
+  },
+  {
+    "id": "vod_kan_1077526",
+    "pid": 1077526,
+    "title": "אנשים שפגשתי",
+    "originalTitle": "אנשים שפגשתי",
+    "year": "2025-2026",
+    "rating": "8.7",
+    "genres": [
+      "דוקו",
+      "ראיונות",
+      "תרבות"
+    ],
+    "desc": "אנשים שפגשתי – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/tojdtydt/%d7%90%d7%a0%d7%a9%d7%99%d7%9d-%d7%a9%d7%a4%d7%92%d7%a9%d7%aa%d7%99-%d7%a4%d7%a8%d7%a7-1.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/tojdtydt/%d7%90%d7%a0%d7%a9%d7%99%d7%9d-%d7%a9%d7%a4%d7%92%d7%a9%d7%aa%d7%99-%d7%a4%d7%a8%d7%a7-1.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1077526_ep_1100782",
+        "title": "פרק 1 - וולקאם לבאר שבע",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/tojdtydt/אנשים-שפגשתי-פרק-1.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226165/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1077526_ep_1077536",
+        "title": "פרק 2 - בת - נשיקה אחת. דודה - שתיים. קווקזים - שלוש",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/zi2pzu41/פיצה.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226166/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1077526_ep_1077539",
+        "title": "פרק 3 - אוטומציה, קריפטו וזתים ברוטב אדום",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/kb4dnwj1/פרק-3-לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226167/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1077526_ep_1077540",
+        "title": "פרק 4 - חלום שמתקייש רבותיי",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/a5gpgy3r/פרק-4-לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226168/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1077526_ep_1077541",
+        "title": "פרק 5 - אנחנו גולני, הכל בראש!",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/4nchenur/פרק-5-לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226169/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1077526_ep_1077542",
+        "title": "פרק 6 - מי גונב גרונות?",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/5uvdyjom/artboard-1-1x_1.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226170/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1077526_ep_1077543",
+        "title": "פרק 7 - עושים אהבה מתחת למאוורר תקרה",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/53tl4jxg/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226171/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1077526_ep_1077545",
+        "title": "פרק 8 - ראיתם אולי את מנחם ההודי?",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/5srgymak/לאתר-חדשש.png?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2226172/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 9
+  },
+  {
+    "id": "vod_kan_1103859",
+    "pid": 1103859,
+    "title": "דאבל על הכסף",
+    "originalTitle": "דאבל על הכסף",
+    "year": "2026",
+    "rating": "8.4",
+    "genres": [
+      "שעשועון",
+      "בידור",
+      "ישראלי"
+    ],
+    "desc": "דאבל על הכסף – סדרה מבית כאן 11 לצפייה ישירה",
+    "poster": "https://www.kan.org.il/media/nfqp2geq/%d7%9c%d7%90%d7%aa%d7%a8_%d7%97%d7%93%d7%a9.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "backdrop": "https://www.kan.org.il/media/nfqp2geq/%d7%9c%d7%90%d7%aa%d7%a8_%d7%97%d7%93%d7%a9.jpg?app=true?app=true&rmode=pad&width=1200&height=630",
+    "episodes": [
+      {
+        "id": "vod_kan_1103859_ep_1103860",
+        "title": "פרק הבכורה - חלק א'",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/nfqp2geq/לאתר_חדש.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250226/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103861",
+        "title": "פרק הבכורה - חלק ב'",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/3lze3dus/דאבללאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250227/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103862",
+        "title": "פרק 3",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/2otazo4m/דאבל-על-הכסף-פרק.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250228/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103863",
+        "title": "פרק 4",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/zojg3efm/דאבל-על-הכסף-עדכני-לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250229/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103864",
+        "title": "פרק 5",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/k05pklni/פרק-חמש-אתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250230/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103865",
+        "title": "פרק 6",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/l0nf5aga/artboard-1.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250231/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103866",
+        "title": "פרק 7",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/t0xndmfq/דאבל-על-הכסף-אתר.png?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250232/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103867",
+        "title": "פרק 8",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/s2haffak/artboard-1.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250233/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103868",
+        "title": "פרק 9",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/w2vbjau4/לאתר.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250234/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      },
+      {
+        "id": "vod_kan_1103859_ep_1103869",
+        "title": "פרק 10",
+        "duration": "פרק מלא",
+        "thumb": "https://mobapi.kan.org.il/media/b5wpltby/לאתר-דאבל1.jpg?width=480",
+        "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2250235/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+      }
+    ],
+    "totalEpisodes": 11
   }
 ]

@@ -3521,6 +3521,18 @@
       return '<span class="vod-chip">' + esc(g) + '</span>';
     }).join('');
 
+    var resumeIdx = -1;
+    var resumeMins = 0;
+    for (var ri = eps.length - 1; ri >= 0; ri--) {
+      var rp = 0;
+      try { rp = parseFloat(localStorage.getItem('itv_vod_pos_' + eps[ri].id) || '0'); } catch (e) { }
+      if (rp > 30) {
+        resumeIdx = ri;
+        resumeMins = Math.floor(rp / 60);
+        break;
+      }
+    }
+
     var heroHtml = '<div class="vod-hero">' +
       '<div class="vod-poster-wrap">' +
       '<img class="vod-poster" src="' + esc(series.poster) + '" onerror="this.src=\'assets/vod/checkout.png\'" alt="">' +
@@ -3536,7 +3548,8 @@
       '</div>' +
       '<p class="vod-hero-desc">' + esc(series.desc || '') + '</p>' +
       '<div class="vod-hero-actions">' +
-      '<button class="btn dlg-focus primary vod-hero-play-btn" data-epi="0">▶ צפה עכשיו (פרק 1)</button>' +
+      (resumeIdx !== -1 ? '<button class="btn dlg-focus primary vod-hero-resume-btn" data-epi="' + resumeIdx + '">▶ המשך צפייה (פרק ' + (resumeIdx + 1) + ' · דקה ' + resumeMins + ')</button>' : '') +
+      '<button class="btn dlg-focus' + (resumeIdx === -1 ? ' primary' : '') + ' vod-hero-play-btn" data-epi="0">▶ צפה עכשיו (פרק 1)</button>' +
       '<button class="btn dlg-focus vod-rec-all-btn">🔴 הקלט סדרה ל-Google Drive</button>' +
       '</div>' +
       '</div>' +
@@ -3570,6 +3583,18 @@
           if (ep) {
             closeDialog();
             playVodEpisode(series, ep);
+          }
+        });
+      }
+
+      var heroResumeBtn = d.querySelector('.vod-hero-resume-btn');
+      if (heroResumeBtn) {
+        heroResumeBtn.addEventListener('click', function () {
+          var rIdx = parseInt(this.getAttribute('data-epi'), 10);
+          var rEp = eps[rIdx];
+          if (rEp) {
+            closeDialog();
+            playVodEpisode(series, rEp);
           }
         });
       }
@@ -3635,6 +3660,7 @@
   function playVodEpisode(series, ep) {
     if (!series || !ep) return;
     toast('🍿 מנגן: ' + series.title + ' - ' + ep.title);
+    var epIdx = (series.episodes || []).indexOf(ep);
     var vodCh = {
       id: ep.id,
       name: series.title + ': ' + ep.title,
@@ -3644,6 +3670,8 @@
       category: 'סדרות לצפייה ישירה (VOD)',
       isVod: true,
       series: series,
+      vodSeries: series,
+      vodEpisodeIndex: epIdx >= 0 ? epIdx : 0,
       currentEpisode: ep
     };
     state.playing = vodCh;
@@ -10554,6 +10582,10 @@
 
       el.multiview.addEventListener('click', function (e) {
 
+        var pb = e.target.closest('.mv-pbtn');
+
+        if (pb) { applyMultiViewPreset(pb.getAttribute('data-mvpreset')); return; }
+
         var lb = e.target.closest('.mv-lbtn');
 
         if (lb) { setMultiViewLayout(+lb.getAttribute('data-mv')); return; }
@@ -11000,6 +11032,40 @@
     if (mv.activeAudio >= mv.layout) mv.activeAudio = 0;
     if (mv.focusIdx >= mv.layout) mv.focusIdx = mv.layout - 1;
     renderMultiView();
+  }
+
+  function applyMultiViewPreset(preset) {
+    var map = {
+      news: { label: '📰 חדשות 11–14', ids: ['kan11', 'keshet12', 'reshet13', 'now14', 'i24news_he', 'channel16'] },
+      sports: { label: '⚽ ספורט חי', ids: ['sport5_israel_hd', 'one_1_hd', 'sport1_israel', 'sport2_israel', 'sport5_plus_hd', 'one_2_hd'] },
+      kids: { label: '🧸 ילדים', ids: ['kan_hinuchit', 'arutz_hayeladim', 'logi_tv', 'junior_tv', 'hinuchit_cramel_hd', 'hinuchit_bentz_hd'] }
+    };
+    var cfg = map[preset];
+    if (!cfg) return;
+    var picked = [];
+    for (var i = 0; i < cfg.ids.length && picked.length < 4; i++) {
+      var idx = indexInAll(cfg.ids[i]);
+      if (idx !== -1 && state.all[idx] && !isApp(state.all[idx])) picked.push(state.all[idx]);
+    }
+    if (!picked.length) return;
+    for (var k = 0; k < 4; k++) {
+      var ch = picked[k % picked.length];
+      if (!mv.cells[k]) mv.cells[k] = { id: ch.id, ch: ch, hls: null, candIdx: 0, candidates: [] };
+      else {
+        mvDestroyCellPlayer(mv.cells[k]);
+        mv.cells[k].id = ch.id;
+        mv.cells[k].ch = ch;
+        mv.cells[k].candIdx = 0;
+      }
+    }
+    mv.layout = 4;
+    mv.activeAudio = 0;
+    var pbtns = el.multiview ? el.multiview.querySelectorAll('.mv-pbtn') : [];
+    for (var j = 0; j < pbtns.length; j++) {
+      toggleClass(pbtns[j], 'on', pbtns[j].getAttribute('data-mvpreset') === preset);
+    }
+    renderMultiView();
+    toast('📺 פיצול מסך: ' + cfg.label);
   }
 
   function updateMultiViewAudio() {

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_hinuchit_galileo_hd",
+    "type": "tv",
+    "name": "667. כאן חינוכית – גלילאו HD",
+    "poster": "https://www.kan.org.il/media/hg4dzdzr/2020-11-19-imgid-42352_d.jpeg?app=true&rmode=pad&width=1200&height=630",
+    "posterShape": "landscape",
+    "logo": "https://www.kan.org.il/media/hg4dzdzr/2020-11-19-imgid-42352_d.jpeg?app=true&rmode=pad&width=1200&height=630",
+    "background": "https://www.kan.org.il/media/hg4dzdzr/2020-11-19-imgid-42352_d.jpeg?app=true&rmode=pad&width=1200&height=630",
+    "description": "תכנית מדע לכל המשפחה שחושפת בפני הצופים תופעות, המצאות ותשובות לשאלות בשלל נושאים כגון מדע פופולרי, רפואה, ספורט, תזונה, טכנולוגיה ועוד.\n\n📡 מקור השידור: Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10\n✅ שידור רשמי ישיר",
+    "genres": [
+      "ילדים ונוער",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

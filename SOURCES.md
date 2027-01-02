@@ -1,6 +1,6 @@
 # מקורות – מאיפה מגיע כל ערוץ
 
-נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **641** פריטים: 497 ערוצי טלוויזיה, 135 תחנות רדיו, 9 אפליקציות/שירותים.
+נוצר אוטומטית מ-`channels.json` על ידי `tools/make_sources.py`. סה"כ **677** פריטים: 517 ערוצי טלוויזיה, 151 תחנות רדיו, 9 אפליקציות/שירותים.
 
 ## איך הערוצים נאספו ונבדקו
 
@@ -17,7 +17,7 @@
 
 ## ⚖️ מצב הזכויות – חשוב לדעת
 
-- **254 שידורים רשמיים** – מהשרתים של הגוף המשדר עצמו או של המפיץ שלו (כאן, 13, 14, i24NEWS, גלי צה"ל, תחנות הרדיו, DW, אל-ג'זירה...).
+- **290 שידורים רשמיים** – מהשרתים של הגוף המשדר עצמו או של המפיץ שלו (כאן, 13, 14, i24NEWS, גלי צה"ל, תחנות הרדיו, DW, אל-ג'זירה...).
 - **110 ערוצי FAST** – ערוצים חינמיים עם פרסומות שהבעלים מפיצים בעצמם (Pluto TV, BabyFirst, LEGO, Baby Shark...).
 - **0 ערוצים מהעולם** – שידורים פתוחים מהמאגר הציבורי iptv-org (ייבוא אוטומטי, `tools/import_iptv.py`): כל אחד נבדק שהוא משדר ושיש בו תמונה, ללא ערוצים שדורשים מנוי/כתובת מיוחדת. רובם מהשרתים של הערוצים עצמם, אבל הבעלים לא נבדקו אחד-אחד.
 - **233 ממסרי צד שלישי** – בעיקר `stream.mcquack.net` (0 ערוצים). אלה **אינם** השרתים של הערוצים: אתר חיצוני קולט את השידור ומפיץ אותו מחדש. בהם נמצאים גם ערוצים בתשלום (HOT, yes, viju/TV1000, ערוצי ספורט) – סביר מאוד שההפצה הזו **ללא רישיון** מבעלי הזכויות, והם עלולים להיעלם בכל רגע. ההחלטה אם להשאיר אותם היא שלך; הסקריפטים לא מוסיפים ממסרים חדשים של ערוצים בתשלום.
@@ -29,14 +29,15 @@
 
 | שרת | מי זה | סוג | מספר |
 |---|---|---|---|
+| `r.il.cdn-redge.media` | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | 69 |
 | `gb25.streamgates.net` | StreamGates – ערוצי רדיוס 100FM | ✅ רשמי | 60 |
 | `d1zqtf09wb8nt5.cloudfront.net` | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | 51 |
-| `r.il.cdn-redge.media` | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | 47 |
 | `jmp2.uk` | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | 47 |
-| `cdn.cybercdn.live` | CyberCDN – ה-CDN של תחנות הרדיו עצמן | ✅ רשמי | 18 |
+| `cdn.cybercdn.live` | CyberCDN – ה-CDN של תחנות הרדיו עצמן | ✅ רשמי | 19 |
 | `r.eu.cdn-redge.media` | r.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 13 |
 | `c.mjh.nz` | c.mjh.nz | ⚠️ ממסר צד שלישי | 10 |
 | `playerservices.streamtheworld.com` | Triton StreamTheWorld – מפיץ הרדיו של כאן | ✅ רשמי | 7 |
+| `radio.streamgates.net` | StreamGates – ה-CDN של התחנה | ✅ רשמי | 7 |
 | `lotus.stingray.com` | FAST Public CDN | ✅ FAST חינמי | 6 |
 | `abcnews-livestreams.akamaized.net` | abcnews-livestreams.akamaized.net | ⚠️ ממסר צד שלישי | 6 |
 | `mediaserver.abnvideos.com` | mediaserver.abnvideos.com | ⚠️ ממסר צד שלישי | 6 |
@@ -49,6 +50,7 @@
 | `bloomberg.com` | FAST Public CDN | ✅ FAST חינמי | 4 |
 | `citynewsregional.akamaized.net` | citynewsregional.akamaized.net | ⚠️ ממסר צד שלישי | 4 |
 | `livestream.telvue.com` | livestream.telvue.com | ⚠️ ממסר צד שלישי | 4 |
+| `live.ecast.co.il` | eCast – שרת התחנה | ✅ רשמי | 4 |
 | `d15ds134q59udk.cloudfront.net` | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | 3 |
 | `d1yd8hohnldm33.cloudfront.net` | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | 3 |
 | `kancdn.medonecdn.net` | כאן – תאגיד השידור (CDN רשמי) | ✅ רשמי | 3 |
@@ -61,10 +63,9 @@
 | `live.alarabiya.net` | iptv-org AE Verified Live | ✅ שידור חי | 3 |
 | `n-5-1.eu.cdn-redge.media` | n-5-1.eu.cdn-redge.media | ⚠️ ממסר צד שלישי | 3 |
 | `jointil.com` | jointil.com | ⚠️ ממסר צד שלישי | 3 |
+| `liveradio.co.il` | liveradio.co.il | ✅ רשמי | 3 |
 | `contact.gostreaming.tv` | GoStreaming – ספק השידור של ערוץ 9 | ✅ רשמי | 2 |
-| `ch16israel-cdn.encoders.immergo.tv` | ערוץ 16 – שרת רשמי | ✅ רשמי | 2 |
 | `live.wcdn.co.il` | live.wcdn.co.il | ✅ רשמי | 2 |
-| `mako-streaming.akamaized.net` | קשת – ה-CDN של mako (עם הרשאת צפייה של mako) | ✅ רשמי | 2 |
 | `d2dffl3588mvfk.cloudfront.net` | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | 2 |
 | `hlspackager.akamaized.net` | i24NEWS – CDN Akamai של השידור הרשמי | ✅ רשמי | 2 |
 | `636ffd31f0e12.streamlock.net` | 636ffd31f0e12.streamlock.net | ⚠️ ממסר צד שלישי | 2 |
@@ -85,11 +86,10 @@
 | `d1k6kax80wecy5.cloudfront.net` | d1k6kax80wecy5.cloudfront.net | ⚠️ ממסר צד שלישי | 2 |
 | `raw.githubusercontent.com` | raw.githubusercontent.com | ⚠️ ממסר צד שלישי | 2 |
 | `rtvelivestream.rtve.es` | rtvelivestream.rtve.es | ⚠️ ממסר צד שלישי | 2 |
-| `radio.streamgates.net` | StreamGates – ה-CDN של התחנה | ✅ רשמי | 2 |
 | `media2.93fm.co.il` | קול חי – שרת התחנה | ✅ רשמי | 2 |
 | `icecast.live` | icecast.live | ⚠️ ממסר צד שלישי | 2 |
-| `live.ecast.co.il` | eCast – שרת התחנה | ✅ רשמי | 2 |
 | `radioangelika.com` | radioangelika.com | ✅ רשמי | 2 |
+| `patefona.com` | radio-browser.info (תחנה מאומתת) | ✅ רשמי | 2 |
 | `i24newshebrew-cdn.encoders.immergo.tv` | i24NEWS – שרת רשמי | ✅ רשמי | 1 |
 | `ynet-live-01.ynet-pic1.yit.co.il` | ynet – השרת של ידיעות אחרונות | ✅ רשמי | 1 |
 | `ynet-live-02.ynet-pic1.yit.co.il` | ynet-live-02.ynet-pic1.yit.co.il | ✅ רשמי | 1 |
@@ -129,6 +129,7 @@
 | `vodzong.mjunoon.tv` | Cartoon Network Broadcast Stream | ✅ שידור חי | 1 |
 | `amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv` | amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
 | `amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv` | amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv | ⚠️ ממסר צד שלישי | 1 |
+| `ch16israel-cdn.encoders.immergo.tv` | ערוץ 16 – שרת רשמי | ✅ רשמי | 1 |
 | `ma.anixa.tv` | ma.anixa.tv | ⚠️ ממסר צד שלישי | 1 |
 | `stream.panet.com` | פאנט – הלא TV (רשמי) | ✅ רשמי | 1 |
 | `i24newsarabic-cdn.encoders.immergo.tv` | i24NEWS – שרת רשמי | ✅ רשמי | 1 |
@@ -290,6 +291,7 @@
 | `64b16f23efbee.streamlock.net` | 64b16f23efbee.streamlock.net | ⚠️ ממסר צד שלישי | 1 |
 | `video-ar.radioradicale.it` | video-ar.radioradicale.it | ⚠️ ממסר צד שלישי | 1 |
 | `ovp-live.akamaized.net` | ovp-live.akamaized.net | ⚠️ ממסר צד שלישי | 1 |
+| `kancdn.cdns.avcom-bezeq.tv` | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | 1 |
 | `eco-live.mediacast.co.il` | eco99fm – Mediacast (רשמי) | ✅ רשמי | 1 |
 | `102.livecdn.biz` | 102FM – LiveCDN (רשמי) | ✅ רשמי | 1 |
 | `1075.livecdn.biz` | רדיו חיפה – LiveCDN (רשמי) | ✅ רשמי | 1 |
@@ -302,7 +304,6 @@
 | `ystream.live` | ystream.live | ⚠️ ממסר צד שלישי | 1 |
 | `online.star33radio.com` | online.star33radio.com | ⚠️ ממסר צד שלישי | 1 |
 | `n0a.radiojar.com` | n0a.radiojar.com | ⚠️ ממסר צד שלישי | 1 |
-| `liveradio.co.il` | liveradio.co.il | ✅ רשמי | 1 |
 | `cast.radionahariya.com` | רדיו נהריה – שרת התחנה | ✅ רשמי | 1 |
 | `radio.diki-mizrahit.co.il` | רדיו שירי דיכאון – השרת של התחנה | ✅ רשמי | 1 |
 | `play.radioking.io` | play.radioking.io | ⚠️ ממסר צד שלישי | 1 |
@@ -317,6 +318,10 @@
 | `c44.radioboss.fm` | c44.radioboss.fm | ⚠️ ממסר צד שלישי | 1 |
 | `rocky.kupernet.com` | rocky.kupernet.com | ⚠️ ממסר צד שלישי | 1 |
 | `listen6.myradio24.com` | listen6.myradio24.com | ⚠️ ממסר צד שלישי | 1 |
+| `eol-live.cdnwiz.com` | radio-browser.info (תחנה מאומתת) | ✅ רשמי | 1 |
+| `broadcast.adpronet.com` | radio-browser.info (תחנה מאומתת) | ✅ רשמי | 1 |
+| `radiokahollavan.com` | radio-browser.info (תחנה מאומתת) | ✅ רשמי | 1 |
+| `menta-fm.co.il` | radio-browser.info (תחנה מאומתת) | ✅ רשמי | 1 |
 
 ## 📺 ערוצי ישראל - שידור חי
 
@@ -329,14 +334,14 @@
 | 13 | רשת 13 FHD | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | iptv-org (Reshet13.il) | ✅ |
 | 14 | עכשיו 14 FHD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | iptv-org (Now14.il) | ✅ |
 | 15 | i24NEWS עברית HD | i24NEWS – שרת רשמי | ✅ רשמי | iptv-org (i24NEWSHebrew.il) | ✅ |
-| 16 | ערוץ חדשות 16 HD | ערוץ 16 – שרת רשמי | ✅ רשמי | iptv-org (Channel16.il) | ✅ |
+| 16 | ערוץ חדשות 16 HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | iptv-org (Channel16.il) | ✅ |
 | 17 | וואלה!+ חדשות – שידור חי HD | live.wcdn.co.il | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 18 | ynet Live | ynet – השרת של ידיעות אחרונות | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 19 | וואלה!+ yes תרבות ובידור HD | live.wcdn.co.il | ✅ רשמי | iptv-org (WallaYes.il) | ✅ |
 | 20 | רשת 13 קומדיה ובידור HD | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | iptv-org (Reshet13Comedy.il) | ✅ |
 | 21 | ערוץ ארץ נהדרת 24/7 HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 22 | ערוץ סברי מרנן 24/7 HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 24 | ערוץ 24 HD | קשת – ה-CDN של mako (עם הרשאת צפייה של mako) | ✅ רשמי | iptv-org (Channel24.il) | ✅ |
+| 24 | ערוץ 24 HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | iptv-org (Channel24.il) | ✅ |
 | 25 | רשת 13 ערוץ הריאליטי HD | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 26 | רשת 13 ערוץ הנופש HD | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 27 | HOT ערוץ החופש HD | ערוץ FAST ישראלי – AWS CloudFront | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
@@ -410,6 +415,26 @@
 | 653 | כאן חינוכית – לבד בבית HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 654 | כאן חינוכית – המתחם ה-25 HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 655 | כאן חינוכית – אתגר היצירה HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 656 | כאן חינוכית – מיוחדת HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 657 | כאן חינוכית – והילד הזה הוא אני HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 658 | כאן חינוכית – הדברים שהלכו לאיבוד HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 659 | כאן חינוכית – מדרסה HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 660 | כאן חינוכית – סושרד הצעיר HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 661 | כאן חינוכית – דודו HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 662 | כאן חינוכית – כן הסגנית HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 663 | כאן חינוכית – מסע לפולין HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 664 | כאן חינוכית – כל עוד בלבב HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 665 | כאן חינוכית – למה זה טוב? HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 666 | כאן חינוכית – סליחה על השאלה ילדים HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 667 | כאן חינוכית – גלילאו HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 668 | כאן חינוכית – המופלאה HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 669 | כאן חינוכית – להציל את חיות הבית HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 670 | כאן חינוכית – שקשוקה HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 671 | כאן חינוכית – שלי הכובשת HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 672 | כאן חינוכית – סטודיו אמציה HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 673 | כאן חינוכית – זה יוני HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 674 | כאן חינוכית – הסדרתיים HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
+| 675 | כאן חינוכית – ילדי בית העץ HD | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | kankids.org.il (מאומת רשמי) | ✅ |
 
 ## 📺 ערוצי אוכל (Food Channels)
 
@@ -435,7 +460,7 @@
 |---|---|---|---|---|---|
 | 31 | ערוץ ויוה איסטנבול HD (Viva Istanbul) | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 32 | ערוץ ויוה טלנובלות HD (Viva) | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 114 | סברי מרנן 24/7 – קשת / FreeTV | קשת – ה-CDN של mako (עם הרשאת צפייה של mako) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 114 | סברי מרנן 24/7 – קשת / FreeTV | Redge – ה-CDN הרשמי של כאן, ערוץ 14 וכלכלה 10 | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 115 | ערוץ הדרמה – קשת / FreeTV | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ❌ רק באפליקציה (הפניה בלי CORS) |
 | 116 | ערוץ הקומדיה – קשת / FreeTV | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ❌ רק באפליקציה (הפניה בלי CORS) |
 | 117 | FreeTV סרטים ישראלי HD | FreeTV – השידור הרשמי (AWS CloudFront) | ✅ רשמי | רשימה ידנית (גרסה קודמת) | ✅ |
@@ -543,7 +568,7 @@
 | 293 | דאק טי וי פלוס ducktv PLUS HD | Antik Telecom (סלובקיה), נתיבי test | ⚠️ ממסר צד שלישי | iptv-org (ducktvPLUS.sk) | ✅ |
 | 294 | ערוץ לגו Lego Channel HD | LEGO Channel – AWS CloudFront FAST | ✅ FAST חינמי | iptv-org (LegoChannel.us) | ✅ |
 | 295 | דאק טי וי ducktv HD | Antik Telecom (סלובקיה), נתיבי test | ⚠️ ממסר צד שלישי | iptv-org (ducktv.sk) | ✅ |
-| 300 | Cartoon Network HD (קארטון נטוורק) | Cartoon Network Broadcast Stream | ✅ שידור חי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 300 | Cartoon Network HD (קארטון נטוורק) | Cartoon Network Broadcast Stream | ✅ שידור חי | iptv-org | ✅ |
 | 301 | Crunchyroll Anime HD | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 302 | PBS Kids HD | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
 | 333 | Moonbug Kids HD (קוקומלון ומונבאג קידס) | moonbug-rokuus.amagi.tv | ⚠️ ממסר צד שלישי | שידור FAST רשמי Moonbug Kids | ✅ |
@@ -637,10 +662,10 @@
 | 375 | מוזיקה אלקטרונית (Clubbing TV) | FAST Public CDN | ✅ FAST חינמי | verified | ✅ |
 | 376 | פסקולים מסרטים (Movie Music) | FAST Public CDN | ✅ FAST חינמי | verified | ✅ |
 | 377 | מוזיקה קלאסית (Classica) | Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk | ✅ FAST חינמי | verified | ✅ |
-| 422 | Stingray Greatest Hits – קלאסיקות | stingray.com | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 423 | Stingray 2000s – להיטי שנות ה-2000 | stingray.com | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 424 | Stingray Hit List – להיטים עכשוויים | stingray.com | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
-| 425 | Stingray Hip-Hop / R&B | stingray.com | ✅ FAST חינמי | רשימה ידנית (גרסה קודמת) | ✅ |
+| 422 | Stingray Greatest Hits – קלאסיקות | stingray.com | ✅ FAST חינמי | iptv-org | ✅ |
+| 423 | Stingray 2000s – להיטי שנות ה-2000 | stingray.com | ✅ FAST חינמי | iptv-org | ✅ |
+| 424 | Stingray Hit List – להיטים עכשוויים | stingray.com | ✅ FAST חינמי | iptv-org | ✅ |
+| 425 | Stingray Hip-Hop / R&B | stingray.com | ✅ FAST חינמי | iptv-org | ✅ |
 | 588 | ערוץ פטפונה TV (Patefona) | tv.patefona.com | ⚠️ ממסר צד שלישי | רשימה ידנית (גרסה קודמת) | ✅ |
 
 ## 📺 סדרות לצפייה ישירה (VOD)
@@ -1054,6 +1079,22 @@
 | 349 | רדיו נאס ישראל (Radio Nas) | StreamGates – ה-CDN של התחנה | ✅ רשמי | שידור רשמי רדיו נאס | ✅ |
 | 350 | רדיו אנג'ליקה ישראל (Radio Angelika) | radioangelika.com | ✅ רשמי | שידור רשמי Radio Angelika | ✅ |
 | 351 | רדיו אלי ניסמן ישראל (Eli Nisman) | listen6.myradio24.com | ⚠️ ממסר צד שלישי | שידור רשמי Eli Nisman | ✅ |
+| 676 | רדיו קסם 106FM | CyberCDN – ה-CDN של תחנות הרדיו עצמן | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 677 | רדיו מהות החיים | radio-browser.info (תחנה מאומתת) | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 678 | רדיו קצב מזרחית | liveradio.co.il | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 679 | רדיו קול הגליל העליון 105.3FM | StreamGates – ה-CDN של התחנה | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 680 | רדיו קול הכנרת 106FM | StreamGates – ה-CDN של התחנה | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 681 | רדיו קול השפלה 103.6FM | StreamGates – ה-CDN של התחנה | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 682 | רדיו קול יזרעאל 106FM | StreamGates – ה-CDN של התחנה | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 683 | רדיו קול גלים 106FM | eCast – שרת התחנה | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 684 | רדיו קול הגולן | radio-browser.info (תחנה מאומתת) | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 685 | טוקר FM (מוזיקה יהודית) | radio-browser.info (תחנה מאומתת) | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 686 | רדיו כחול לבן | radio-browser.info (תחנה מאומתת) | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 687 | רדיו מנטה | radio-browser.info (תחנה מאומתת) | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 688 | הרדיו החברתי הראשון | eCast – שרת התחנה | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 689 | רדיו קול רמת השרון 106FM | StreamGates – ה-CDN של התחנה | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 690 | רדיו פטפונה – ספרות ושירה | radio-browser.info (תחנה מאומתת) | ✅ רשמי | radio-browser.info (IL) | ✅ |
+| 691 | רדיו פטפונה – לילדים 0+ | radio-browser.info (תחנה מאומתת) | ✅ רשמי | radio-browser.info (IL) | ✅ |
 
 ## 📲 מנויים ואפליקציות
 

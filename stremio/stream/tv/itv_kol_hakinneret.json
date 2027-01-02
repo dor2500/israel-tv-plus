@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "רדיו קול הכנרת 106FM\n📡 StreamGates – ה-CDN של התחנה\n✅ שידור רשמי ישיר",
+      "url": "https://radio.streamgates.net/stream/kinneret",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

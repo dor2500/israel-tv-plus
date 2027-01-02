@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "טוקר FM (מוזיקה יהודית)\n📡 radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+      "url": "https://broadcast.adpronet.com/radio/6060/radio.mp3",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

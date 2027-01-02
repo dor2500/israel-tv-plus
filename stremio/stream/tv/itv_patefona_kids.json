@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "רדיו פטפונה – לילדים 0+\n📡 radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+      "url": "https://patefona.com/radio-kids.mp3",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

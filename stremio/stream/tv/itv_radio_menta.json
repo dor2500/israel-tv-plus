@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "רדיו מנטה\n📡 radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+      "url": "https://menta-fm.co.il/radio/",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

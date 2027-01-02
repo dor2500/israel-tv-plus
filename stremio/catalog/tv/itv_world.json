@@ -1,471 +1,1911 @@
 {
   "metas": [
     {
-      "id": "itv_world_es_3cat_c_meres_del_temps",
+      "id": "itv_world_us_6_wise_tv",
       "type": "tv",
-      "name": "426. 3Cat Càmeres del temps (ספרד)",
+      "name": "467. 6 Wise Tv (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מספרד (3Cat Càmeres del temps)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: edge.enhdtv.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ספרד"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_es_3cat_plats_bruts",
+      "id": "itv_world_us_48_hours",
       "type": "tv",
-      "name": "427. 3Cat Plats bruts (ספרד)",
+      "name": "468. 48 Hours (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מספרד (3Cat Plats bruts)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: dai.google.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ספרד"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_es_3catinfo",
+      "id": "itv_world_us_abc_news_live_1",
       "type": "tv",
-      "name": "428. 3CatInfo (ספרד)",
+      "name": "469. ABC News Live 1 (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מספרד (3CatInfo)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ספרד"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_es_a_nove_tv",
+      "id": "itv_world_us_abc_news_live_6",
       "type": "tv",
-      "name": "429. A Nove TV (ספרד)",
+      "name": "470. ABC News Live 6 (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מספרד (A Nove TV)\n\n📡 מקור השידור: iptv-org ES Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ספרד"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_it_7_gold",
+      "id": "itv_world_us_abc_news_live_7",
       "type": "tv",
-      "name": "430. 7 Gold (איטליה)",
+      "name": "471. ABC News Live 7 (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאיטליה (7 Gold)\n\n📡 מקור השידור: iptv-org IT Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "איטליה"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_it_50_canale",
+      "id": "itv_world_us_abc_news_live_8",
       "type": "tv",
-      "name": "431. 50 Canale (איטליה)",
+      "name": "472. ABC News Live 8 (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאיטליה (50 Canale)\n\n📡 מקור השידור: iptv-org IT Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "איטליה"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_it_70_80_tv",
+      "id": "itv_world_us_abc_news_live_9",
       "type": "tv",
-      "name": "432. 70-80 TV (איטליה)",
+      "name": "473. ABC News Live 9 (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאיטליה (70-80 TV)\n\n📡 מקור השידור: 70-80 TV – Wowza Streamlock\n✅ שידור רשמי ישיר",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "איטליה"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_it_111_tv",
+      "id": "itv_world_us_abc_news_live_10",
       "type": "tv",
-      "name": "433. 111 TV (איטליה)",
+      "name": "474. ABC News Live 10 (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאיטליה (111 TV)\n\n📡 מקור השידור: iptv-org IT Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: abcnews-livestreams.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "איטליה"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_br_maisum",
+      "id": "itv_world_us_abhp_tv",
       "type": "tv",
-      "name": "434. +MaisUm (ברזיל)",
+      "name": "475. ABHP TV (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מברזיל (+MaisUm)\n\n📡 מקור השידור: stream.ichibansys.com\n⚠️ ממסר צד שלישי",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: vietprocast.app\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ברזיל"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_br_adesso_tv",
+      "id": "itv_world_us_abn_afghanistan",
       "type": "tv",
-      "name": "435. Adesso TV (ברזיל)",
+      "name": "476. ABN Afghanistan (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מברזיל (Adesso TV)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ברזיל"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_br_amazon_sat",
+      "id": "itv_world_us_abn_africa",
       "type": "tv",
-      "name": "436. Amazon Sat (ברזיל)",
+      "name": "477. ABN Africa (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מברזיל (Amazon Sat)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ברזיל"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_br_araruna_tv",
+      "id": "itv_world_us_abn_bible_movies",
       "type": "tv",
-      "name": "437. Araruna TV (ברזיל)",
+      "name": "478. ABN Bible Movies (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מברזיל (Araruna TV)\n\n📡 מקור השידור: iptv-org BR Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ברזיל"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_ar_5tv",
+      "id": "itv_world_us_abn_china",
       "type": "tv",
-      "name": "438. 5tv (ארגנטינה)",
+      "name": "479. ABN China (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מארגנטינה (5tv)\n\n📡 מקור השידור: 617c5175c970b.streamlock.net\n⚠️ ממסר צד שלישי",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ארגנטינה"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_ar_24_7_canal_de_noticias",
+      "id": "itv_world_us_abn_freedom_of_speech",
       "type": "tv",
-      "name": "439. 24/7 Canal de Noticias (ארגנטינה)",
+      "name": "480. ABN Freedom of Speech (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מארגנטינה (24/7 Canal de Noticias)\n\n📡 מקור השידור: panel.host-live.com\n⚠️ ממסר צד שלישי",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ארגנטינה"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_ar_abtv_bariloche",
+      "id": "itv_world_us_abn_i_am",
       "type": "tv",
-      "name": "440. ABTV Bariloche (ארגנטינה)",
+      "name": "481. ABN I AM (ארה״ב)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מארגנטינה (ABTV Bariloche)\n\n📡 מקור השידור: iptv-org AR Verified Live",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: mediaserver.abnvideos.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ארגנטינה"
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
       ]
     },
     {
-      "id": "itv_world_ar_aire_de_santa_fe",
+      "id": "itv_world_gb_afghanistan_international",
       "type": "tv",
-      "name": "441. Aire de Santa Fe (ארגנטינה)",
+      "name": "482. Afghanistan International (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מארגנטינה (Aire de Santa Fe)\n\n📡 מקור השידור: iptv-org AR Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: hls.afintl.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "ארגנטינה"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_in_7s_music",
+      "id": "itv_world_gb_ahlulbayt_tv",
       "type": "tv",
-      "name": "442. 7S Music (הודו)",
+      "name": "483. Ahlulbayt TV (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מהודו (7S Music)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: cd198.anystream.uk\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "הודו"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_in_7x_music",
+      "id": "itv_world_gb_atn_bangla_uk",
       "type": "tv",
-      "name": "443. 7X Music (הודו)",
+      "name": "484. ATN Bangla UK (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מהודו (7X Music)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: app.ncare.live\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "הודו"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_in_9_plus_news",
+      "id": "itv_world_gb_bbc_news_europe",
       "type": "tv",
-      "name": "444. 9 Plus News (הודו)",
+      "name": "485. BBC News Europe (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מהודו (9 Plus News)\n\n📡 מקור השידור: iptv-org IN Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: Cinerama.uz – ספק IPTV באוזבקיסטן\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "הודו"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_nl_1almere_tv",
+      "id": "itv_world_gb_bbc_news_south_asia",
       "type": "tv",
-      "name": "445. 1Almere TV (הולנד)",
+      "name": "486. BBC News South Asia (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מהולנד (1Almere TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: mumbai-edge.smartplaytv.in\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "הולנד"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_nl_1twente_tv",
+      "id": "itv_world_gb_bbc_news_uk_hd",
       "type": "tv",
-      "name": "446. 1Twente TV (הולנד)",
+      "name": "487. BBC News UK HD (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מהולנד (1Twente TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "הולנד"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_nl_360tunebox",
+      "id": "itv_world_gb_bbc_one",
       "type": "tv",
-      "name": "447. 360TuneBox (הולנד)",
+      "name": "488. BBC One (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מהולנד (360TuneBox)\n\n📡 מקור השידור: Antik Telecom (סלובקיה), נתיבי test\n⚠️ ממסר צד שלישי",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "הולנד"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_nl_altena_tv",
+      "id": "itv_world_gb_bbc_two_hd",
       "type": "tv",
-      "name": "448. Altena TV (הולנד)",
+      "name": "489. BBC Two HD (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מהולנד (Altena TV)\n\n📡 מקור השידור: iptv-org NL Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "הולנד"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_tr_4u_tv",
+      "id": "itv_world_gb_bloomberg_tv_emea_live_event",
       "type": "tv",
-      "name": "449. 4U TV (טורקיה)",
+      "name": "490. Bloomberg TV EMEA Live Event (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מטורקיה (4U TV)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: bloomberg.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "טורקיה"
+        "ערוצי עולם פופולריים",
+        "בריטניה"
       ]
     },
     {
-      "id": "itv_world_tr_a_haber",
+      "id": "itv_world_ca_az_star_tv",
       "type": "tv",
-      "name": "450. A Haber (טורקיה)",
+      "name": "491. Az Star TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מטורקיה (A Haber)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: live.livestreamtv.ca\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "טורקיה"
+        "ערוצי עולם פופולריים",
+        "קנדה"
       ]
     },
     {
-      "id": "itv_world_tr_afroturk_tv",
+      "id": "itv_world_ca_azan_tv",
       "type": "tv",
-      "name": "451. Afroturk TV (טורקיה)",
+      "name": "492. Azan TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מטורקיה (Afroturk TV)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: dbcanada.sonarbanglatv.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "טורקיה"
+        "ערוצי עולם פופולריים",
+        "קנדה"
       ]
     },
     {
-      "id": "itv_world_tr_aksu_tv",
+      "id": "itv_world_ca_c_malayalam_tv",
       "type": "tv",
-      "name": "452. Aksu TV (טורקיה)",
+      "name": "493. C Malayalam TV (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מטורקיה (Aksu TV)\n\n📡 מקור השידור: iptv-org TR Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: 2-fss-2.streamhoster.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "טורקיה"
+        "ערוצי עולם פופולריים",
+        "קנדה"
       ]
     },
     {
-      "id": "itv_world_ae_ajman_tv",
+      "id": "itv_world_ca_canal_savoir",
       "type": "tv",
-      "name": "453. Ajman TV (אמירויות)",
+      "name": "494. Canal Savoir (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאמירויות (Ajman TV)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: hls.savoir.media\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "אמירויות"
+        "ערוצי עולם פופולריים",
+        "קנדה"
       ]
     },
     {
-      "id": "itv_world_ae_al_arabiya",
+      "id": "itv_world_ca_cbc_news_network",
       "type": "tv",
-      "name": "454. Al Arabiya (אמירויות)",
+      "name": "495. CBC News Network (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאמירויות (Al Arabiya)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: aka-live1050.delivery.roku.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "אמירויות"
+        "ערוצי עולם פופולריים",
+        "קנדה"
       ]
     },
     {
-      "id": "itv_world_ae_al_arabiya_business",
+      "id": "itv_world_ca_citynews_calgary",
       "type": "tv",
-      "name": "455. Al Arabiya Business (אמירויות)",
+      "name": "496. CityNews Calgary (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאמירויות (Al Arabiya Business)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "אמירויות"
+        "ערוצי עולם פופולריים",
+        "קנדה"
       ]
     },
     {
-      "id": "itv_world_ae_al_arabiya_programs",
+      "id": "itv_world_ca_citynews_edmonton",
       "type": "tv",
-      "name": "456. Al Arabiya Programs (אמירויות)",
+      "name": "497. CityNews Edmonton (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מאמירויות (Al Arabiya Programs)\n\n📡 מקור השידור: iptv-org AE Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
-        "אמירויות"
+        "ערוצי עולם פופולריים",
+        "קנדה"
       ]
     },
     {
-      "id": "itv_world_fr_6ter",
+      "id": "itv_world_ca_citynews_toronto",
       "type": "tv",
-      "name": "457. 6ter (צרפת)",
+      "name": "498. CityNews Toronto (קנדה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מצרפת (6ter)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_citynews_vancouver",
+      "type": "tv",
+      "name": "499. CityNews Vancouver (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: citynewsregional.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_au_10_bold_adelaide",
+      "type": "tv",
+      "name": "500. 10 Bold Adelaide (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: dce3793146fef017.mediapackage.us-west-2.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_entertains",
+      "type": "tv",
+      "name": "501. ABC Entertains (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_kids",
+      "type": "tv",
+      "name": "502. ABC Kids (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_news",
+      "type": "tv",
+      "name": "503. ABC News (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: abc-news-dmd-streams-1.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_act",
+      "type": "tv",
+      "name": "504. ABC TV ACT (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_nsw",
+      "type": "tv",
+      "name": "505. ABC TV NSW (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_qld",
+      "type": "tv",
+      "name": "506. ABC TV QLD (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_sa",
+      "type": "tv",
+      "name": "507. ABC TV SA (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_vic",
+      "type": "tv",
+      "name": "508. ABC TV VIC (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_fr_action",
+      "type": "tv",
+      "name": "509. Action (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
         "צרפת"
       ]
     },
     {
-      "id": "itv_world_fr_ab1",
+      "id": "itv_world_fr_adn_tv",
       "type": "tv",
-      "name": "458. AB1 (צרפת)",
+      "name": "510. ADN TV+ (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מצרפת (AB1)\n\n📡 מקור השידור: iptv-org FR Verified Live",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: d3b73b34o7cvkq.cloudfront.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
         "צרפת"
       ]
     },
     {
-      "id": "itv_world_de_3sat",
+      "id": "itv_world_fr_africa_24",
       "type": "tv",
-      "name": "459. 3sat (גרמניה)",
+      "name": "511. Africa 24 (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מגרמניה (3sat)\n\n📡 מקור השידור: iptv-org DE Verified Live",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: africa24.vedge.infomaniak.com\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_africa_24_english",
+      "type": "tv",
+      "name": "512. Africa 24 English (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: edge20.vedge.infomaniak.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_africa_24_sport",
+      "type": "tv",
+      "name": "513. Africa 24 Sport (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: africa24.vedge.infomaniak.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_africanews_english",
+      "type": "tv",
+      "name": "514. Africanews English (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: cdn-euronews.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_africanews_french",
+      "type": "tv",
+      "name": "515. Africanews French (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: cdn-euronews.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_animaux",
+      "type": "tv",
+      "name": "516. Animaux (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_arte",
+      "type": "tv",
+      "name": "517. arte (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_automoto_la_chaine",
+      "type": "tv",
+      "name": "518. Automoto la chaine (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_bfm2",
+      "type": "tv",
+      "name": "519. BFM2 (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: d1ib1gsg71oarf.cloudfront.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_bfm_business",
+      "type": "tv",
+      "name": "520. BFM Business (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: live-cdn-stream-euw1.bfmb.bct.nextradiotv.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_bfm_lyon",
+      "type": "tv",
+      "name": "521. BFM Lyon (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_bfm_tv",
+      "type": "tv",
+      "name": "522. BFM TV (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: n-5-2.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_brionnais_tv",
+      "type": "tv",
+      "name": "523. Brionnais TV (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: stream2.mandarine.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_de_adventure_earth",
+      "type": "tv",
+      "name": "524. Adventure Earth (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
         "גרמניה"
       ]
     },
     {
-      "id": "itv_world_jp_gaki_no_tsukai",
+      "id": "itv_world_de_alex_berlin",
       "type": "tv",
-      "name": "460. Gaki no Tsukai (יפן)",
+      "name": "525. Alex Berlin (גרמניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מיפן (Gaki no Tsukai)\n\n📡 מקור השידור: iptv-org JP Verified Live",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: alex-stream.rosebud-media.de\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_allg_u_tv",
+      "type": "tv",
+      "name": "526. Allgäu TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: stream01.welocal.stream\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_ard_alpha",
+      "type": "tv",
+      "name": "527. ARD-alpha (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: mcdn.br.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_augsburg_tv",
+      "type": "tv",
+      "name": "528. Augsburg TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: stream02.welocal.stream\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_autentic_history",
+      "type": "tv",
+      "name": "529. Autentic History (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: 9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_autentic_travel",
+      "type": "tv",
+      "name": "530. Autentic Travel (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_bibel_tv",
+      "type": "tv",
+      "name": "531. Bibel TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: bibint01.iptv-playoutcenter.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_bibel_tv_impuls",
+      "type": "tv",
+      "name": "532. Bibel TV Impuls (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: bibeltv02.iptv-playoutcenter.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_es_burrianateve",
+      "type": "tv",
+      "name": "533. BurrianaTeVe (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: stream.burrianateve.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_7_televalencia",
+      "type": "tv",
+      "name": "534. 7 TeleValencia (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: play.cdn.enetres.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_7tv",
+      "type": "tv",
+      "name": "535. 7TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: especial7tv.gestec-video.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_8_la_marina_tv",
+      "type": "tv",
+      "name": "536. 8 La Marina TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streaming005.gestec-video.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_24_horas",
+      "type": "tv",
+      "name": "537. 24 Horas (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: n-5-2.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_28_kanala",
+      "type": "tv",
+      "name": "538. 28 kanala (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streaming.28kanala.eus\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_a_punt",
+      "type": "tv",
+      "name": "539. A Punt (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: fastly.live.brightcove.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_activa_tv",
+      "type": "tv",
+      "name": "540. Activa TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streamtv.mediasector.es\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_arab_tv",
+      "type": "tv",
+      "name": "541. Arabí TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: streamtv2.elitecomunicacion.cloud\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_atlantico_television",
+      "type": "tv",
+      "name": "542. Atlantico Television (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: live.atlanticotelevision.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_bcn_gospel_tv_hd",
+      "type": "tv",
+      "name": "543. BCN Gospel TV HD (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: live1.ovalcast.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_bon_dia_tv",
+      "type": "tv",
+      "name": "544. Bon Dia TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: directes-tv-int.3catdirectes.cat\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_it_a2i_tv",
+      "type": "tv",
+      "name": "545. A2i TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: stream.sen-gt.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_aci_sport_tv",
+      "type": "tv",
+      "name": "546. ACI Sport TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: webstream.multistream.it\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_alto_adige_tv",
+      "type": "tv",
+      "name": "547. Alto Adige TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 5f204aff97bee.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_antenna_2_tv",
+      "type": "tv",
+      "name": "548. Antenna 2 TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 58f12ffd2447a.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_antenna_sicilia",
+      "type": "tv",
+      "name": "549. Antenna Sicilia (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: antennasicilialive.cdn.netrw.it\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_aurora_arte",
+      "type": "tv",
+      "name": "550. Aurora Arte (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 59d7d6f47d7fc.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_azzurra_tv",
+      "type": "tv",
+      "name": "551. Azzurra TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: ed05.top-ix.org\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_bejoy_kids",
+      "type": "tv",
+      "name": "552. BeJoy.kids (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: stream.paroledivita.org\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_bike_channel_hd",
+      "type": "tv",
+      "name": "553. Bike Channel HD (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 018e1901ad234f04ae16388eda6778e5.msvdn.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_boing_hd",
+      "type": "tv",
+      "name": "554. Boing HD (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: boing.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_bom_channel",
+      "type": "tv",
+      "name": "555. Bom Channel (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 5f22d76e220e1.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_jp_nhk_general_tv_jojg_dtv",
+      "type": "tv",
+      "name": "556. NHK General TV JOJG-DTV (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
         "יפן"
       ]
     },
     {
-      "id": "itv_world_jp_jojg_dtv",
+      "id": "itv_world_jp_nhk_world_japan",
       "type": "tv",
-      "name": "461. JOJG-DTV (יפן)",
+      "name": "557. NHK World-Japan (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מיפן (JOJG-DTV)\n\n📡 מקור השידור: iptv-org JP Verified Live",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: cdn.pishow.tv\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
         "יפן"
       ]
     },
     {
-      "id": "itv_world_kr_abn_tv",
+      "id": "itv_world_jp_nhk_world_japan_hd",
       "type": "tv",
-      "name": "462. ABN TV (קוריאה)",
+      "name": "558. NHK World-Japan HD (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מקוריאה (ABN TV)\n\n📡 מקור השידור: iptv-org KR Verified Live",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: freem3u.xyz\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_jp_qvc",
+      "type": "tv",
+      "name": "559. QVC (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: d1flvb4iqlercm.cloudfront.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_jp_sakuranbo_tv",
+      "type": "tv",
+      "name": "560. Sakuranbo TV (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_jp_tv_u_yamagata",
+      "type": "tv",
+      "name": "561. TV-U Yamagata (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_jp_weathernews",
+      "type": "tv",
+      "name": "562. Weathernews (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: rch01e-alive-hls.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_jp_yts_yamagata_tv",
+      "type": "tv",
+      "name": "563. YTS Yamagata TV (יפן)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "יפן"
+      ]
+    },
+    {
+      "id": "itv_world_kr_arirang_tv_un",
+      "type": "tv",
+      "name": "564. Arirang TV UN (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: amdlive-ch02-ctnd-com.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
         "קוריאה"
       ]
     },
     {
-      "id": "itv_world_kr_arirang_radio",
+      "id": "itv_world_kr_btn_tv",
       "type": "tv",
-      "name": "463. Arirang Radio (קוריאה)",
+      "name": "565. BTN TV (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מקוריאה (Arirang Radio)\n\n📡 מקור השידור: iptv-org KR Verified Live",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: btn.nowcdn.co.kr\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
         "קוריאה"
       ]
     },
     {
-      "id": "itv_world_kr_arirang_tv",
+      "id": "itv_world_kr_cj_onstyle",
       "type": "tv",
-      "name": "464. Arirang TV (קוריאה)",
+      "name": "566. CJ OnStyle (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
-      "description": "שידור חי מקוריאה (Arirang TV)\n\n📡 מקור השידור: iptv-org KR Verified Live",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: live-ch1.cjonstyle.net\n⚠️ ממסר צד שלישי",
       "genres": [
-        "ערוצים בינלאומיים",
+        "ערוצי עולם פופולריים",
         "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_cj_onstyle_plus",
+      "type": "tv",
+      "name": "567. CJ OnStyle Plus (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: live-ch2.cjonstyle.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_ebs_1",
+      "type": "tv",
+      "name": "568. EBS+ 1 (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: ebsonair.ebs.co.kr\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_ebs_2",
+      "type": "tv",
+      "name": "569. EBS+ 2 (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: ebsonair.ebs.co.kr\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_fgtv",
+      "type": "tv",
+      "name": "570. FGTV (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: fgtvlive.fgtv.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_gongyoung_shopping",
+      "type": "tv",
+      "name": "571. Gongyoung Shopping (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: etv.publichs.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_gs_my_shop",
+      "type": "tv",
+      "name": "572. GS My Shop (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: gstv-myshop.gsshop.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_gs_shop",
+      "type": "tv",
+      "name": "573. GS Shop (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: gstv-gsshop.gsshop.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_gugaktv",
+      "type": "tv",
+      "name": "574. GugakTV 국악방송 (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: mgugaklive.nowcdn.co.kr\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_home_shopping",
+      "type": "tv",
+      "name": "575. Home & Shopping (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: s28.qtcdn.co.kr\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_hyundai_home_shopping",
+      "type": "tv",
+      "name": "576. Hyundai Home Shopping (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: livejj.hyundaihmall.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_hyundai_home_shopping_plus",
+      "type": "tv",
+      "name": "577. Hyundai Home Shopping Plus (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: dtvstreaming.hyundaihmall.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_kr_korea_tv",
+      "type": "tv",
+      "name": "578. Korea TV (קוריאה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: hlive.ktv.go.kr\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קוריאה"
+      ]
+    },
+    {
+      "id": "itv_world_us_access_4_pac",
+      "type": "tv",
+      "name": "589. Access 4 PAC (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: reflect-channel18vod-springfield-il-us.cablecast.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_access_19",
+      "type": "tv",
+      "name": "590. Access 19 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: reflect-montgomerycommunitymedia.cablecast.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_access_nashua",
+      "type": "tv",
+      "name": "591. Access Nashua (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_accessvision_channel_16",
+      "type": "tv",
+      "name": "592. AccessVision Channel 16 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_accessvision_channel_17",
+      "type": "tv",
+      "name": "593. AccessVision Channel 17 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_ace_tv",
+      "type": "tv",
+      "name": "594. Ace TV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: c.streamhoster.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_actv",
+      "type": "tv",
+      "name": "595. ACTV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: castus-vod-dev.s3.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_afrolandtv",
+      "type": "tv",
+      "name": "596. AfroLandTV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: alt-al.otteravision.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_aftv",
+      "type": "tv",
+      "name": "597. AFTV (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: livestream.telvue.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_us_akaku_53",
+      "type": "tv",
+      "name": "598. Akaku 53 (ארה״ב)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מארה״ב\n\n📡 מקור השידור: castus-vod-dev.s3.amazonaws.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ארה״ב"
+      ]
+    },
+    {
+      "id": "itv_world_gb_afrobeats",
+      "type": "tv",
+      "name": "599. Afrobeats (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: stream.ecable.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_bbc_first_romania",
+      "type": "tv",
+      "name": "600. BBC First Romania (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: rundle.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_brit_asia_tv",
+      "type": "tv",
+      "name": "601. Brit Asia TV (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: hls.autopo.st\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_gb_canaf54_tv",
+      "type": "tv",
+      "name": "602. Canaf54 TV (בריטניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: 5caf24a595d94.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "בריטניה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_amazing_discoveries_tv",
+      "type": "tv",
+      "name": "603. Amazing Discoveries TV (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: uni01rtmp.tulix.tv\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_deshebideshe_tv",
+      "type": "tv",
+      "name": "604. DesheBideshe TV (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: dbcanada.sonarbanglatv.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_doyel_tv",
+      "type": "tv",
+      "name": "605. Doyel TV (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: 3d46w.doyeltv.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_ca_erfan_halgheh_tv",
+      "type": "tv",
+      "name": "606. Erfan Halgheh TV (קנדה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מקנדה\n\n📡 מקור השידור: hls.erfanhalgheh.live\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "קנדה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_plus",
+      "type": "tv",
+      "name": "607. ABC TV Plus (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_tas",
+      "type": "tv",
+      "name": "608. ABC TV TAS (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_abc_tv_wa",
+      "type": "tv",
+      "name": "609. ABC TV WA (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: c.mjh.nz\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_bloomberg_tv_australia",
+      "type": "tv",
+      "name": "610. Bloomberg TV Australia (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: bloomberg.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_c31_melbourne",
+      "type": "tv",
+      "name": "611. C31 Melbourne (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: d1k6kax80wecy5.cloudfront.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_au_channel_44",
+      "type": "tv",
+      "name": "612. Channel 44 (אוסטרליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאוסטרליה\n\n📡 מקור השידור: d1k6kax80wecy5.cloudfront.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "אוסטרליה"
+      ]
+    },
+    {
+      "id": "itv_world_fr_c_star",
+      "type": "tv",
+      "name": "613. C Star (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_caillou",
+      "type": "tv",
+      "name": "614. Caillou (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: do7nccdsswstc.cloudfront.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_cannes_l_rins_tv",
+      "type": "tv",
+      "name": "615. Cannes Lérins TV (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: vdo2.pro-fhi.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_chasse_peche",
+      "type": "tv",
+      "name": "616. Chasse & Peche (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_cnews",
+      "type": "tv",
+      "name": "617. CNews (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: raw.githubusercontent.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_cnews_prime",
+      "type": "tv",
+      "name": "618. CNEWS PRIME (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: raw.githubusercontent.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_comedy_central",
+      "type": "tv",
+      "name": "620. Comedy Central (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_comedy_central_hd",
+      "type": "tv",
+      "name": "622. Comedy Central HD (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_fr_crime_district",
+      "type": "tv",
+      "name": "624. Crime District (צרפת)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "צרפת"
+      ]
+    },
+    {
+      "id": "itv_world_de_bibel_tv_musik",
+      "type": "tv",
+      "name": "626. Bibel TV Musik (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: bibeltv03.iptv-playoutcenter.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_blk_regional_tv",
+      "type": "tv",
+      "name": "628. BLK Regional TV (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: 58bd5b7a98e04.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_de_br_fernsehen_nord",
+      "type": "tv",
+      "name": "630. BR Fernsehen Nord (גרמניה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מגרמניה\n\n📡 מקור השידור: mcdn.br.de\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "גרמניה"
+      ]
+    },
+    {
+      "id": "itv_world_es_almeria_24h_tv",
+      "type": "tv",
+      "name": "631. Almeria 24h TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: broadcast1.radioponiente.org\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_afortunadas_tv",
+      "type": "tv",
+      "name": "632. Afortunadas TV (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: cloudvideo.servers10.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_ahora_tv_tenerife",
+      "type": "tv",
+      "name": "633. Ahora TV Tenerife (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: tv.mediacp.eu\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_canal_4_tenerife",
+      "type": "tv",
+      "name": "634. Canal 4 Tenerife (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: videoserver.tmcreativos.com\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_canal_24_horas_canarias",
+      "type": "tv",
+      "name": "635. Canal 24 Horas Canarias (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: rtvelivestream.rtve.es\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_es_canal_24_horas_catalunya",
+      "type": "tv",
+      "name": "636. Canal 24 Horas Catalunya (ספרד)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מספרד\n\n📡 מקור השידור: rtvelivestream.rtve.es\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "ספרד"
+      ]
+    },
+    {
+      "id": "itv_world_it_cafetv24",
+      "type": "tv",
+      "name": "637. CafeTV24 (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: srvx1.selftv.video\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_calabria_tv",
+      "type": "tv",
+      "name": "638. Calabria TV (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 64b16f23efbee.streamlock.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_camera_dei_deputati",
+      "type": "tv",
+      "name": "639. Camera dei Deputati (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: video-ar.radioradicale.it\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_canale_5_hd",
+      "type": "tv",
+      "name": "640. Canale 5 HD (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_casa_italia_53",
+      "type": "tv",
+      "name": "641. Casa Italia 53 (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: ovp-live.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
       ]
     }
   ]

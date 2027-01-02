@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_radio_menta",
+    "type": "tv",
+    "name": "687. רדיו מנטה",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/radio_menta.svg",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/radio_menta.svg",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/radio_menta.svg",
+    "description": "רדיו מנטה — להיטים ישראליים, ים-תיכוני ומסיבות.\n\n📡 מקור השידור: radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+    "genres": [
+      "רדיו ישראלי",
+      "ישראל"
+    ],
+    "releaseInfo": "רדיו",
+    "country": "ישראל"
+  }
+}

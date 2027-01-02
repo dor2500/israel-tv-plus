@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "רדיו קול השפלה 103.6FM\n📡 StreamGates – ה-CDN של התחנה\n✅ שידור רשמי ישיר",
+      "url": "https://radio.streamgates.net/stream/1036kh",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}

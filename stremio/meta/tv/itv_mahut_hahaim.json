@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_mahut_hahaim",
+    "type": "tv",
+    "name": "677. רדיו מהות החיים",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mahut_hahaim.svg",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/mahut_hahaim.svg",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/mahut_hahaim.svg",
+    "description": "תחנת הרדיו של מהות החיים — מוזיקה רגועה, תרבות, רוח ואיכות חיים.\n\n📡 מקור השידור: radio-browser.info (תחנה מאומתת)\n✅ שידור רשמי ישיר",
+    "genres": [
+      "רדיו ישראלי",
+      "ישראל"
+    ],
+    "releaseInfo": "רדיו",
+    "country": "ישראל"
+  }
+}

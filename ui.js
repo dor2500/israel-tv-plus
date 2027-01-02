@@ -221,6 +221,11 @@ window.ITV_UI = (function (I) {
   '<div class="multiview hidden" id="multiview">' +
     '<header class="mv-bar">' +
       '<div class="mv-title"><span class="ico">' + I('multiview') + '</span><b>פיצול מסך</b></div>' +
+      '<div class="mv-presets">' +
+        '<button class="mv-pbtn" data-mvpreset="news" type="button">📰 חדשות 11–14</button>' +
+        '<button class="mv-pbtn" data-mvpreset="sports" type="button">⚽ ספורט חי</button>' +
+        '<button class="mv-pbtn" data-mvpreset="kids" type="button">🧸 ילדים</button>' +
+      '</div>' +
       '<div class="mv-layouts">' +
         '<button class="mv-lbtn" data-mv="2">2 מסכים</button>' +
         '<button class="mv-lbtn" data-mv="3">3 מסכים</button>' +

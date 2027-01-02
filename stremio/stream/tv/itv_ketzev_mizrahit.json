@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "ישראל TV+\n[FHD ראשי]",
+      "title": "רדיו קצב מזרחית\n📡 liveradio.co.il\n✅ שידור רשמי ישיר",
+      "url": "https://liveradio.co.il:9040/stream",
+      "behaviorHints": {
+        "bingeGroup": "itv-live"
+      }
+    }
+  ]
+}
