@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_yam_tichoni_plus_il",
+    "type": "tv",
+    "name": "768. הערוץ הים תיכוני+ HD",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png",
+    "description": "הערוץ הים תיכוני+ – סרטים וסדרות מהים התיכון בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+    "genres": [
+      "סרטים וסדרות",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "itv_hot_reality_il",
+    "type": "tv",
+    "name": "755. HOT ריאל HD (HOT Real)",
+    "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_real.png",
+    "posterShape": "landscape",
+    "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_real.png",
+    "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_real.png",
+    "description": "ערוץ הדוקו-ריאליטי וסיפורי החיים של HOT.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+    "genres": [
+      "לייף סטייל ובידור",
+      "ישראל"
+    ],
+    "releaseInfo": "LIVE",
+    "country": "ישראל"
+  }
+}

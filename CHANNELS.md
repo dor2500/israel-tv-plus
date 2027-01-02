@@ -1,6 +1,6 @@
 # 📺 כל הערוצים – ישראל TV+
 
-נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **734** פריטים: **580** ערוצי טלוויזיה, **151** תחנות רדיו ו-**3** שירותי מנויים, מ-**21** מדינות. 695 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
+נוצר אוטומטית מ-`channels.json` (`tools/make_channel_list.py`). **763** פריטים: **609** ערוצי טלוויזיה, **151** תחנות רדיו ו-**3** שירותי מנויים, מ-**21** מדינות. 695 מהם מתנגנים גם באתר; כל השאר באפליקציות (Android, טלוויזיה, Windows, Mac, Linux) וב-Stremio.
 
 **▶ צפייה:** https://dor2500.github.io/israel-tv-plus/ · **🎬 Stremio:** https://dor2500.github.io/israel-tv-plus/stremio/ · **📋 מקור כל שידור:** [SOURCES.md](SOURCES.md)
 
@@ -13,18 +13,18 @@
 - ⚽ [ספורט (Sports)](#ספורט-sports) – 31
 - 📰 [חדשות מהעולם (News)](#חדשות-מהעולם-news) – 21
 - 📈 [כלכלה ועסקים (Business)](#כלכלה-ועסקים-business) – 4
-- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 49
-- 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 5
+- 🎬 [סרטים וסדרות (Movies & Series)](#סרטים-וסדרות-movies--series) – 71
+- 😂 [קומדיה (Comedy)](#קומדיה-comedy) – 7
 - 🍳 [ערוצי אוכל (Food Channels)](#ערוצי-אוכל-food-channels) – 15
 - 🎈 [ילדים מהעולם (Kids World)](#ילדים-מהעולם-kids-world) – 25
-- 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 18
+- 🌍 [טבע ודוקו (Documentary & Nature)](#טבע-ודוקו-documentary--nature) – 20
 - ✈️ [טיולים והרפתקאות (Travel)](#טיולים-והרפתקאות-travel) – 1
 - 🎵 [מוזיקה (Music TV)](#מוזיקה-music-tv) – 16
-- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 13
+- 🍿 [לייף סטייל ובידור](#לייף-סטייל-ובידור) – 16
 - 📺 [ילדים ונוער (מהעולם)](#ילדים-ונוער-מהעולם) – 10
 - 📺 [ערוצים בינלאומיים (World TV)](#ערוצים-בינלאומיים-world-tv) – 39
-- 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
 - 📺 [סרטים (Movies)](#סרטים-movies) – 1
+- 📺 [סדרות לצפייה ישירה (VOD)](#סדרות-לצפייה-ישירה-vod) – 8
 - 📺 [ערוצי עולם פופולריים (World TV)](#ערוצי-עולם-פופולריים-world-tv) – 159
 
 ## ערוצי ישראל - שידור חי
@@ -453,7 +453,7 @@
 
 ## סרטים וסדרות (Movies & Series)
 
-🎬 49 ערוצים
+🎬 71 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -506,10 +506,32 @@
 | 742 | <img src="assets/logos/hot_israeli_cinema.png" width="56" alt=""> | **HOT קולנוע ישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 747 | <img src="assets/logos/mediterranean_movies_1.png" width="56" alt=""> | **ערוץ הסרטים הים תיכוני 1 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 748 | <img src="assets/logos/mediterranean_movies_2.png" width="56" alt=""> | **ערוץ הסרטים הים תיכוני 2 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 749 | <img src="assets/logos/hot_3_fhd.png" width="56" alt=""> | **HOT 3 ערוץ הדגל FHD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 750 | <img src="assets/logos/hot_hbo_hd.png" width="56" alt=""> | **HOT HBO FHD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 751 | <img src="assets/logos/hot_zone.png" width="56" alt=""> | **HOT ZONE אקשן ומתח HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 754 | <img src="assets/logos/hot_drama.png" width="56" alt=""> | **HOT דרמה HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 756 | <img src="assets/logos/hot_cinema_1.png" width="56" alt=""> | **HOT סינמה 1 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 757 | <img src="assets/logos/hot_cinema_4.png" width="56" alt=""> | **HOT סינמה 4 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 758 | <img src="assets/logos/hot_romantic_cinema.png" width="56" alt=""> | **HOT קולנוע רומנטי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 759 | <img src="assets/logos/yes_tv_action.png" width="56" alt=""> | **yes TV אקשן HD (yes TV Action)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 761 | <img src="assets/logos/yes_movies_action.png" width="56" alt=""> | **yes קולנוע אקשן FHD (yes Movies Action)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 762 | <img src="assets/logos/yes_movies_comedy.png" width="56" alt=""> | **yes קולנוע קומדיה FHD (yes Movies Comedy)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 763 | <img src="assets/logos/yes_movies_drama.png" width="56" alt=""> | **yes קולנוע דרמה FHD (yes Movies Drama)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 767 | <img src="assets/logos/viva_premium_il.png" width="56" alt=""> | **ערוץ ויוה פרימיום HD (Viva Premium)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 768 | <img src="assets/logos/mediterranean_movies_1.png" width="56" alt=""> | **הערוץ הים תיכוני+ HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 769 | <img src="assets/logos/turkish_dramas_2.png" width="56" alt=""> | **ערוץ הדרמות הטורקיות 2 FHD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 770 | <img src="assets/logos/turkish_dramas_3.png" width="56" alt=""> | **ערוץ הדרמות הטורקיות 3 FHD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 771 | <img src="assets/logos/hot_action.png" width="56" alt=""> | **ערוץ האקשן העולמי 1 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 772 | <img src="assets/logos/hot_action.png" width="56" alt=""> | **ערוץ האקשן העולמי 2 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 773 | <img src="assets/logos/viva_israel.png" width="56" alt=""> | **ערוץ הדרמות הספרדיות 1 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 774 | <img src="assets/logos/viva_israel.png" width="56" alt=""> | **ערוץ הדרמות הספרדיות 2 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 775 | <img src="assets/logos/indian_series_1.png" width="56" alt=""> | **ערוץ הדרמות ההודיות 1 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 776 | <img src="assets/logos/indian_series_2.png" width="56" alt=""> | **ערוץ הדרמות ההודיות 2 HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 777 | <img src="assets/logos/bollywood_hd.png" width="56" alt=""> | **ערוץ בוליווד סרטים הודיים HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## קומדיה (Comedy)
 
-😂 5 ערוצים
+😂 7 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -518,6 +540,8 @@
 | 404 | <img src="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" width="56" alt=""> | **איי קארלי 24/7 (iCarly)** | 🇺🇸 ארה״ב | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 | 743 | <img src="assets/logos/classic_comedy_il.png" width="56" alt=""> | **ערוץ הקומדיות הקלאסיות HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 744 | <img src="assets/logos/humor_channel_il.png" width="56" alt=""> | **ערוץ ההומור הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 752 | <img src="assets/logos/hot_comedy.png" width="56" alt=""> | **HOT קומדי HD (HOT Comedy)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 760 | <img src="assets/logos/yes_tv_comedy.png" width="56" alt=""> | **yes TV קומדיה HD (yes TV Comedy)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## ערוצי אוכל (Food Channels)
 
@@ -575,7 +599,7 @@
 
 ## טבע ודוקו (Documentary & Nature)
 
-🌍 18 ערוצים
+🌍 20 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -597,6 +621,8 @@
 | 360 | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" width="56" alt=""> | **טיולים בעולם (INTRAVEL)** |  |  | HD | 🌐 אתר + 📲 אפליקציות |
 | 740 | <img src="assets/logos/history_il.png" width="56" alt=""> | **ערוץ ההיסטוריה HD (History Israel)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 741 | <img src="assets/logos/hot_8.png" width="56" alt=""> | **HOT 8 דוקו HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 764 | <img src="assets/logos/nat_geo_il.png" width="56" alt=""> | **נשיונל ג'יאוגרפיק ישראל HD (Nat Geo)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 765 | <img src="assets/logos/discovery_il.png" width="56" alt=""> | **דיסקברי ישראל HD (Discovery)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## טיולים והרפתקאות (Travel)
 
@@ -631,7 +657,7 @@
 
 ## לייף סטייל ובידור
 
-🍿 13 ערוצים
+🍿 16 ערוצים
 
 | # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
 |---|---|---|---|---|---|---|
@@ -648,6 +674,9 @@
 | 739 | <img src="assets/logos/health_channel_il.png" width="56" alt=""> | **ערוץ הבריאות HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 745 | <img src="assets/logos/game_show_channel_il.png" width="56" alt=""> | **ערוץ השעשועונים HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 | 746 | <img src="assets/logos/love_channel_il.png" width="56" alt=""> | **ערוץ האהבה הישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 753 | <img src="assets/logos/hot_bidur.png" width="56" alt=""> | **HOT בידור ישראלי HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 755 | <img src="assets/logos/hot_real.png" width="56" alt=""> | **HOT ריאל HD (HOT Real)** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
+| 766 | <img src="assets/logos/e_entertainment_il.png" width="56" alt=""> | **ערוץ הבידור E! ישראל HD** | 🇮🇱 ישראל | עברית | HD | 📲 אפליקציות בלבד |
 
 ## ילדים ונוער (מהעולם)
 
@@ -712,6 +741,14 @@
 | 463 |  | **Arirang Radio (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 | 464 |  | **Arirang TV (קוריאה)** | 🇰🇷 קוריאה | קוריאנית | HD | 🌐 אתר + 📲 אפליקציות |
 
+## סרטים (Movies)
+
+📺 1 ערוצים
+
+| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
+|---|---|---|---|---|---|---|
+| 421 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
+
 ## סדרות לצפייה ישירה (VOD)
 
 📺 8 ערוצים
@@ -726,14 +763,6 @@
 | 320 | <img src="assets/logos/vod_zehu_ze.jpg" width="56" alt=""> | **זהו זה! FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 321 | <img src="assets/logos/vod_rehearsals.jpg" width="56" alt=""> | **חזרות FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
 | 322 | <img src="assets/logos/vod_valley_of_tears.jpg" width="56" alt=""> | **שעת נעילה FHD (VOD)** | ישראל | עברית | VOD | 🌐 אתר + 📲 אפליקציות |
-
-## סרטים (Movies)
-
-📺 1 ערוצים
-
-| # | | ערוץ | מדינה | שפה | איכות | איפה מתנגן |
-|---|---|---|---|---|---|---|
-| 421 |  | **Pluto Action Movies HD – סרטי אקשן** | 🇺🇸 עולמי | אנגלית | HD | 🌐 אתר + 📲 אפליקציות |
 
 ## ערוצי עולם פופולריים (World TV)
 

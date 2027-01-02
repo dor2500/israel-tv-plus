@@ -383,6 +383,270 @@
         "סרטים וסדרות",
         "ישראל"
       ]
+    },
+    {
+      "id": "itv_hot_3_fhd",
+      "type": "tv",
+      "name": "749. HOT 3 ערוץ הדגל FHD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_3_fhd.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הבידור והסדרות המרכזי של HOT – הפקות מקור ורכש מובחר.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hot_hbo_hd",
+      "type": "tv",
+      "name": "750. HOT HBO FHD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_hbo_hd.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הסדרות היוקרתי של HBO ו-HOT עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hot_zone_hd",
+      "type": "tv",
+      "name": "751. HOT ZONE אקשן ומתח HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_zone.png",
+      "posterShape": "landscape",
+      "description": "ערוץ האקשן, המתח והמשטרה של HOT עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hot_drama_hd",
+      "type": "tv",
+      "name": "754. HOT דרמה HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_drama.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדרמות והסדרות האיכותיות של HOT.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hot_cinema_1_hd",
+      "type": "tv",
+      "name": "756. HOT סינמה 1 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_1.png",
+      "posterShape": "landscape",
+      "description": "ערוץ שוברי הקופות והבכורות של HOT סינמה.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hot_cinema_4_hd",
+      "type": "tv",
+      "name": "757. HOT סינמה 4 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_4.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הקומדיה והרומנטיקה של HOT סינמה.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hot_romantic_cinema",
+      "type": "tv",
+      "name": "758. HOT קולנוע רומנטי HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_romantic_cinema.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הסרטים הרומנטיים של HOT בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_yes_tv_action_hd",
+      "type": "tv",
+      "name": "759. yes TV אקשן HD (yes TV Action)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_tv_action.png",
+      "posterShape": "landscape",
+      "description": "ערוץ סדרות האקשן והמתח של yes עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_yes_movies_action_il",
+      "type": "tv",
+      "name": "761. yes קולנוע אקשן FHD (yes Movies Action)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_action.png",
+      "posterShape": "landscape",
+      "description": "ערוץ סרטי האקשן והפעולה של yes.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_yes_movies_comedy_il",
+      "type": "tv",
+      "name": "762. yes קולנוע קומדיה FHD (yes Movies Comedy)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_comedy.png",
+      "posterShape": "landscape",
+      "description": "ערוץ סרטי הקומדיה של yes.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_yes_movies_drama_il",
+      "type": "tv",
+      "name": "763. yes קולנוע דרמה FHD (yes Movies Drama)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_drama.png",
+      "posterShape": "landscape",
+      "description": "ערוץ סרטי הדרמה והאיכות של yes.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_viva_premium_il",
+      "type": "tv",
+      "name": "767. ערוץ ויוה פרימיום HD (Viva Premium)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/viva_premium_il.png",
+      "posterShape": "landscape",
+      "description": "ערוץ ויוה פרימיום – טלנובלות וסדרות דרמה חדשות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_yam_tichoni_plus_il",
+      "type": "tv",
+      "name": "768. הערוץ הים תיכוני+ HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png",
+      "posterShape": "landscape",
+      "description": "הערוץ הים תיכוני+ – סרטים וסדרות מהים התיכון בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_turkish_dramas_2",
+      "type": "tv",
+      "name": "769. ערוץ הדרמות הטורקיות 2 FHD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/turkish_dramas_2.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדרמות הטורקיות 2 – סדרות טורקיות פופולריות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_turkish_dramas_3",
+      "type": "tv",
+      "name": "770. ערוץ הדרמות הטורקיות 3 FHD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/turkish_dramas_3.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדרמות הטורקיות 3 – מרתון דרמות טורקיות בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_global_action_1",
+      "type": "tv",
+      "name": "771. ערוץ האקשן העולמי 1 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_action.png",
+      "posterShape": "landscape",
+      "description": "ערוץ האקשן העולמי 1 – סדרות וסרטי פעולה מתורגמים לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_global_action_2",
+      "type": "tv",
+      "name": "772. ערוץ האקשן העולמי 2 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_action.png",
+      "posterShape": "landscape",
+      "description": "ערוץ האקשן העולמי 2 – דרמות מתח ופעולה בינלאומיות בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_spanish_dramas_1",
+      "type": "tv",
+      "name": "773. ערוץ הדרמות הספרדיות 1 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/viva_israel.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדרמות הספרדיות 1 – טלנובלות וסדרות מספרדית בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_spanish_dramas_2",
+      "type": "tv",
+      "name": "774. ערוץ הדרמות הספרדיות 2 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/viva_israel.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדרמות הספרדיות 2 – דרמות תקופתיות ורומנטיות מתורגמות.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_indian_series_1",
+      "type": "tv",
+      "name": "775. ערוץ הדרמות ההודיות 1 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/indian_series_1.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדרמות ההודיות 1 – סדרות דרמה הודיות עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_indian_series_2",
+      "type": "tv",
+      "name": "776. ערוץ הדרמות ההודיות 2 HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/indian_series_2.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדרמות ההודיות 2 – סדרות משפחה ודרמה מהודו בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_bollywood_hd_il",
+      "type": "tv",
+      "name": "777. ערוץ בוליווד סרטים הודיים HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_hd.png",
+      "posterShape": "landscape",
+      "description": "ערוץ בוליווד – סרטי קולנוע הודיים עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "סרטים וסדרות",
+        "ישראל"
+      ]
     }
   ]
 }

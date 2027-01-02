@@ -1160,3 +1160,61 @@ http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32164/index.m3u8
 http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32162/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ הסרטים הים תיכוני 2 HD" tvg-chno="748" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_2.png" group-title="סרטים וסדרות",ערוץ הסרטים הים תיכוני 2 HD
 http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32163/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT 3 ערוץ הדגל FHD" tvg-chno="749" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_3_fhd.png" group-title="סרטים וסדרות",HOT 3 ערוץ הדגל FHD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12214/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT HBO FHD" tvg-chno="750" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_hbo_hd.png" group-title="סרטים וסדרות",HOT HBO FHD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12215/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT ZONE אקשן ומתח HD" tvg-chno="751" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_zone.png" group-title="סרטים וסדרות",HOT ZONE אקשן ומתח HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12216/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT קומדי HD (HOT Comedy)" tvg-chno="752" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_comedy.png" group-title="קומדיה",HOT קומדי HD (HOT Comedy)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12217/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT בידור ישראלי HD" tvg-chno="753" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_bidur.png" group-title="לייף סטייל ובידור",HOT בידור ישראלי HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32141/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT דרמה HD" tvg-chno="754" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_drama.png" group-title="סרטים וסדרות",HOT דרמה HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32140/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT ריאל HD (HOT Real)" tvg-chno="755" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_real.png" group-title="לייף סטייל ובידור",HOT ריאל HD (HOT Real)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12274/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT סינמה 1 HD" tvg-chno="756" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_1.png" group-title="סרטים וסדרות",HOT סינמה 1 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12245/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT סינמה 4 HD" tvg-chno="757" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_cinema_4.png" group-title="סרטים וסדרות",HOT סינמה 4 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32137/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT קולנוע רומנטי HD" tvg-chno="758" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_romantic_cinema.png" group-title="סרטים וסדרות",HOT קולנוע רומנטי HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32144/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="yes TV אקשן HD (yes TV Action)" tvg-chno="759" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/yes_tv_action.png" group-title="סרטים וסדרות",yes TV אקשן HD (yes TV Action)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2346/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="yes TV קומדיה HD (yes TV Comedy)" tvg-chno="760" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/yes_tv_comedy.png" group-title="קומדיה",yes TV קומדיה HD (yes TV Comedy)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2345/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="yes קולנוע אקשן FHD (yes Movies Action)" tvg-chno="761" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_action.png" group-title="סרטים וסדרות",yes קולנוע אקשן FHD (yes Movies Action)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12270/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="yes קולנוע קומדיה FHD (yes Movies Comedy)" tvg-chno="762" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_comedy.png" group-title="סרטים וסדרות",yes קולנוע קומדיה FHD (yes Movies Comedy)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12271/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="yes קולנוע דרמה FHD (yes Movies Drama)" tvg-chno="763" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/yes_movies_drama.png" group-title="סרטים וסדרות",yes קולנוע דרמה FHD (yes Movies Drama)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12272/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="נשיונל ג'יאוגרפיק ישראל HD (Nat Geo)" tvg-chno="764" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/nat_geo_il.png" group-title="טבע ודוקו",נשיונל ג'יאוגרפיק ישראל HD (Nat Geo)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2336/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="דיסקברי ישראל HD (Discovery)" tvg-chno="765" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/discovery_il.png" group-title="טבע ודוקו",דיסקברי ישראל HD (Discovery)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12241/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הבידור E! ישראל HD" tvg-chno="766" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/e_entertainment_il.png" group-title="לייף סטייל ובידור",ערוץ הבידור E! ישראל HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12243/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ ויוה פרימיום HD (Viva Premium)" tvg-chno="767" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/viva_premium_il.png" group-title="סרטים וסדרות",ערוץ ויוה פרימיום HD (Viva Premium)
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12226/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="הערוץ הים תיכוני+ HD" tvg-chno="768" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/mediterranean_movies_1.png" group-title="סרטים וסדרות",הערוץ הים תיכוני+ HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12224/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות הטורקיות 2 FHD" tvg-chno="769" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/turkish_dramas_2.png" group-title="סרטים וסדרות",ערוץ הדרמות הטורקיות 2 FHD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12262/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות הטורקיות 3 FHD" tvg-chno="770" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/turkish_dramas_3.png" group-title="סרטים וסדרות",ערוץ הדרמות הטורקיות 3 FHD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12264/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ האקשן העולמי 1 HD" tvg-chno="771" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_action.png" group-title="סרטים וסדרות",ערוץ האקשן העולמי 1 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32130/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ האקשן העולמי 2 HD" tvg-chno="772" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_action.png" group-title="סרטים וסדרות",ערוץ האקשן העולמי 2 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32131/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות הספרדיות 1 HD" tvg-chno="773" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/viva_israel.png" group-title="סרטים וסדרות",ערוץ הדרמות הספרדיות 1 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32132/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות הספרדיות 2 HD" tvg-chno="774" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/viva_israel.png" group-title="סרטים וסדרות",ערוץ הדרמות הספרדיות 2 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32133/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות ההודיות 1 HD" tvg-chno="775" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/indian_series_1.png" group-title="סרטים וסדרות",ערוץ הדרמות ההודיות 1 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32134/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הדרמות ההודיות 2 HD" tvg-chno="776" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/indian_series_2.png" group-title="סרטים וסדרות",ערוץ הדרמות ההודיות 2 HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32135/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ בוליווד סרטים הודיים HD" tvg-chno="777" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bollywood_hd.png" group-title="סרטים וסדרות",ערוץ בוליווד סרטים הודיים HD
+http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12267/index.m3u8

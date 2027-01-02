@@ -35,6 +35,30 @@
         "טבע ודוקו",
         "ישראל"
       ]
+    },
+    {
+      "id": "itv_nat_geo_il",
+      "type": "tv",
+      "name": "764. נשיונל ג'יאוגרפיק ישראל HD (Nat Geo)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/nat_geo_il.png",
+      "posterShape": "landscape",
+      "description": "נשיונל ג'יאוגרפיק ישראל – טבע, מדע, חלל וגאוגרפיה עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "טבע ודוקו",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_discovery_il",
+      "type": "tv",
+      "name": "765. דיסקברי ישראל HD (Discovery)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/discovery_il.png",
+      "posterShape": "landscape",
+      "description": "ערוץ Discovery ישראל – מדע, הנדסה, רכב וטבע בעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "טבע ודוקו",
+        "ישראל"
+      ]
     }
   ]
 }

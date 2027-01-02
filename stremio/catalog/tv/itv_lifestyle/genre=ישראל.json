@@ -47,6 +47,42 @@
         "לייף סטייל ובידור",
         "ישראל"
       ]
+    },
+    {
+      "id": "itv_hot_bidur_il",
+      "type": "tv",
+      "name": "753. HOT בידור ישראלי HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_bidur.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הבידור, הריאליטי והתוכניות הישראליות של HOT.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "לייף סטייל ובידור",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_hot_reality_il",
+      "type": "tv",
+      "name": "755. HOT ריאל HD (HOT Real)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/hot_real.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הדוקו-ריאליטי וסיפורי החיים של HOT.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "לייף סטייל ובידור",
+        "ישראל"
+      ]
+    },
+    {
+      "id": "itv_e_entertainment_il",
+      "type": "tv",
+      "name": "766. ערוץ הבידור E! ישראל HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/e_entertainment_il.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הבידור E! ישראל – חדשות סלבס, ריאליטי ופופ עם תרגום לעברית.\n\n📡 מקור השידור: פרטנר TV וסלקום – שרתי שידור ישראליים\n✅ שידור רשמי ישיר",
+      "genres": [
+        "לייף סטייל ובידור",
+        "ישראל"
+      ]
     }
   ]
 }

@@ -1432,7 +1432,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "country": "IL",
   "countryHe": "ישראל",
   "number": 56,
-  "backups": [],
+  "backups": [
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8"
+  ],
   "src": {
    "by": "FreeTV – השידור הרשמי (AWS CloudFront)",
    "kind": "official",
@@ -1440,7 +1442,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "fallbackUrls": [],
+  "fallbackUrls": [
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8"
+  ],
   "iptv": "Sport5Plus.il",
   "backupUrls": [],
   "webOk": true,
@@ -1591,9 +1595,13 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "fallbackUrls": [],
+  "fallbackUrls": [
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8"
+  ],
   "iptv": "Sport5Stars.il",
-  "backups": [],
+  "backups": [
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8"
+  ],
   "hamalSlug": "yes-5-stars"
  },
  {
@@ -1618,10 +1626,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "web": "✅"
   },
   "fallbackUrls": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_max_hevc/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_max_hevc/live.livx/playlist.m3u8",
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8"
   ],
   "backups": [
-   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_max_hevc/live.livx/playlist.m3u8"
+   "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_max_hevc/live.livx/playlist.m3u8",
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8"
   ],
   "hamalSlug": "sport-5-max"
  },
@@ -2071,12 +2081,14 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "fallbackUrls": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8",
-   "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2370/index.m3u8"
+   "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2370/index.m3u8",
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8"
   ],
   "iptv": "BabyTV.il",
   "backups": [
    "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8",
-   "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2370/index.m3u8"
+   "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2370/index.m3u8",
+   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/baby/live.livx/playlist.m3u8"
   ]
  },
  {
@@ -3361,8 +3373,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   },
   "number": 138,
   "countryHe": "ישראל",
-  "fallbackUrls": [],
-  "backups": []
+  "fallbackUrls": [
+   "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8"
+  ],
+  "backups": [
+   "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8"
+  ]
  },
  {
   "id": "sky_news_uk",
@@ -7903,7 +7919,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
     "url": "https://stream.panet.com/edge/halaTV/playlist.m3u8"
    }
   ],
-  "backups": [],
+  "backups": [
+   "https://gstream4.panet.co.il/edge/halaTV/chunks.m3u8"
+  ],
   "src": {
    "by": "פאנט – הלא TV (רשמי)",
    "kind": "official",
@@ -7911,7 +7929,9 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
   },
-  "fallbackUrls": []
+  "fallbackUrls": [
+   "https://gstream4.panet.co.il/edge/halaTV/chunks.m3u8"
+  ]
  },
  {
   "id": "vod_checkout",
@@ -18504,6 +18524,673 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32163/index.m3u8",
   "logo": "assets/logos/mediterranean_movies_2.png",
   "desc": "ערוץ הסרטים הים תיכוני 2 – סרטים ודרמות ים-תיכוניות עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_3_fhd",
+  "number": 749,
+  "name": "HOT 3 ערוץ הדגל FHD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12214/index.m3u8",
+  "logo": "assets/logos/hot_3_fhd.png",
+  "desc": "ערוץ הבידור והסדרות המרכזי של HOT – הפקות מקור ורכש מובחר.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_hbo_hd",
+  "number": 750,
+  "name": "HOT HBO FHD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12215/index.m3u8",
+  "logo": "assets/logos/hot_hbo_hd.png",
+  "desc": "ערוץ הסדרות היוקרתי של HBO ו-HOT עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_zone_hd",
+  "number": 751,
+  "name": "HOT ZONE אקשן ומתח HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12216/index.m3u8",
+  "logo": "assets/logos/hot_zone.png",
+  "desc": "ערוץ האקשן, המתח והמשטרה של HOT עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_comedy_hd",
+  "number": 752,
+  "name": "HOT קומדי HD (HOT Comedy)",
+  "category": "קומדיה (Comedy)",
+  "categoryEn": "comedy",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12217/index.m3u8",
+  "logo": "assets/logos/hot_comedy.png",
+  "desc": "ערוץ הקומדיות והסיטקומים של HOT עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_bidur_il",
+  "number": 753,
+  "name": "HOT בידור ישראלי HD",
+  "category": "לייף סטייל ובידור",
+  "categoryEn": "entertainment",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32141/index.m3u8",
+  "logo": "assets/logos/hot_bidur.png",
+  "desc": "ערוץ הבידור, הריאליטי והתוכניות הישראליות של HOT.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_drama_hd",
+  "number": 754,
+  "name": "HOT דרמה HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32140/index.m3u8",
+  "logo": "assets/logos/hot_drama.png",
+  "desc": "ערוץ הדרמות והסדרות האיכותיות של HOT.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_reality_il",
+  "number": 755,
+  "name": "HOT ריאל HD (HOT Real)",
+  "category": "לייף סטייל ובידור",
+  "categoryEn": "entertainment",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12274/index.m3u8",
+  "logo": "assets/logos/hot_real.png",
+  "desc": "ערוץ הדוקו-ריאליטי וסיפורי החיים של HOT.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_cinema_1_hd",
+  "number": 756,
+  "name": "HOT סינמה 1 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12245/index.m3u8",
+  "logo": "assets/logos/hot_cinema_1.png",
+  "desc": "ערוץ שוברי הקופות והבכורות של HOT סינמה.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_cinema_4_hd",
+  "number": 757,
+  "name": "HOT סינמה 4 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32137/index.m3u8",
+  "logo": "assets/logos/hot_cinema_4.png",
+  "desc": "ערוץ הקומדיה והרומנטיקה של HOT סינמה.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "hot_romantic_cinema",
+  "number": 758,
+  "name": "HOT קולנוע רומנטי HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32144/index.m3u8",
+  "logo": "assets/logos/hot_romantic_cinema.png",
+  "desc": "ערוץ הסרטים הרומנטיים של HOT בעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "yes_tv_action_hd",
+  "number": 759,
+  "name": "yes TV אקשן HD (yes TV Action)",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2346/index.m3u8",
+  "logo": "assets/logos/yes_tv_action.png",
+  "desc": "ערוץ סדרות האקשן והמתח של yes עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "yes_tv_comedy_hd",
+  "number": 760,
+  "name": "yes TV קומדיה HD (yes TV Comedy)",
+  "category": "קומדיה (Comedy)",
+  "categoryEn": "comedy",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2345/index.m3u8",
+  "logo": "assets/logos/yes_tv_comedy.png",
+  "desc": "ערוץ הסדרות הקומיות והסיטקומים של yes.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "yes_movies_action_il",
+  "number": 761,
+  "name": "yes קולנוע אקשן FHD (yes Movies Action)",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12270/index.m3u8",
+  "logo": "assets/logos/yes_movies_action.png",
+  "desc": "ערוץ סרטי האקשן והפעולה של yes.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "yes_movies_comedy_il",
+  "number": 762,
+  "name": "yes קולנוע קומדיה FHD (yes Movies Comedy)",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12271/index.m3u8",
+  "logo": "assets/logos/yes_movies_comedy.png",
+  "desc": "ערוץ סרטי הקומדיה של yes.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "yes_movies_drama_il",
+  "number": 763,
+  "name": "yes קולנוע דרמה FHD (yes Movies Drama)",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12272/index.m3u8",
+  "logo": "assets/logos/yes_movies_drama.png",
+  "desc": "ערוץ סרטי הדרמה והאיכות של yes.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "nat_geo_il",
+  "number": 764,
+  "name": "נשיונל ג'יאוגרפיק ישראל HD (Nat Geo)",
+  "category": "טבע ודוקו (Documentary & Nature)",
+  "categoryEn": "doc",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/2336/index.m3u8",
+  "logo": "assets/logos/nat_geo_il.png",
+  "desc": "נשיונל ג'יאוגרפיק ישראל – טבע, מדע, חלל וגאוגרפיה עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "discovery_il",
+  "number": 765,
+  "name": "דיסקברי ישראל HD (Discovery)",
+  "category": "טבע ודוקו (Documentary & Nature)",
+  "categoryEn": "doc",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12241/index.m3u8",
+  "logo": "assets/logos/discovery_il.png",
+  "desc": "ערוץ Discovery ישראל – מדע, הנדסה, רכב וטבע בעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "e_entertainment_il",
+  "number": 766,
+  "name": "ערוץ הבידור E! ישראל HD",
+  "category": "לייף סטייל ובידור",
+  "categoryEn": "entertainment",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12243/index.m3u8",
+  "logo": "assets/logos/e_entertainment_il.png",
+  "desc": "ערוץ הבידור E! ישראל – חדשות סלבס, ריאליטי ופופ עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "viva_premium_il",
+  "number": 767,
+  "name": "ערוץ ויוה פרימיום HD (Viva Premium)",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12226/index.m3u8",
+  "logo": "assets/logos/viva_premium_il.png",
+  "desc": "ערוץ ויוה פרימיום – טלנובלות וסדרות דרמה חדשות עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "yam_tichoni_plus_il",
+  "number": 768,
+  "name": "הערוץ הים תיכוני+ HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12224/index.m3u8",
+  "logo": "assets/logos/mediterranean_movies_1.png",
+  "desc": "הערוץ הים תיכוני+ – סרטים וסדרות מהים התיכון בעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "turkish_dramas_2",
+  "number": 769,
+  "name": "ערוץ הדרמות הטורקיות 2 FHD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12262/index.m3u8",
+  "logo": "assets/logos/turkish_dramas_2.png",
+  "desc": "ערוץ הדרמות הטורקיות 2 – סדרות טורקיות פופולריות עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "turkish_dramas_3",
+  "number": 770,
+  "name": "ערוץ הדרמות הטורקיות 3 FHD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12264/index.m3u8",
+  "logo": "assets/logos/turkish_dramas_3.png",
+  "desc": "ערוץ הדרמות הטורקיות 3 – מרתון דרמות טורקיות בעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "global_action_1",
+  "number": 771,
+  "name": "ערוץ האקשן העולמי 1 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32130/index.m3u8",
+  "logo": "assets/logos/hot_action.png",
+  "desc": "ערוץ האקשן העולמי 1 – סדרות וסרטי פעולה מתורגמים לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "global_action_2",
+  "number": 772,
+  "name": "ערוץ האקשן העולמי 2 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32131/index.m3u8",
+  "logo": "assets/logos/hot_action.png",
+  "desc": "ערוץ האקשן העולמי 2 – דרמות מתח ופעולה בינלאומיות בעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "spanish_dramas_1",
+  "number": 773,
+  "name": "ערוץ הדרמות הספרדיות 1 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32132/index.m3u8",
+  "logo": "assets/logos/viva_israel.png",
+  "desc": "ערוץ הדרמות הספרדיות 1 – טלנובלות וסדרות מספרדית בעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "spanish_dramas_2",
+  "number": 774,
+  "name": "ערוץ הדרמות הספרדיות 2 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32133/index.m3u8",
+  "logo": "assets/logos/viva_israel.png",
+  "desc": "ערוץ הדרמות הספרדיות 2 – דרמות תקופתיות ורומנטיות מתורגמות.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "indian_series_1",
+  "number": 775,
+  "name": "ערוץ הדרמות ההודיות 1 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32134/index.m3u8",
+  "logo": "assets/logos/indian_series_1.png",
+  "desc": "ערוץ הדרמות ההודיות 1 – סדרות דרמה הודיות עם תרגום לעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "indian_series_2",
+  "number": 776,
+  "name": "ערוץ הדרמות ההודיות 2 HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/32135/index.m3u8",
+  "logo": "assets/logos/indian_series_2.png",
+  "desc": "ערוץ הדרמות ההודיות 2 – סדרות משפחה ודרמה מהודו בעברית.",
+  "src": {
+   "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
+   "kind": "official",
+   "host": "b84203c4.ottrast.com",
+   "found": "רשימה ידנית (גרסה קודמת)",
+   "web": "❌ רק באפליקציה (HTTP)"
+  }
+ },
+ {
+  "id": "bollywood_hd_il",
+  "number": 777,
+  "name": "ערוץ בוליווד סרטים הודיים HD",
+  "category": "סרטים וסדרות (Movies & Series)",
+  "categoryEn": "movies",
+  "kind": "tv",
+  "country": "IL",
+  "countryHe": "ישראל",
+  "lang": "he",
+  "quality": "HD",
+  "badge": "HD",
+  "url": "http://b84203c4.ottrast.com/iptv/QAP2YS2594ZQS3/12267/index.m3u8",
+  "logo": "assets/logos/bollywood_hd.png",
+  "desc": "ערוץ בוליווד – סרטי קולנוע הודיים עם תרגום לעברית.",
   "src": {
    "by": "פרטנר TV וסלקום – שרתי שידור ישראליים",
    "kind": "official",
