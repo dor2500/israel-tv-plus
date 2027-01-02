@@ -3,7 +3,7 @@
     {
       "id": "itv_world_it_a2i_tv",
       "type": "tv",
-      "name": "567. A2i TV (איטליה)",
+      "name": "518. A2i TV (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: stream.sen-gt.com\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_it_aci_sport_tv",
       "type": "tv",
-      "name": "568. ACI Sport TV (איטליה)",
+      "name": "519. ACI Sport TV (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: webstream.multistream.it\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_it_alto_adige_tv",
       "type": "tv",
-      "name": "569. Alto Adige TV (איטליה)",
+      "name": "520. Alto Adige TV (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 5f204aff97bee.streamlock.net\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_it_antenna_2_tv",
       "type": "tv",
-      "name": "570. Antenna 2 TV (איטליה)",
+      "name": "521. Antenna 2 TV (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 58f12ffd2447a.streamlock.net\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_it_antenna_sicilia",
       "type": "tv",
-      "name": "571. Antenna Sicilia (איטליה)",
+      "name": "522. Antenna Sicilia (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: antennasicilialive.cdn.netrw.it\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_it_aurora_arte",
       "type": "tv",
-      "name": "572. Aurora Arte (איטליה)",
+      "name": "523. Aurora Arte (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 59d7d6f47d7fc.streamlock.net\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_it_azzurra_tv",
       "type": "tv",
-      "name": "573. Azzurra TV (איטליה)",
+      "name": "524. Azzurra TV (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: ed05.top-ix.org\n⚠️ ממסר צד שלישי",
@@ -85,21 +85,9 @@
       ]
     },
     {
-      "id": "itv_world_it_bejoy_kids",
-      "type": "tv",
-      "name": "574. BeJoy.kids (איטליה)",
-      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
-      "posterShape": "landscape",
-      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: stream.paroledivita.org\n⚠️ ממסר צד שלישי",
-      "genres": [
-        "ערוצי עולם פופולריים",
-        "איטליה"
-      ]
-    },
-    {
       "id": "itv_world_it_bike_channel_hd",
       "type": "tv",
-      "name": "575. Bike Channel HD (איטליה)",
+      "name": "525. Bike Channel HD (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 018e1901ad234f04ae16388eda6778e5.msvdn.net\n⚠️ ממסר צד שלישי",
@@ -111,7 +99,7 @@
     {
       "id": "itv_world_it_boing_hd",
       "type": "tv",
-      "name": "576. Boing HD (איטליה)",
+      "name": "526. Boing HD (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: boing.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -123,7 +111,7 @@
     {
       "id": "itv_world_it_bom_channel",
       "type": "tv",
-      "name": "577. Bom Channel (איטליה)",
+      "name": "527. Bom Channel (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 5f22d76e220e1.streamlock.net\n⚠️ ממסר צד שלישי",
@@ -135,7 +123,7 @@
     {
       "id": "itv_world_it_cafetv24",
       "type": "tv",
-      "name": "659. CafeTV24 (איטליה)",
+      "name": "603. CafeTV24 (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: srvx1.selftv.video\n⚠️ ממסר צד שלישי",
@@ -147,7 +135,7 @@
     {
       "id": "itv_world_it_calabria_tv",
       "type": "tv",
-      "name": "660. Calabria TV (איטליה)",
+      "name": "604. Calabria TV (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: 64b16f23efbee.streamlock.net\n⚠️ ממסר צד שלישי",
@@ -159,7 +147,7 @@
     {
       "id": "itv_world_it_camera_dei_deputati",
       "type": "tv",
-      "name": "661. Camera dei Deputati (איטליה)",
+      "name": "605. Camera dei Deputati (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: video-ar.radioradicale.it\n⚠️ ממסר צד שלישי",
@@ -171,7 +159,7 @@
     {
       "id": "itv_world_it_canale_5_hd",
       "type": "tv",
-      "name": "662. Canale 5 HD (איטליה)",
+      "name": "606. Canale 5 HD (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -183,10 +171,22 @@
     {
       "id": "itv_world_it_casa_italia_53",
       "type": "tv",
-      "name": "663. Casa Italia 53 (איטליה)",
+      "name": "607. Casa Italia 53 (איטליה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: ovp-live.akamaized.net\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ערוצי עולם פופולריים",
+        "איטליה"
+      ]
+    },
+    {
+      "id": "itv_world_it_bejoy_kids",
+      "type": "tv",
+      "name": "791. BeJoy.kids (איטליה)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
+      "posterShape": "landscape",
+      "description": "שידור חי מאומת מאיטליה\n\n📡 מקור השידור: stream.paroledivita.org\n⚠️ ממסר צד שלישי",
       "genres": [
         "ערוצי עולם פופולריים",
         "איטליה"

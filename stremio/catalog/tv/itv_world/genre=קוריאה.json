@@ -3,7 +3,7 @@
     {
       "id": "itv_world_kr_arirang_tv_un",
       "type": "tv",
-      "name": "586. Arirang TV UN (קוריאה)",
+      "name": "536. Arirang TV UN (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: amdlive-ch02-ctnd-com.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_kr_btn_tv",
       "type": "tv",
-      "name": "587. BTN TV (קוריאה)",
+      "name": "537. BTN TV (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: btn.nowcdn.co.kr\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_kr_cj_onstyle",
       "type": "tv",
-      "name": "588. CJ OnStyle (קוריאה)",
+      "name": "538. CJ OnStyle (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: live-ch1.cjonstyle.net\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_kr_cj_onstyle_plus",
       "type": "tv",
-      "name": "589. CJ OnStyle Plus (קוריאה)",
+      "name": "539. CJ OnStyle Plus (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: live-ch2.cjonstyle.net\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_kr_ebs_1",
       "type": "tv",
-      "name": "590. EBS+ 1 (קוריאה)",
+      "name": "540. EBS+ 1 (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: ebsonair.ebs.co.kr\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_kr_ebs_2",
       "type": "tv",
-      "name": "591. EBS+ 2 (קוריאה)",
+      "name": "541. EBS+ 2 (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: ebsonair.ebs.co.kr\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_kr_fgtv",
       "type": "tv",
-      "name": "592. FGTV (קוריאה)",
+      "name": "542. FGTV (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: fgtvlive.fgtv.com\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_world_kr_gongyoung_shopping",
       "type": "tv",
-      "name": "593. Gongyoung Shopping (קוריאה)",
+      "name": "543. Gongyoung Shopping (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: etv.publichs.com\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_world_kr_gs_my_shop",
       "type": "tv",
-      "name": "594. GS My Shop (קוריאה)",
+      "name": "544. GS My Shop (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: gstv-myshop.gsshop.com\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_world_kr_gs_shop",
       "type": "tv",
-      "name": "595. GS Shop (קוריאה)",
+      "name": "545. GS Shop (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: gstv-gsshop.gsshop.com\n⚠️ ממסר צד שלישי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_world_kr_gugaktv",
       "type": "tv",
-      "name": "596. GugakTV 국악방송 (קוריאה)",
+      "name": "546. GugakTV 국악방송 (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: mgugaklive.nowcdn.co.kr\n⚠️ ממסר צד שלישי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_world_kr_home_shopping",
       "type": "tv",
-      "name": "597. Home & Shopping (קוריאה)",
+      "name": "547. Home & Shopping (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: s28.qtcdn.co.kr\n⚠️ ממסר צד שלישי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_world_kr_hyundai_home_shopping",
       "type": "tv",
-      "name": "598. Hyundai Home Shopping (קוריאה)",
+      "name": "548. Hyundai Home Shopping (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: livejj.hyundaihmall.com\n⚠️ ממסר צד שלישי",
@@ -159,7 +159,7 @@
     {
       "id": "itv_world_kr_hyundai_home_shopping_plus",
       "type": "tv",
-      "name": "599. Hyundai Home Shopping Plus (קוריאה)",
+      "name": "549. Hyundai Home Shopping Plus (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: dtvstreaming.hyundaihmall.com\n⚠️ ממסר צד שלישי",
@@ -171,7 +171,7 @@
     {
       "id": "itv_world_kr_korea_tv",
       "type": "tv",
-      "name": "600. Korea TV (קוריאה)",
+      "name": "550. Korea TV (קוריאה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מקוריאה\n\n📡 מקור השידור: hlive.ktv.go.kr\n⚠️ ממסר צד שלישי",

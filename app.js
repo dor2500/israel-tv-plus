@@ -402,9 +402,9 @@
   function catIcon(name) { for (var i = 0; i < CAT_ICONS.length; i++) if (CAT_ICONS[i][0].test(name)) return CAT_ICONS[i][1]; return '📺'; }
   var CAT_ORDER = ['ערוצי ישראל - שידור חי', 'ילדים ונוער (בעברית)', 'רדיו ישראלי (Israeli Radio)', 'מנויים ואפליקציות (TV Apps)',
     'ספורט (Sports)', 'חדשות מהעולם (News)', 'כלכלה ועסקים (Business)', 'סרטים וסדרות (Movies & Series)', 'קומדיה (Comedy)',
-    'ערוצי אוכל (Food Channels)', 'ילדים מהעולם (Kids World)', 'מוזיקה (Music TV)', 'טבע ודוקו (Documentary & Nature)',
+    'ערוצי אוכל (Food Channels)', 'מוזיקה (Music TV)', 'טבע ודוקו (Documentary & Nature)',
     'טיולים והרפתקאות (Travel)', 'מדע ולמידה (Science)', 'לייף סטייל ובידור', 'מסורת וקהילה', 'דת ומסורת', 'דת ואמונה (Religion)',
-    'ערוצים בינלאומיים (World)'];
+    'ערוצים בינלאומיים (World)', 'ילדים מהעולם (Kids World)', 'ילדים ונוער (מהעולם)'];
 
   var KIND_LABEL = { official: '✅ שידור רשמי', fast: '✅ ערוץ FAST חינמי (רשמי, עם פרסומות)', restream: '⚠️ ממסר של צד שלישי (לא השרת של הערוץ)' };
   function hostOf(url) { var m = /^[a-z]+:\/\/([^/:?#]+)/i.exec(url || ''); return m ? m[1] : ''; }
@@ -7458,19 +7458,23 @@
       var low = (S.latency === 'low' || S.latency === 'realtime' || TVUI || (isSport && !isOttrast)) && !delayed;
       var isStable = (S.latency === 'stable' && (!isSport || isOttrast));
       var is4K = S.quality === 'upscale4k';
-      var isVod = !!(ch.isVod || ch.categoryEn === 'vod');
+      var isVodUrl = /\/vod\/|Manifest\.ism/i.test(url);
+      var isVod = !!(ch.isVod || ch.categoryEn === 'vod' || isVodUrl);
       // catch-up plays far behind the live edge on purpose: nothing may pull it back there
       var inCatchup = !!(state.catchup && state.catchup.ch === ch);
+      state.chVodPos = state.chVodPos || {};
+      var savedChPos = (!ch.isVod && isVodUrl && state.chVodPos[ch.id] > 3) ? state.chVodPos[ch.id] : undefined;
+      state.bufStallRetries = 0;
       var hls = new Hls({
         enableWorker: true,
         lowLatencyMode: isSport && (S.latency === 'low' || S.latency === 'realtime') && !isVod && !isOttrast && !isProxySport && !inCatchup,
-        startPosition: (isSport && !isOttrast) ? -1 : undefined,
+        startPosition: savedChPos != null ? savedChPos : ((isSport && !isOttrast) ? -1 : undefined),
         startFragPrefetch: true,
         backBufferLength: fastMode() ? 8 : (isSport ? (isOttrast || isProxySport ? 15 : 4) : (isVod ? 30 : 20)),
         liveSyncDurationCount: (isSport && !isOttrast && !isProxySport) ? 2 : 4,
-        liveMaxLatencyDurationCount: inCatchup ? Infinity : ((isSport && !isOttrast && !isProxySport) ? 5 : 10),
+        liveMaxLatencyDurationCount: (inCatchup || isVod) ? Infinity : ((isSport && !isOttrast && !isProxySport) ? 5 : 10),
         liveDurationInfinity: !isVod,
-        maxLiveSyncPlaybackRate: inCatchup ? 1 : 1.05,
+        maxLiveSyncPlaybackRate: (inCatchup || isVod) ? 1 : 1.05,
         maxBufferLength: isSport ? (isOttrast || isProxySport ? 25 : 15) : (isVod ? 60 : (is4K ? 35 : 30)),
         maxMaxBufferLength: isSport ? (isOttrast || isProxySport ? 45 : 25) : (isVod ? 120 : (is4K ? 60 : 60)),
         maxBufferSize: (isSport && !isOttrast) ? 10 * 1000 * 1000 : (isVod ? 60 * 1000 * 1000 : 50 * 1000 * 1000),
@@ -7530,10 +7534,17 @@
                 toast('⏩ ממשיך מהנקודה שעצרת (' + Math.floor(saved / 60) + ' דקות)');
               }
             } catch (e) { }
+          } else if (savedChPos && savedChPos < (v.duration || 999999) - 8) {
+            try { v.currentTime = savedChPos; } catch (e) { }
           } else if (isSport && hls.liveSyncPosition != null) {
             try { v.currentTime = hls.liveSyncPosition; } catch (e) { }
           }
         });
+        v.ontimeupdate = (!ch.isVod && isVodUrl) ? function () {
+          if (state.playing === ch && v.duration > 30 && v.currentTime > 3 && v.currentTime < v.duration - 8) {
+            state.chVodPos[ch.id] = Math.floor(v.currentTime);
+          }
+        } : null;
         // Anti-stutter auto-recovery watchdog
         var stallCount = 0;
         v.onwaiting = function () {
@@ -7543,6 +7554,7 @@
           }
         };
         v.onplaying = function () {
+          state.bufStallRetries = 0;
           setTimeout(function () { stallCount = 0; }, 10000);
           // Video Dimension Watchdog: if audio plays but video decoder fails (videoWidth == 0), auto switch to backup stream
           if (!state.isRadio && !state.audioOnly && !ch.isRadio && !ch.isVod) {
@@ -7570,6 +7582,9 @@
                 playVodEpisode(series, nextEp);
               }, 1200);
             }
+          } else if (!ch.isVod && isVodUrl && state.playing === ch) {
+            state.chVodPos[ch.id] = 0;
+            try { v.currentTime = 0; v.play(); } catch (e) { }
           }
         };
         if (delayed) spinner(true, 'מכין דיבוב מסונכרן… התמונה מושהית ב-' + Dub.settings.delay + ' שניות');
@@ -7593,6 +7608,17 @@
             (data.response.code === 404 || data.response.code === 403 || data.response.code === 410) &&
             state.candidates && (state.candIdx || 0) + 1 < state.candidates.length) {
           onFatal(ch, 'השרת לא זמין (' + data.response.code + ')');
+          return;
+        }
+        if (data && !data.fatal && data.details === Hls.ErrorDetails.BUFFER_STALLED_ERROR && state.hls === hls && !v.paused && (state.bufStallRetries || 0) < 4) {
+          state.bufStallRetries = (state.bufStallRetries || 0) + 1;
+          try {
+            if (v.buffered && v.buffered.length) {
+              var bEnd = v.buffered.end(v.buffered.length - 1);
+              if (v.currentTime + 0.35 < bEnd) v.currentTime += 0.25;
+            }
+            hls.startLoad();
+          } catch (err) { }
           return;
         }
         if (!data.fatal) return;

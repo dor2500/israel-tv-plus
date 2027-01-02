@@ -3,7 +3,7 @@
     {
       "id": "itv_disney_channel_world",
       "type": "tv",
-      "name": "75. ערוץ דיסני HD (Disney Channel)",
+      "name": "731. ערוץ דיסני HD (Disney Channel)",
       "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney.png",
       "posterShape": "landscape",
       "description": "ערוץ דיסני – בלואי (Bluey), סדרות וסרטי דיסני 24/7\n\n📡 מקור השידור: sxcce.dpdns.org\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_super_simple_songs_hd",
       "type": "tv",
-      "name": "77. שירים לפעוטות HD (Super Simple Songs)",
+      "name": "733. שירים לפעוטות HD (Super Simple Songs)",
       "poster": "https://i.imgur.com/3k4F7O9.png",
       "posterShape": "landscape",
       "description": "שירי ילדים ואנימציה חינוכית באנגלית לפעוטות 24/7\n\n📡 מקור השידור: janson-supersimplesongs-1-us.roku.wurl.tv\n⚠️ ממסר צד שלישי",
@@ -25,9 +25,21 @@
       ]
     },
     {
+      "id": "itv_disney_jr_il",
+      "type": "tv",
+      "name": "734. דיסני ג'וניור HD (Disney Jr.)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney_junior.png",
+      "posterShape": "landscape",
+      "description": "ערוץ דיסני ג'וניור ישראל – שידור חי ישיר 24/7 ללא לופים\n\n📡 מקור השידור: 88.212.15.50\n⚠️ ממסר צד שלישי",
+      "genres": [
+        "ילדים מהעולם",
+        "ארצות הברית"
+      ]
+    },
+    {
       "id": "itv_nickelodeon_pluto_hd",
       "type": "tv",
-      "name": "93. Nickelodeon Pluto TV HD (ניקלודיאון עולמי)",
+      "name": "739. Nickelodeon Pluto TV HD (ניקלודיאון עולמי)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ ניקלודיאון Pluto TV – בובספוג, אוואטר, סדרות אנימציה ונוער 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -39,7 +51,7 @@
     {
       "id": "itv_nick_jr_pluto_hd",
       "type": "tv",
-      "name": "94. Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)",
+      "name": "740. Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ Nick Jr. Pluto TV – מפרץ ההרפתקאות, דורה, בייבי שארק ועוד לגיל הרך\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -51,7 +63,7 @@
     {
       "id": "itv_nicktoons_pluto_hd",
       "type": "tv",
-      "name": "95. NickToons Pluto TV HD (ניקטונס)",
+      "name": "741. NickToons Pluto TV HD (ניקטונס)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ NickToons Pluto TV – סדרות האנימציה האהובות של ניקלודיאון 24/7\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -63,7 +75,7 @@
     {
       "id": "itv_tom_and_jerry_boomerang",
       "type": "tv",
-      "name": "100. טום וג'רי – בומרנג HD (Tom & Jerry)",
+      "name": "742. טום וג'רי – בומרנג HD (Tom & Jerry)",
       "poster": "https://gia.tv/streams/pptv/208314.jpg?1750373428",
       "posterShape": "landscape",
       "description": "פרקי טום וג׳רי הקלאסיים ללא הפסקה 24/7\n\n📡 מקור השידור: 183.giatvcdn.com\n⚠️ ממסר צד שלישי",
@@ -75,7 +87,7 @@
     {
       "id": "itv_the_jungle_book_kids",
       "type": "tv",
-      "name": "101. ספר הג'ונגל HD (The Jungle Book)",
+      "name": "743. ספר הג'ונגל HD (The Jungle Book)",
       "poster": "https://pash.ink/storage/uploads/JungleBook_Logo.png",
       "posterShape": "landscape",
       "description": "הרפתקאות מוגלי בספר הג׳ונגל באנימציית תלת-ממד\n\n📡 מקור השידור: cc-4bhi5osabejc9.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -87,7 +99,7 @@
     {
       "id": "itv_ninja_kidz_tv",
       "type": "tv",
-      "name": "103. נינג'ה קידז TV HD (Ninja Kidz)",
+      "name": "745. נינג'ה קידז TV HD (Ninja Kidz)",
       "poster": "https://i.imgur.com/7EngqUi.png",
       "posterShape": "landscape",
       "description": "ערוץ נינג׳ה קידז לילדים ונוער – אקרובטיקה והרפתקאות\n\n📡 מקור השידור: playworksdigital-ninjakidztv-1-us.vizio.wurl.tv\n⚠️ ממסר צד שלישי",
@@ -99,7 +111,7 @@
     {
       "id": "itv_watch_it_kid_hd",
       "type": "tv",
-      "name": "104. ערוץ הילדים Watch It KID HD",
+      "name": "746. ערוץ הילדים Watch It KID HD",
       "poster": "https://i.imgur.com/YNx0j1b.png",
       "posterShape": "landscape",
       "description": "סדרות מצוירות לכל הגילאים 24/7\n\n📡 מקור השידור: stream-us-east-1.getpublica.com\n⚠️ ממסר צד שלישי",
@@ -111,7 +123,7 @@
     {
       "id": "itv_tg_junior_hd",
       "type": "tv",
-      "name": "105. TG ג'וניור לפעוטות HD (TG Junior)",
+      "name": "747. TG ג'וניור לפעוטות HD (TG Junior)",
       "poster": "https://i.imgur.com/aqane40.png",
       "posterShape": "landscape",
       "description": "סדרות ושירי ילדים לקטנטנים 24/7\n\n📡 מקור השידור: d3i6upqaqzosi1.cloudfront.net\n⚠️ ממסר צד שלישי",
@@ -123,7 +135,7 @@
     {
       "id": "itv_botflix_kids_hd",
       "type": "tv",
-      "name": "106. בוטפליקס ילדים HD (Botflix Kids)",
+      "name": "748. בוטפליקס ילדים HD (Botflix Kids)",
       "poster": "https://botflixkids.com/assets/img/bk-badge-160.webp",
       "posterShape": "landscape",
       "description": "תכנים חינוכיים, מתיחות ושירים לילדים 24/7\n\n📡 מקור השידור: hls.botflix.tv\n⚠️ ממסר צד שלישי",
@@ -135,7 +147,7 @@
     {
       "id": "itv_threeabn_kids_hd",
       "type": "tv",
-      "name": "121. 3ABN קידז HD (3ABN Kids)",
+      "name": "763. 3ABN קידז HD (3ABN Kids)",
       "poster": "https://i.imgur.com/z3npqO1.png",
       "posterShape": "landscape",
       "description": "תכניות חינוך וטבע לכל המשפחה והילדים 24/7\n\n📡 מקור השידור: 3abn.bozztv.com\n⚠️ ממסר צד שלישי",
@@ -145,9 +157,45 @@
       ]
     },
     {
+      "id": "itv_babyshark_tv",
+      "type": "tv",
+      "name": "768. Baby Shark TV (בייבי שארק לילדים)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/babyshark_tv_hd.png",
+      "posterShape": "landscape",
+      "description": "ערוץ שידורי בייבי שארק הרשמי 24/7 – שירים, ריקודים והרפתקאות לפעוטות וילדים\n\n📡 מקור השידור: Baby Shark TV – Wurl (Roku FAST)\n✅ ערוץ FAST רשמי",
+      "genres": [
+        "ילדים מהעולם",
+        "ארצות הברית"
+      ]
+    },
+    {
+      "id": "itv_babytv_global_hd",
+      "type": "tv",
+      "name": "769. ערוץ בייבי BabyTV Global HD",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/babytv_global_hd.png",
+      "posterShape": "landscape",
+      "description": "ערוץ בייבי הבינלאומי המוביל בעולם לפעוטות ולגיל הרך בשידור חי רצוף\n\n📡 מקור השידור: BabyFirst – JW Player FAST\n✅ ערוץ FAST רשמי",
+      "genres": [
+        "ילדים מהעולם",
+        "ארצות הברית"
+      ]
+    },
+    {
+      "id": "itv_zoomoo_kids_hd",
+      "type": "tv",
+      "name": "770. ערוץ זו-מו לילדים (ZooMoo HD)",
+      "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/zoomoo_kids_hd.png",
+      "posterShape": "landscape",
+      "description": "ערוץ הטבע, בעלי החיים והאנימציה החינוכית המוביל לילדים\n\n📡 מקור השידור: amagi.tv\n✅ ערוץ FAST רשמי",
+      "genres": [
+        "ילדים מהעולם",
+        "ארצות הברית"
+      ]
+    },
+    {
       "id": "itv_moonbug_kids_hd",
       "type": "tv",
-      "name": "355. Moonbug Kids HD (קוקומלון ומונבאג קידס)",
+      "name": "777. Moonbug Kids HD (קוקומלון ומונבאג קידס)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ Moonbug Kids הרשמי – CoComelon, Blippi, Little Baby Bum ועוד לפעוטות וילדים\n\n📡 מקור השידור: moonbug-rokuus.amagi.tv\n⚠️ ממסר צד שלישי",
@@ -159,7 +207,7 @@
     {
       "id": "itv_peppa_pig_tv",
       "type": "tv",
-      "name": "356. Peppa Pig TV (פפה פיג 24/7)",
+      "name": "778. Peppa Pig TV (פפה פיג 24/7)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ פפה פיג 24/7 – פרקים מלאים ברצף לפעוטות וילדים\n\n📡 מקור השידור: Pluto TV (חינמי) דרך שירות ההפניה jmp2.uk\n✅ ערוץ FAST רשמי",
@@ -171,7 +219,7 @@
     {
       "id": "itv_smurf_tv",
       "type": "tv",
-      "name": "357. Smurf TV (הדרדסים 24/7)",
+      "name": "779. Smurf TV (הדרדסים 24/7)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "ערוץ הדרדסים הרשמי 24/7 – כל פרקי הדרדסים הקלאסיים ברצף\n\n📡 מקור השידור: stream.ads.ottera.tv\n⚠️ ממסר צד שלישי",

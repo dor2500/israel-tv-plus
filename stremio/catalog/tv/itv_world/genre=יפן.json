@@ -3,7 +3,7 @@
     {
       "id": "itv_world_jp_nhk_general_tv_jojg_dtv",
       "type": "tv",
-      "name": "578. NHK General TV JOJG-DTV (יפן)",
+      "name": "528. NHK General TV JOJG-DTV (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_jp_nhk_world_japan",
       "type": "tv",
-      "name": "579. NHK World-Japan (יפן)",
+      "name": "529. NHK World-Japan (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: cdn.pishow.tv\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_jp_nhk_world_japan_hd",
       "type": "tv",
-      "name": "580. NHK World-Japan HD (יפן)",
+      "name": "530. NHK World-Japan HD (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: freem3u.xyz\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_jp_qvc",
       "type": "tv",
-      "name": "581. QVC (יפן)",
+      "name": "531. QVC (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: d1flvb4iqlercm.cloudfront.net\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_jp_sakuranbo_tv",
       "type": "tv",
-      "name": "582. Sakuranbo TV (יפן)",
+      "name": "532. Sakuranbo TV (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_jp_tv_u_yamagata",
       "type": "tv",
-      "name": "583. TV-U Yamagata (יפן)",
+      "name": "533. TV-U Yamagata (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_jp_weathernews",
       "type": "tv",
-      "name": "584. Weathernews (יפן)",
+      "name": "534. Weathernews (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: rch01e-alive-hls.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_world_jp_yts_yamagata_tv",
       "type": "tv",
-      "name": "585. YTS Yamagata TV (יפן)",
+      "name": "535. YTS Yamagata TV (יפן)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מיפן\n\n📡 מקור השידור: tv-stream-test.daydreamer-json.cc\n⚠️ ממסר צד שלישי",

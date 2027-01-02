@@ -2,7 +2,7 @@
   "meta": {
     "id": "itv_zoomoo_kids_hd",
     "type": "tv",
-    "name": "314. ערוץ זו-מו לילדים (ZooMoo HD)",
+    "name": "770. ערוץ זו-מו לילדים (ZooMoo HD)",
     "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/zoomoo_kids_hd.png",
     "posterShape": "landscape",
     "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/zoomoo_kids_hd.png",
@@ -10,9 +10,9 @@
     "description": "ערוץ הטבע, בעלי החיים והאנימציה החינוכית המוביל לילדים\n\n📡 מקור השידור: amagi.tv\n✅ ערוץ FAST רשמי",
     "genres": [
       "ילדים מהעולם",
-      "עולם"
+      "ארצות הברית"
     ],
     "releaseInfo": "LIVE",
-    "country": "עולם"
+    "country": "ארצות הברית"
   }
 }

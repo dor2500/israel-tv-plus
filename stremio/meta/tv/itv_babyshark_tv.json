@@ -2,7 +2,7 @@
   "meta": {
     "id": "itv_babyshark_tv",
     "type": "tv",
-    "name": "312. Baby Shark TV (בייבי שארק לילדים)",
+    "name": "768. Baby Shark TV (בייבי שארק לילדים)",
     "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/babyshark_tv_hd.png",
     "posterShape": "landscape",
     "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/babyshark_tv_hd.png",
@@ -10,9 +10,9 @@
     "description": "ערוץ שידורי בייבי שארק הרשמי 24/7 – שירים, ריקודים והרפתקאות לפעוטות וילדים\n\n📡 מקור השידור: Baby Shark TV – Wurl (Roku FAST)\n✅ ערוץ FAST רשמי",
     "genres": [
       "ילדים מהעולם",
-      "עולם"
+      "ארצות הברית"
     ],
     "releaseInfo": "LIVE",
-    "country": "עולם"
+    "country": "ארצות הברית"
   }
 }

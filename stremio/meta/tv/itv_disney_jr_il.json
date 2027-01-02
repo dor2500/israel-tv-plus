@@ -2,17 +2,17 @@
   "meta": {
     "id": "itv_disney_jr_il",
     "type": "tv",
-    "name": "78. ערוץ דיסני ג'וניור ישראל HD (Disney Jr.)",
+    "name": "734. דיסני ג'וניור HD (Disney Jr.)",
     "poster": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney_junior.png",
     "posterShape": "landscape",
     "logo": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney_junior.png",
     "background": "https://dor2500.github.io/israel-tv-plus/assets/logos/disney_junior.png",
     "description": "ערוץ דיסני ג'וניור ישראל – שידור חי ישיר 24/7 ללא לופים\n\n📡 מקור השידור: 88.212.15.50\n⚠️ ממסר צד שלישי",
     "genres": [
-      "ילדים ונוער",
-      "ישראל"
+      "ילדים מהעולם",
+      "ארצות הברית"
     ],
     "releaseInfo": "LIVE",
-    "country": "ישראל"
+    "country": "ארצות הברית"
   }
 }

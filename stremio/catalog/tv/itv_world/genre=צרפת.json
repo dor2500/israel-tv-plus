@@ -3,7 +3,7 @@
     {
       "id": "itv_world_fr_action",
       "type": "tv",
-      "name": "531. Action (צרפת)",
+      "name": "482. Action (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_fr_adn_tv",
       "type": "tv",
-      "name": "532. ADN TV+ (צרפת)",
+      "name": "483. ADN TV+ (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: d3b73b34o7cvkq.cloudfront.net\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_fr_africa_24",
       "type": "tv",
-      "name": "533. Africa 24 (צרפת)",
+      "name": "484. Africa 24 (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: africa24.vedge.infomaniak.com\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_fr_africa_24_english",
       "type": "tv",
-      "name": "534. Africa 24 English (צרפת)",
+      "name": "485. Africa 24 English (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: edge20.vedge.infomaniak.com\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_fr_africa_24_sport",
       "type": "tv",
-      "name": "535. Africa 24 Sport (צרפת)",
+      "name": "486. Africa 24 Sport (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: africa24.vedge.infomaniak.com\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_fr_africanews_english",
       "type": "tv",
-      "name": "536. Africanews English (צרפת)",
+      "name": "487. Africanews English (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: cdn-euronews.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_fr_africanews_french",
       "type": "tv",
-      "name": "537. Africanews French (צרפת)",
+      "name": "488. Africanews French (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: cdn-euronews.akamaized.net\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_world_fr_animaux",
       "type": "tv",
-      "name": "538. Animaux (צרפת)",
+      "name": "489. Animaux (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_world_fr_arte",
       "type": "tv",
-      "name": "539. arte (צרפת)",
+      "name": "490. arte (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_world_fr_automoto_la_chaine",
       "type": "tv",
-      "name": "540. Automoto la chaine (צרפת)",
+      "name": "491. Automoto la chaine (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_world_fr_bfm2",
       "type": "tv",
-      "name": "541. BFM2 (צרפת)",
+      "name": "492. BFM2 (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: d1ib1gsg71oarf.cloudfront.net\n⚠️ ממסר צד שלישי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_world_fr_bfm_business",
       "type": "tv",
-      "name": "542. BFM Business (צרפת)",
+      "name": "493. BFM Business (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: live-cdn-stream-euw1.bfmb.bct.nextradiotv.com\n⚠️ ממסר צד שלישי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_world_fr_bfm_lyon",
       "type": "tv",
-      "name": "543. BFM Lyon (צרפת)",
+      "name": "494. BFM Lyon (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com\n⚠️ ממסר צד שלישי",
@@ -159,7 +159,7 @@
     {
       "id": "itv_world_fr_bfm_tv",
       "type": "tv",
-      "name": "544. BFM TV (צרפת)",
+      "name": "495. BFM TV (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: n-5-2.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -171,7 +171,7 @@
     {
       "id": "itv_world_fr_brionnais_tv",
       "type": "tv",
-      "name": "545. Brionnais TV (צרפת)",
+      "name": "496. Brionnais TV (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: stream2.mandarine.media\n⚠️ ממסר צד שלישי",
@@ -183,7 +183,7 @@
     {
       "id": "itv_world_fr_c_star",
       "type": "tv",
-      "name": "635. C Star (צרפת)",
+      "name": "585. C Star (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -195,7 +195,7 @@
     {
       "id": "itv_world_fr_caillou",
       "type": "tv",
-      "name": "636. Caillou (צרפת)",
+      "name": "586. Caillou (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: do7nccdsswstc.cloudfront.net\n⚠️ ממסר צד שלישי",
@@ -207,7 +207,7 @@
     {
       "id": "itv_world_fr_cannes_l_rins_tv",
       "type": "tv",
-      "name": "637. Cannes Lérins TV (צרפת)",
+      "name": "587. Cannes Lérins TV (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: vdo2.pro-fhi.net\n⚠️ ממסר צד שלישי",
@@ -219,7 +219,7 @@
     {
       "id": "itv_world_fr_chasse_peche",
       "type": "tv",
-      "name": "638. Chasse & Peche (צרפת)",
+      "name": "588. Chasse & Peche (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -231,7 +231,7 @@
     {
       "id": "itv_world_fr_cnews",
       "type": "tv",
-      "name": "639. CNews (צרפת)",
+      "name": "589. CNews (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: raw.githubusercontent.com\n⚠️ ממסר צד שלישי",
@@ -243,7 +243,7 @@
     {
       "id": "itv_world_fr_cnews_prime",
       "type": "tv",
-      "name": "640. CNEWS PRIME (צרפת)",
+      "name": "590. CNEWS PRIME (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: raw.githubusercontent.com\n⚠️ ממסר צד שלישי",
@@ -255,7 +255,7 @@
     {
       "id": "itv_world_fr_comedy_central",
       "type": "tv",
-      "name": "642. Comedy Central (צרפת)",
+      "name": "591. Comedy Central (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -267,7 +267,7 @@
     {
       "id": "itv_world_fr_comedy_central_hd",
       "type": "tv",
-      "name": "644. Comedy Central HD (צרפת)",
+      "name": "592. Comedy Central HD (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -279,7 +279,7 @@
     {
       "id": "itv_world_fr_crime_district",
       "type": "tv",
-      "name": "646. Crime District (צרפת)",
+      "name": "593. Crime District (צרפת)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מצרפת\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",

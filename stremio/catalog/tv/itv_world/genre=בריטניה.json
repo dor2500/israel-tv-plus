@@ -3,7 +3,7 @@
     {
       "id": "itv_world_gb_afghanistan_international",
       "type": "tv",
-      "name": "504. Afghanistan International (בריטניה)",
+      "name": "456. Afghanistan International (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: hls.afintl.com\n⚠️ ממסר צד שלישי",
@@ -15,7 +15,7 @@
     {
       "id": "itv_world_gb_ahlulbayt_tv",
       "type": "tv",
-      "name": "505. Ahlulbayt TV (בריטניה)",
+      "name": "457. Ahlulbayt TV (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: cd198.anystream.uk\n⚠️ ממסר צד שלישי",
@@ -27,7 +27,7 @@
     {
       "id": "itv_world_gb_atn_bangla_uk",
       "type": "tv",
-      "name": "506. ATN Bangla UK (בריטניה)",
+      "name": "458. ATN Bangla UK (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: app.ncare.live\n⚠️ ממסר צד שלישי",
@@ -39,7 +39,7 @@
     {
       "id": "itv_world_gb_bbc_news_europe",
       "type": "tv",
-      "name": "507. BBC News Europe (בריטניה)",
+      "name": "459. BBC News Europe (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: Cinerama.uz – ספק IPTV באוזבקיסטן\n⚠️ ממסר צד שלישי",
@@ -51,7 +51,7 @@
     {
       "id": "itv_world_gb_bbc_news_south_asia",
       "type": "tv",
-      "name": "508. BBC News South Asia (בריטניה)",
+      "name": "460. BBC News South Asia (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: mumbai-edge.smartplaytv.in\n⚠️ ממסר צד שלישי",
@@ -63,7 +63,7 @@
     {
       "id": "itv_world_gb_bbc_news_uk_hd",
       "type": "tv",
-      "name": "509. BBC News UK HD (בריטניה)",
+      "name": "461. BBC News UK HD (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -75,7 +75,7 @@
     {
       "id": "itv_world_gb_bbc_one",
       "type": "tv",
-      "name": "510. BBC One (בריטניה)",
+      "name": "462. BBC One (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: r.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -87,7 +87,7 @@
     {
       "id": "itv_world_gb_bbc_two_hd",
       "type": "tv",
-      "name": "511. BBC Two HD (בריטניה)",
+      "name": "463. BBC Two HD (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: n-5-1.eu.cdn-redge.media\n⚠️ ממסר צד שלישי",
@@ -99,7 +99,7 @@
     {
       "id": "itv_world_gb_bloomberg_tv_emea_live_event",
       "type": "tv",
-      "name": "512. Bloomberg TV EMEA Live Event (בריטניה)",
+      "name": "464. Bloomberg TV EMEA Live Event (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: bloomberg.com\n⚠️ ממסר צד שלישי",
@@ -111,7 +111,7 @@
     {
       "id": "itv_world_gb_afrobeats",
       "type": "tv",
-      "name": "621. Afrobeats (בריטניה)",
+      "name": "571. Afrobeats (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: stream.ecable.tv\n⚠️ ממסר צד שלישי",
@@ -123,7 +123,7 @@
     {
       "id": "itv_world_gb_bbc_first_romania",
       "type": "tv",
-      "name": "622. BBC First Romania (בריטניה)",
+      "name": "572. BBC First Romania (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: rundle.tv\n⚠️ ממסר צד שלישי",
@@ -135,7 +135,7 @@
     {
       "id": "itv_world_gb_brit_asia_tv",
       "type": "tv",
-      "name": "623. Brit Asia TV (בריטניה)",
+      "name": "573. Brit Asia TV (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: hls.autopo.st\n⚠️ ממסר צד שלישי",
@@ -147,7 +147,7 @@
     {
       "id": "itv_world_gb_canaf54_tv",
       "type": "tv",
-      "name": "624. Canaf54 TV (בריטניה)",
+      "name": "574. Canaf54 TV (בריטניה)",
       "poster": "https://dor2500.github.io/israel-tv-plus/icon.png",
       "posterShape": "landscape",
       "description": "שידור חי מאומת מבריטניה\n\n📡 מקור השידור: 5caf24a595d94.streamlock.net\n⚠️ ממסר צד שלישי",
