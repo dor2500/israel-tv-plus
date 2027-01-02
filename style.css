@@ -2870,6 +2870,8 @@ body.phone .rail-item { margin: 0 0 0 1.2rem; }
 .rec-card b { font-size: 1.5rem; }
 .rec-card small { font-size: 1.2rem; opacity: .7; margin-top: .2rem; }
 .rec-card .rec-act { flex: none; font-size: 1.3rem; font-weight: 700; }
+.rec-card.on { border-color: #ef4444; background: rgba(220, 38, 38, .25); }
+.rec-help { font-size: 1.2rem; opacity: .8; margin: 0 0 .6rem; }
 .rec-card.focused { background: #f2f2f4; color: #111; border-color: #fff; }
 
 /* Google Drive Cloud Recording & VOD UI */
