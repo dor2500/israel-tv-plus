@@ -1,17 +1,31 @@
 {
-  "version": "4.11.0",
-  "code": 202612261505,
-  "app": 41100,
+  "version": "4.11.1",
+  "code": 202701020050,
+  "app": 41101,
   "shell": 3,
-  "date": "2026-12-26",
+  "date": "2027-01-02",
   "notes": [
-    "🪟 עיצוב Windows XP Luna Blue קלאסי (win-xp) זמין בהגדרות העיצוב:",
-    "רקע Bliss האייקוני (גבעות ירוקות, שמיים כחולים ועננים), שורת משימות כחולה בתחתית עם כפתור \"התחל\" ירוק תלת-ממדי וסמל Windows XP ב-4 צבעים, ושעון במגש המערכת התכלת בשמאל.",
-    "חלון שידור חי ופרטי ערוץ בסגנון חלון Luna (#ECE9D8) עם פס כותרת כחול מבריק וכפתור סגירה אדום ✕, וכרטיסי ערוצים בעיצוב מיני-חלונות XP עם פוקוס כתום-זהוב (#ff9900).",
-    "🇮🇱 +14 ערוצי ילדים ונוער ישראליים אמיתיים בניגון חי וישיר בתוך האפליקציה (641 פריטים סה״כ):",
-    "נוספו 14 ערוצי שידור ישירים בעברית משרתי ה-HLS הרשמיים של כאן חינוכית (r.il.cdn-redge.media) שמנגנים ישירות בתוך הנגן בטלוויזיה, באנדרואיד ובמחשב: כראמל HD, לבד בבית HD, האחיין שלי בנץ HD, מקיף מילאנו HD, בני מצווה HD, הבאר HD, מי פה הבוס? HD, השמרטפים HD, בלוגה בלוז HD, שוסטר ושוסטר HD, קייטנה של החיים HD, האולפן שלי בנץ HD, המתחם ה-25 HD ו-אתגר היצירה HD."
+    "🧒 +122 ערוצים ישראליים חדשים ומאומתים (763 פריטים סה״כ, 0 ערוצי 18+):",
+    "שדרוג ערוצי הילדים הישראליים לשידור חי ישיר בנגן (ZOOM TOON, לולי, הופ!, דיסני ישראל, טין ניק ישראל, ניק ג׳וניור ישראל) + הוספת WIZ!, yes קולנוע ילדים HD, HOT סינמה פמילי HD, ו-61 ערוצי כאן חינוכית רשמיים (פרפר נחמד, הדרדסים, הנסיך הקטן, שקשוקה, מיוחדת, מדרסה, ילדי בית העץ, שלי הכובשת ועוד).",
+    "הוספת ערוצי אוכל, לייף-סטייל, דוקו ובידור ישראליים: Food Network ישראל FHD, ערוץ האוכל פלוס HD, ערוץ החיים הטובים HD, ערוץ הבריאות HD, ערוץ השעשועונים HD, ערוץ האהבה HD, HOT 8 דוקו, ערוץ ההיסטוריה, נשיונל ג׳יאוגרפיק, דיסקברי, E! ישראל, ערוצי HOT/yes וסרטים ישראליים, ו-16 תחנות רדיו ישראליות חדשות.",
+    "תיקון שידורים חיים ל-ערוץ 16, ערוץ 24, סברי מרנן והוספת גיבויי Redge / CloudFront פתוחים.",
+    "🍿 שדרוג קטלוג ה-VOD (70 סדרות) + פיצ׳רים חדשים בנגן ובפיצול המסך:",
+    "נוספו 15 סדרות כאן 11 / כאן דוקו חדשות ל-[vod_data.json](vod_data.json), כפתור \"▶ המשך צפייה\" מהנקודה שנעצרת ומעבר אוטומטי לפרק הבא בסיום פרק.",
+    "פריסטים מהירים בלחיצה אחת בפיצול מסך (📰 חדשות 11–14, ⚽ ספורט חי, 🧸 ילדים), והסרת כפתורי ה-AI ממסך הצפייה."
   ],
   "history": [
+    {
+      "version": "4.11.1",
+      "notes": [
+        "🧒 +122 ערוצים ישראליים חדשים ומאומתים (763 פריטים סה״כ, 0 ערוצי 18+):",
+        "שדרוג ערוצי הילדים הישראליים לשידור חי ישיר בנגן (ZOOM TOON, לולי, הופ!, דיסני ישראל, טין ניק ישראל, ניק ג׳וניור ישראל) + הוספת WIZ!, yes קולנוע ילדים HD, HOT סינמה פמילי HD, ו-61 ערוצי כאן חינוכית רשמיים (פרפר נחמד, הדרדסים, הנסיך הקטן, שקשוקה, מיוחדת, מדרסה, ילדי בית העץ, שלי הכובשת ועוד).",
+        "הוספת ערוצי אוכל, לייף-סטייל, דוקו ובידור ישראליים: Food Network ישראל FHD, ערוץ האוכל פלוס HD, ערוץ החיים הטובים HD, ערוץ הבריאות HD, ערוץ השעשועונים HD, ערוץ האהבה HD, HOT 8 דוקו, ערוץ ההיסטוריה, נשיונל ג׳יאוגרפיק, דיסקברי, E! ישראל, ערוצי HOT/yes וסרטים ישראליים, ו-16 תחנות רדיו ישראליות חדשות.",
+        "תיקון שידורים חיים ל-ערוץ 16, ערוץ 24, סברי מרנן והוספת גיבויי Redge / CloudFront פתוחים.",
+        "🍿 שדרוג קטלוג ה-VOD (70 סדרות) + פיצ׳רים חדשים בנגן ובפיצול המסך:",
+        "נוספו 15 סדרות כאן 11 / כאן דוקו חדשות ל-[vod_data.json](vod_data.json), כפתור \"▶ המשך צפייה\" מהנקודה שנעצרת ומעבר אוטומטי לפרק הבא בסיום פרק.",
+        "פריסטים מהירים בלחיצה אחת בפיצול מסך (📰 חדשות 11–14, ⚽ ספורט חי, 🧸 ילדים), והסרת כפתורי ה-AI ממסך הצפייה."
+      ]
+    },
     {
       "version": "4.11.0",
       "notes": [
@@ -227,50 +241,44 @@
         "קבלה לעם (ערוץ 66, kabbalah_66_hd): עדכון לכתובת השידור הפעילה (edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8).",
         "i24NEWS עברית ו-i24NEWS צרפתית: הוספת שרתי גיבוי חיים מ-FreeTV CloudFront (d1zqtf09wb8nt5.cloudfront.net)."
       ]
-    },
-    {
-      "version": "4.8.100",
-      "notes": [
-        "⚽ תיקון טעינה וייצוב ניגון בספורט 2 וספורט 4 (צ'רלטון): הגדלת manifestLoadingTimeOut / levelLoadingTimeOut (10s) ו-stallWait (12s) והתאמת באפר TARGETDURATION: 10 עבור שרתי tvnow247.today ו-2lacasaba.site כדי שטעינת המניפסט והמקטעים לא תיפול על Timeout לפני תחילת השידור."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.11.0",
-      "app": 41100,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-android.apk"
+      "version": "4.11.1",
+      "app": 41101,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.11.0",
-      "app": 41100,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-windows-setup.exe"
+      "version": "4.11.1",
+      "app": 41101,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.11.0",
-      "app": 41100,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/com.israeltv.plus_all.ipk",
+      "version": "4.11.1",
+      "app": 41101,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.11.0",
-      "app": 41100,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-tizen-project.zip"
+      "version": "4.11.1",
+      "app": 41101,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.11.0",
-      "app": 41100,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.11.1",
+      "app": 41101,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.11.0",
-      "app": 41100,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-linux-x64.zip"
+      "version": "4.11.1",
+      "app": 41101,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.11.0",
-      "app": 1041100,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.0/IsraelTVPlus-wearos.apk"
+      "version": "4.11.1",
+      "app": 1041101,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.1/IsraelTVPlus-wearos.apk"
     }
   }
 }
