@@ -8107,6 +8107,10 @@
         act: function () { switchBackupServer(); }
       });
     }
+    if (window.GDrive && !isApp(ch) && !appOnly(ch) && !ch.isVod) {
+      var rec = window.GDrive.getRecordingState(ch.id);
+      items.push({ ico: rec ? '⏹️' : '🔴', label: rec ? 'עצור ושמור את ההקלטה' : 'הקלטה ברקע', act: function () { startLiveRecordingDialog(ch); } });
+    }
     items.push({ ico: '⊞', label: 'פיצול מסך', act: function () { openMultiView(ch); } });
     if (!IS_TV) items.push({ ico: '📺', label: 'שידור לטלוויזיה', act: function () { openCastDialog(ch); } });
     items.push({ ico: isFav(ch) ? '★' : '☆', label: isFav(ch) ? 'הסר מהרשימה שלי' : 'שמור ברשימה שלי', dot: colourOf('fav'), act: function () { toggleFav(ch); } });
@@ -8138,6 +8142,65 @@
     else ok(u);
   }
 
+  function recordChannel(ch, sec) {
+    window.GDrive.recordLiveStream(ch, sec, {
+      sources: candidateUrlsOf(ch),
+      resolve: function (raw, ok, fail) { resolveForRecording(ch, raw, ok, fail); },
+      maxHeight: S.lowBandwidth || S.quality === '480p' || S.quality === 'saver' ? 480 : S.quality === '360p' ? 360 : S.quality === '720p' ? 720 : 1080
+    });
+  }
+
+  /** Every channel in one list: OK starts recording it, OK again stops and saves. Nothing has to be watched. */
+  var multiRecMin = 0;
+  function openMultiRecordDialog() {
+    if (!window.GDrive) return;
+    var u = window.GDrive.getUser();
+    if (!u || !u.access_token) { window.GDrive.signIn(openMultiRecordDialog); return; }
+    var can = function (c) { return c && c.url && !isApp(c) && !c.isVod && c.categoryEn !== 'vod' && !(S.kids && !isKidsCh(c)); };
+    var list = state.all.filter(function (c) { return can(c) && isFav(c); }).concat(state.all.filter(function (c) { return can(c) && !isFav(c); }));
+    var lengths = [0, 15, 30, 60, 120];
+    var lenText = function () { return multiRecMin ? multiRecMin + ' דקות' : 'עד שאעצור'; };
+    openDialog({
+      ico: '🔴',
+      title: 'הקלטת כמה ערוצים',
+      wide: true,
+      pageStep: 8,
+      html: '<p class="rec-help">OK על ערוץ מתחיל להקליט אותו, ועוד OK עוצר ושומר. ◄ ► לדילוג מהיר ברשימה. ככל שמקליטים יותר ערוצים נדרש אינטרנט מהיר יותר, גם בהעלאה.</p>' +
+        '<div class="rec-list"><button class="dlg-focus rec-card" data-len="1"><span class="rec-txt"><b>⏱️ משך ההקלטה</b></span><span class="rec-act"></span></button>' +
+        list.map(function (c, i) {
+          return '<button class="dlg-focus rec-card" data-ch="' + i + '"><span class="rec-txt"><b>' + esc(c.number + ' · ' + c.name) + '</b></span><span class="rec-act"></span></button>';
+        }).join('') + '</div>',
+      buttons: [{ label: 'סגירה' }],
+      onClose: function () { clearInterval(timer); }
+    });
+    var rows = Array.prototype.slice.call(el.dialogBody.querySelectorAll('.rec-card'));
+    var paint = function () {
+      var on = {}, n = 0;
+      window.GDrive.getRecordings().forEach(function (x) { on[x.channelId] = x; n++; });
+      el.dialogTitle.textContent = 'הקלטת כמה ערוצים' + (n ? ' (' + n + ' מוקלטים)' : '');
+      rows.forEach(function (b, i) {
+        var rec = i ? on[list[i - 1].id] : null, txt = !i ? lenText() : rec ? '⏹️ ' + fmtRecTime(rec.elapsed) : '🔴 הקלטה';
+        var act = b.lastChild;
+        if (act.textContent !== txt) act.textContent = txt;
+        toggleClass(b, 'on', !!rec);
+      });
+    };
+    var timer = setInterval(paint, 1000);
+    rows.forEach(function (b, i) {
+      b.onclickAction = function () {
+        if (!i) multiRecMin = lengths[(lengths.indexOf(multiRecMin) + 1) % lengths.length];
+        else {
+          var ch = list[i - 1], rec = window.GDrive.getRecordingState(ch.id);
+          if (rec) window.GDrive.stopRecording(rec.id); else recordChannel(ch, multiRecMin * 60);
+        }
+        paint();
+      };
+      b.addEventListener('click', function (e) { e.stopPropagation(); b.onclickAction(); });
+    });
+    paint();
+    markFocus();
+  }
+
   function startLiveRecordingDialog(ch) {
     if (!ch) return;
     if (!window.GDrive) return;
@@ -8167,15 +8230,9 @@
       return;
     }
     var others = window.GDrive.getRecordings();
-    if (others.length >= window.GDrive.MAX_RECORDINGS) {
-      toast('⚠️ אפשר להקליט עד ' + window.GDrive.MAX_RECORDINGS + ' ערוצים במקביל – עצרו הקלטה אחת קודם');
-      openDriveRecordingsDialog();
-      return;
-    }
-
     var html = '<div style="padding:1rem;">' +
       '<p style="font-size:1.1rem;margin-bottom:1rem;">בחרו משך זמן להקלטת השידור החי של <b>' + esc(ch.name) + '</b> ל-Google Drive. אפשר לעבור ערוץ, ההקלטה ממשיכה כל עוד האפליקציה פתוחה:</p>' +
-      (others.length ? '<p style="color:var(--muted);margin-bottom:1rem;">במקביל מוקלטים: ' + others.map(function (o) { return esc(o.channelName); }).join(', ') + '</p>' : '') +
+      (others.length ? '<p style="color:var(--muted);margin-bottom:1rem;">במקביל מוקלטים: ' + others.slice(0, 5).map(function (o) { return esc(o.channelName); }).join(', ') + (others.length > 5 ? ' ועוד ' + (others.length - 5) : '') + '</p>' : '') +
       '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;">' +
       '<button class="btn primary dlg-focus rec-dur-btn" data-sec="0" style="grid-column:1 / -1;padding:1rem;font-size:1.15rem;font-weight:700;">🔴 הקלט מעכשיו (עד שאעצור ידנית)</button>' +
       '<button class="btn dlg-focus rec-dur-btn" data-sec="900" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ 15 דקות</button>' +
@@ -8201,11 +8258,7 @@
             var sec = parseInt(btn.getAttribute('data-sec'), 10);
             if (isNaN(sec)) sec = 0;
             closeDialog();
-            window.GDrive.recordLiveStream(ch, sec, {
-              sources: candidateUrlsOf(ch),
-              resolve: function (raw, ok, fail) { resolveForRecording(ch, raw, ok, fail); },
-              maxHeight: S.lowBandwidth || S.quality === '480p' || S.quality === 'saver' ? 480 : S.quality === '360p' ? 360 : S.quality === '720p' ? 720 : 1080
-            });
+            recordChannel(ch, sec);
           };
           btn.onclickAction = go;
           btn.addEventListener('click', go);
@@ -8348,25 +8401,12 @@
       files = (files || []).filter(function (f) { return !/\.json$/i.test(f.name || ''); });    // the settings backup lives there too
       var active = window.GDrive.getRecordings(true);
       if (err && !active.length) return;
-      if (!files.length && !active.length) {
-        openDialog({
-          ico: '📁',
-          title: 'ההקלטות שלי ב-Google Drive',
-          html: '<div style="text-align:center;padding:2rem 1rem;">' +
-            '<div style="font-size:3rem;margin-bottom:1rem;">🍿</div>' +
-            '<p style="font-size:1.2rem;font-weight:600;margin:0 0 0.5rem;">אין עדיין הקלטות בתיקייה</p>' +
-            '<p style="font-size:0.95rem;color:rgba(255,255,255,0.7);margin:0;">בזמן צפייה בשידור חי לחצו על <b>"🔴 הקלטה"</b>, וההקלטה תופיע כאן.</p>' +
-            '</div>',
-          buttons: [{ label: 'סגירה' }]
-        });
-        return;
-      }
-
       var row = function (attr, title, sub, action) {
         return '<button class="dlg-focus rec-card" ' + attr + '><span class="rec-txt"><b>' + esc(title) + '</b><small>' + esc(sub) + '</small></span>' +
           '<span class="rec-act">' + action + '</span></button>';
       };
-      var html = active.map(function (r) {
+      var html = row('data-many="1"', '🔴 הקלטת כמה ערוצים', 'בחירת ערוצים להקלטה ברקע, בלי לעבור אליהם', 'פתיחה') +
+        (active.length > 1 ? row('data-stopall="1"', '⏹️ עצירה ושמירה של כל ההקלטות', active.length + ' הקלטות', 'עצור הכל') : '') + active.map(function (r) {
         return row('data-stop="' + esc(r.id) + '"' + (r.saving ? ' data-saving="1"' : ''), '🔴 ' + r.channelName,
           r.saving ? 'נשמר ב-Google Drive...' : 'מקליט עכשיו · ' + fmtRecTime(r.elapsed), r.saving ? '☁️' : '⏹️ עצור ושמור');
       }).join('') + files.map(function (f, i) {
@@ -8374,7 +8414,7 @@
         var size = !mb ? '' : mb >= 1024 ? (mb / 1024).toFixed(1) + ' GB' : mb.toFixed(1) + ' MB';
         var t = recordingTitle(f);
         return row('data-play="' + i + '"', t.name, t.when + (size ? ' · ' + size : ''), '▶ צפייה');
-      }).join('');
+      }).join('') + (files.length || active.length ? '' : '<p class="rec-help">אין עדיין הקלטות. ההקלטות יופיעו כאן.</p>');
 
       openDialog({
         ico: '📁',
@@ -8388,7 +8428,9 @@
           if (b.getAttribute('data-saving')) return;
           closeDialog();
           var id = b.getAttribute('data-stop');
-          if (id) window.GDrive.stopRecording(id);
+          if (b.getAttribute('data-many')) openMultiRecordDialog();
+          else if (b.getAttribute('data-stopall')) window.GDrive.stopAllRecordings();
+          else if (id) window.GDrive.stopRecording(id);
           else playDriveRecording(files[parseInt(b.getAttribute('data-play'), 10)]);
         };
         b.addEventListener('click', function (e) { e.stopPropagation(); b.onclickAction(); });
@@ -8531,7 +8573,8 @@
       });
     }
     var recs = window.GDrive ? window.GDrive.getRecordings() : [];
-    recs.forEach(function (rec) {
+    // a few: each has its stop line. Many: only this channel's, and the rest are in the recordings screen
+    recs.filter(function (rec) { return recs.length <= 3 || rec.channelId === ch.id; }).forEach(function (rec) {
       items.push({
         ico: '⏹️',
         label: 'עצור ושמור: ' + rec.channelName + ' (' + fmtRecTime(rec.elapsed) + ')',
@@ -8554,7 +8597,8 @@
     } else if (!ch.isVod) {
       items.push({ ico: '🔴', label: 'הקלטת שידור זה (Google Drive)', act: function () { startLiveRecordingDialog(ch); } });
     }
-    items.push({ ico: '☁️', label: 'ההקלטות שלי (Google Drive)', act: openDriveRecordingsDialog });
+    items.push({ ico: '⏺️', label: 'הקלטת כמה ערוצים', act: openMultiRecordDialog });
+    items.push({ ico: '☁️', label: 'ההקלטות שלי (Google Drive)' + (recs.length > 3 ? ' · ' + recs.length + ' פעילות' : ''), act: openDriveRecordingsDialog });
     items.push({
       ico: '🌙',
       label: 'טיימר שינה וכיבוי',
@@ -11918,7 +11962,9 @@
   function dialogKey(code) {
     var n = dialogButtons().length;
     if (state.dialog && state.dialog.scroll && (code === 38 || code === 40)) { el.dialogBox.scrollTop += (code === 40 ? 1 : -1) * atvRem(14); return; }
-    if (code === 37 || code === 40) state.dialogIdx = clamp(state.dialogIdx + 1, 0, n - 1);
+    var step = (state.dialog && state.dialog.pageStep) || 1;
+    if (step > 1 && (code === 37 || code === 39)) state.dialogIdx = clamp(state.dialogIdx + (code === 37 ? step : -step), 0, n - 1);
+    else if (code === 37 || code === 40) state.dialogIdx = clamp(state.dialogIdx + 1, 0, n - 1);
     else if (code === 39 || code === 38) state.dialogIdx = clamp(state.dialogIdx - 1, 0, n - 1);
     else if (isBack(code)) { closeDialog(); return; }
     markFocus();

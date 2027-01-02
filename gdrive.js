@@ -44,14 +44,14 @@
   // Every recording downloads the channel's own HLS segments, apart from the player: zapping, closing the player or
   // recording more channels does not touch it. Segments go straight to a resumable Drive upload, so a long recording
   // never sits in the TV's memory.
-  var MAX_RECORDINGS = 4;
-  var CHUNK = 4 * 1024 * 1024;              // Drive wants multiples of 256 KB
+  var STEP = 256 * 1024;                    // Drive wants multiples of 256 KB
   var QUEUE_TOTAL = 96 * 1024 * 1024;       // waiting for upload, all recordings together
-  var PENDING_KEY = 'itv_rec_pending';      // open upload sessions, to save what was recorded if the app is closed
+  var PENDING_KEY = 'itv_rec_pending_';     // + id: open upload sessions, to save what was recorded if the app is closed
   var PENDING_STALE = 60000;
   var WHOLE_LIMIT = 250 * 1024 * 1024;      // a file without an index is played from memory
   var openedUrl = '';
   var renewing = false;
+  var folderWaiters = null;
   var KINDS = {
     ts: { ext: '.ts', mime: 'video/mp2t' },
     fmp4: { ext: '.mp4', mime: 'video/mp4' },
@@ -365,14 +365,27 @@
   }
 
   // ------------------------------------------------------------- Drive upload of one growing file
+  // any number of recordings share the same memory: the more there are, the smaller the pieces each one sends
+  function queueLimit() { return QUEUE_TOTAL / Math.max(1, recordings.length); }
+  function chunkSize() { return Math.max(1, Math.min(16, Math.floor(queueLimit() / 3 / STEP))) * STEP; }
+
   function readPending() {
-    try { return JSON.parse(localStorage.getItem(PENDING_KEY) || '{}') || {}; } catch (e) { return {}; }
+    var all = {};
+    try {
+      var old = JSON.parse(localStorage.getItem('itv_rec_pending') || '{}');      // 4.12.0 kept them all in one value
+      for (var id in old) writePending(id, old[id]);
+      localStorage.removeItem('itv_rec_pending');
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k.indexOf(PENDING_KEY) === 0) all[k.slice(PENDING_KEY.length)] = JSON.parse(localStorage.getItem(k));
+      }
+    } catch (e) {}
+    return all;
   }
   function writePending(id, entry) {
     try {
-      var all = readPending();
-      if (entry) all[id] = entry; else delete all[id];
-      localStorage.setItem(PENDING_KEY, JSON.stringify(all));
+      if (entry) localStorage.setItem(PENDING_KEY + id, JSON.stringify(entry));
+      else localStorage.removeItem(PENDING_KEY + id);
     } catch (e) {}
   }
   function putBytes(url, data, range, cb) {
@@ -479,7 +492,9 @@
     });
   };
   Sink.prototype.beat = function () {
-    if (this.url && !this.over) writePending(this.id, { url: this.url, name: this.name, kind: this.kind, init: this.init, s: this.index, beat: Date.now() });
+    if (!this.url || this.over) return;
+    this.beatAt = Date.now();
+    writePending(this.id, { url: this.url, name: this.name, kind: this.kind, init: this.init, s: this.index, beat: Date.now() });
   };
   Sink.prototype.write = function (u8) {
     if (this.over || !u8.length) return;
@@ -512,7 +527,8 @@
   Sink.prototype.pump = function () {
     if (this.part || !this.url || this.over) return;
     // always keeps something back while recording: the last request has to carry data
-    if (this.size > CHUNK) this.part = { data: this.take(CHUNK), last: false };
+    var chunk = chunkSize();
+    if (this.size > chunk) this.part = { data: this.take(chunk), last: false };
     else if (this.closed && this.size) this.part = { data: this.take(this.size), last: true };
     else return;
     this.send();
@@ -530,7 +546,7 @@
     if (n > 0) this.tries = 0;
     this.offset = total;
     this.part.data = this.part.data.subarray(n);
-    if (n > 0) this.beat();
+    if (n > 0 && Date.now() - this.beatAt > 5000) this.beat();
     if (!this.part.data.length && !this.part.last) { this.part = null; this.pump(); return; }
     if (n > 0 && this.part.data.length) this.send(); else this.retry();
   };
@@ -591,7 +607,10 @@
       }, function () { next(); });
     };
     var use = function (tracks) {
-      job.tracks = tracks.map(function (u) { return { url: u, next: null, init: null, mapId: '', cut: true }; });
+      // only the quality changed: goes on from the same segment
+      var next = job.lowered && job.tracks.length === tracks.length ? job.tracks.map(function (t) { return t.next; }) : [];
+      job.lowered = false;
+      job.tracks = tracks.map(function (u, n) { return { url: u, next: next[n] == null ? null : next[n], init: null, mapId: '', cut: true }; });
       job.fails = 0;
       done(null);
     };
@@ -599,8 +618,10 @@
       httpGet(job, url, false, null, function (text, base) {
         if (text.indexOf('#EXTM3U') === -1) { next('אי אפשר להקליט את סוג השידור הזה'); return; }
         if (text.indexOf('#EXT-X-STREAM-INF') === -1) { media(url, function () { use([url]); }); return; }
-        var v = pickVariant(parseMaster(text, base), job.maxHeight);
+        var all = parseMaster(text, base), v = pickVariant(all, job.maxHeight);
         if (!v) { next(); return; }
+        job.height = v.height;
+        job.heights = all.map(function (x) { return x.audioOnly ? 0 : x.height; });
         media(v.url, function (list) {
           if (!v.audioUrl) { use([v.url]); return; }
           if (!list.segs[0].map) { next('הקול והתמונה של הערוץ משודרים בנפרד, ואי אפשר להקליט אותו'); return; }
@@ -656,21 +677,35 @@
     nextTrack();
   }
 
+  var lowSaid = 0;
+  /** The network can't keep up: this recording moves to the next lower picture. At most once a minute. */
+  function lowerQuality(job) {
+    if (Date.now() - (job.loweredAt || 0) < 60000) return;
+    var h = Math.max.apply(null, [0].concat((job.heights || []).filter(function (x) { return x < job.height; })));
+    if (!h) return;
+    job.loweredAt = Date.now();
+    job.maxHeight = h;
+    job.lowered = true;
+    // many recordings are lowered together: one message is enough
+    if (Date.now() - lowSaid > 30000) { lowSaid = Date.now(); say('📉 הרשת עמוסה – חלק מההקלטות ממשיכות באיכות נמוכה יותר'); }
+  }
+
   function segments(job, tr, todo, done) {
     if (job.status !== 'recording') return;
     if (!todo.length) { done(); return; }
-    if (job.sink && job.sink.size > QUEUE_TOTAL / Math.max(1, recordings.length)) {
+    if (job.sink && job.sink.size > queueLimit()) {
       // the upload is slower than the broadcast: wait for it instead of filling the TV's memory
-      if (!job.slow) { job.slow = true; say('⚠️ ההעלאה ל-Drive איטית – ייתכנו דילוגים בהקלטה של ' + job.channelName); }
+      lowerQuality(job);
       later(job, 1000, function () { segments(job, tr, todo, done); });
       return;
     }
+    if (job.lowered) { reconnect(job); return; }
     var s = todo.shift(), tries = 0;
     var go = function () { tr.next = s.seq + 1; segments(job, tr, todo, done); };
     if (s.gap) { tr.cut = true; go(); return; }
     var retry = function () {
       if (job.status !== 'recording') return;
-      if (++tries >= 3) { job.fails++; tr.cut = true; go(); return; }
+      if (++tries >= 3) { job.fails++; tr.cut = true; lowerQuality(job); go(); return; }
       later(job, 700 * tries, load);
     };
     var load = function () {
@@ -750,6 +785,7 @@
         if (err && job.status === 'recording') endRecording(job);
         settle(job);
       });
+      job.sinks.push(job.sink);
     }
     return job.sink;
   }
@@ -791,11 +827,7 @@
     recordings.slice().forEach(function (job) {
       if (job.status === 'recording' && job.durationSec > 0 && now - job.startedAt >= job.durationSec * 1000) endRecording(job);
     });
-    if (++recSeq % 10 === 0) {
-      var all = readPending(), mine = false;
-      for (var id in all) if (recordings.some(function (j) { return id.indexOf(j.id + '-') === 0; })) { all[id].beat = now; mine = true; }
-      if (mine) { try { localStorage.setItem(PENDING_KEY, JSON.stringify(all)); } catch (e) {} }
-    }
+    if (++recSeq % 10 === 0) recordings.forEach(function (job) { job.sinks.forEach(function (k) { k.beat(); }); });
     recChanged();
   }
   function liveInfo(job) {
@@ -1161,6 +1193,14 @@
         callback(null, cachedId);
         return;
       }
+      // recordings that start together wait for one answer, so the folder is never created twice
+      if (folderWaiters) { folderWaiters.push(callback); return; }
+      folderWaiters = [callback];
+      callback = function (err, id) {
+        var list = folderWaiters;
+        folderWaiters = null;
+        list.forEach(function (fn) { fn(err, id); });
+      };
 
       var q = encodeURIComponent("name = '" + FOLDER_NAME + "' and mimeType = 'application/vnd.google-apps.folder' and trashed = false");
       fetch('https://www.googleapis.com/drive/v3/files?q=' + q + '&fields=files(id,name)', {
@@ -1211,7 +1251,7 @@
           return;
         }
         var q = encodeURIComponent("'" + folderId + "' in parents and trashed = false");
-        fetch('https://www.googleapis.com/drive/v3/files?q=' + q + '&fields=files(id,name,size,createdTime,webViewLink,webContentLink,thumbnailLink,videoMediaMetadata)&orderBy=createdTime+desc', {
+        fetch('https://www.googleapis.com/drive/v3/files?q=' + q + '&fields=files(id,name,size,createdTime,webViewLink,webContentLink,thumbnailLink,videoMediaMetadata)&orderBy=createdTime+desc&pageSize=500', {
           headers: { 'Authorization': 'Bearer ' + user.access_token }
         })
         .then(jsonOk)
@@ -1298,8 +1338,6 @@
     },
 
     // ------------------------------------------------------------- Live Broadcast Recording (several channels at once)
-    MAX_RECORDINGS: MAX_RECORDINGS,
-
     /** Everything that is being recorded now; withSaving adds the ones that are still uploading their end. */
     getRecordings: function (withSaving) {
       return recordings.filter(function (j) { return withSaving || j.status === 'recording'; }).map(liveInfo);
@@ -1323,13 +1361,12 @@
         return;
       }
       if (GDrive.getRecordingState(channel.id)) { say('🔴 ' + channel.name + ' כבר בהקלטה'); return; }
-      if (GDrive.getRecordings().length >= MAX_RECORDINGS) { say('⚠️ אפשר להקליט עד ' + MAX_RECORDINGS + ' ערוצים במקביל'); return; }
       var job = {
         id: 'r' + Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36),
         channelId: channel.id, channelName: channel.name || '', startedAt: Date.now(), durationSec: durationSec || 0,
         sources: opts.sources || [], resolve: opts.resolve || function (u, ok) { ok(u); }, maxHeight: opts.maxHeight || 1080,
         status: 'recording', kind: '', tracks: [], keys: {}, held: [], base: null, media: 0, fails: 0, downSince: 0,
-        sink: null, parts: 0, open: 0, saved: 0, error: null, onDone: onDone, onError: onError
+        sink: null, sinks: [], parts: 0, open: 0, saved: 0, error: null, onDone: onDone, onError: onError
       };
       recordings.push(job);
       if (!recTicker) recTicker = setInterval(tick, 1000);
