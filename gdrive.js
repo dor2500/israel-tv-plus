@@ -7,13 +7,23 @@
 (function (window) {
   'use strict';
 
-  // OAuth clients are loaded from runtime configuration (window.__ITV_GDRIVE_CONFIG__ or localStorage)
+  // OAuth clients are loaded from runtime configuration (window.__ITV_GDRIVE_CONFIG__ or localStorage "itv_gdrive_config")
   // so no client IDs or secrets are hardcoded in the repository.
   // While empty, sign-in explains that it is unavailable instead of sending people to a Google error page.
-  var runtimeCfg = (typeof window !== 'undefined' && window.__ITV_GDRIVE_CONFIG__) || {};
-  var WEB_CLIENT_ID = runtimeCfg.webClientId || '';
-  var TV_CLIENT_ID = runtimeCfg.tvClientId || '';
-  var TV_CLIENT_SECRET = runtimeCfg.tvClientSecret || '';
+  function getOAuthCfg() {
+    var cfg = (typeof window !== 'undefined' && window.__ITV_GDRIVE_CONFIG__) || {};
+    if (!cfg.tvClientId && !cfg.webClientId) {
+      try {
+        var saved = JSON.parse(localStorage.getItem('itv_gdrive_config') || '{}');
+        if (saved && typeof saved === 'object') cfg = saved;
+      } catch (e) {}
+    }
+    return {
+      webClientId: cfg.webClientId || '',
+      tvClientId: cfg.tvClientId || '',
+      tvClientSecret: cfg.tvClientSecret || ''
+    };
+  }
   var WEB_ORIGINS = ['https://dor2500.github.io', 'http://localhost:8080'];
   var SCOPE = 'openid email profile https://www.googleapis.com/auth/drive.file';
   var FOLDER_NAME = 'ישראל TV+ - הקלטות';
@@ -71,9 +81,10 @@
       var u = GDrive.getUser();
       if (!u || !u.isExpired) { callback(null); return; }
       if (!u.refresh_token) { callback(new Error('פג תוקף ההתחברות – התנתקו והתחברו שוב בהגדרות')); return; }
+      var cfg = getOAuthCfg();
       var params = new URLSearchParams();
-      params.append('client_id', TV_CLIENT_ID);
-      params.append('client_secret', TV_CLIENT_SECRET);
+      params.append('client_id', cfg.tvClientId);
+      params.append('client_secret', cfg.tvClientSecret);
       params.append('refresh_token', u.refresh_token);
       params.append('grant_type', 'refresh_token');
       fetch('https://oauth2.googleapis.com/token', {
@@ -131,7 +142,8 @@
     // ------------------------------------------------------------- Web Sign-In (GIS)
     signInWeb: function (onSuccess, onError) {
       // Smart TVs and limited environments must always use the Device Code Flow
-      if (GDrive.isTv() || WEB_ORIGINS.indexOf(window.location.origin) === -1 || !WEB_CLIENT_ID) {
+      var cfg = getOAuthCfg();
+      if (GDrive.isTv() || WEB_ORIGINS.indexOf(window.location.origin) === -1 || !cfg.webClientId) {
         GDrive.startDeviceFlow(onSuccess, onError);
         return;
       }
@@ -142,7 +154,7 @@
       try {
         if (!activeTokenClient) {
           activeTokenClient = window.google.accounts.oauth2.initTokenClient({
-            client_id: WEB_CLIENT_ID,
+            client_id: cfg.webClientId,
             scope: SCOPE,
             callback: function () {}
           });
@@ -176,14 +188,15 @@
 
     startDeviceFlow: function (onSuccess, onError) {
       GDrive.stopDevicePoll();
-      if (!TV_CLIENT_ID) {
+      var cfg = getOAuthCfg();
+      if (!cfg.tvClientId) {
         GDrive.reportUnavailable(onError);
         return;
       }
 
       // Request device code
       var params = new URLSearchParams();
-      params.append('client_id', TV_CLIENT_ID);
+      params.append('client_id', cfg.tvClientId);
       params.append('scope', SCOPE);
 
       fetch('https://oauth2.googleapis.com/device/code', {
@@ -213,8 +226,8 @@
             return;
           }
           var pollParams = new URLSearchParams();
-          pollParams.append('client_id', TV_CLIENT_ID);
-          pollParams.append('client_secret', TV_CLIENT_SECRET);
+          pollParams.append('client_id', cfg.tvClientId);
+          pollParams.append('client_secret', cfg.tvClientSecret);
           pollParams.append('device_code', deviceCode);
           pollParams.append('grant_type', 'urn:ietf:params:oauth:grant-type:device_code');
 

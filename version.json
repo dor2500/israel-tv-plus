@@ -1,15 +1,21 @@
 {
-  "version": "4.11.7",
-  "code": 202701021050,
-  "app": 41107,
+  "version": "4.11.8",
+  "code": 202701021055,
+  "app": 41108,
   "shell": 3,
   "date": "2027-01-02",
   "notes": [
-    "🔁 המשך צפייה רציף בערוצי כאן וחינוכית במעבר בין ערוצים (למשל 629 → 628 → 629):",
-    "בנגן ב-[app.js](app.js) נשמר כעת מיקום הצפייה וזמן המעבר (state.chVodPos) בערוצים המבוססים על זרמי /kancdn/vod/ (Manifest.ism?fmp4), כך שחזרה לערוץ ממשיכה מאותו הרגע כולל הזמן שעבר במקום להתאפס ל-0:00 בכל מעבר.",
-    "שודרג ערוץ 618 (כראמל HD) לפרק המלא מתוך vod_data.json במקום קליפ הפרומו הקצר."
+    "☁️ תיקון התחברות ל-Google Drive בטלוויזיה (gdrive.js):",
+    "מומשה קריאת קונפיגורציית OAuth גם מתוך localStorage (itv_gdrive_config) בנוסף ל-window.__ITV_GDRIVE_CONFIG__ (כפי שתועד במודול), בלי לכלול מפתחות סודיים בקוד הריפו."
   ],
   "history": [
+    {
+      "version": "4.11.8",
+      "notes": [
+        "☁️ תיקון התחברות ל-Google Drive בטלוויזיה (gdrive.js):",
+        "מומשה קריאת קונפיגורציית OAuth גם מתוך localStorage (itv_gdrive_config) בנוסף ל-window.__ITV_GDRIVE_CONFIG__ (כפי שתועד במודול), בלי לכלול מפתחות סודיים בקוד הריפו."
+      ]
+    },
     {
       "version": "4.11.7",
       "notes": [
@@ -228,52 +234,44 @@
         "בהשראת מפרט הניטור ההנדסי: שדרוג ai_channel_guardian.py לבדיקה רב-שכבתית (Connectivity, HLS Continuity, זיהוי HTML כוזב, FFprobe Media, Incident State Machine וטשטוש טוקנים).",
         "מסך NOC AI בתוך האפליקציה עם מדדי זמינות, כרטיסי צ'רלטון 1–4, סינון, בדיקה חיה מהדפדפן (⚡ בדוק) ויומן תקלות, וכן רדאר ספורט AI ועוזר AI שיודע לדווח על תקינות השידורים."
       ]
-    },
-    {
-      "version": "4.8.107",
-      "notes": [
-        "🌍 גלובוס שידורים 3D + מדריך AI עולמי + 42 ערוצים חדשים ממדינות פופולריות (445 ערוצים):",
-        "נוספו 42 ערוצים חיים ומאומתים מ-13 מדינות פופולריות (ספרד, איטליה, ברזיל, ארגנטינה, הודו, הולנד, טורקיה, אמירויות, צרפת, גרמניה, יפן, קוריאה + ישראל, ארה״ב, בריטניה, קנדה, אוסטרליה).",
-        "גלובוס 3D אינטראקטיבי משודרג (Web/TV/Windows + Android): 17 מדינות פופולריות על הכדור, לחיצה ישירה על נקודות המפה בגלובוס, תצוגת שעה מקומית וטיפ AI חי לכל מדינה, וכפתור 🎲 טוס למדינה (AI) לסיור עולמי מיידי."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.11.7",
-      "app": 41107,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.7/IsraelTVPlus-android.apk"
+      "version": "4.11.8",
+      "app": 41108,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.11.7",
-      "app": 41107,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.7/IsraelTVPlus-windows-setup.exe"
+      "version": "4.11.8",
+      "app": 41108,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.11.7",
-      "app": 41107,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.7/com.israeltv.plus_all.ipk",
+      "version": "4.11.8",
+      "app": 41108,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.11.7",
-      "app": 41107,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.7/IsraelTVPlus-tizen-project.zip"
+      "version": "4.11.8",
+      "app": 41108,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.11.7",
-      "app": 41107,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.7/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.11.8",
+      "app": 41108,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.11.7",
-      "app": 41107,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.7/IsraelTVPlus-linux-x64.zip"
+      "version": "4.11.8",
+      "app": 41108,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.11.7",
-      "app": 1041107,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.7/IsraelTVPlus-wearos.apk"
+      "version": "4.11.8",
+      "app": 1041108,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.8/IsraelTVPlus-wearos.apk"
     }
   }
 }
