@@ -3154,7 +3154,7 @@
         tabs = [['מי צופה?', 'profiles'], ['כל הערוצים', 'all_channels'], ['צפייה כעת', 'top'], ['סדרות VOD', 'vod'], ['מדריך שידורים', 'guide'], ['חיפוש', 'search'], ['הגדרות', 'settings']];
       }
       if (S.design === 'next-tv') {
-        var nextAllow = { profiles: 1, search: 1, top: 1, broadcast: 1, sports: 1, movies: 1, vod: 1, kids: 1, guide: 1, mine: 1, settings: 1, 'kids-exit': 1 };
+        var nextAllow = { profiles: 1, search: 1, top: 1, broadcast: 1, sports: 1, movies: 1, vod: 1, kids: 1, guide: 1, mine: 1, gdrive: 1, settings: 1, 'kids-exit': 1 };
         tabs = tabs.filter(function (t) { return !!nextAllow[t[1]]; });
       }
       if (S.kids) tabs = tabs.filter(function (t) { return t[1] !== 'settings'; }).concat([['יציאה ממצב ילדים', 'kids-exit']]);
@@ -3170,6 +3170,7 @@
         kids: svgIco('<circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1"/><circle cx="15" cy="10" r="1"/><path d="M8.5 14.5c1 1.5 6 1.5 7 0"/>'),
         guide: svgIco('<rect x="3" y="5" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/>'),
         mine: svgIco('<path d="M12 20.5s-7.5-4.7-7.5-10a4.3 4.3 0 0 1 7.5-2.8A4.3 4.3 0 0 1 19.5 10.5c0 5.3-7.5 10-7.5 10z"/>'),
+        gdrive: svgIco('<path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>'),
         settings: svgIco('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>')
       };
       var xpFlag = '<svg class="xp-flag" viewBox="0 0 20 20"><path fill="#f25022" d="M2 3c3-1 5 0 7 1v6c-2-1-4-2-7-1z"/><path fill="#7fba00" d="M11 4c3 1 5 0 7-1v6c-2 1-4 2-7 1z"/><path fill="#00a4ef" d="M2 11c3-1 5 0 7 1v6c-2-1-4-2-7-1z"/><path fill="#ffb900" d="M11 12c3 1 5 0 7-1v6c-2 1-4 2-7 1z"/></svg>';
@@ -10900,6 +10901,7 @@
     else if (a === 'pip') enterPip();
     else if (a === 'cast') openCastDialog(state.playing);
     else if (a === 'server') switchBackupServer();
+    else if (a === 'record') { if (state.playing) startLiveRecordingDialog(state.playing); }
     else if (a === 'multiview') openMultiView(state.playing);
     else if (a === 'ai_ask') openAiConciergeOverlay();
     else if (a === 'ai_similar') {
