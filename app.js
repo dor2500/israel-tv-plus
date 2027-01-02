@@ -132,6 +132,7 @@
     retry: true, zap: 'category', upNext: true, upNextV2: true, customEpgUrl: '',
     remote: 'auto', keyRed: 'menu', keyGreen: 'aspect', keyYellow: 'fav', keyBlue: 'dub', longOk: 'menu', numWait: 1.2,
     saver: 2, kids: false, kidsPin: '', autoUpdate: true, liveUpdates: true, avatar: '1f60e', profileOnStart: true,
+    alerts: false, alertScope: 'all', alertAreas: [], alertPre: true, alertEnd: true, alertSound: true,
     lastId: '', lastCat: 'ALL', seenColors: false
   };
   var S = loadSettings();
@@ -513,6 +514,7 @@
     }
     if (Dub && Dub.settings.migratedFromLocal) setTimeout(explainTvDub, 1500);
     startReminderLoop();
+    orefLoop();
     window.__itv = { state: state, S: S, playIndex: playIndex, openSettings: openSettings, checkUpdates: checkUpdates };
   }
 
@@ -7891,6 +7893,277 @@
       if (changed) saveReminders(list);
     }, 30000);
   }
+  // ================================================================== Home Front Command (Pikud HaOref) alerts
+  // The official feed answers Israeli addresses only and sends no CORS header, so this works in the installed apps
+  // (LG, Samsung, Windows, Mac / Linux), not on the https web site. An empty body means there is no alert.
+  var OREF_URL = 'https://www.oref.org.il/warningMessages/alert/Alerts.json';
+  var OREF_MS = 2000;
+  var OREF_LOOK = {                                    // ms on screen after the alert was last in the feed
+    alert: { ico: '🚨', ms: 90000, rank: 4 }, pre: { ico: '⚠️', ms: 60000, rank: 3 },
+    drill: { ico: 'ℹ️', ms: 30000, rank: 2 }, end: { ico: '✅', ms: 30000, rank: 1 }
+  };
+  var oref = { src: 0, okAt: 0, failAt: 0, fails: 0, gen: 0, warned: false, shown: {}, node: null, areas: null, zoneOf: {}, secOf: {} };
+
+  function orefSources() {
+    var list = [{ url: OREF_URL }, { url: OREF_URL, ajax: true }];
+    if (PLATFORM === 'webos') list.push({ url: (webosRelayUrl || 'http://127.0.0.1:48123') + '/hls?u=', wrap: true }); // the TV's own relay service
+    return list;
+  }
+  function orefName(s) { return String(s || '').replace(/[״“”]/g, '"').replace(/[׳’`]/g, "'").replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim(); }
+
+  function orefLoadAreas(cb) {
+    if (oref.areas) { if (cb) cb(true); return; }
+    var urls = [(window.ITV_BASE || '') + 'alert_areas.json', REMOTE + 'alert_areas.json'], i = 0;
+    (function next() {
+      if (i >= urls.length) { if (cb) cb(false); return; }
+      xhrJson(urls[i++], 10000, function (data) {
+        oref.areas = data;
+        Object.keys(data).forEach(function (z) {
+          data[z].forEach(function (c) { var n = orefName(c[0]); oref.zoneOf[n] = z; oref.secOf[n] = c[1]; });
+        });
+        if (cb) cb(true);
+      }, next);
+    })();
+  }
+  /** Picked areas: 'z:<zone>' a whole zone, 'c:<place>' one place. Anything that can't be placed on the list counts. */
+  function orefMine(city) {
+    var picked = S.alertAreas || [];
+    if (S.alertScope !== 'mine' || !picked.length) return true;
+    var n = orefName(city), z = oref.zoneOf[n];
+    if (!z) return true;
+    return picked.indexOf('z:' + z) !== -1 || picked.indexOf('c:' + n) !== -1;
+  }
+
+  /** The category numbers of this feed changed over the years, so the Hebrew title decides and the number only backs it. */
+  function orefKind(title, cat) {
+    if (cat > 100 || /תרגיל/.test(title)) return 'drill';
+    if (/הסתיים|הסתיימה|ניתן לצאת|חזרה לשגרה/.test(title)) return 'end';
+    if (/בדקות הקרובות|צפויות להתקבל|התרעה מקדימה|שהייה בסמיכות|לשהות בסמיכות/.test(title)) return 'pre';
+    if (cat === 10 && !/ירי|חדירת|רעידת|צונאמי|רדיולוגי|חומרים/.test(title)) return 'pre';
+    return 'alert';
+  }
+  /** Body of the feed -> null (no alert) or { kind, title, desc, cities }. Throws when it isn't the feed (an error page). */
+  function orefParse(text) {
+    var body = String(text || '').replace(/[\u0000\uFEFF\u0A7B]/g, '').trim();
+    if (!body) return null;
+    var j = JSON.parse(body);
+    if (!j || !Array.isArray(j.data)) return null;
+    var cities = j.data.map(function (c) { return String(c || '').trim(); })
+      .filter(function (c, i, a) { return c && c.indexOf('בדיקה') === -1 && a.indexOf(c) === i; });
+    if (!cities.length) return null;
+    var title = String(j.title || 'התרעה').trim();
+    return { kind: orefKind(title, parseInt(j.cat, 10) || 0), title: title, desc: String(j.desc || '').trim(), cities: cities };
+  }
+
+  function orefShow(a) {
+    if (!a || (a.kind === 'pre' && !S.alertPre)) return;
+    var now = Date.now(), cities = a.test ? a.cities : a.cities.filter(orefMine);
+    if (!cities.length) return;
+    if (a.kind === 'end') {                              // over in these places: their alert comes down
+      ['alert', 'pre'].forEach(function (k) {
+        var s = oref.shown[k];
+        if (!s) return;
+        s.cities = s.cities.filter(function (c) { return cities.indexOf(c) === -1; });
+        if (!s.cities.length) delete oref.shown[k];
+      });
+      if (!S.alertEnd) { orefDraw(); return; }
+    }
+    var cur = oref.shown[a.kind];
+    if (cur && cur.until <= now) cur = null;
+    var fresh = cities.filter(function (c) { return !cur || cur.cities.indexOf(c) === -1; });
+    if (!cur) cur = oref.shown[a.kind] = { kind: a.kind, cities: [] };
+    cur.cities = fresh.concat(cur.cities);
+    cur.title = a.title;
+    cur.desc = a.desc;
+    cur.test = !!a.test;
+    cur.until = now + OREF_LOOK[a.kind].ms;
+    if (fresh.length) {
+      cur.hidden = false;
+      if (state.saverOn) resetSaver();
+      if (S.alertSound && a.kind !== 'end') orefBeep(a.kind === 'alert' ? 6 : 2);
+    }
+    orefDraw();
+  }
+  function orefTop() {
+    var now = Date.now(), top = null;
+    Object.keys(oref.shown).forEach(function (k) {
+      var s = oref.shown[k];
+      if (s.until <= now) { delete oref.shown[k]; return; }
+      if (!s.hidden && (!top || OREF_LOOK[k].rank > OREF_LOOK[top.kind].rank)) top = s;
+    });
+    return top;
+  }
+  function orefDraw() {
+    var s = orefTop();
+    if (!s) { if (oref.node) oref.node.style.display = 'none'; oref.html = ''; return; }
+    if (!oref.node) {
+      oref.node = document.createElement('div');
+      oref.node.id = 'oref';
+      oref.node.setAttribute('role', 'alert');
+      oref.node.addEventListener('click', function (e) { e.stopPropagation(); orefDismiss(); });
+      document.body.appendChild(oref.node);
+    }
+    var max = 14, secs = s.cities.map(function (c) { return oref.secOf[orefName(c)]; }).filter(function (n) { return n > 0; });
+    // one place list can hold very different times: only the shortest is safe to show
+    var sec = s.kind === 'alert' && S.alertScope === 'mine' && (S.alertAreas || []).length && secs.length ? Math.min.apply(null, secs) : 0;
+    var html = '<div class="or-ico">' + OREF_LOOK[s.kind].ico + '</div><div class="or-text"><div class="or-title">' + (s.test ? 'בדיקה · ' : '') + esc(s.title) + '</div>' +
+      '<div class="or-cities">' + esc(s.cities.slice(0, max).join(' · ')) + (s.cities.length > max ? ' <b>ועוד ' + (s.cities.length - max) + '</b>' : '') + '</div>' +
+      (s.desc ? '<div class="or-desc">' + esc(s.desc) + '</div>' : '') + '</div>' +
+      '<div class="or-side">' + (sec ? '<div class="or-sec"><b>' + sec + '</b>שניות למרחב מוגן</div>' : '') + '<div class="or-src">פיקוד העורף<br>' + (TOUCH ? 'נגיעה' : 'BACK') + ' להסתרה</div></div>';
+    oref.node.className = 'or-' + s.kind;
+    oref.node.style.display = '';
+    if (html !== oref.html) { oref.node.innerHTML = html; oref.html = html; }
+  }
+  function orefDismiss() {
+    var s = orefTop();
+    if (!s) return false;
+    s.hidden = true;                                     // comes back when another place is added
+    orefDraw();
+    return true;
+  }
+  var orefCtx = null;
+  function orefBeep(times) {
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!orefCtx) orefCtx = new AC();
+      if (orefCtx.state === 'suspended') orefCtx.resume();
+      var t = orefCtx.currentTime + 0.05;
+      for (var i = 0; i < times; i++) {
+        var o = orefCtx.createOscillator(), g = orefCtx.createGain();
+        o.type = 'triangle';
+        o.frequency.value = i % 2 ? 660 : 880;
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(0.6, t + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.32);
+        o.connect(g);
+        g.connect(orefCtx.destination);
+        o.start(t);
+        o.stop(t + 0.35);
+        t += 0.38;
+      }
+    } catch (e) { }
+  }
+  function orefTest() {
+    orefLoadAreas(function () {
+      var mine = Object.keys(oref.secOf).filter(orefMine);
+      var some = S.alertScope === 'mine' && (S.alertAreas || []).length ? mine.slice(0, 3) : ['חולון', 'חיפה - מערב', 'באר שבע - מערב'];
+      delete oref.shown.alert;
+      orefShow({ kind: 'alert', title: 'ירי רקטות וטילים', desc: 'זו התרעה לדוגמה בלבד. אין צורך להיכנס למרחב המוגן.', cities: some, test: true });
+    });
+  }
+
+  function orefStatus() {
+    if (IS_WEB) return 'לא זמין באתר, רק באפליקציה המותקנת';
+    if (!S.alerts) return 'כבוי';
+    if (oref.okAt > oref.failAt) return 'מחובר לפיקוד העורף';
+    if (oref.fails) return 'אין חיבור (השירות פועל רק מישראל)';
+    return 'מתחבר…';
+  }
+  function orefRefreshRow() {
+    var sec = sections[state.setSection];
+    if (state.overlay === 'settings' && sec && sec.id === 'alerts') renderSettings();
+  }
+  function orefRestart() {
+    oref.gen++;                                          // an answer still on its way belongs to the old state
+    oref.okAt = oref.failAt = oref.fails = 0;
+    oref.warned = false;
+    if (!S.alerts) { oref.shown = {}; orefDraw(); }
+  }
+  function orefDone(ok, gen) {
+    if (gen !== oref.gen) return;
+    var before = orefStatus();
+    if (ok) {
+      oref.okAt = Date.now();
+      oref.failAt = oref.fails = 0;
+      if (oref.warned) { oref.warned = false; toast('החיבור להתרעות פיקוד העורף חזר'); }
+    } else {
+      oref.failAt = Date.now();
+      oref.fails++;
+      oref.src++;                                        // next way to reach the feed
+      if (oref.fails === 15 && !oref.warned) { oref.warned = true; toast('⚠️ אין חיבור להתרעות פיקוד העורף, ולכן לא יוצגו התרעות'); }
+    }
+    if (orefStatus() !== before) orefRefreshRow();
+  }
+  function orefLoop() {
+    var tick = function () {
+      orefDraw();
+      if (!S.alerts || IS_WEB) { setTimeout(tick, OREF_MS); return; }
+      if (!oref.areas && !oref.areasAt) { oref.areasAt = 1; orefLoadAreas(function (ok) { if (!ok) setTimeout(function () { oref.areasAt = 0; }, 60000); }); }
+      var gen = oref.gen, list = orefSources(), src = list[oref.src % list.length], x = new XMLHttpRequest(), over = false;
+      var end = function (ok) {
+        if (over) return;
+        over = true;
+        orefDone(ok, gen);
+        setTimeout(tick, ok || oref.fails < 15 ? OREF_MS : 10000);
+      };
+      try {
+        var bust = OREF_URL + '?' + Date.now();
+        x.open('GET', src.wrap ? src.url + encodeURIComponent(bust) : bust, true);
+        if (src.ajax) x.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
+        x.timeout = 6000;
+        x.onload = function () {
+          var a = null, ok = x.status >= 200 && x.status < 300;
+          if (ok) { try { a = orefParse(x.responseText); } catch (e) { ok = false; } }
+          if (ok && a && gen === oref.gen) { try { orefShow(a); } catch (e) { } }
+          end(ok);
+        };
+        x.onerror = x.ontimeout = x.onabort = function () { end(false); };
+        x.send();
+      } catch (e) { end(false); }
+    };
+    tick();
+  }
+
+  // ---- choosing areas with the remote: zones, then the places of a zone
+  function orefAreasText() {
+    var p = S.alertAreas || [];
+    if (!p.length) return 'לא נבחרו אזורים, ולכן מוצגות התרעות מכל הארץ';
+    return p.slice(0, 4).map(function (k) { return (k.charAt(0) === 'z' ? 'אזור ' : '') + k.slice(2); }).join(', ') + (p.length > 4 ? ' ועוד ' + (p.length - 4) : '');
+  }
+  function orefPick(key, zone) {
+    var p = (S.alertAreas || []).slice(), i = p.indexOf(key);
+    if (i !== -1) p.splice(i, 1);
+    else {
+      if (key.charAt(0) === 'z') p = p.filter(function (k) { return k.charAt(0) === 'z' || oref.zoneOf[k.slice(2)] !== zone; });
+      else p = p.filter(function (k) { return k !== 'z:' + zone; });
+      p.push(key);
+    }
+    setSetting('alertAreas', p);
+    setSetting('alertScope', p.length ? 'mine' : 'all');
+  }
+  function orefZonesMenu() {
+    orefLoadAreas(function (ok) {
+      if (!ok) { toast('רשימת היישובים לא נטענה. נסו שוב כשיש אינטרנט'); return; }
+      var p = S.alertAreas || [];
+      var items = Object.keys(oref.areas).map(function (z) {
+        return {
+          ico: '📍', label: z, val: function () {
+            if (p.indexOf('z:' + z) !== -1) return 'כל האזור ✓';
+            var n = p.filter(function (k) { return k.charAt(0) === 'c' && oref.zoneOf[k.slice(2)] === z; }).length;
+            return n ? n + ' נבחרו ✓' : '';
+          }, act: function () { orefCitiesMenu(z); }
+        };
+      });
+      if (p.length) items.unshift({ ico: '🗑️', label: 'ניקוי הבחירה (כל הארץ)', act: function () { setSetting('alertAreas', []); setSetting('alertScope', 'all'); renderSettings(); } });
+      openMenu('האזורים שלי', 'בחרו אזור, ואז את כולו או יישובים מתוכו', null, items);
+    });
+  }
+  function orefCitiesMenu(z) {
+    var row = function (key, text) {
+      return {
+        ico: '📍', label: text, stay: true, val: function () {
+          var p = S.alertAreas || [];
+          return p.indexOf(key) !== -1 || p.indexOf('z:' + z) !== -1 ? '✓' : '';
+        }, act: function () { orefPick(key, z); }
+      };
+    };
+    openMenu(z, 'OK לבחירה · BACK לרשימת האזורים', null, [row('z:' + z, 'כל האזור')].concat(oref.areas[z].map(function (c) {
+      return row('c:' + orefName(c[0]), c[0]);
+    })));
+    state.menuBack = orefZonesMenu;
+  }
+
   function openRemindersDialog() {
     var list = loadReminders();
     if (!list.length) {
@@ -8045,6 +8318,7 @@
    */
   function openMenu(title, sub, ch, items) {
     state.menu = items;
+    state.menuBack = null;
     el.menuTitle.textContent = title;
     el.menuSub.textContent = sub || '';
     toggleClass(el.menuLogo.parentNode, 'hidden', !ch);
@@ -8069,6 +8343,7 @@
     state.overlay = state.stack.pop() || null;
     state.menu = null;
     if (state.overlay === 'player') showOsd();
+    if (state.overlay === 'settings') renderSettings(); // a menu opened from a settings row changes its value
     markFocus();
   }
   function runMenuItem(i, step) {
@@ -9400,6 +9675,7 @@
     display: '<svg class="m3-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg>',
     channels: '<svg class="m3-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M21 6h-7.58l3.29-3.29L16 2l-4 4h-.03l-4-4-.71.71L10.56 6H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 14H3V8h18v12z"/></svg>',
     player: '<svg class="m3-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>',
+    alerts: '<svg class="m3-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 1 21h22L12 2zm0 4.5L19.5 19h-15L12 6.5zM11 10v4h2v-4h-2zm0 5.5v2h2v-2h-2z"/></svg>',
     remote: '<svg class="m3-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M15 9H9c-.55 0-1 .45-1 1v4c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-4c0-.55-.45-1-1-1zm-1 4h-4v-2h4v2zM6 5v14c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2H8c-1.1 0-2 .9-2 2zm10 14H8V5h8v14z"/></svg>',
     dub: '<svg class="m3-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>',
     kids: '<svg class="m3-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>',
@@ -9610,6 +9886,23 @@
         ]
       },
       {
+        id: 'alerts', ico: M3_ICONS.alerts, name: 'התרעות פיקוד העורף', desc: 'התרעה על המסך מעל השידור, בזמן שהאפליקציה פתוחה. לא תחליף לאפליקציה הרשמית, לצופרים ולהנחיות פיקוד העורף', rows: [
+          toggle('alerts', 'הצגת התרעות על המסך', 'כשיש התרעה היא מופיעה בראש המסך, מעל כל ערוץ ומסך', orefRestart),
+          info('מצב חיבור', orefStatus),
+          sep('איפה להתריע'),
+          {
+            type: 'choice', label: 'אזורי התרעה', get: function () { return S.alertScope === 'mine' ? 'האזורים שלי' : 'כל הארץ'; },
+            step: function () { setSetting('alertScope', S.alertScope === 'mine' ? 'all' : 'mine'); }
+          },
+          action('בחירת האזורים והיישובים שלי', orefZonesMenu, orefAreasText()),
+          sep('מה להציג'),
+          toggle('alertPre', 'הנחיות מקדימות', 'הודעה שצפויות התרעות בדקות הקרובות'),
+          toggle('alertEnd', 'סיום אירוע', 'הודעה שהאירוע הסתיים'),
+          toggle('alertSound', 'צליל בזמן התרעה'),
+          action('הצגת התרעה לבדיקה', orefTest, 'מציג התרעה לדוגמה עם הכיתוב "בדיקה", כדי לראות ולשמוע איך זה נראה')
+        ]
+      },
+      {
         id: 'remote', tvOnly: true, ico: M3_ICONS.remote, name: 'הגדרות שלט רחוק', desc: 'התאמת מקשי צבע וקיצורי דרך בשלט: ' + remoteName(), rows: [
           sep('סוג שלט'),
           {
@@ -9730,7 +10023,7 @@
     ];
     if (activeDesign() !== DESIGNS.classic) secs.forEach(function (s) { s.rows = s.rows.filter(function (r) { return !r.classicOnly; }); });
     // by how often they are used: language / subtitles and the player first, maintenance and about last
-    var SEC_ORDER = ['dub', 'player', 'display', 'channels', 'm3u', 'profiles', 'kids', 'remote', 'saver', 'google_cloud', 'updates', 'about'];
+    var SEC_ORDER = ['dub', 'player', 'display', 'channels', 'm3u', 'alerts', 'profiles', 'kids', 'remote', 'saver', 'google_cloud', 'updates', 'about'];
     secs.forEach(function (s) { if (SEC_ORDER.indexOf(s.id) === -1) SEC_ORDER.splice(SEC_ORDER.length - 2, 0, s.id); }); // new sections: before updates / about
     if (TVUI) secs.sort(function (a, b) { return SEC_ORDER.indexOf(a.id) - SEC_ORDER.indexOf(b.id); });
     if (PHONE) {
@@ -11675,6 +11968,7 @@
     if (code === 23 || code === 66 || code === 160) code = 13;
     if (state.saverOn) { resetSaver(); if (e.preventDefault) e.preventDefault(); return; }
     resetSaver();
+    if (isBack(code) && !typing(e.target) && orefDismiss()) { if (e.preventDefault) e.preventDefault(); return; }
     if (handleWowOverlayKey(code, e)) return;
 
     // text fields keep their keys (search box, API keys)
@@ -11912,7 +12206,7 @@
     if (code === 38) { state.menuIdx = clamp(state.menuIdx - 1, 0, n - 1); markFocus(); }
     else if (code === 40) { state.menuIdx = clamp(state.menuIdx + 1, 0, n - 1); markFocus(); }
     else if (code === 37 || code === 39) { var it = state.menu[state.menuIdx]; if (it && it.stay) runMenuItem(state.menuIdx, code === 39 ? -1 : 1); }
-    else if (isBack(code)) closeMenu();
+    else if (isBack(code)) { var up = state.menuBack; closeMenu(); if (up) up(); }
   }
 
   function dialogKey(code) {

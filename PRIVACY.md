@@ -24,6 +24,7 @@ dor2500 לא מפעיל שרת שאוסף מידע דרך הפרויקט, ולא
 - **Google Fonts**: טעינת גופנים; Google רואה את כתובת ה-IP שלך.
 - **YouTube**: סרטונים או מוזיקה שביקשת; חלים עליו תנאי Google.
 - **שרתי השידור של הערוצים**: מזרימים ישירות למכשיר ורואים את כתובת ה-IP שלך.
+- **פיקוד העורף** (oref.org.il): רק אם הפעלתם את ההתרעות; השרת רואה את כתובת ה-IP שלך. האזורים שבחרתם לא נשלחים אליו.
 - **Google Drive**: גיבוי והקלטות, רק אם התחברת; פירוט ב-[privacy.html](privacy.html).
 - **GitHub**: הורדות, התקנה, בדיקת עדכונים; GitHub רואה את כתובת ה-IP שלך.
 
@@ -55,6 +56,7 @@ The project may contact these services, depending on the features you use. Their
 - **Google Fonts**: font loading; Google sees your IP address.
 - **YouTube**: videos or music you request; Google's terms apply.
 - **The channels' streaming servers**: stream directly to your device and see your IP address.
+- **Home Front Command** (oref.org.il): only if you turn the alerts on; it sees your IP address. The areas you pick are not sent to it.
 - **Google Drive**: backup and recordings, only if you sign in; details in [privacy.html](privacy.html).
 - **GitHub**: downloads, installation, update checks; GitHub sees your IP address.
 

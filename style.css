@@ -5486,3 +5486,25 @@ body.design-win-xp .btn:hover {
   border: 2px solid #e68b2c !important; box-shadow: inset 0 0 0 1px #ffc73c !important;
 }
 body.design-next-tv .atv-hints, body.design-next-tv .color-hints, body.design-next-tv #color-hints { display: none !important; }
+
+/* ---- Home Front Command alerts: above every screen, never takes the focus ---- */
+#menu.overlay { z-index: 62; } /* menus opened from the settings screen (60) */
+#oref { position: fixed; top: 2rem; left: 4rem; right: 4rem; z-index: 99990; display: flex; align-items: center; direction: rtl; text-align: right;
+  padding: 1.6rem 2.4rem; border-radius: 1.6rem; color: #fff; background: #b3131b; box-shadow: 0 1rem 4rem rgba(0, 0, 0, .6); cursor: pointer; }
+#oref.or-alert { border: .3rem solid #fff; }
+#oref.or-pre { background: #f5b301; color: #1a1300; }
+#oref.or-end { background: #17713a; }
+#oref.or-drill { background: #37414f; }
+#oref .or-ico { flex: none; font-size: 4.4rem; line-height: 1; margin-left: 2rem; }
+#oref .or-text { flex: 1; min-width: 0; }
+#oref .or-title { font-size: 2.8rem; font-weight: 800; line-height: 1.2; }
+#oref .or-cities { margin-top: .4rem; font-size: 2.1rem; font-weight: 600; line-height: 1.35; }
+#oref .or-desc { margin-top: .4rem; font-size: 1.6rem; line-height: 1.35; }
+#oref .or-side { flex: none; margin-right: 2rem; text-align: center; }
+#oref .or-sec { font-size: 1.4rem; font-weight: 600; }
+#oref .or-sec b { display: block; font-size: 4rem; line-height: 1; }
+#oref .or-src { margin-top: .6rem; font-size: 1.3rem; line-height: 1.35; }
+body.phone #oref { top: calc(var(--sat, 0px) + 1rem); left: 1rem; right: 1rem; padding: 1.2rem 1.4rem; flex-wrap: wrap; }
+body.phone #oref .or-title { font-size: 2rem; }
+body.phone #oref .or-cities { font-size: 1.6rem; }
+body.phone #oref .or-ico { font-size: 3rem; margin-left: 1rem; }
