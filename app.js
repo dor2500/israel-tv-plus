@@ -7462,10 +7462,19 @@
       var isVod = !!(ch.isVod || ch.categoryEn === 'vod' || isVodUrl);
       // catch-up plays far behind the live edge on purpose: nothing may pull it back there
       var inCatchup = !!(state.catchup && state.catchup.ch === ch);
+      state.chVodPos = state.chVodPos || {};
+      var resumePos;
+      if (!ch.isVod && isVodUrl && state.chVodPos[ch.id]) {
+        var sv = state.chVodPos[ch.id];
+        var elapsed = Math.max(0, (Date.now() - sv.ts) / 1000);
+        resumePos = sv.pos + elapsed;
+        if (sv.dur && sv.dur > 10) resumePos = resumePos % sv.dur;
+        if (sv.dur && resumePos > sv.dur - 4) resumePos = 0;
+      }
       var hls = new Hls({
         enableWorker: true,
         lowLatencyMode: isSport && (S.latency === 'low' || S.latency === 'realtime') && !isVod && !isOttrast && !isProxySport && !inCatchup,
-        startPosition: (isSport && !isOttrast) ? -1 : undefined,
+        startPosition: resumePos != null ? resumePos : ((isSport && !isOttrast) ? -1 : undefined),
         startFragPrefetch: true,
         backBufferLength: fastMode() ? 8 : (isSport ? (isOttrast || isProxySport ? 15 : 4) : (ch.isVod ? 30 : 20)),
         liveSyncDurationCount: (isSport && !isOttrast && !isProxySport) ? 2 : 4,
@@ -7535,7 +7544,11 @@
             try { v.currentTime = hls.liveSyncPosition; } catch (e) { }
           }
         });
-        v.ontimeupdate = null;
+        v.ontimeupdate = (!ch.isVod && isVodUrl) ? function () {
+          if (state.playing === ch && v.readyState >= 2 && isFinite(v.duration) && v.duration > 10) {
+            state.chVodPos[ch.id] = { pos: v.currentTime, dur: v.duration, ts: Date.now() };
+          }
+        } : null;
         // Anti-stutter auto-recovery watchdog
         var stallCount = 0;
         v.onwaiting = function () {
@@ -7573,6 +7586,7 @@
               }, 1200);
             }
           } else if (!ch.isVod && isVodUrl && state.playing === ch) {
+            state.chVodPos[ch.id] = { pos: 0, dur: v.duration || 0, ts: Date.now() };
             try { v.currentTime = 0; v.play(); } catch (e) { }
           }
         };

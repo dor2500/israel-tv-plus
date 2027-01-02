@@ -15197,7 +15197,7 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
   "lang": "he",
   "quality": "HD",
   "badge": "HD",
-  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_snee0u6a/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+  "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1948788/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
   "logo": "https://www.kan.org.il/media/vcbowwfc/share_1200_630_%d7%9b%d7%a8%d7%90%d7%9e%d7%9c-%d7%a2%d7%95%d7%a0%d7%945-1.jpg?app=true&amp;rmode=pad&amp;width=1200&amp;height=630",
   "desc": "כראמל חוזר בעונה חמישית ואחרונה. האם משפחת ג&#x27;רום תצליח להציל אותו? הסדרה מבוססת על  סדרת הספרים המצליחה של הסופרת מאירה ברנע גולדברג. ",
   "src": {
@@ -15206,7 +15206,12 @@ window.CHANNELS_DATA = window.ITV_CHANNELS = [
    "host": "r.il.cdn-redge.media",
    "found": "רשימה ידנית (גרסה קודמת)",
    "web": "✅"
-  }
+  },
+  "backups": [
+   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1948755/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1948787/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+   "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1961752/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4"
+  ]
  },
  {
   "id": "hinuchit_levad_babait_hd",
