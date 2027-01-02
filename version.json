@@ -1,17 +1,23 @@
 {
-  "version": "4.11.5",
-  "code": 202701021038,
-  "app": 41105,
+  "version": "4.11.6",
+  "code": 202701021042,
+  "app": 41106,
   "shell": 3,
   "date": "2027-01-02",
   "notes": [
-    "🧸 העברת כל ערוצי הילדים הלא-ישראליים לסוף הרשימה (729–797):",
-    "כל 69 ערוצי הילדים הזרים (ילדים מהעולם, ילדים ונוער (מהעולם), ABC Kids, BeJoy.kids ו-דיסני ג'וניור) הועברו לסוף רשימת הערוצים (729–797) ולסוף סדר הקטגוריות (CAT_ORDER) ב-[app.js](app.js), כך שבראש הרשימה ובאזור 70–92 יופיעו רק ערוצי הילדים הישראליים בעברית.",
-    "תוקן זיהוי המדינה/שפה של Baby Shark TV, BabyTV Global, ZooMoo ו-Disney Jr. כך שלא ייכללו בטעות ברשימת הילדים הישראליים.",
-    "🎬 תיקון תקיעות והתחלה מחדש בערוצי כאן חינוכית וכאן 11 VOD (כמו ערוץ 689):",
-    "בנגן ב-[app.js](app.js) הוסר liveDurationInfinity: true עבור ערוצי VOD מסוג Manifest.ism?fmp4 (/kancdn/vod/), נוסף שחרור אוטומטי מ-BUFFER_STALLED_ERROR (מניעת תקיעות באמצע הקטע), לולאה חלקה בסיום הקטע (onended) ושמירת נקודת הצפייה בסשן כדי שמעבר בין ערוצים וחזרה לא יחזירו תמיד ל-0:00."
+    "⚡ תיקון דחוף ליציבות הנגן בכל הערוצים (ביטול תקיעות ב-4.11.5):",
+    "הוסר מנגנון ה-BUFFER_STALLED_ERROR שקרא ל-hls.startLoad() והזיז את נקודת הזמן קדימה באמצע ניגון, שגרם לתקיעות ולופים בכל הערוצים.",
+    "הוחזרו גדלי הבאפר המאוזנים לטלוויזיה (20s/30s/60s) תוך שמירה על liveDurationInfinity: false ולופ חלק בסיום עבור ערוצי VOD של כאן חינוכית (Manifest.ism?fmp4)."
   ],
   "history": [
+    {
+      "version": "4.11.6",
+      "notes": [
+        "⚡ תיקון דחוף ליציבות הנגן בכל הערוצים (ביטול תקיעות ב-4.11.5):",
+        "הוסר מנגנון ה-BUFFER_STALLED_ERROR שקרא ל-hls.startLoad() והזיז את נקודת הזמן קדימה באמצע ניגון, שגרם לתקיעות ולופים בכל הערוצים.",
+        "הוחזרו גדלי הבאפר המאוזנים לטלוויזיה (20s/30s/60s) תוך שמירה על liveDurationInfinity: false ולופ חלק בסיום עבור ערוצי VOD של כאן חינוכית (Manifest.ism?fmp4)."
+      ]
+    },
     {
       "version": "4.11.5",
       "notes": [
@@ -230,54 +236,44 @@
         "אוטומציה בענן (ai-channel-guardian.yml + tools/ai_channel_guardian.py) שסורקת כל 4 שעות את כל 403 הערוצים בדגש על צ'רלטון ספורט 1–4, מאמתת מקטעי וידאו חיים ומקדמת אוטומטית את השרת המהיר והזמין ביותר.",
         "הצגת סטטוס הסריקה האחרונה ישירות בתוך עוזר ה-AI (*\"סטטוס\"* / *\"סריקת ערוצים\"*)."
       ]
-    },
-    {
-      "version": "4.8.105",
-      "notes": [
-        "🧠 מנוע AI מלא בכל רחבי האפליקציה (לא רק צ'אט!):",
-        "✨ מדד התאמה חכם (AI Match %): כל ערוץ מקבל בזמן אמת ציון התאמה אישי (75%–99%) לפי מועדפים, היסטוריית צפייה, שעת היום ושידור חי ב-EPG — מוצג על כרטיסי הבית (.f-ai) ובמסך ה-TV (#atv-meta).",
-        "📅 מתכנן הצפייה של ה-AI (openAiPlannerOverlay): בונה אוטומטית לו״ז מרתון צפייה אישי להיום והערב מתוך לוח השידורים החי.",
-        "🔊 הקראה קולית חכמה בבריף החי (SpeechSynthesis he-IL): כפתור 🔊 הקרא בריף קולי שמקריא בקול את כל מה שחם עכשיו בטלוויזיה.",
-        "🔍 חיפוש חכם + ⚡ זפזופ AI במובייל: כשחיפוש לא מוצא התאמה ישירה מוצע מעבר מיידי ל-AI, ובאנדרואיד נוסף כפתור ⚡ זפזופ AI חכם מותאם לשעת היום."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.11.5",
-      "app": 41105,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.5/IsraelTVPlus-android.apk"
+      "version": "4.11.6",
+      "app": 41106,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.6/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.11.5",
-      "app": 41105,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.5/IsraelTVPlus-windows-setup.exe"
+      "version": "4.11.6",
+      "app": 41106,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.6/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.11.5",
-      "app": 41105,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.5/com.israeltv.plus_all.ipk",
+      "version": "4.11.6",
+      "app": 41106,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.6/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.11.5",
-      "app": 41105,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.5/IsraelTVPlus-tizen-project.zip"
+      "version": "4.11.6",
+      "app": 41106,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.6/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.11.5",
-      "app": 41105,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.5/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.11.6",
+      "app": 41106,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.6/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.11.5",
-      "app": 41105,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.5/IsraelTVPlus-linux-x64.zip"
+      "version": "4.11.6",
+      "app": 41106,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.6/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.11.5",
-      "app": 1041105,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.5/IsraelTVPlus-wearos.apk"
+      "version": "4.11.6",
+      "app": 1041106,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.6/IsraelTVPlus-wearos.apk"
     }
   }
 }
