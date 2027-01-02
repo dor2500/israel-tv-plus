@@ -231,6 +231,7 @@ window.ITV_UI = (function (I) {
         '<button class="mv-lbtn" data-mv="2">2 מסכים</button>' +
         '<button class="mv-lbtn" data-mv="3">3 מסכים</button>' +
         '<button class="mv-lbtn on" data-mv="4">4 מסכים</button>' +
+        '<button class="mv-lbtn" id="mv-add" type="button">➕ הוספת מסך</button>' +
         '<button class="mv-close" id="mv-close">' + I('close') + '<span>סגור פיצול</span></button>' +
       '</div>' +
     '</header>' +
@@ -243,7 +244,7 @@ window.ITV_UI = (function (I) {
           '<input id="mv-picker-search" type="search" autocomplete="off" spellcheck="false" placeholder="חיפוש ערוץ לפי שם, קטגוריה או מספר...">' +
           '<div class="mv-picker-cats" id="mv-picker-cats"></div>' +
         '</div>' +
-        '<div class="mv-picker-list" id="mv-picker-list"></div>' +
+        '<div class="mv-picker-grid" id="mv-picker-grid"></div>' +
       '</div>' +
     '</div>' +
   '</div>' +

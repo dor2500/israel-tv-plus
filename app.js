@@ -487,6 +487,10 @@
     setTimeout(loadVodData, 800);
     setTimeout(function () { ensureEpgData(); }, 1200);
     if (window.GDrive && window.GDrive.isSignedIn()) setTimeout(function () { triggerCloudSync(false); }, 3000);
+    if (window.GDrive && window.GDrive.recoverRecordings) {
+      setTimeout(window.GDrive.recoverRecordings, 5000);
+      setTimeout(window.GDrive.recoverRecordings, 75000);      // one that was cut off less than a minute before this start
+    }
     if (PLATFORM === 'webos') {
       // LG: TV apps stay open for days – check again every 6 hours, and apply a downloaded update on returning to the app
       setInterval(function () { if (S.autoUpdate) checkUpdates(false); }, 6 * 3600 * 1000);
@@ -517,7 +521,7 @@
   function suspendMedia() {
     if (!document.hidden || bgResume) return;
     try {
-      if (state.overlay === 'multiview') closeMultiView();
+      if (mvOpen()) { if (state.overlay === 'menu') closeMenu(); closeMultiView(); }
       if (state.playing || state.hls) {
         bgResume = state.overlay === 'player' ? state.playing : null;
         stopPlayback();
@@ -1594,6 +1598,7 @@
     else if (state.overlay === 'dialog') t = dialogButtons()[state.dialogIdx];
     else if (state.overlay === 'settings') {
       t = state.setZone === 'nav' ? el.settingsNav.children[state.setSection] : el.settingsRows.querySelectorAll('.set-row')[state.setIdx];
+    } else if (state.overlay === 'multiview') { mvMarkFocus(); return;
     } else if (state.zone === 'atv') { atvMark(); return; }
     else if (state.zone === 'grid') t = cards[state.gridIdx];
     else if (state.zone === 'rail') t = el.railList.children[state.railIdx];
@@ -3154,7 +3159,7 @@
         tabs = [['מי צופה?', 'profiles'], ['כל הערוצים', 'all_channels'], ['צפייה כעת', 'top'], ['סדרות VOD', 'vod'], ['מדריך שידורים', 'guide'], ['חיפוש', 'search'], ['הגדרות', 'settings']];
       }
       if (S.design === 'next-tv') {
-        var nextAllow = { profiles: 1, search: 1, top: 1, broadcast: 1, sports: 1, movies: 1, vod: 1, kids: 1, guide: 1, mine: 1, gdrive: 1, settings: 1, 'kids-exit': 1 };
+        var nextAllow = { profiles: 1, search: 1, top: 1, broadcast: 1, sports: 1, movies: 1, vod: 1, kids: 1, guide: 1, mine: 1, multiview: 1, gdrive: 1, settings: 1, 'kids-exit': 1 };
         tabs = tabs.filter(function (t) { return !!nextAllow[t[1]]; });
       }
       if (S.kids) tabs = tabs.filter(function (t) { return t[1] !== 'settings'; }).concat([['יציאה ממצב ילדים', 'kids-exit']]);
@@ -7474,6 +7479,7 @@
       }
       var hls = new Hls({
         enableWorker: true,
+        xhrSetup: ch.recFile ? window.GDrive.signRequest : undefined,
         lowLatencyMode: isSport && (S.latency === 'low' || S.latency === 'realtime') && !isVod && !isOttrast && !isProxySport && !inCatchup,
         startPosition: resumePos != null ? resumePos : ((isSport && !isOttrast) ? -1 : undefined),
         startFragPrefetch: true,
@@ -7586,6 +7592,10 @@
                 playVodEpisode(series, nextEp);
               }, 1200);
             }
+          } else if (ch.recFile && state.playing === ch) {
+            try { localStorage.removeItem('itv_vod_pos_' + ch.id); } catch (e) { }
+            toast('ההקלטה הסתיימה');
+            closePlayer(false);
           } else if (!ch.isVod && isVodUrl && state.playing === ch) {
             state.chVodPos[ch.id] = { pos: 0, dur: v.duration || 0, ts: Date.now() };
             try { v.currentTime = 0; v.play(); } catch (e) { }
@@ -7916,7 +7926,15 @@
     Guide = window.ITVGuide({
       state: state, S: S, osdEl: el.osd, isBack: isBack, isFav: isFav, toggleFav: toggleFav, toast: toast, showOsd: showOsd, playerMenu: playerMenu, markFocus: markFocus,
       recordLive: function () { if (state.playing) startLiveRecordingDialog(state.playing); },
-      recordingState: function () { return window.GDrive && window.GDrive.getRecordingState ? window.GDrive.getRecordingState() : null; },
+      recordingState: function () {
+        var ch = state.playing, st = ch && window.GDrive ? window.GDrive.getRecordingState(ch.id) : null;
+        return { time: st ? fmtRecTime(st.elapsed) : '', count: window.GDrive ? window.GDrive.getRecordings().length : 0 };
+      },
+      recordingPos: function () {
+        var v = el.video, d = isFinite(v.duration) ? v.duration : 0;
+        return { at: v.currentTime || 0, dur: d, paused: v.paused, text: fmtRecTime(v.currentTime), total: d ? fmtRecTime(d) : '' };
+      },
+      seekRecording: seekRecording,
       hasReminder: hasReminder, toggleReminder: toggleReminder,
       playable: function (ch) { return !isApp(ch) && !appOnly(ch); },
       catchupHours: function (ch) { return ch && CATCHUP[ch.id] ? CATCHUP[ch.id].hours : (hasArchiveCatchup(ch) ? (ch.catchupDays ? ch.catchupDays * 24 : 24) : 0); },
@@ -8102,13 +8120,23 @@
 
   function fmtRecTime(sec) {
     sec = Math.max(0, sec | 0);
-    var m = Math.floor(sec / 60), s = sec % 60;
-    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    var h = Math.floor(sec / 3600), m = Math.floor(sec / 60) % 60, s = sec % 60;
+    return (h ? h + ':' : '') + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
   }
 
   window.onRecordingStateChange = function () {
     if (Guide && Guide.refreshRec) Guide.refreshRec();
   };
+
+  /** The playable address of one of the channel's servers, as loadCandidate finds it for the player. */
+  function resolveForRecording(ch, raw, ok, fail) {
+    var u = normalizeStreamUrl(raw);
+    if (/^stalker:\/\//i.test(u)) resolveStalkerUrl(u, ok, fail);
+    else if (/tvnow247\.today/i.test(u)) ok(resolveTvnowUrl(u, ch));
+    else if (ch.hamalSlug && /2lacasaba\.site|hamalsport/i.test(u)) resolveHamalUrl(ch, u, ok, fail);
+    else if ((u === streamUrl(ch) && ch.auth === 'mako') || /mako-streaming\.akamaized\.net/i.test(u)) makoUrl(u, ok, fail);
+    else ok(u);
+  }
 
   function startLiveRecordingDialog(ch) {
     if (!ch) return;
@@ -8119,25 +8147,35 @@
       return;
     }
 
-    if (window.GDrive.isRecording && window.GDrive.isRecording()) {
-      var st = window.GDrive.getRecordingState ? window.GDrive.getRecordingState() : null;
-      var elapsedTxt = st ? fmtRecTime(st.elapsed) : '';
+    if (ch.recFile) { toast('זו כבר הקלטה'); return; }
+    if (ch.isVod) {
+      if (ch.series && ch.currentEpisode) window.GDrive.recordVodEpisode(ch.series, ch.currentEpisode);
+      return;
+    }
+    var mine = window.GDrive.getRecordingState(ch.id);
+    if (mine) {
       openDialog({
         ico: '⏹️',
-        title: 'הקלטה פעילה כעת',
-        html: '<p style="font-size:1.2rem;">מקליט כעת את <b>' + esc((st && st.channelName) || ch.name) + '</b>' +
-          (elapsedTxt ? (' (' + elapsedTxt + ')') : '') + '.</p>' +
-          '<p style="color:var(--muted);">אפשר לעצור בכל רגע וההקלטה שהוקלטה עד עכשיו תישמר מיד ב-Google Drive שלך.</p>',
+        title: ch.name + ' בהקלטה',
+        html: '<p style="font-size:1.2rem;">מקליט כבר ' + fmtRecTime(mine.elapsed) + '. ההקלטה ממשיכה גם כשעוברים ערוץ.</p>' +
+          '<p style="color:var(--muted);">בעצירה, מה שהוקלט עד עכשיו נשמר ב-Google Drive שלך.</p>',
         buttons: [
-          { label: '⏹️ עצור ושמור הקלטה עכשיו', primary: true, act: function () { window.GDrive.stopActiveRecording(); } },
+          { label: '⏹️ עצור ושמור הקלטה עכשיו', primary: true, act: function () { window.GDrive.stopRecording(mine.id); } },
           { label: 'המשך להקליט' }
         ]
       });
       return;
     }
+    var others = window.GDrive.getRecordings();
+    if (others.length >= window.GDrive.MAX_RECORDINGS) {
+      toast('⚠️ אפשר להקליט עד ' + window.GDrive.MAX_RECORDINGS + ' ערוצים במקביל – עצרו הקלטה אחת קודם');
+      openDriveRecordingsDialog();
+      return;
+    }
 
     var html = '<div style="padding:1rem;">' +
-      '<p style="font-size:1.1rem;margin-bottom:1rem;">בחרו משך זמן להקלטת השידור החי של <b>' + esc(ch.name) + '</b> ל-Google Drive (אפשר לעצור בכל רגע באמצע):</p>' +
+      '<p style="font-size:1.1rem;margin-bottom:1rem;">בחרו משך זמן להקלטת השידור החי של <b>' + esc(ch.name) + '</b> ל-Google Drive. אפשר לעבור ערוץ, ההקלטה ממשיכה כל עוד האפליקציה פתוחה:</p>' +
+      (others.length ? '<p style="color:var(--muted);margin-bottom:1rem;">במקביל מוקלטים: ' + others.map(function (o) { return esc(o.channelName); }).join(', ') + '</p>' : '') +
       '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;">' +
       '<button class="btn primary dlg-focus rec-dur-btn" data-sec="0" style="grid-column:1 / -1;padding:1rem;font-size:1.15rem;font-weight:700;">🔴 הקלט מעכשיו (עד שאעצור ידנית)</button>' +
       '<button class="btn dlg-focus rec-dur-btn" data-sec="900" style="padding:1rem;font-size:1.1rem;font-weight:700;">⏱️ 15 דקות</button>' +
@@ -8163,7 +8201,11 @@
             var sec = parseInt(btn.getAttribute('data-sec'), 10);
             if (isNaN(sec)) sec = 0;
             closeDialog();
-            window.GDrive.recordLiveStream(ch, sec);
+            window.GDrive.recordLiveStream(ch, sec, {
+              sources: candidateUrlsOf(ch),
+              resolve: function (raw, ok, fail) { resolveForRecording(ch, raw, ok, fail); },
+              maxHeight: S.lowBandwidth || S.quality === '480p' || S.quality === 'saver' ? 480 : S.quality === '360p' ? 360 : S.quality === '720p' ? 720 : 1080
+            });
           };
           btn.onclickAction = go;
           btn.addEventListener('click', go);
@@ -8258,6 +8300,40 @@
     }, 4000);
   }
 
+  function seekRecording(sec) {
+    var v = el.video, end = isFinite(v.duration) ? v.duration - 3 : Infinity;
+    v.currentTime = Math.max(0, Math.min(end, v.currentTime + sec));
+  }
+
+  /** "כאן 11 - 02-01-2027_19-06.ts" → the channel, and when it was recorded. */
+  function recordingTitle(f) {
+    var base = f.name.replace(/\.\w+$/, ''), m = /^(.*) - (\d\d)-(\d\d)-(\d{4})_(\d\d)-(\d\d)(.*)$/.exec(base);
+    if (!m) return { name: base, when: f.createdTime ? new Date(f.createdTime).toLocaleDateString('he-IL') : '' };
+    return { name: m[1], when: m[2] + '.' + m[3] + '.' + m[4] + ' בשעה ' + m[5] + ':' + m[6] + m[7] };
+  }
+
+  function playDriveRecording(f) {
+    toast('▶ פותח את ההקלטה...');
+    var wasPlaying = state.playing, wasOverlay = state.overlay, lastPct = 0;
+    window.GDrive.openRecording(f, function (url) {
+      if (state.playing !== wasPlaying || state.overlay !== wasOverlay) return;    // moved on to something else meanwhile
+      var ch = {
+        id: 'rec_' + f.id, name: recordingTitle(f).name, recWhen: recordingTitle(f).when, number: '', url: url, logo: '', badge: 'REC',
+        category: 'ההקלטות שלי', isVod: true, recFile: f
+      };
+      if (wasPlaying && !wasPlaying.isVod) state.prevChannel = wasPlaying;
+      state.playing = ch;
+      openPlayer();
+      fillOsd(ch);
+      showOsd();
+      loadStream(ch);
+    }, function (err) {
+      toast('⚠️ לא ניתן לנגן את ההקלטה: ' + ((err && err.message) || ''));
+    }, function (pct) {
+      if (pct >= lastPct + 20) { lastPct = pct; toast('מוריד את ההקלטה: ' + pct + '%'); }
+    });
+  }
+
   function openDriveRecordingsDialog() {
     if (!window.GDrive) return;
     var u = window.GDrive.getUser();
@@ -8268,42 +8344,54 @@
 
     toast('🔍 טוען הקלטות מ-Google Drive...');
     window.GDrive.listRecordings(function (err, files) {
-      if (err) {
-        toast('⚠️ שגיאה בטעינת הקלטות: ' + (err.message || ''));
-        return;
-      }
-      if (!files || !files.length) {
+      if (err) toast('⚠️ שגיאה בטעינת הקלטות: ' + (err.message || ''));
+      files = (files || []).filter(function (f) { return !/\.json$/i.test(f.name || ''); });    // the settings backup lives there too
+      var active = window.GDrive.getRecordings(true);
+      if (err && !active.length) return;
+      if (!files.length && !active.length) {
         openDialog({
           ico: '📁',
           title: 'ההקלטות שלי ב-Google Drive',
           html: '<div style="text-align:center;padding:2rem 1rem;">' +
             '<div style="font-size:3rem;margin-bottom:1rem;">🍿</div>' +
             '<p style="font-size:1.2rem;font-weight:600;margin:0 0 0.5rem;">אין עדיין הקלטות בתיקייה</p>' +
-            '<p style="font-size:0.95rem;color:rgba(255,255,255,0.7);margin:0;">פתחו כל סדרה ב-VOD או שידור חי ולחצו על <b>"💾 הקלט ל-Drive"</b> כדי לשמור אותה ישירות לכאן!</p>' +
+            '<p style="font-size:0.95rem;color:rgba(255,255,255,0.7);margin:0;">בזמן צפייה בשידור חי לחצו על <b>"🔴 הקלטה"</b>, וההקלטה תופיע כאן.</p>' +
             '</div>',
           buttons: [{ label: 'סגירה' }]
         });
         return;
       }
 
-      var itemsHtml = files.map(function (f, idx) {
-        var sizeMb = f.size ? (parseInt(f.size, 10) / (1024 * 1024)).toFixed(1) + ' MB' : '';
-        var date = f.createdTime ? new Date(f.createdTime).toLocaleDateString('he-IL') : '';
-        return '<div class="rec-card" style="display:flex;align-items:center;justify-content:space-between;padding:0.9rem 1.2rem;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;margin-bottom:0.6rem;">' +
-          '<div style="flex:1;min-width:0;margin-left:1rem;">' +
-          '<div style="font-size:1.1rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(f.name) + '</div>' +
-          '<div style="font-size:0.85rem;color:rgba(255,255,255,0.6);margin-top:0.2rem;">' + date + (sizeMb ? ' • ' + sizeMb : '') + '</div>' +
-          '</div>' +
-          '<div style="display:flex;gap:0.6rem;flex:none;">' +
-          (f.webViewLink ? '<a href="' + esc(f.webViewLink) + '" target="_blank" class="btn" style="padding:0.4rem 0.8rem;font-size:0.9rem;">🔗 פתח ב-Drive</a>' : '') +
-          '</div></div>';
+      var row = function (attr, title, sub, action) {
+        return '<button class="dlg-focus rec-card" ' + attr + '><span class="rec-txt"><b>' + esc(title) + '</b><small>' + esc(sub) + '</small></span>' +
+          '<span class="rec-act">' + action + '</span></button>';
+      };
+      var html = active.map(function (r) {
+        return row('data-stop="' + esc(r.id) + '"' + (r.saving ? ' data-saving="1"' : ''), '🔴 ' + r.channelName,
+          r.saving ? 'נשמר ב-Google Drive...' : 'מקליט עכשיו · ' + fmtRecTime(r.elapsed), r.saving ? '☁️' : '⏹️ עצור ושמור');
+      }).join('') + files.map(function (f, i) {
+        var mb = f.size ? parseInt(f.size, 10) / (1024 * 1024) : 0;
+        var size = !mb ? '' : mb >= 1024 ? (mb / 1024).toFixed(1) + ' GB' : mb.toFixed(1) + ' MB';
+        var t = recordingTitle(f);
+        return row('data-play="' + i + '"', t.name, t.when + (size ? ' · ' + size : ''), '▶ צפייה');
       }).join('');
 
       openDialog({
         ico: '📁',
-        title: 'ההקלטות שלי ב-Google Drive (' + files.length + ')',
-        html: '<div style="max-height:55vh;overflow-y:auto;padding:0.5rem;">' + itemsHtml + '</div>',
+        title: 'ההקלטות שלי (' + files.length + ')',
+        wide: true,
+        html: '<div class="rec-list">' + html + '</div>',
         buttons: [{ label: 'סגירה' }]
+      });
+      Array.prototype.forEach.call(el.dialogBody.querySelectorAll('.rec-card'), function (b) {
+        b.onclickAction = function () {
+          if (b.getAttribute('data-saving')) return;
+          closeDialog();
+          var id = b.getAttribute('data-stop');
+          if (id) window.GDrive.stopRecording(id);
+          else playDriveRecording(files[parseInt(b.getAttribute('data-play'), 10)]);
+        };
+        b.addEventListener('click', function (e) { e.stopPropagation(); b.onclickAction(); });
       });
     });
   }
@@ -8442,13 +8530,16 @@
         act: switchPreviousChannel
       });
     }
-    if (window.GDrive && window.GDrive.isRecording && window.GDrive.isRecording()) {
-      var recSt = window.GDrive.getRecordingState ? window.GDrive.getRecordingState() : null;
+    var recs = window.GDrive ? window.GDrive.getRecordings() : [];
+    recs.forEach(function (rec) {
       items.push({
         ico: '⏹️',
-        label: 'עצור ושמור הקלטה פעילה (' + fmtRecTime((recSt && recSt.elapsed) || 0) + ')',
-        act: function () { window.GDrive.stopActiveRecording(); }
+        label: 'עצור ושמור: ' + rec.channelName + ' (' + fmtRecTime(rec.elapsed) + ')',
+        act: function () { window.GDrive.stopRecording(rec.id); }
       });
+    });
+    if (recs.some(function (rec) { return rec.channelId === ch.id; })) {
+      // this channel is being recorded: its stop line is above
     } else if (ch.isVod && ch.series) {
       items.push({
         ico: '💾', label: 'הקלט פרק זה ל-Google Drive', act: function () {
@@ -8584,8 +8675,13 @@
       if (ch.series) {
         items.push({ ico: '📋', label: 'פרקים בסדרה (' + ch.series.title + ')', act: function () { openVodModal(ch.series); } });
       }
-      items.push({ ico: '⏭️', label: 'פרק הבא', act: playNextVodEpisode });
-      items.push({ ico: '⏮️', label: 'פרק קודם', act: playPrevVodEpisode });
+      if (ch.recFile) {
+        items.unshift({ ico: '⏪', label: 'חזרה 30 שניות', act: function () { seekRecording(-30); } },
+          { ico: '↩️', label: 'מההתחלה', act: function () { el.video.currentTime = 0; } });
+      } else {
+        items.push({ ico: '⏭️', label: 'פרק הבא', act: playNextVodEpisode });
+        items.push({ ico: '⏮️', label: 'פרק קודם', act: playPrevVodEpisode });
+      }
       items.push({ ico: '⚡', label: 'מהירות ניגון', stay: true, val: function () { return (el.video.playbackRate || 1) + 'x'; }, act: cyclePlaybackSpeed });
     }
     if (state.catchup) {
@@ -9898,6 +9994,7 @@
   /** LG: a downloaded live update is switched to at once when nothing is playing and no menu is open (else later). */
   function applyLiveIfIdle() {
     if (PLATFORM !== 'webos' || !state.liveReady || state.playing || state.overlay) return false;
+    if (window.GDrive && window.GDrive.getRecordings(true).length) return false;
     toast('⬆️ מתעדכן לגרסה ' + state.liveReady.version + '...');
     setTimeout(function () { try { sessionStorage.removeItem('itv_local'); } catch (e) { } location.reload(); }, 1500);
     return true;
@@ -10222,6 +10319,21 @@
   }
 
   function exitApp() {
+    if (window.GDrive && window.GDrive.getRecordings(true).length) {
+      openDialog({
+        ico: '🔴',
+        title: 'יש הקלטה פעילה',
+        html: '<p>יציאה מהאפליקציה עוצרת את ההקלטות. אפשר לעצור ולשמור אותן קודם, והאפליקציה תיסגר כשהשמירה תסתיים.</p>',
+        buttons: [{ label: 'להישאר', primary: true }, { label: '⏹️ לשמור ולצאת', act: function () {
+          window.GDrive.stopAllRecordings();
+          var wait = setInterval(function () {
+            if (window.GDrive.getRecordings().length) { clearInterval(wait); return; }       // a new one was started meanwhile
+            if (!window.GDrive.getRecordings(true).length) { clearInterval(wait); exitApp(); }
+          }, 1000);
+        } }]
+      });
+      return;
+    }
     toast('להתראות!');
     try {
       if (PLATFORM === 'android' && window.AndroidApp && window.AndroidApp.exit) window.AndroidApp.exit();
@@ -10617,7 +10729,7 @@
 
         var lb = e.target.closest('.mv-lbtn');
 
-        if (lb) { setMultiViewLayout(+lb.getAttribute('data-mv')); return; }
+        if (lb) { if (lb.id === 'mv-add') addMultiViewCell(); else setMultiViewLayout(+lb.getAttribute('data-mv')); return; }
 
         if (e.target.closest('#mv-close')) { closeMultiView(); return; }
 
@@ -10634,40 +10746,10 @@
           var act = actBtn.getAttribute('data-mvact');
 
           if (act === 'audio') { mv.activeAudio = ci; updateMultiViewAudio(); }
-
-          else if (act === 'server') {
-
-            var cell = mv.cells[ci];
-
-            if (cell && cell.candidates && cell.candidates.length > 1) {
-
-              cell.candIdx = (cell.candIdx + 1) % cell.candidates.length;
-
-              toast('🔀 מסך ' + (ci + 1) + ': שרת ' + (cell.candIdx + 1) + '/' + cell.candidates.length);
-
-              playMultiViewCell(ci, true);
-
-            } else toast('אין שרתי גיבוי נוספים לערוץ זה');
-
-          } else if (act === 'pick') openMultiViewPicker(ci);
-
-          else if (act === 'full') {
-
-            var ch = mv.cells[ci] && mv.cells[ci].ch;
-
-            closeMultiView();
-
-            if (ch) {
-
-              var idx = indexInList(ch.id);
-
-              if (idx === -1) { selectCategory('ALL', true); idx = indexInList(ch.id); }
-
-              if (idx !== -1) playIndex(idx);
-
-            }
-
-          }
+          else if (act === 'server') mvNextServer(ci);
+          else if (act === 'pick') openMultiViewPicker(ci);
+          else if (act === 'full') mvFullScreen(ci);
+          else if (act === 'remove') removeMultiViewCell(ci);
 
           return;
 
@@ -10684,6 +10766,8 @@
           mv.activeAudio = cIdx;
 
           updateMultiViewAudio();
+          mv.zone = 'grid';
+          mvMarkFocus();
 
         }
 
@@ -10949,7 +11033,9 @@
     layout: 2,
     cells: [],        // [{ id, ch, hls, audioEl, videoEl, candIdx, candidates, timer, startTimer }]
     activeAudio: 0,
-    focusIdx: 0,      // 0..layout-1 for cells, -1 for layout buttons / close
+    focusIdx: 0,      // 0..layout-1
+    zone: 'grid',     // the remote is on the screens ('grid') or on the buttons above them ('bar')
+    barIdx: 0,
     pickerCell: 0,
     pickerOpen: false,
     pickerQuery: '',
@@ -11043,7 +11129,9 @@
     if (el.mvPicker) el.mvPicker.classList.add('hidden');
     state.overlay = 'multiview';
     mv.focusIdx = 0;
+    mv.zone = 'grid';
     el.multiview.classList.remove('hidden');
+    document.body.classList.add('mv-open');
     renderMultiView();
   }
 
@@ -11052,16 +11140,122 @@
     mv.pickerOpen = false;
     if (el.mvPicker) el.mvPicker.classList.add('hidden');
     if (el.multiview) el.multiview.classList.add('hidden');
+    document.body.classList.remove('mv-open');
     state.overlay = null;
     if (TVUI) atvRestore();
     else focusGrid(state.gridIdx);
   }
 
   function setMultiViewLayout(n) {
-    mv.layout = n === 3 ? 3 : n === 4 ? 4 : 2;
+    mv.layout = Math.max(2, n);
+    while (mv.cells.length < mv.layout) mv.cells.push(mvNewCell());
     if (mv.activeAudio >= mv.layout) mv.activeAudio = 0;
     if (mv.focusIdx >= mv.layout) mv.focusIdx = mv.layout - 1;
     renderMultiView();
+  }
+
+  function mvOpen() { return !!el.multiview && !el.multiview.classList.contains('hidden'); }
+
+  /** A cell with a channel that is not on the screen yet: the main Israeli ones first. */
+  function mvNewCell() {
+    var used = {}, pick = null;
+    mv.cells.forEach(function (c) { used[c.ch ? c.ch.id : c.id] = 1; });
+    var free = function (c) { return c && !used[c.id] && c.url && !isApp(c) && !isRadioCh(c) && !c.isVod; };
+    ['kan11', 'keshet12', 'reshet13', 'now14', 'i24news_he', 'channel16', 'channel9'].forEach(function (id) {
+      var c = state.all[indexInAll(id)];
+      if (!pick && free(c)) pick = c;
+    });
+    for (var i = 0; !pick && i < state.all.length; i++) if (free(state.all[i])) pick = state.all[i];
+    pick = pick || state.all[0];
+    return { id: pick.id, ch: pick, hls: null, candIdx: 0, candidates: [] };
+  }
+
+  /** One more screen; the ones already playing are not touched. */
+  function addMultiViewCell() {
+    if (mv.cells.length === mv.layout) mv.cells.push(mvNewCell());
+    mv.layout++;
+    mv.zone = 'grid';
+    mv.focusIdx = mv.layout - 1;
+    mvBuildCell(mv.focusIdx);
+    mvArrange();
+    playMultiViewCell(mv.focusIdx);
+    if (mv.layout === 5) toast('📺 ככל שיש יותר מסכים נדרש יותר מהמכשיר ומהאינטרנט. מסך שלא עולה יציג הודעה');
+    openMultiViewPicker(mv.focusIdx);
+  }
+
+  function removeMultiViewCell(idx) {
+    if (mv.layout <= 2) { toast('בפיצול מסך יש לפחות 2 מסכים'); return; }
+    var cell = mv.cells[idx];
+    mvDestroyCellPlayer(cell);
+    mv.cells.splice(idx, 1);
+    el.mvGrid.removeChild(el.mvGrid.children[idx]);
+    mv.layout--;
+    if (mv.activeAudio === idx) mv.activeAudio = 0;
+    else if (mv.activeAudio > idx) mv.activeAudio--;
+    mv.focusIdx = Math.min(mv.focusIdx, mv.layout - 1);
+    mvArrange();
+    updateMultiViewAudio();
+  }
+
+  function mvCols() {
+    var tall = window.innerHeight > window.innerWidth;
+    if (mv.layout === 2) return tall ? 1 : 2;
+    var n = Math.ceil(Math.sqrt(mv.layout));
+    return tall ? Math.max(1, Math.ceil(mv.layout / n)) : n;
+  }
+
+  /** The size of every screen for the number of screens, the numbering and the focus. */
+  function mvArrange() {
+    var cols = mvCols(), rows = Math.ceil(mv.layout / cols), many = mv.layout > 4;
+    el.mvGrid.className = 'mv-grid mv-' + mv.layout + (many ? ' mv-many' : '');
+    for (var i = 0; i < el.mvGrid.children.length; i++) {
+      var node = el.mvGrid.children[i];
+      node.setAttribute('data-cell', i);
+      node.style.width = many ? (100 / cols) + '%' : '';
+      node.style.height = many ? (100 / rows) + '%' : '';
+    }
+    var lbtns = el.multiview.querySelectorAll('.mv-lbtn[data-mv]');
+    for (var b = 0; b < lbtns.length; b++) toggleClass(lbtns[b], 'on', +lbtns[b].getAttribute('data-mv') === mv.layout);
+    mvMarkFocus();
+  }
+
+  function mvBarButtons() { return el.multiview.querySelectorAll('.mv-bar button'); }
+  function mvMarkFocus() {
+    var bar = mvBarButtons();
+    for (var b = 0; b < bar.length; b++) toggleClass(bar[b], 'focused', mv.zone === 'bar' && b === mv.barIdx);
+    for (var c = 0; c < el.mvGrid.children.length; c++) toggleClass(el.mvGrid.children[c], 'focused', mv.zone !== 'bar' && c === mv.focusIdx);
+  }
+
+  function mvFullScreen(idx) {
+    var ch = mv.cells[idx] && mv.cells[idx].ch;
+    closeMultiView();
+    if (!ch) return;
+    var at = indexInList(ch.id);
+    if (at === -1) { selectCategory('ALL', true); at = indexInList(ch.id); }
+    if (at !== -1) playIndex(at);
+  }
+
+  function mvNextServer(idx) {
+    var cell = mv.cells[idx];
+    if (!cell || !cell.candidates || cell.candidates.length < 2) { toast('אין שרתי גיבוי נוספים לערוץ זה'); return; }
+    cell.candIdx = (cell.candIdx + 1) % cell.candidates.length;
+    toast('🔀 מסך ' + (idx + 1) + ': שרת ' + (cell.candIdx + 1) + '/' + cell.candidates.length);
+    playMultiViewCell(idx, true);
+  }
+
+  /** OK on a screen: everything that can be done with it from the remote. */
+  function mvCellMenu(idx) {
+    var cell = mv.cells[idx];
+    if (!cell || !cell.ch) return;
+    var items = [
+      { ico: '📺', label: 'החלפת ערוץ', act: function () { openMultiViewPicker(idx); } },
+      { ico: '⛶', label: 'מסך מלא', act: function () { mvFullScreen(idx); } },
+      { ico: '➕', label: 'הוספת מסך', act: addMultiViewCell },
+      { ico: '🔀', label: 'שרת אחר', act: function () { mvNextServer(idx); } }
+    ];
+    if (idx !== mv.activeAudio) items.unshift({ ico: '🔊', label: 'שמע מהמסך הזה', act: function () { mv.activeAudio = idx; updateMultiViewAudio(); } });
+    if (mv.layout > 2) items.push({ ico: '✕', label: 'הסרת המסך', act: function () { removeMultiViewCell(idx); } });
+    openMenu(cell.ch.name, 'מסך ' + (idx + 1) + ' מתוך ' + mv.layout, cell.ch, items);
   }
 
   function applyMultiViewPreset(preset) {
@@ -11118,49 +11312,48 @@
   }
 
   function renderMultiView() {
-    var lbtns = el.multiview.querySelectorAll('.mv-lbtn');
-    for (var b = 0; b < lbtns.length; b++) {
-      toggleClass(lbtns[b], 'on', +lbtns[b].getAttribute('data-mv') === mv.layout);
-    }
     for (var d = 0; d < mv.cells.length; d++) mvDestroyCellPlayer(mv.cells[d]);
-
-    el.mvGrid.className = 'mv-grid mv-' + mv.layout;
     el.mvGrid.innerHTML = '';
-
     for (var i = 0; i < mv.layout; i++) {
-      var cell = mv.cells[i];
-      var ch = cell.ch || state.all[indexInAll(cell.id)] || state.all[0];
-      cell.ch = ch;
-      var div = document.createElement('div');
-      div.className = 'mv-cell' + (i === mv.activeAudio ? ' active-audio' : '') + (i === mv.focusIdx ? ' focused' : '');
-      div.setAttribute('data-cell', i);
-      div.innerHTML =
-        '<video playsinline autoplay></video>' +
-        '<audio></audio>' +
-        '<div class="mv-radio-badge hidden">📻 ' + esc(ch.name) + '</div>' +
-        '<div class="mv-cell-status hidden">מתחבר...</div>' +
-        '<div class="mv-cell-hud">' +
-        '<div class="mv-cell-info"><span class="mv-cell-num">' + ch.number + '</span><span class="mv-cell-name">' + esc(ch.name) + '</span></div>' +
-        '<div class="mv-cell-actions">' +
-        '<button type="button" class="mv-cbtn' + (i === mv.activeAudio ? ' on' : '') + '" data-mvact="audio">' + (i === mv.activeAudio ? '🔊 שמע פעיל' : '🔇 הפעל שמע') + '</button>' +
-        '<button type="button" class="mv-cbtn" data-mvact="server">🔀 שרת</button>' +
-        '<button type="button" class="mv-cbtn" data-mvact="pick">📺 החלף ערוץ</button>' +
-        '<button type="button" class="mv-cbtn" data-mvact="full">⛶ מסך מלא</button>' +
-        '</div>' +
-        '</div>';
-      el.mvGrid.appendChild(div);
-      cell.videoEl = div.querySelector('video');
-      cell.audioEl = div.querySelector('audio');
-      cell.statusEl = div.querySelector('.mv-cell-status');
-      cell.radioEl = div.querySelector('.mv-radio-badge');
-      cell.candidates = mvCandidatesForCell(ch, i);
-      cell.candIdx = 0;
-      (function (idx) {
-        mv.cells[idx].startTimer = setTimeout(function () {
-          if (state.overlay === 'multiview') playMultiViewCell(idx);
-        }, idx * 170);
-      })(i);
+      mvBuildCell(i);
+      (function (cell, wait) {
+        cell.startTimer = setTimeout(function () {
+          var at = mv.cells.indexOf(cell);
+          if (mvOpen() && at !== -1) playMultiViewCell(at);
+        }, wait);
+      })(mv.cells[i], i * 170);
     }
+    mvArrange();
+  }
+
+  function mvBuildCell(i) {
+    var cell = mv.cells[i];
+    var ch = cell.ch || state.all[indexInAll(cell.id)] || state.all[0];
+    cell.ch = ch;
+    var div = document.createElement('div');
+    div.className = 'mv-cell' + (i === mv.activeAudio ? ' active-audio' : '');
+    div.innerHTML =
+      '<video playsinline autoplay></video>' +
+      '<audio></audio>' +
+      '<div class="mv-radio-badge hidden">📻 ' + esc(ch.name) + '</div>' +
+      '<div class="mv-cell-status hidden">מתחבר...</div>' +
+      '<div class="mv-cell-hud">' +
+      '<div class="mv-cell-info"><span class="mv-cell-num">' + ch.number + '</span><span class="mv-cell-name">' + esc(ch.name) + '</span></div>' +
+      '<div class="mv-cell-actions">' +
+      '<button type="button" class="mv-cbtn' + (i === mv.activeAudio ? ' on' : '') + '" data-mvact="audio">' + (i === mv.activeAudio ? '🔊 שמע פעיל' : '🔇 הפעל שמע') + '</button>' +
+      '<button type="button" class="mv-cbtn" data-mvact="server">🔀 שרת</button>' +
+      '<button type="button" class="mv-cbtn" data-mvact="pick">📺 החלף ערוץ</button>' +
+      '<button type="button" class="mv-cbtn" data-mvact="full">⛶ מסך מלא</button>' +
+      '<button type="button" class="mv-cbtn" data-mvact="remove" aria-label="הסרת המסך">✕</button>' +
+      '</div>' +
+      '</div>';
+    el.mvGrid.appendChild(div);
+    cell.videoEl = div.querySelector('video');
+    cell.audioEl = div.querySelector('audio');
+    cell.statusEl = div.querySelector('.mv-cell-status');
+    cell.radioEl = div.querySelector('.mv-radio-badge');
+    cell.candidates = mvCandidatesForCell(ch, i);
+    cell.candIdx = 0;
   }
 
   function mvShowStatus(cell, txt) {
@@ -11172,7 +11365,7 @@
 
   function mvFailoverCell(idx) {
     var cell = mv.cells[idx];
-    if (!cell || state.overlay !== 'multiview') return;
+    if (!cell || !mvOpen()) return;
     if (!cell.candidates || !cell.candidates.length) cell.candidates = mvCandidatesForCell(cell.ch, idx);
     if (cell.candIdx + 1 < cell.candidates.length) {
       cell.candIdx++;
@@ -11184,8 +11377,8 @@
   }
 
   function playMultiViewCell(idx, keepCandIdx) {
-    var cell = mv.cells[idx];
-    if (!cell || !cell.ch || state.overlay !== 'multiview') return;
+    var cell = mv.cells[idx], fail = function () { mvFailoverCell(mv.cells.indexOf(cell)); };
+    if (!cell || !cell.ch || !mvOpen()) return;
     var ch = cell.ch;
     if (!keepCandIdx) {
       cell.candidates = mvCandidatesForCell(ch, idx);
@@ -11202,18 +11395,18 @@
     }
     if (ch && ch.hamalSlug && /2lacasaba\.site|hamalsport/i.test(rawUrl)) {
       resolveHamalUrl(ch, rawUrl, function (resolvedUrl) {
-        if (state.overlay === 'multiview' && mv.cells[idx] === cell) mvStartResolvedCell(idx, resolvedUrl);
+        if (mvOpen() && mv.cells.indexOf(cell) !== -1) mvStartResolvedCell(mv.cells.indexOf(cell), resolvedUrl);
       }, function () {
-        if (state.overlay === 'multiview' && mv.cells[idx] === cell) mvFailoverCell(idx);
+        if (mvOpen() && mv.cells.indexOf(cell) !== -1) fail();
       });
       return;
     }
     var needsMako = (ch.auth === 'mako' && rawUrl === streamUrl(ch)) || /mako-streaming\.akamaized\.net/i.test(rawUrl);
     if (needsMako) {
       makoUrl(rawUrl, function (resolvedUrl) {
-        if (state.overlay === 'multiview' && mv.cells[idx] === cell) mvStartResolvedCell(idx, resolvedUrl);
+        if (mvOpen() && mv.cells.indexOf(cell) !== -1) mvStartResolvedCell(mv.cells.indexOf(cell), resolvedUrl);
       }, function () {
-        if (state.overlay === 'multiview' && mv.cells[idx] === cell) mvFailoverCell(idx);
+        if (mvOpen() && mv.cells.indexOf(cell) !== -1) fail();
       });
       return;
     }
@@ -11221,15 +11414,15 @@
   }
 
   function mvStartResolvedCell(idx, url) {
-    var cell = mv.cells[idx];
-    if (!cell || !cell.ch || state.overlay !== 'multiview') return;
+    var cell = mv.cells[idx], fail = function () { mvFailoverCell(mv.cells.indexOf(cell)); };
+    if (!cell || !cell.ch || !mvOpen()) return;
     var ch = cell.ch;
     cell.activeUrl = url;
     var activeAudio = idx === mv.activeAudio;
 
     cell.timer = setTimeout(function () {
-      if (state.overlay === 'multiview' && mv.cells[idx] === cell && cell.activeUrl === url) {
-        mvFailoverCell(idx);
+      if (mvOpen() && mv.cells.indexOf(cell) !== -1 && cell.activeUrl === url) {
+        fail();
       }
     }, 8500);
 
@@ -11252,10 +11445,10 @@
         ahls.on(Hls.Events.MANIFEST_PARSED, function () {
           var p = a.play(); if (p && p.catch) p.catch(function () { });
         });
-        ahls.on(Hls.Events.ERROR, function (e, data) { if (data && data.fatal) mvFailoverCell(idx); });
+        ahls.on(Hls.Events.ERROR, function (e, data) { if (data && data.fatal) fail(); });
       } else {
         a.src = url;
-        a.onerror = function () { mvFailoverCell(idx); };
+        a.onerror = fail;
         var pa = a.play(); if (pa && pa.catch) pa.catch(function () { });
       }
       return;
@@ -11270,8 +11463,8 @@
     if (window.Hls && Hls.isSupported()) {
       var hls = new Hls({
         enableWorker: true,
-        backBufferLength: 12,
-        maxBufferLength: 18,
+        backBufferLength: mv.layout > 4 ? 4 : 12,
+        maxBufferLength: mv.layout > 4 ? 10 : 18,
         manifestLoadingMaxRetry: 1,
         levelLoadingMaxRetry: 1,
         fragLoadingMaxRetry: 2,
@@ -11282,11 +11475,11 @@
       hls.attachMedia(v);
       hls.on(Hls.Events.LEVEL_LOADED, function (e, data) {
         if (data && data.details && (!data.details.fragments || !data.details.fragments.length)) {
-          mvFailoverCell(idx);
+          fail();
         }
       });
       hls.on(Hls.Events.MANIFEST_PARSED, function () {
-        v.muted = idx !== mv.activeAudio;
+        v.muted = mv.cells.indexOf(cell) !== mv.activeAudio;
         var p = v.play();
         if (p && p.catch) p.catch(function () {
           v.muted = true;
@@ -11299,11 +11492,11 @@
           cell.recovered = true;
           try { hls.recoverMediaError(); return; } catch (ex) { }
         }
-        mvFailoverCell(idx);
+        fail();
       });
     } else {
       v.src = url;
-      v.onerror = function () { mvFailoverCell(idx); };
+      v.onerror = fail;
       var pv = v.play(); if (pv && pv.catch) pv.catch(function () { });
     }
   }
@@ -11324,6 +11517,7 @@
     mv.pickerOpen = true;
     mv.pickerQuery = '';
     mv.pickerCat = 'ALL';
+    mv.pickerCats = false;
     mv.pickerIdx = 0;
     if (el.mvPickerSearch) el.mvPickerSearch.value = '';
     if (el.mvPickerTitle) el.mvPickerTitle.textContent = 'בחירת ערוץ למסך ' + (cellIdx + 1);
@@ -11391,11 +11585,32 @@
     playMultiViewCell(idx);
   }
 
+  function markPickerCats() {
+    var chip = el.mvPickerCats && el.mvPickerCats.querySelector('.on');
+    if (chip) toggleClass(chip, 'focused', mv.pickerCats);
+    var card = el.mvPickerGrid.querySelectorAll('.mv-pick-card')[mv.pickerIdx];
+    if (card) toggleClass(card, 'focused', !mv.pickerCats);
+  }
+
   function multiViewKey(code, e) {
     if (mv.pickerOpen) {
       if (isBack(code)) { closeMultiViewPicker(); return; }
       var n = mv.pickerList.length;
-      if (!n) return;
+      // above the first row: left / right go over the categories
+      if (!mv.pickerCats && code === 38 && mv.pickerIdx < 4) { mv.pickerCats = true; markPickerCats(); return; }
+      if (mv.pickerCats || !n) {
+        if (code === 40 || code === 13) { mv.pickerCats = !n; markPickerCats(); return; }
+        if (code !== 37 && code !== 39) return;
+        var at = 0;
+        for (var k = 0; k < MV_CATS.length; k++) if (MV_CATS[k][0] === mv.pickerCat) at = k;
+        mv.pickerCat = MV_CATS[clamp(at + (code === 37 ? 1 : -1), 0, MV_CATS.length - 1)][0];
+        mv.pickerIdx = 0;
+        mv.pickerCats = true;
+        renderMultiViewPickerCats();
+        renderMultiViewPickerGrid();
+        markPickerCats();
+        return;
+      }
       if (code === 37) mv.pickerIdx = clamp(mv.pickerIdx + 1, 0, n - 1);
       else if (code === 39) mv.pickerIdx = clamp(mv.pickerIdx - 1, 0, n - 1);
       else if (code === 40) mv.pickerIdx = clamp(mv.pickerIdx + 4, 0, n - 1);
@@ -11407,20 +11622,28 @@
       return;
     }
     if (isBack(code)) { closeMultiView(); return; }
-    if (code === 37) mv.focusIdx = (mv.focusIdx + 1) % mv.layout;
-    else if (code === 39) mv.focusIdx = (mv.focusIdx - 1 + mv.layout) % mv.layout;
-    else if (code === 38 || code === 40) {
-      mv.activeAudio = mv.focusIdx;
-      updateMultiViewAudio();
-      toast('🔊 שמע פעיל: ' + (mv.cells[mv.focusIdx] && mv.cells[mv.focusIdx].ch ? mv.cells[mv.focusIdx].ch.name : ''));
-      return;
-    } else if (code === 13) {
-      openMultiViewPicker(mv.focusIdx);
+    if (mv.zone === 'bar') {
+      var bar = mvBarButtons();
+      if (code === 37) mv.barIdx = clamp(mv.barIdx + 1, 0, bar.length - 1);
+      else if (code === 39) mv.barIdx = clamp(mv.barIdx - 1, 0, bar.length - 1);
+      else if (code === 40) mv.zone = 'grid';
+      else if (code === 13) { bar[mv.barIdx].click(); return; }
+      mvMarkFocus();
       return;
     }
-    for (var c = 0; c < el.mvGrid.children.length; c++) {
-      toggleClass(el.mvGrid.children[c], 'focused', c === mv.focusIdx);
+    if (code === 13) { mvCellMenu(mv.focusIdx); return; }
+    var cols = mvCols(), f = mv.focusIdx;
+    if (code === 37) f = (f + 1) % mv.layout;
+    else if (code === 39) f = (f - 1 + mv.layout) % mv.layout;
+    else if (code === 38) {
+      if (mv.layout === 3 ? f === 0 : f < cols) mv.zone = 'bar';
+      else f = mv.layout === 3 ? 0 : f - cols;
+    } else if (code === 40) {
+      if (mv.layout === 3) f = f === 0 ? 1 : f;
+      else if (Math.floor(f / cols) < Math.floor((mv.layout - 1) / cols)) f = Math.min(f + cols, mv.layout - 1);
     }
+    mv.focusIdx = f;
+    mvMarkFocus();
   }
 
   function toggleFullscreen() {
