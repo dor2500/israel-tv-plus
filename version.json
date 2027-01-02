@@ -1,16 +1,31 @@
 {
-  "version": "4.11.12",
-  "code": 202701021111,
-  "app": 41112,
+  "version": "4.12.0",
+  "code": 202701021910,
+  "app": 41200,
   "shell": 3,
   "date": "2027-01-02",
   "notes": [
-    "⏹️ עצירה ושמירה מיידית של הקלטה באמצע (gdrive.js + tvguide.js + app.js):",
-    "נוספה אפשרות 🔴 הקלט מעכשיו (עד שאעצור ידנית) לצד האפשרויות המתוזמנות (15/30/60/120 דקות) עם תמיכת פוקוס מלאה לשלט (dlg-focus).",
-    "בזמן שהקלטה רצה, הכפתור במסך (#tvo-rec) והפריט הראשון בתפריט אפשרויות מתחלפים אוטומטית ל-⏹️ עצור הקלטה (MM:SS), ולחיצה עליהם עוצרת את ההקלטה ושומרת מיד ב-Google Drive את כל מה שהוקלט עד לאותו רגע.",
-    "תוקנה בחירת Codec אוטומטית ב-MediaRecorder וניקוי טיימרים בעצירה."
+    "🔴 הקלטה של כמה ערוצים במקביל, שממשיכה גם כשעוברים ערוץ:",
+    "כל הקלטה מורידה את השידור של הערוץ שלה בנפרד מהנגן, ולכן אפשר לעבור ערוץ, לצאת לתפריט או להקליט עד 4 ערוצים יחד. ההקלטה נמשכת כל עוד האפליקציה פתוחה.",
+    "ההקלטה עולה ל-Google Drive תוך כדי השידור, ולא נשמרת בזיכרון הטלוויזיה. אם האפליקציה נסגרה באמצע, מה שכבר עלה נשמר כקובץ בפתיחה הבאה.",
+    "עצירה של כל הקלטה בנפרד מתפריט האפשרויות או מתוך \"ההקלטות שלי\".",
+    "▶ צפייה בהקלטות מתוך הטלוויזיה: במסך \"ההקלטות שלי\" לוחצים OK על הקלטה והיא מתנגנת באפליקציה: ◄ ► לדילוג של 30 שניות, OK להשהיה, והמשך מהמקום שבו עצרתם.",
+    "⊞ פיצול מסך בלי הגבלת כמות: \"הוספת מסך\" מוסיפה עוד ועוד ערוצים זה לצד זה, ואפשר להסיר כל מסך. הכל נשלט מהשלט, והפיצול חזר לתפריט הצד בטלוויזיה.",
+    "תוקן: רשימת הערוצים בהחלפת ערוץ בפיצול מסך הייתה ריקה."
   ],
   "history": [
+    {
+      "version": "4.12.0",
+      "notes": [
+        "🔴 הקלטה של כמה ערוצים במקביל, שממשיכה גם כשעוברים ערוץ:",
+        "כל הקלטה מורידה את השידור של הערוץ שלה בנפרד מהנגן, ולכן אפשר לעבור ערוץ, לצאת לתפריט או להקליט עד 4 ערוצים יחד. ההקלטה נמשכת כל עוד האפליקציה פתוחה.",
+        "ההקלטה עולה ל-Google Drive תוך כדי השידור, ולא נשמרת בזיכרון הטלוויזיה. אם האפליקציה נסגרה באמצע, מה שכבר עלה נשמר כקובץ בפתיחה הבאה.",
+        "עצירה של כל הקלטה בנפרד מתפריט האפשרויות או מתוך \"ההקלטות שלי\".",
+        "▶ צפייה בהקלטות מתוך הטלוויזיה: במסך \"ההקלטות שלי\" לוחצים OK על הקלטה והיא מתנגנת באפליקציה: ◄ ► לדילוג של 30 שניות, OK להשהיה, והמשך מהמקום שבו עצרתם.",
+        "⊞ פיצול מסך בלי הגבלת כמות: \"הוספת מסך\" מוסיפה עוד ועוד ערוצים זה לצד זה, ואפשר להסיר כל מסך. הכל נשלט מהשלט, והפיצול חזר לתפריט הצד בטלוויזיה.",
+        "תוקן: רשימת הערוצים בהחלפת ערוץ בפיצול מסך הייתה ריקה."
+      ]
+    },
     {
       "version": "4.11.12",
       "notes": [
@@ -220,52 +235,44 @@
         "רועננו כל 4 הטוקנים החיים של צ׳רלטון ספורט 1–4 (2lacasaba.site, תגובה ~850–970ms) ב-channels.json, channels.js, הפלייליסטים ו-stremio/.",
         "עודכן [relay/worker.js](relay/worker.js) לשליחת Referer: https://hamalsport.tv/ אוטומטית עבור 2lacasaba.site / hamalsport.tv (שבלעדיו השרת מחזיר 404), ועודכן [ai_channel_guardian.py](tools/ai_channel_guardian.py)."
       ]
-    },
-    {
-      "version": "4.9.1",
-      "notes": [
-        "📺 תיקון חיתוך קצוות במצב NEXT TV בטלוויזיות LG (TV Overscan & CSS Grid):",
-        "תיקון חיתוך האות הראשונה בתפריט הצד הימני (padding בטוח + ביטול הגדלה שגרמה לגלישה בקצה).",
-        "תיקון חיתוך תיבת התצוגה המקדימה 16:9 בצד שמאל (minmax(0, 1fr) + שוליים בטוחים בשני הצדדים)."
-      ]
     }
   ],
   "native": {
     "android": {
-      "version": "4.11.12",
-      "app": 41112,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.12/IsraelTVPlus-android.apk"
+      "version": "4.12.0",
+      "app": 41200,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.12.0/IsraelTVPlus-android.apk"
     },
     "windows": {
-      "version": "4.11.12",
-      "app": 41112,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.12/IsraelTVPlus-windows-setup.exe"
+      "version": "4.12.0",
+      "app": 41200,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.12.0/IsraelTVPlus-windows-setup.exe"
     },
     "webos": {
-      "version": "4.11.12",
-      "app": 41112,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.12/com.israeltv.plus_all.ipk",
+      "version": "4.12.0",
+      "app": 41200,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.12.0/com.israeltv.plus_all.ipk",
       "note": "המסך, הקוד והערוצים מתעדכנים אונליין גם בלי התקנה מחדש"
     },
     "tizen": {
-      "version": "4.11.12",
-      "app": 41112,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.12/IsraelTVPlus-tizen-project.zip"
+      "version": "4.12.0",
+      "app": 41200,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.12.0/IsraelTVPlus-tizen-project.zip"
     },
     "mac": {
-      "version": "4.11.12",
-      "app": 41112,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.12/IsraelTVPlus-macos-arm64.zip"
+      "version": "4.12.0",
+      "app": 41200,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.12.0/IsraelTVPlus-macos-arm64.zip"
     },
     "linux": {
-      "version": "4.11.12",
-      "app": 41112,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.12/IsraelTVPlus-linux-x64.zip"
+      "version": "4.12.0",
+      "app": 41200,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.12.0/IsraelTVPlus-linux-x64.zip"
     },
     "wear": {
-      "version": "4.11.12",
-      "app": 1041112,
-      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.11.12/IsraelTVPlus-wearos.apk"
+      "version": "4.12.0",
+      "app": 1041200,
+      "url": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.12.0/IsraelTVPlus-wearos.apk"
     }
   }
 }

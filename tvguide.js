@@ -160,6 +160,8 @@ window.ITVGuide = function (api) {
     var ch = browsed();
     if (!ch || !o.big) return;
     box().classList.toggle('catchup', api.inCatchup());
+    box().classList.toggle('recplay', inRecording());
+    if (inRecording()) { renderRecording(api.state.playing); return; }
     if (api.inCatchup()) { renderCatchup(ch, flip); return; }
     var list = progs(ch), air = airingIndex(ch), has = air !== -1;
     var idx = air + osd.offset;
@@ -226,17 +228,36 @@ window.ITVGuide = function (api) {
   }
   function refreshRec() {
     if (!o.rec) return;
-    var st = api.recordingState ? api.recordingState() : null;
-    if (st) {
-      var m = Math.floor(st.elapsed / 60), s = st.elapsed % 60;
-      o.rec.textContent = '⏹️ עצור הקלטה (' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s + ')';
-      o.rec.classList.add('recording');
-    } else {
-      o.rec.textContent = '🔴 הקלטה';
-      o.rec.classList.remove('recording');
-    }
+    var st = api.recordingState ? api.recordingState() : null, on = !!(st && st.time);
+    o.rec.textContent = on ? '⏹️ עצור הקלטה (' + st.time + ')' : '🔴 הקלטה' + (st && st.count ? ' (' + st.count + ')' : '');
+    o.rec.classList.toggle('recording', on);
+  }
+  // A recording from Drive: the card shows its name and the bar is the place in it
+  function inRecording() { return !!(api.state.playing && api.state.playing.recFile); }
+  function renderRecording(ch) {
+    if (osd.zone !== 'opts') osd.zone = 'big';
+    o.strip.className = '';
+    o.strip.innerHTML = '';
+    o.peek.className = o.go.className = 'none';
+    o.next.style.visibility = 'hidden';
+    o.big.innerHTML = '<div class="tv-cap"><em></em><b class="tv-clip">' + esc(ch.name) + '</b><span class="tv-clip">◄ ► 30 שניות · OK השהיה והמשך</span></div>';
+    o.big.classList.toggle('focus', osd.zone === 'big');
+    o.bar.className = '';
+    o.opts.classList.toggle('focus', osd.zone === 'opts');
+    o.live.classList.remove('focus');
+    progress();
   }
   function progress() {
+    if (inRecording()) {
+      var rp = api.recordingPos(), em = o.big && o.big.querySelector('em');
+      if (!em) return;
+      var rpct = rp.dur ? Math.min(100, rp.at / rp.dur * 100) : 0;
+      em.textContent = rp.paused ? '⏸ הקלטה מושהית' : '▶ הקלטה';
+      o.bar.firstChild.style.width = rpct + '%';
+      o.bar.lastChild.style.right = rpct + '%';
+      o.timing.innerHTML = '<span>' + rp.text + '</span><span class="tv-day">' + esc(api.state.playing.recWhen || '') + '</span><span>' + rp.total + '</span>';
+      return;
+    }
     if (api.inCatchup()) {
       var cp = o.big && catchupProg(api.state.playing), pos = api.catchupPos();
       if (cp !== osd.cuProg) { renderOsd(); return; }
@@ -267,6 +288,7 @@ window.ITVGuide = function (api) {
     if (osd.zone === 'opts') { api.playerMenu(); return; }
     if (osd.zone === 'rec') { if (api.recordLive) api.recordLive(); return; }
     if (osd.zone === 'live') { api.goLive(); return; }
+    if (inRecording()) { api.togglePlay(); progress(); return; }
     if (api.inCatchup()) { api.togglePlay(); return; }
     if (osd.zone === 'strip') { var c = osd.browse; resetOsd(); if (c && c.id !== api.state.playing.id) api.play(c); else renderOsd(); return; }
     var p = progs(ch)[airingIndex(ch) + osd.offset];
@@ -279,6 +301,18 @@ window.ITVGuide = function (api) {
   }
   // Returns true when the key was used here; app.js handles the rest (zapping with the OSD closed).
   function playerKey(code, osdWasOff) {
+    if (inRecording()) {
+      if (api.isBack(code)) return false;
+      if (code === 37 || code === 39) {
+        if (!osdWasOff && osd.zone === 'big') { api.seekRecording(code === 37 ? 30 : -30); progress(); }
+        return true;
+      }
+      if (code === 38 || code === 40) {
+        if (!osdWasOff) { osd.zone = code === 40 ? 'opts' : 'big'; renderOsd(); }
+        return true;
+      }
+      return false;
+    }
     if (api.inCatchup()) {
       if (api.isBack(code)) { api.goLive(); return true; }
       if (osdWasOff) return code === 37 || code === 39;
@@ -578,7 +612,7 @@ window.ITVGuide = function (api) {
   setInterval(loadEpg, 6 * 3600000);
   tick();
   setInterval(tick, 5000);
-  setInterval(function () { if (api.inCatchup() && api.state.overlay === 'player') progress(); }, 1000);
+  setInterval(function () { if ((api.inCatchup() || inRecording()) && api.state.overlay === 'player') progress(); }, 1000);
 
   return {
     fill: function () { resetOsd(); renderOsd(true); },

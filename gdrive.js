@@ -2,7 +2,7 @@
  * Israel TV+ Google Identity & Google Drive Cloud Recording Module
  * Handles OAuth 2.0 (GIS Web / Device Authorization Flow for Smart TVs),
  * cloud folder creation ("ישראל TV+ - הקלטות"), and resumable recording
- * of VOD series episodes and live broadcasts directly to user's Google Drive.
+ * of VOD series episodes and of several live channels at once directly to user's Google Drive.
  */
 (function (window) {
   'use strict';
@@ -32,13 +32,777 @@
 
   var activeTokenClient = null;
   var devicePollTimer = null;
-  var activeRecording = null;
 
   function jsonOk(r) {
     return r.json().then(function (body) {
       if (!r.ok) throw new Error((body && body.error && (body.error.message || body.error)) || ('HTTP ' + r.status));
       return body;
     });
+  }
+
+  // ================================================================== Live recording engine
+  // Every recording downloads the channel's own HLS segments, apart from the player: zapping, closing the player or
+  // recording more channels does not touch it. Segments go straight to a resumable Drive upload, so a long recording
+  // never sits in the TV's memory.
+  var MAX_RECORDINGS = 4;
+  var CHUNK = 4 * 1024 * 1024;              // Drive wants multiples of 256 KB
+  var QUEUE_TOTAL = 96 * 1024 * 1024;       // waiting for upload, all recordings together
+  var PENDING_KEY = 'itv_rec_pending';      // open upload sessions, to save what was recorded if the app is closed
+  var PENDING_STALE = 60000;
+  var WHOLE_LIMIT = 250 * 1024 * 1024;      // a file without an index is played from memory
+  var openedUrl = '';
+  var renewing = false;
+  var KINDS = {
+    ts: { ext: '.ts', mime: 'video/mp2t' },
+    fmp4: { ext: '.mp4', mime: 'video/mp4' },
+    aac: { ext: '.aac', mime: 'audio/aac' }
+  };
+  var recordings = [];
+  var recTicker = null;
+  var recSeq = 0;
+
+  function say(text) { if (window.toast) window.toast(text); }
+  function recChanged() {
+    if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(recordings.length > 0);
+  }
+
+  // ------------------------------------------------------------- HLS playlists
+  function httpGet(job, url, binary, range, ok, fail) {
+    var x = new XMLHttpRequest();
+    var end = function (fn, a, b) { if (job.xhr === x) job.xhr = null; fn(a, b); };
+    try {
+      x.open('GET', url, true);
+      if (binary) x.responseType = 'arraybuffer';
+      x.timeout = binary ? 30000 : 10000;
+      if (range) x.setRequestHeader('Range', 'bytes=' + range.start + '-' + (range.start + range.length - 1));
+    } catch (e) { fail(e); return; }
+    x.onload = function () {
+      if (x.status < 200 || x.status >= 300) { end(fail, new Error('HTTP ' + x.status)); return; }
+      if (!binary) { end(ok, x.responseText, x.responseURL || url); return; }
+      var data = new Uint8Array(x.response);
+      if (range && x.status === 200) data = data.subarray(range.start, range.start + range.length);
+      end(ok, data);
+    };
+    x.onerror = x.ontimeout = function () { end(fail, new Error('network')); };
+    job.xhr = x;
+    x.send();
+  }
+
+  function attrList(s) {
+    var o = {}, re = /([A-Z0-9-]+)=("[^"]*"|[^,]*)/g, m;
+    while ((m = re.exec(s))) o[m[1]] = m[2].replace(/^"|"$/g, '');
+    return o;
+  }
+
+  function parseMaster(text, base) {
+    var lines = text.split(/\r?\n/), variants = [], audio = {}, next = null;
+    lines.forEach(function (raw) {
+      var l = raw.trim(), a;
+      if (l.indexOf('#EXT-X-MEDIA:') === 0) {
+        a = attrList(l.slice(13));
+        if (a.TYPE === 'AUDIO') {
+          (audio[a['GROUP-ID']] = audio[a['GROUP-ID']] || []).push({ url: a.URI ? new URL(a.URI, base).href : '', main: a.DEFAULT === 'YES' });
+        }
+      } else if (l.indexOf('#EXT-X-STREAM-INF:') === 0) {
+        next = attrList(l.slice(18));
+      } else if (l && l.charAt(0) !== '#' && next) {
+        variants.push({
+          url: new URL(l, base).href,
+          height: parseInt((next.RESOLUTION || '').split('x')[1], 10) || 0,
+          bandwidth: parseInt(next.BANDWIDTH, 10) || 0,
+          group: next.AUDIO || '',
+          audioOnly: !next.RESOLUTION && !!next.CODECS && !/avc|hvc|hev|dvh|vp0?9|av01/i.test(next.CODECS)
+        });
+        next = null;
+      }
+    });
+    variants.forEach(function (v) {
+      var g = audio[v.group] || [];
+      var pick = g.filter(function (t) { return t.main; })[0] || g[0];
+      v.audioUrl = pick ? pick.url : '';     // empty: the sound is inside the video segments
+    });
+    return variants;
+  }
+
+  /** The best picture up to maxHeight, and a stream with the sound inside it over one with a separate audio playlist. */
+  function pickVariant(variants, maxHeight) {
+    var pool = variants.filter(function (v) { return !v.audioOnly; });
+    if (!pool.length) pool = variants;
+    var muxed = pool.filter(function (v) { return !v.audioUrl; });
+    if (muxed.length) pool = muxed;
+    var fit = pool.filter(function (v) { return v.height <= maxHeight; });
+    var rank = function (v) { return v.height * 1e9 + v.bandwidth; };
+    if (!fit.length) return pool.sort(function (a, b) { return rank(a) - rank(b); })[0];
+    return fit.sort(function (a, b) { return rank(b) - rank(a); })[0];
+  }
+
+  function parseMedia(text, base) {
+    var out = { segs: [], target: 6, end: false }, seq = 0, key = null, map = null, dur = 0, range = null, gap = false, cut = false, last = {};
+    var byteRange = function (v, url) {
+      var p = v.split('@'), len = parseInt(p[0], 10);
+      var start = p.length > 1 ? parseInt(p[1], 10) : (last[url] || 0);
+      last[url] = start + len;
+      return { start: start, length: len };
+    };
+    text.split(/\r?\n/).forEach(function (raw) {
+      var l = raw.trim(), a;
+      if (!l) return;
+      if (l.charAt(0) !== '#') {
+        var url = new URL(l, base).href;
+        out.segs.push({ url: url, seq: seq++, dur: dur, key: key, map: map, gap: gap, cut: cut, range: range ? byteRange(range, url) : null });
+        dur = 0; range = null; gap = cut = false;
+      } else if (l.indexOf('#EXTINF:') === 0) dur = parseFloat(l.slice(8)) || 0;
+      else if (l.indexOf('#EXT-X-MEDIA-SEQUENCE:') === 0) seq = parseInt(l.slice(22), 10) || 0;
+      else if (l.indexOf('#EXT-X-TARGETDURATION:') === 0) out.target = parseFloat(l.slice(22)) || 6;
+      else if (l.indexOf('#EXT-X-BYTERANGE:') === 0) range = l.slice(17);
+      else if (l === '#EXT-X-ENDLIST') out.end = true;
+      else if (l === '#EXT-X-GAP') gap = true;
+      else if (l === '#EXT-X-DISCONTINUITY') cut = true;
+      else if (l.indexOf('#EXT-X-KEY:') === 0) {
+        a = attrList(l.slice(11));
+        key = a.METHOD === 'NONE' ? null : { method: a.METHOD, url: a.URI ? new URL(a.URI, base).href : '', iv: a.IV || '' };
+      } else if (l.indexOf('#EXT-X-MAP:') === 0) {
+        a = attrList(l.slice(11));
+        var mu = new URL(a.URI, base).href;
+        map = { url: mu, range: a.BYTERANGE ? byteRange(a.BYTERANGE, mu) : null, key: key };
+        map.id = mu + '|' + (a.BYTERANGE || '');
+      }
+    });
+    return out;
+  }
+
+  // ------------------------------------------------------------- AES-128-CBC (apps run from file://, where WebCrypto is off)
+  var aesTab = null;
+  function aesTables() {
+    if (aesTab) return aesTab;
+    var sbox = new Uint8Array(256), inv = new Uint8Array(256), d = new Uint8Array(256), t = [], i, x = 0, xi = 0;
+    for (i = 0; i < 4; i++) t.push(new Uint32Array(256));
+    for (i = 0; i < 256; i++) d[i] = (i << 1) ^ ((i >> 7) * 0x11b);
+    for (i = 0; i < 256; i++) {
+      var s = xi ^ (xi << 1) ^ (xi << 2) ^ (xi << 3) ^ (xi << 4);
+      s = (s >> 8) ^ (s & 255) ^ 99;
+      sbox[x] = s; inv[s] = x;
+      var x2 = d[x], x4 = d[x2], x8 = d[x4];
+      var v = ((x8 ^ x4 ^ x2) << 24) ^ ((x8 ^ x) << 16) ^ ((x8 ^ x4 ^ x) << 8) ^ (x8 ^ x2 ^ x);   // 14 9 13 11
+      for (var k = 0; k < 4; k++) { t[k][s] = v >>> 0; v = (v << 24) | (v >>> 8); }
+      if (!x) x = xi = 1;
+      else { x = x2 ^ d[d[d[x8 ^ x2]]]; xi ^= d[d[xi]]; }
+    }
+    aesTab = { sbox: sbox, inv: inv, t: t };
+    return aesTab;
+  }
+  function aesDecryptJs(data, keyBytes, iv) {
+    var T = aesTables(), sb = T.sbox, inv = T.inv, t0 = T.t[0], t1 = T.t[1], t2 = T.t[2], t3 = T.t[3];
+    var kv = new DataView(keyBytes.buffer, keyBytes.byteOffset, 16), ek = [], dk = [], i, r, w, rcon = 1;
+    for (i = 0; i < 4; i++) ek[i] = kv.getUint32(i * 4);
+    for (i = 4; i < 44; i++) {
+      w = ek[i - 1];
+      if (i % 4 === 0) {
+        w = (w << 8) | (w >>> 24);
+        w = (sb[w >>> 24] << 24) | (sb[(w >> 16) & 255] << 16) | (sb[(w >> 8) & 255] << 8) | sb[w & 255];
+        w ^= rcon << 24;
+        rcon = (rcon << 1) ^ ((rcon >> 7) * 0x11b);
+      }
+      ek[i] = (ek[i - 4] ^ w) >>> 0;
+    }
+    for (r = 0; r <= 10; r++) for (i = 0; i < 4; i++) {
+      w = ek[(10 - r) * 4 + i];
+      dk.push(r === 0 || r === 10 ? w : (t0[sb[w >>> 24]] ^ t1[sb[(w >> 16) & 255]] ^ t2[sb[(w >> 8) & 255]] ^ t3[sb[w & 255]]));
+    }
+    var len = data.length & ~15, src = new DataView(data.buffer, data.byteOffset, len), out = new Uint8Array(len), dst = new DataView(out.buffer);
+    var ivv = new DataView(iv.buffer, iv.byteOffset, 16), p = [ivv.getUint32(0), ivv.getUint32(4), ivv.getUint32(8), ivv.getUint32(12)];
+    for (var o = 0; o < len; o += 16) {
+      var c0 = src.getUint32(o), c1 = src.getUint32(o + 4), c2 = src.getUint32(o + 8), c3 = src.getUint32(o + 12);
+      var a = c0 ^ dk[0], b = c1 ^ dk[1], c = c2 ^ dk[2], d = c3 ^ dk[3], n = 4, a2, b2, cc;
+      for (r = 1; r < 10; r++) {
+        a2 = t0[a >>> 24] ^ t1[(d >> 16) & 255] ^ t2[(c >> 8) & 255] ^ t3[b & 255] ^ dk[n++];
+        b2 = t0[b >>> 24] ^ t1[(a >> 16) & 255] ^ t2[(d >> 8) & 255] ^ t3[c & 255] ^ dk[n++];
+        cc = t0[c >>> 24] ^ t1[(b >> 16) & 255] ^ t2[(a >> 8) & 255] ^ t3[d & 255] ^ dk[n++];
+        d = t0[d >>> 24] ^ t1[(c >> 16) & 255] ^ t2[(b >> 8) & 255] ^ t3[a & 255] ^ dk[n++];
+        a = a2; b = b2; c = cc;
+      }
+      dst.setUint32(o, ((inv[a >>> 24] << 24) | (inv[(d >> 16) & 255] << 16) | (inv[(c >> 8) & 255] << 8) | inv[b & 255]) ^ dk[40] ^ p[0]);
+      dst.setUint32(o + 4, ((inv[b >>> 24] << 24) | (inv[(a >> 16) & 255] << 16) | (inv[(d >> 8) & 255] << 8) | inv[c & 255]) ^ dk[41] ^ p[1]);
+      dst.setUint32(o + 8, ((inv[c >>> 24] << 24) | (inv[(b >> 16) & 255] << 16) | (inv[(a >> 8) & 255] << 8) | inv[d & 255]) ^ dk[42] ^ p[2]);
+      dst.setUint32(o + 12, ((inv[d >>> 24] << 24) | (inv[(c >> 16) & 255] << 16) | (inv[(b >> 8) & 255] << 8) | inv[a & 255]) ^ dk[43] ^ p[3]);
+      p[0] = c0; p[1] = c1; p[2] = c2; p[3] = c3;
+    }
+    var pad = len ? out[len - 1] : 0;
+    return pad > 0 && pad <= 16 ? out.subarray(0, len - pad) : out;
+  }
+  function aesDecrypt(data, keyBytes, iv, cb) {
+    var js = function () { cb(aesDecryptJs(data, keyBytes, iv)); };
+    var subtle = window.crypto && window.crypto.subtle;
+    if (!subtle || !subtle.decrypt) { js(); return; }
+    subtle.importKey('raw', keyBytes, { name: 'AES-CBC' }, false, ['decrypt']).then(function (k) {
+      return subtle.decrypt({ name: 'AES-CBC', iv: iv }, k, data);
+    }).then(function (plain) { return new Uint8Array(plain); }, function () { return aesDecryptJs(data, keyBytes, iv); }).then(cb);
+  }
+  function ivBytes(key, seq) {
+    var iv = new Uint8Array(16), i;
+    if (key.iv) {
+      var h = key.iv.replace(/^0x/i, '');
+      while (h.length < 32) h = '0' + h;
+      for (i = 0; i < 16; i++) iv[i] = parseInt(h.substr(i * 2, 2), 16);
+    } else new DataView(iv.buffer).setUint32(12, seq);
+    return iv;
+  }
+
+  /** One segment (or init section), decrypted. */
+  function fetchPart(job, part, seq, ok, fail) {
+    httpGet(job, part.url, true, part.range, function (data) {
+      var key = part.key;
+      if (!key) { ok(data); return; }
+      var open = function () { aesDecrypt(data, job.keys[key.url], ivBytes(key, seq), ok); };
+      if (job.keys[key.url]) { open(); return; }
+      httpGet(job, key.url, true, null, function (k) {
+        if (k.length !== 16) { fail(new Error('key')); return; }
+        job.keys[key.url] = k;
+        open();
+      }, fail);
+    }, fail);
+  }
+
+  // ------------------------------------------------------------- Fragmented MP4: one file out of separate video and audio
+  function boxes(u8, from, to) {
+    var dv = new DataView(u8.buffer, u8.byteOffset, u8.byteLength), list = [], p = from;
+    while (p + 8 <= to) {
+      var size = dv.getUint32(p), head = 8;
+      if (size === 1) { size = dv.getUint32(p + 8) * 4294967296 + dv.getUint32(p + 12); head = 16; }
+      else if (size === 0) size = to - p;
+      if (size < head || p + size > to) break;
+      list.push({ type: String.fromCharCode(u8[p + 4], u8[p + 5], u8[p + 6], u8[p + 7]), start: p, body: p + head, end: p + size });
+      p += size;
+    }
+    return list;
+  }
+  function childBox(u8, box, type) { return boxes(u8, box.body, box.end).filter(function (b) { return b.type === type; })[0]; }
+  function viewOf(u8) { return new DataView(u8.buffer, u8.byteOffset, u8.byteLength); }
+  function joinBytes(list) {
+    var n = 0, o = 0;
+    list.forEach(function (a) { n += a.length; });
+    var out = new Uint8Array(n);
+    list.forEach(function (a) { out.set(a, o); o += a.length; });
+    return out;
+  }
+  function makeBox(type, parts) {
+    var body = joinBytes(parts), head = new Uint8Array(8);
+    viewOf(head).setUint32(0, body.length + 8);
+    for (var i = 0; i < 4; i++) head[4 + i] = type.charCodeAt(i);
+    return joinBytes([head, body]);
+  }
+  function parseInit(u8) {
+    var dv = viewOf(u8), info = { u8: u8, tracks: {}, ids: [] };
+    info.moov = boxes(u8, 0, u8.length).filter(function (b) { return b.type === 'moov'; })[0];
+    if (!info.moov) throw new Error('init');
+    boxes(u8, info.moov.body, info.moov.end).forEach(function (b) {
+      if (b.type !== 'trak') return;
+      var tkhd = childBox(u8, b, 'tkhd'), mdhd = childBox(u8, childBox(u8, b, 'mdia'), 'mdhd');
+      var idAt = tkhd.body + (u8[tkhd.body] === 1 ? 20 : 12), id = dv.getUint32(idAt);
+      info.ids.push(id);
+      info.tracks[id] = { scale: dv.getUint32(mdhd.body + (u8[mdhd.body] === 1 ? 20 : 12)) || 1, newId: id, idAt: idAt };
+    });
+    return info;
+  }
+  /**
+   * One init section for the file: the tracks of the audio one join the video one. Edit lists are dropped – they shift
+   * the picture by the stream's original clock, and the file's clock starts at zero.
+   */
+  function mergeInits(infos) {
+    var top = Math.max.apply(null, infos[0].ids), other = [], traks = [], trex = [];
+    infos.forEach(function (info, n) {
+      var u8 = new Uint8Array(info.u8), dv = viewOf(u8);
+      var cut = function (x) { return u8.subarray(x.start, x.end); };
+      if (n) info.ids.forEach(function (id) { info.tracks[id].newId = ++top; dv.setUint32(info.tracks[id].idAt, top); });
+      boxes(u8, info.moov.body, info.moov.end).forEach(function (x) {
+        var kids = x.type === 'trak' || x.type === 'mvex' ? boxes(u8, x.body, x.end) : [];
+        if (x.type === 'trak') traks.push(makeBox('trak', kids.filter(function (k) { return k.type !== 'edts'; }).map(cut)));
+        else if (x.type === 'mvex') kids.forEach(function (t) {
+          if (t.type !== 'trex') return;
+          var old = info.tracks[dv.getUint32(t.body + 4)];
+          if (old) dv.setUint32(t.body + 4, old.newId);
+          trex.push(cut(t));
+        });
+        else if (!n) other.push(cut(x));
+      });
+    });
+    var first = infos[0];
+    return joinBytes([first.u8.subarray(0, first.moov.start), makeBox('moov', other.concat(traks, [makeBox('mvex', trex)]))]);
+  }
+  function eachTraf(u8, info, fn) {
+    var dv = viewOf(u8);
+    boxes(u8, 0, u8.length).forEach(function (m) {
+      if (m.type !== 'moof') return;
+      boxes(u8, m.body, m.end).forEach(function (t) {
+        if (t.type !== 'traf') return;
+        var tfhd = childBox(u8, t, 'tfhd'), tfdt = childBox(u8, t, 'tfdt');
+        if (!tfhd || !tfdt) return;
+        var track = info.tracks[dv.getUint32(tfhd.body + 4)];
+        if (!track) return;
+        var at = tfdt.body + 4, wide = u8[tfdt.body] === 1;
+        fn({
+          dv: dv, track: track, idAt: tfhd.body + 4, at: at, wide: wide, absolute: (u8[tfhd.body + 3] & 1) === 1,
+          time: wide ? dv.getUint32(at) * 4294967296 + dv.getUint32(at + 4) : dv.getUint32(at)
+        });
+      });
+    });
+  }
+  function firstTime(u8, info) {
+    var min = null;
+    eachTraf(u8, info, function (f) { if (f.absolute) throw new Error('offsets'); var s = f.time / f.track.scale; if (min === null || s < min) min = s; });
+    return min;
+  }
+  /** Live streams count from 1970 or from the encoder's start: the file has to start at zero. */
+  function rebase(u8, info, base) {
+    eachTraf(u8, info, function (f) {
+      var t = Math.max(0, f.time - Math.round(base * f.track.scale));
+      if (f.wide) { f.dv.setUint32(f.at, Math.floor(t / 4294967296)); f.dv.setUint32(f.at + 4, t % 4294967296); }
+      else f.dv.setUint32(f.at, t);
+      f.dv.setUint32(f.idAt, f.track.newId);
+    });
+    var moof = boxes(u8, 0, u8.length).filter(function (b) { return b.type === 'moof'; })[0];
+    return moof ? u8.subarray(moof.start) : u8.subarray(0, 0);    // drops styp / sidx / emsg
+  }
+
+  // ------------------------------------------------------------- Drive upload of one growing file
+  function readPending() {
+    try { return JSON.parse(localStorage.getItem(PENDING_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function writePending(id, entry) {
+    try {
+      var all = readPending();
+      if (entry) all[id] = entry; else delete all[id];
+      localStorage.setItem(PENDING_KEY, JSON.stringify(all));
+    } catch (e) {}
+  }
+  function putBytes(url, data, range, cb) {
+    var x = new XMLHttpRequest();
+    x.open('PUT', url, true);
+    x.timeout = data ? 300000 : 20000;
+    x.setRequestHeader('Content-Range', range);
+    x.onload = function () {
+      var r = null;
+      if (x.status === 308) { try { r = x.getResponseHeader('Range'); } catch (e) {} }
+      var m = r && /(\d+)\s*$/.exec(r);
+      cb(x.status, m ? parseInt(m[1], 10) + 1 : null);
+    };
+    x.onerror = x.ontimeout = function () { cb(0, null); };
+    x.send(data || null);
+  }
+  /**
+   * The end of every recording holds an index of its segments, inside bytes that other players skip (TS null packets,
+   * an mp4 "free" box): the app plays the file from Drive with it, piece by piece and with seeking.
+   * index = [[bytes, milliseconds, 1 after a cut], ...]; the last 12 bytes are MAGIC + the length of the index block.
+   */
+  var MAGIC = 'ITVX';
+  function asciiBytes(t) {
+    var out = new Uint8Array(t.length);
+    for (var i = 0; i < t.length; i++) out[i] = t.charCodeAt(i);
+    return out;
+  }
+  function makeIndex(kind, size, init, index) {
+    var json = JSON.stringify({ v: 1, init: init, s: index }), i;
+    var end = function (n) { return MAGIC + ('0000000' + n).slice(-8); };
+    if (kind === 'fmp4') return makeBox('free', [asciiBytes(json + end(json.length + 20))]);
+    if (kind !== 'ts') return asciiBytes(json + end(json.length + 12));
+    var packets = Math.ceil((json.length + 12) / 184), pad = (188 - size % 188) % 188;   // pad: a last packet that was cut
+    while (json.length < packets * 184 - 12) json += ' ';
+    var text = asciiBytes(json + end(packets * 188)), out = new Uint8Array(pad + packets * 188);
+    for (i = 0; i < pad; i++) out[i] = 255;
+    for (i = 0; i < packets; i++) {
+      out.set([0x47, 0x1f, 0xff, 0x10], pad + i * 188);
+      out.set(text.subarray(i * 184, (i + 1) * 184), pad + i * 188 + 4);
+    }
+    return out;
+  }
+  function trailerLength(tail) {
+    var t = String.fromCharCode.apply(null, tail.subarray(Math.max(0, tail.length - 12)));
+    return t.slice(0, 4) === MAGIC ? parseInt(t.slice(4), 10) || 0 : 0;
+  }
+  function readIndex(kind, block) {
+    var text = '', i, from = kind === 'fmp4' ? 8 : 0;
+    var add = function (a) { for (var k = 0; k < a.length; k += 4096) text += String.fromCharCode.apply(null, a.subarray(k, k + 4096)); };
+    if (kind === 'ts') for (i = 0; i < block.length; i += 188) add(block.subarray(i + 4, i + 188));
+    else add(block.subarray(from));
+    return JSON.parse(text.slice(0, -12));
+  }
+  function indexPlaylist(url, ix) {
+    var at = ix.init || 0, top = 1;
+    ix.s.forEach(function (e) { top = Math.max(top, Math.ceil(e[1] / 1000)); });
+    var out = ['#EXTM3U', '#EXT-X-VERSION:7', '#EXT-X-PLAYLIST-TYPE:VOD', '#EXT-X-TARGETDURATION:' + top];
+    if (at) out.push('#EXT-X-MAP:URI="' + url + '",BYTERANGE="' + at + '@0"');
+    ix.s.forEach(function (e, i) {
+      if (e[2] && i) out.push('#EXT-X-DISCONTINUITY');
+      out.push('#EXTINF:' + (e[1] / 1000).toFixed(3) + ',', '#EXT-X-BYTERANGE:' + e[0] + '@' + at, url);
+      at += e[0];
+    });
+    return out.concat('#EXT-X-ENDLIST', '').join('\n');
+  }
+
+  function Sink(id, name, kind, cb) {
+    this.id = id; this.name = name; this.kind = kind; this.cb = cb;
+    this.q = []; this.size = 0; this.offset = 0; this.part = null;
+    this.init = 0; this.index = []; this.total = 0;
+    this.url = ''; this.closed = false; this.over = false; this.tries = 0;
+    this.open();
+  }
+  Sink.prototype.open = function () {
+    var self = this;
+    var again = function (err, fatal) {
+      if (fatal || ++self.tries > 8) { self.finish(err); return; }
+      setTimeout(function () { self.open(); }, Math.min(30000, 1000 * Math.pow(2, self.tries)));
+    };
+    GDrive.ensureToken(function (err) {
+      var user = GDrive.getUser();
+      if (err || !user) { again(err || new Error('לא מחובר ל-Google'), !user); return; }
+      GDrive.ensureFolder(user.access_token, function (fErr, folderId) {
+        if (fErr || !folderId) { again(fErr || new Error('תיקייה')); return; }
+        fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable', {
+          method: 'POST',
+          headers: {
+            'Authorization': 'Bearer ' + user.access_token,
+            'Content-Type': 'application/json; charset=UTF-8',
+            'X-Upload-Content-Type': KINDS[self.kind].mime
+          },
+          body: JSON.stringify({ name: self.name, parents: [folderId], mimeType: KINDS[self.kind].mime, description: 'הוקלט באמצעות ישראל TV+' })
+        }).then(function (r) {
+          if (r.status === 404) { try { localStorage.removeItem(FOLDER_KEY); } catch (e) {} }   // the folder was deleted in Drive
+          if (!r.ok) throw new Error('Drive ' + r.status);
+          var url = r.headers.get('Location');
+          if (!url) throw new Error('Drive');
+          self.url = url;
+          self.tries = 0;
+          self.beat();
+          self.pump();
+        }).catch(function (e) { again(e); });
+      });
+    });
+  };
+  Sink.prototype.beat = function () {
+    if (this.url && !this.over) writePending(this.id, { url: this.url, name: this.name, kind: this.kind, init: this.init, s: this.index, beat: Date.now() });
+  };
+  Sink.prototype.write = function (u8) {
+    if (this.over || !u8.length) return;
+    this.q.push(u8);
+    this.size += u8.length;
+    this.total += u8.length;
+    this.pump();
+  };
+  /** ms: how long these bytes play. Without it they belong to the segment before them. */
+  Sink.prototype.segment = function (u8, ms, cut) {
+    if (ms != null || !this.index.length) this.index.push(cut ? [u8.length, ms || 0, 1] : [u8.length, ms || 0]);
+    else this.index[this.index.length - 1][0] += u8.length;
+    this.write(u8);
+  };
+  Sink.prototype.close = function () {
+    if (this.closed) return;
+    this.closed = true;
+    this.write(makeIndex(this.kind, this.total, this.init, this.index));
+  };
+  Sink.prototype.take = function (n) {
+    var list = [], left = n;
+    while (left > 0) {
+      var a = this.q[0];
+      if (a.length <= left) { list.push(a); this.q.shift(); left -= a.length; }
+      else { list.push(a.subarray(0, left)); this.q[0] = a.subarray(left); left = 0; }
+    }
+    this.size -= n;
+    return joinBytes(list);
+  };
+  Sink.prototype.pump = function () {
+    if (this.part || !this.url || this.over) return;
+    // always keeps something back while recording: the last request has to carry data
+    if (this.size > CHUNK) this.part = { data: this.take(CHUNK), last: false };
+    else if (this.closed && this.size) this.part = { data: this.take(this.size), last: true };
+    else return;
+    this.send();
+  };
+  Sink.prototype.send = function () {
+    var self = this, p = this.part, end = this.offset + p.data.length;
+    putBytes(this.url, p.data, 'bytes ' + this.offset + '-' + (end - 1) + '/' + (p.last ? end : '*'), function (status, got) {
+      if (status === 308) self.accepted(got === null ? end : got);
+      else self.answer(status);
+    });
+  };
+  Sink.prototype.accepted = function (total) {
+    var n = total - this.offset;
+    if (n < 0 || n > this.part.data.length) { this.finish(new Error('Drive')); return; }
+    if (n > 0) this.tries = 0;
+    this.offset = total;
+    this.part.data = this.part.data.subarray(n);
+    if (n > 0) this.beat();
+    if (!this.part.data.length && !this.part.last) { this.part = null; this.pump(); return; }
+    if (n > 0 && this.part.data.length) this.send(); else this.retry();
+  };
+  Sink.prototype.answer = function (status) {
+    if (status === 200 || status === 201) this.finish(null);
+    else if (status && status < 500 && status !== 408 && status !== 429) this.finish(new Error('Drive ' + status));
+    else this.retry();
+  };
+  Sink.prototype.retry = function () {
+    var self = this;
+    if (++this.tries > 25) { this.finish(new Error('אין חיבור ל-Google Drive')); return; }
+    setTimeout(function () {
+      // what did Drive keep of the request that failed?
+      putBytes(self.url, null, 'bytes */*', function (status, got) {
+        if (status === 308) {
+          var total = got === null ? 0 : got;
+          if (total === self.offset) self.send(); else self.accepted(total);
+        } else self.answer(status);
+      });
+    }, Math.min(30000, 1000 * Math.pow(2, this.tries)));
+  };
+  Sink.prototype.finish = function (err) {
+    if (this.over) return;
+    this.over = true;
+    this.q = []; this.size = 0; this.part = null;
+    if (!err || /Drive 4(04|10)/.test(err.message)) writePending(this.id, null);
+    this.cb(err);
+  };
+
+  // ------------------------------------------------------------- One recording
+  function recName(job) {
+    var d = new Date(job.startedAt), pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    return job.channelName.replace(/[\/\\]/g, '-') + ' - ' + pad(d.getDate()) + '-' + pad(d.getMonth() + 1) + '-' + d.getFullYear() +
+      '_' + pad(d.getHours()) + '-' + pad(d.getMinutes()) + (job.parts > 1 ? ' - חלק ' + job.parts : '') + KINDS[job.kind].ext;
+  }
+  function later(job, ms, fn) {
+    clearTimeout(job.timer);
+    job.timer = setTimeout(function () { if (job.status === 'recording') fn(); }, ms);
+  }
+
+  /** Finds a source of the channel that answers and can be recorded; each call goes over all the servers once. */
+  function connect(job, done) {
+    var i = 0, reason = 'השידור לא עונה';
+    var next = function (why) {
+      if (job.status !== 'recording') return;
+      if (why) reason = why;
+      if (i >= job.sources.length) { done(new Error(reason)); return; }
+      var answered = false, src = job.sources[i++];
+      var one = function (fn) { return function (a) { if (!answered && job.status === 'recording') { answered = true; fn(a); } }; };
+      job.resolve(src, one(open), one(function () { next(); }));
+    };
+    var media = function (url, ok) {
+      httpGet(job, url, false, null, function (text, base) {
+        var list = text.indexOf('#EXTM3U') === -1 ? null : parseMedia(text, base);
+        if (!list || !list.segs.length) { next(); return; }
+        if (list.segs.some(function (s) { return s.key && s.key.method !== 'AES-128'; })) { next('השידור מוצפן ואי אפשר להקליט אותו'); return; }
+        ok(list);
+      }, function () { next(); });
+    };
+    var use = function (tracks) {
+      job.tracks = tracks.map(function (u) { return { url: u, next: null, init: null, mapId: '', cut: true }; });
+      job.fails = 0;
+      done(null);
+    };
+    var open = function (url) {
+      httpGet(job, url, false, null, function (text, base) {
+        if (text.indexOf('#EXTM3U') === -1) { next('אי אפשר להקליט את סוג השידור הזה'); return; }
+        if (text.indexOf('#EXT-X-STREAM-INF') === -1) { media(url, function () { use([url]); }); return; }
+        var v = pickVariant(parseMaster(text, base), job.maxHeight);
+        if (!v) { next(); return; }
+        media(v.url, function (list) {
+          if (!v.audioUrl) { use([v.url]); return; }
+          if (!list.segs[0].map) { next('הקול והתמונה של הערוץ משודרים בנפרד, ואי אפשר להקליט אותו'); return; }
+          media(v.audioUrl, function (al) {
+            if (al.segs[0].map) use([v.url, v.audioUrl]);
+            else next('הקול והתמונה של הערוץ משודרים בנפרד, ואי אפשר להקליט אותו');
+          });
+        });
+      }, function () { next(); });
+    };
+    next();
+  }
+
+  function reconnect(job) {
+    connect(job, function (err) {
+      if (!err) { job.downSince = 0; cycle(job); return; }
+      job.downSince = job.downSince || Date.now();
+      if (Date.now() - job.downSince > 5 * 60000) { endRecording(job, '⚠️ השידור של ' + job.channelName + ' נפסק – שומר את מה שהוקלט'); return; }
+      later(job, 10000, function () { reconnect(job); });
+    });
+  }
+
+  /** One round: new segments of every track, in order. */
+  function cycle(job) {
+    var idx = 0, ended = true, target = 6;
+    job.round = true;
+    var trouble = function () {
+      if (++job.fails >= 4) reconnect(job);
+      else later(job, 2000, function () { cycle(job); });
+    };
+    var nextTrack = function () {
+      if (job.status !== 'recording') return;
+      if (idx >= job.tracks.length) {
+        flushHeld(job);
+        if (ended) endRecording(job);
+        else later(job, Math.max(1000, Math.min(5000, target * 500)), function () { cycle(job); });
+        return;
+      }
+      var tr = job.tracks[idx++];
+      httpGet(job, tr.url, false, null, function (text, base) {
+        var list = parseMedia(text, base);
+        if (!list.segs.length) { trouble(); return; }
+        job.fails = 0;
+        target = list.target;
+        if (!list.end) ended = false;
+        var lastSeq = list.segs[list.segs.length - 1].seq;
+        if (tr.next !== null && lastSeq + 1 < tr.next) { tr.next = lastSeq; tr.cut = true; }   // the encoder restarted its numbering
+        if (tr.next === null) tr.next = list.end ? list.segs[0].seq : Math.max(list.segs[0].seq, lastSeq - 1);
+        if (list.segs[0].seq > tr.next) tr.cut = true;                                  // segments went by while offline
+        segments(job, tr, list.segs.filter(function (s) { return s.seq >= tr.next; }), nextTrack);
+      }, trouble);
+    };
+    nextTrack();
+  }
+
+  function segments(job, tr, todo, done) {
+    if (job.status !== 'recording') return;
+    if (!todo.length) { done(); return; }
+    if (job.sink && job.sink.size > QUEUE_TOTAL / Math.max(1, recordings.length)) {
+      // the upload is slower than the broadcast: wait for it instead of filling the TV's memory
+      if (!job.slow) { job.slow = true; say('⚠️ ההעלאה ל-Drive איטית – ייתכנו דילוגים בהקלטה של ' + job.channelName); }
+      later(job, 1000, function () { segments(job, tr, todo, done); });
+      return;
+    }
+    var s = todo.shift(), tries = 0;
+    var go = function () { tr.next = s.seq + 1; segments(job, tr, todo, done); };
+    if (s.gap) { tr.cut = true; go(); return; }
+    var retry = function () {
+      if (job.status !== 'recording') return;
+      if (++tries >= 3) { job.fails++; tr.cut = true; go(); return; }
+      later(job, 700 * tries, load);
+    };
+    var load = function () {
+      if (s.map && s.map.id !== tr.mapId) {
+        fetchPart(job, s.map, s.seq, function (init) {
+          if (job.status !== 'recording') return;
+          try { tr.fresh = parseInit(init); } catch (e) { retry(); return; }
+          tr.mapId = s.map.id;
+          body();
+        }, retry);
+      } else body();
+    };
+    var body = function () {
+      fetchPart(job, s, s.seq, function (data) {
+        if (job.status !== 'recording') return;
+        try { accept(job, tr, data, s); } catch (e) { endRecording(job, '⚠️ אי אפשר להמשיך להקליט את ' + job.channelName); return; }
+        if (job.durationSec > 0 && job.media >= job.durationSec) { flushHeld(job); endRecording(job); return; }
+        go();
+      }, retry);
+    };
+    load();
+  }
+
+  function sameBytes(a, b) {
+    if (!a || !b || a.length !== b.length) return false;
+    for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+    return true;
+  }
+
+  function accept(job, tr, data, s) {
+    if (!data.length) return;
+    var main = tr === job.tracks[0], cut = tr.cut || s.cut;
+    tr.cut = false;
+    if (main) job.media += s.dur;
+    var kind = s.map ? 'fmp4' : (data[0] === 0x47 ? 'ts' : ((data[0] === 0x49 && data[1] === 0x44) || data[0] === 0xff ? 'aac' : 'ts'));
+    if (job.kind && job.kind !== kind) closePart(job);        // another server, another format: goes on in a new file
+    job.kind = kind;
+    if (kind !== 'fmp4') { output(job).segment(data, Math.round(s.dur * 1000), cut); return; }
+    if (tr.fresh) {
+      if (tr.init && !sameBytes(tr.init.u8, tr.fresh.u8)) closePart(job);
+      if (!tr.init || job.base === null) tr.init = tr.fresh;
+      tr.fresh = null;
+    }
+    var at = firstTime(data, tr.init);
+    if (at === null) return;
+    // the clock jumped (programme change, new server): the rest goes into a new file
+    if (job.base !== null && (at < job.base - 1 || Math.abs(at - tr.lastAt) > 120)) closePart(job);
+    tr.lastAt = at;
+    if (job.base === null) { job.held.push({ tr: tr, data: data, at: at, ms: main ? s.dur * 1000 : 0 }); return; }
+    // with separate sound, everything that came in one round is one segment: its picture and its sound
+    var ms = null, sink = output(job);
+    if (main && (job.tracks.length === 1 || job.round)) { ms = Math.round(s.dur * 1000); job.round = false; }
+    else if (main) sink.index[sink.index.length - 1][1] += Math.round(s.dur * 1000);
+    sink.segment(rebase(data, tr.init, job.base), ms, cut);
+  }
+  /** An mp4 starts once every track has data, so its clock can start at the earliest of them. */
+  function flushHeld(job) {
+    if (job.kind !== 'fmp4' || job.base !== null || !job.held.length) return;
+    var ready = job.tracks.every(function (t) { return job.held.some(function (h) { return h.tr === t; }); });
+    if (!ready) return;
+    job.base = Math.min.apply(null, job.held.map(function (h) { return h.at; }));
+    var init = mergeInits(job.tracks.map(function (t) { return t.init; })), sink = output(job), ms = 0;
+    sink.init = init.length;
+    sink.write(init);
+    job.held.forEach(function (h) { ms += h.ms; });
+    sink.segment(joinBytes(job.held.map(function (h) { return rebase(h.data, h.tr.init, job.base); })), Math.round(ms));
+    job.held = [];
+  }
+  function output(job) {
+    if (!job.sink) {
+      job.parts++;
+      job.open++;
+      job.sink = new Sink(job.id + '-' + job.parts, recName(job), job.kind, function (err) {
+        job.open--;
+        if (err) job.error = err;
+        else job.saved++;
+        if (err && job.status === 'recording') endRecording(job);
+        settle(job);
+      });
+    }
+    return job.sink;
+  }
+  function closePart(job) {
+    if (job.sink) job.sink.close();
+    job.sink = null;
+    job.base = null;
+    job.held = [];
+  }
+  function endRecording(job, note) {
+    if (job.status !== 'recording') return;
+    job.status = 'saving';
+    clearTimeout(job.timer);
+    if (job.xhr) { try { job.xhr.abort(); } catch (e) {} job.xhr = null; }
+    closePart(job);
+    if (note) say(note);
+    else if (job.open) say('☁️ שומר ב-Google Drive את ההקלטה של ' + job.channelName + '...');
+    settle(job);
+  }
+  function settle(job) {
+    if (job.status !== 'saving' || job.open > 0) { recChanged(); return; }
+    var i = recordings.indexOf(job);
+    if (i === -1) return;
+    recordings.splice(i, 1);
+    if (job.error) {
+      say('⚠️ ההקלטה של ' + job.channelName + ' לא נשמרה במלואה: ' + job.error.message);
+      if (job.onError) job.onError(job.error);
+    } else if (job.saved) {
+      say('✅ ההקלטה של ' + job.channelName + ' נשמרה ב-Google Drive');
+      if (job.onDone) job.onDone();
+    } else {
+      say('⚠️ לא הוקלט דבר מ' + job.channelName);
+    }
+    if (!recordings.length && recTicker) { clearInterval(recTicker); recTicker = null; }
+    recChanged();
+  }
+  function tick() {
+    var now = Date.now();
+    recordings.slice().forEach(function (job) {
+      if (job.status === 'recording' && job.durationSec > 0 && now - job.startedAt >= job.durationSec * 1000) endRecording(job);
+    });
+    if (++recSeq % 10 === 0) {
+      var all = readPending(), mine = false;
+      for (var id in all) if (recordings.some(function (j) { return id.indexOf(j.id + '-') === 0; })) { all[id].beat = now; mine = true; }
+      if (mine) { try { localStorage.setItem(PENDING_KEY, JSON.stringify(all)); } catch (e) {} }
+    }
+    recChanged();
+  }
+  function liveInfo(job) {
+    return {
+      id: job.id, channelId: job.channelId, channelName: job.channelName, saving: job.status === 'saving',
+      elapsed: Math.max(0, Math.floor((Date.now() - job.startedAt) / 1000)), durationSec: job.durationSec
+    };
   }
 
   var GDrive = {
@@ -77,9 +841,10 @@
     },
 
     // Passes through when nobody is signed in: the callers start the sign-in themselves.
-    ensureToken: function (callback) {
+    // early: renew already this many milliseconds before the token runs out.
+    ensureToken: function (callback, early) {
       var u = GDrive.getUser();
-      if (!u || !u.isExpired) { callback(null); return; }
+      if (!u || !(u.isExpired || (early && u.expires_at - Date.now() < early))) { callback(null); return; }
       if (!u.refresh_token) { callback(new Error('פג תוקף ההתחברות – התנתקו והתחברו שוב בהגדרות')); return; }
       var cfg = getOAuthCfg();
       var params = new URLSearchParams();
@@ -532,156 +1297,149 @@
       }, onError);
     },
 
-    // ------------------------------------------------------------- Live Broadcast Recording
-    isRecording: function () {
-      return !!(activeRecording && activeRecording.recorder && activeRecording.recorder.state === 'recording');
+    // ------------------------------------------------------------- Live Broadcast Recording (several channels at once)
+    MAX_RECORDINGS: MAX_RECORDINGS,
+
+    /** Everything that is being recorded now; withSaving adds the ones that are still uploading their end. */
+    getRecordings: function (withSaving) {
+      return recordings.filter(function (j) { return withSaving || j.status === 'recording'; }).map(liveInfo);
     },
 
-    getRecordingState: function () {
-      if (!GDrive.isRecording()) return null;
-      return {
-        channelName: activeRecording.channelName || '',
-        elapsed: Math.max(0, Math.floor((Date.now() - activeRecording.startedAt) / 1000)),
-        durationSec: activeRecording.durationSec || 0,
-        fileName: activeRecording.fileName || ''
-      };
+    getRecordingState: function (channelId) {
+      return GDrive.getRecordings().filter(function (r) { return r.channelId === channelId; })[0] || null;
     },
 
-    recordLiveStream: function (channel, durationSec, onProgress, onDone, onError) {
-      if (GDrive.isRecording()) {
-        if (window.toast) window.toast('⚠️ כבר פועלת הקלטה כעת – לחצו על הקלטה כדי לעצור');
-        return;
-      }
+    isRecording: function () { return GDrive.getRecordings().length > 0; },
+
+    /**
+     * opts.sources   stream addresses of the channel, best first
+     * opts.resolve   function (source, ok(url), fail()) – turns a source into a playable address (tickets, portals)
+     * opts.maxHeight the highest picture to record
+     */
+    recordLiveStream: function (channel, durationSec, opts, onDone, onError) {
       var user = GDrive.getUser();
       if (!user || !user.access_token) {
-        GDrive.signIn(function () {
-          GDrive.recordLiveStream(channel, durationSec, onProgress, onDone, onError);
-        }, onError);
+        GDrive.signIn(function () { GDrive.recordLiveStream(channel, durationSec, opts, onDone, onError); }, onError);
         return;
       }
-
-      var videoEl = document.getElementById('video');
-      if (!videoEl) {
-        if (onError) onError(new Error('נגן הווידאו אינו פעיל'));
-        return;
-      }
-
-      var stream = null;
-      try {
-        if (videoEl.captureStream) {
-          stream = videoEl.captureStream();
-        } else if (videoEl.mozCaptureStream) {
-          stream = videoEl.mozCaptureStream();
+      if (GDrive.getRecordingState(channel.id)) { say('🔴 ' + channel.name + ' כבר בהקלטה'); return; }
+      if (GDrive.getRecordings().length >= MAX_RECORDINGS) { say('⚠️ אפשר להקליט עד ' + MAX_RECORDINGS + ' ערוצים במקביל'); return; }
+      var job = {
+        id: 'r' + Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36),
+        channelId: channel.id, channelName: channel.name || '', startedAt: Date.now(), durationSec: durationSec || 0,
+        sources: opts.sources || [], resolve: opts.resolve || function (u, ok) { ok(u); }, maxHeight: opts.maxHeight || 1080,
+        status: 'recording', kind: '', tracks: [], keys: {}, held: [], base: null, media: 0, fails: 0, downSince: 0,
+        sink: null, parts: 0, open: 0, saved: 0, error: null, onDone: onDone, onError: onError
+      };
+      recordings.push(job);
+      if (!recTicker) recTicker = setInterval(tick, 1000);
+      recChanged();
+      connect(job, function (err) {
+        if (err) {
+          recordings.splice(recordings.indexOf(job), 1);
+          job.status = 'failed';
+          say('⚠️ לא ניתן להקליט את ' + job.channelName + ': ' + err.message);
+          recChanged();
+          if (onError) onError(err);
+          return;
         }
-      } catch (e) {}
+        say('🔴 מקליט את ' + job.channelName + (durationSec > 0 ? ' (' + Math.round(durationSec / 60) + ' דקות)' : '') + ' – אפשר לעבור ערוץ, ההקלטה ממשיכה');
+        cycle(job);
+      });
+    },
 
-      var d = new Date();
-      var pad = function (n) { return (n < 10 ? '0' : '') + n; };
-      var dateStr = d.toLocaleDateString('he-IL').replace(/\//g, '-') + '_' + pad(d.getHours()) + '-' + pad(d.getMinutes());
-      var fileName = channel.name + ' - ' + dateStr + '.webm';
+    stopRecording: function (id) {
+      recordings.forEach(function (j) { if (j.id === id) endRecording(j); });
+    },
 
-      if (window.toast) {
-        var durLabel = durationSec > 0 ? (' (' + Math.round(durationSec / 60) + ' דקות)') : ' (עד עצירה ידנית)';
-        window.toast('🔴 התחילה הקלטה ל-Google Drive: ' + channel.name + durLabel);
-      }
+    stopAllRecordings: function () {
+      recordings.slice().forEach(function (j) { endRecording(j); });
+    },
 
-      if (stream && typeof MediaRecorder !== 'undefined') {
-        var recordedChunks = [];
-        var mime = '';
-        var candidates = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
-        for (var ci = 0; ci < candidates.length; ci++) {
-          if (MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(candidates[ci])) {
-            mime = candidates[ci];
-            break;
-          }
-        }
-        var recorder = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
-
-        recorder.ondataavailable = function (e) {
-          if (e.data && e.data.size > 0) recordedChunks.push(e.data);
-        };
-
-        recorder.onstop = function () {
-          if (activeRecording && activeRecording.intv) clearInterval(activeRecording.intv);
-          activeRecording = null;
-          if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(false);
-          var blob = new Blob(recordedChunks, { type: mime || 'video/webm' });
-          if (window.toast) window.toast('☁️ מעלה הקלטה ל-Google Drive...');
-          GDrive.ensureToken(function (tokErr) {
-            if (tokErr) {
-              if (window.toast) window.toast('⚠️ שגיאה בהתחברות ל-Google: ' + tokErr.message);
-              if (onError) onError(tokErr);
-              return;
-            }
-            var curUser = GDrive.getUser();
-            if (!curUser || !curUser.access_token) return;
-            GDrive.ensureFolder(curUser.access_token, function (fErr, folderId) {
-              if (fErr || !folderId) {
-                if (window.toast) window.toast('⚠️ שגיאה ביצירת תיקייה ב-Drive');
-                if (onError) onError(fErr);
-                return;
-              }
-              GDrive.uploadFileToDrive(curUser.access_token, folderId, fileName, blob, onProgress, function (res) {
-                if (window.toast) window.toast('✅ ההקלטה נשמרה ב-Google Drive: ' + fileName);
-                if (onDone) onDone(res);
-              }, function (upErr) {
-                if (window.toast) window.toast('⚠️ שגיאה בשמירה ב-Drive: ' + ((upErr && upErr.message) || ''));
-                if (onError) onError(upErr);
-              });
-            });
-          });
-        };
-
-        var elapsed = 0;
-        var intv = setInterval(function () {
-          elapsed++;
-          if (onProgress) {
-            var pct = durationSec > 0 ? Math.round((elapsed / durationSec) * 100) : 0;
-            onProgress(pct, durationSec > 0 ? ('מקליט: ' + elapsed + ' / ' + durationSec + ' שניות') : ('מקליט: ' + elapsed + ' שניות'));
-          }
-          if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(true);
-          if (durationSec > 0 && elapsed >= durationSec) {
-            clearInterval(intv);
-            if (recorder.state === 'recording') recorder.stop();
-          }
-        }, 1000);
-
-        activeRecording = {
-          recorder: recorder,
-          intv: intv,
-          channelName: channel.name || '',
-          startedAt: Date.now(),
-          durationSec: durationSec || 0,
-          fileName: fileName
-        };
-
-        recorder.start(1000);
-        if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(true);
-      } else {
-        // Fallback: direct stream capture & metadata saving
-        GDrive.ensureFolder(user.access_token, function (fErr, folderId) {
-          if (fErr || !folderId) return;
-          var playlistContent = '#EXTM3U\n#EXTINF:-1,' + channel.name + ' - שידור ישיר\n' + (channel.url || '');
-          var blob = new Blob([playlistContent], { type: 'application/vnd.apple.mpegurl' });
-          if (window.toast) window.toast('🔗 המכשיר לא תומך בהקלטת וידאו – נשמר קישור לשידור ב-Drive');
-          GDrive.uploadFileToDrive(user.access_token, folderId, channel.name + ' - ' + dateStr + '.m3u8', blob, onProgress, onDone, onError);
+    /**
+     * Plays a file of the recordings folder inside the app: gives an address for the player.
+     * New recordings are read from Drive piece by piece; older files have no index and are downloaded whole.
+     */
+    openRecording: function (file, ok, fail, onProgress) {
+      var url = 'https://www.googleapis.com/drive/v3/files/' + file.id + '?alt=media', size = parseInt(file.size, 10) || 0;
+      var ext = (/\.(\w+)$/.exec(file.name || '') || [])[1] || '';
+      var kind = { ts: 'ts', mp4: 'fmp4', aac: 'aac' }[ext];
+      var get = function (from, type, done) {
+        var x = new XMLHttpRequest();
+        x.open('GET', url, true);
+        x.responseType = type;
+        x.setRequestHeader('Authorization', 'Bearer ' + GDrive.getUser().access_token);
+        if (from !== null) x.setRequestHeader('Range', 'bytes=' + from + '-' + (size - 1));
+        x.onprogress = function (e) { if (from === null && onProgress && size) onProgress(Math.round(e.loaded / size * 100)); };
+        x.onload = function () { if (x.status === 200 || x.status === 206) done(x.response); else fail(new Error('Drive ' + x.status)); };
+        x.onerror = function () { fail(new Error('אין חיבור ל-Google Drive')); };
+        x.send();
+      };
+      var give = function (blob, hash) {
+        if (openedUrl) URL.revokeObjectURL(openedUrl);
+        openedUrl = URL.createObjectURL(blob);
+        ok(openedUrl + hash);
+      };
+      var whole = function () {
+        if (size > WHOLE_LIMIT) { fail(new Error('הקובץ גדול מדי לניגון בתוך האפליקציה. אפשר לפתוח אותו ב-Google Drive')); return; }
+        get(null, 'blob', function (b) { give(b, '#rec.mp4'); });
+      };
+      var play = function (block) {
+        var list;
+        try { list = indexPlaylist(url, readIndex(kind, block)); } catch (e) { fail(new Error('הקובץ פגום')); return; }
+        give(new Blob([list], { type: 'application/vnd.apple.mpegurl' }), '');
+      };
+      if (ext === 'm3u8') {
+        get(null, 'text', function (t) {
+          var link = t.split(/\r?\n/).filter(function (l) { return /^https?:/i.test(l); })[0];
+          if (link) ok(link); else fail(new Error('אין קישור בקובץ'));
         });
+        return;
+      }
+      if (!kind || size < 12) { whole(); return; }
+      var from = Math.max(0, size - 65536);
+      get(from, 'arraybuffer', function (buf) {
+        var tail = new Uint8Array(buf);
+        if (tail.length > size - from) tail = tail.subarray(from);       // the server sent the whole file
+        var n = trailerLength(tail);
+        if (!n || n > size) { whole(); return; }
+        if (n <= tail.length) { play(tail.subarray(tail.length - n)); return; }
+        get(size - n, 'arraybuffer', function (b2) { play(new Uint8Array(b2)); });
+      });
+    },
+
+    /** hls.js xhrSetup: signs the requests to Drive, and renews the token before it runs out in a long recording. */
+    signRequest: function (xhr, url) {
+      if (url.indexOf('https://www.googleapis.com/drive/') !== 0) return;
+      var u = GDrive.getUser();
+      if (!u) return;
+      xhr.setRequestHeader('Authorization', 'Bearer ' + u.access_token);
+      if (u.expires_at - Date.now() < 10 * 60000 && !renewing) {
+        renewing = true;
+        GDrive.ensureToken(function () { renewing = false; }, 10 * 60000);
       }
     },
 
-    stopActiveRecording: function () {
-      if (activeRecording && activeRecording.intv) {
-        clearInterval(activeRecording.intv);
-        activeRecording.intv = null;
-      }
-      if (activeRecording && activeRecording.recorder && activeRecording.recorder.state === 'recording') {
-        if (window.toast) window.toast('⏹️ עוצר הקלטה ושומר ב-Google Drive...');
-        activeRecording.recorder.stop();
-        return true;
-      }
-      activeRecording = null;
-      if (typeof window.onRecordingStateChange === 'function') window.onRecordingStateChange(false);
-      return false;
+    /** Recordings cut off by closing the app or by a power cut: what already reached Drive becomes a file. */
+    recoverRecordings: function () {
+      var all = readPending();
+      Object.keys(all).forEach(function (id) {
+        var e = all[id];
+        if (Date.now() - (e.beat || 0) < PENDING_STALE || recordings.some(function (j) { return id.indexOf(j.id + '-') === 0; })) return;
+        e.beat = Date.now();
+        writePending(id, e);              // no other window takes it meanwhile
+        putBytes(e.url, null, 'bytes */*', function (status, got) {
+          if (status !== 308) { if (status && status !== 429 && status < 500) writePending(id, null); return; }
+          if (!got) { writePending(id, null); return; }
+          var sum = e.init || 0, whole = (e.s || []).filter(function (x) { sum += x[0]; return sum <= got; });
+          var end = makeIndex(e.kind, got, e.init || 0, whole), total = got + end.length;
+          putBytes(e.url, end, 'bytes ' + got + '-' + (total - 1) + '/' + total, function (st) {
+            if (st !== 200 && st !== 201) return;
+            writePending(id, null);
+            say('✅ הקלטה שנקטעה נשמרה ב-Google Drive: ' + e.name);
+          });
+        });
+      });
     },
 
     // ------------------------------------------------------------- Resumable Google Drive Upload
@@ -871,6 +1629,7 @@
       });
     };
   }
+  withFreshToken('openRecording', 2);
   withFreshToken('listRecordings', 0);
   withFreshToken('recordVodEpisode', 4);
   withFreshToken('recordLiveStream', 4);

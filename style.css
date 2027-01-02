@@ -1425,6 +1425,14 @@ body.phone .mv-grid.mv-2 .mv-cell {
   width: 50%;
   height: 50%;
 }
+/* five screens and more: app.js sets the cell size; the buttons show on the screen in focus only */
+.mv-many .mv-cell-actions { display: none; }
+body:not(.tv) .mv-many .mv-cell:hover .mv-cell-actions, body:not(.tv) .mv-many .mv-cell.focused .mv-cell-actions { display: flex; flex-wrap: wrap; }
+.mv-many .mv-cell-hud { padding: .35rem .5rem; }
+.mv-many .mv-cell-info { overflow: hidden; }
+body.mv-open #menu, body.mv-open #dialog { z-index: 94; }
+body.mv-open .toast { z-index: 96; }
+.mv-bar button.focused { background: #fff !important; color: #111 !important; border-color: #fff !important; }
 .mv-cell.active-audio {
   border-color: var(--accent, #3185f5);
   box-shadow: inset 0 0 0 1px var(--accent, #3185f5);
@@ -2851,6 +2859,18 @@ body.phone .view-all::before { display: none; }
 body.phone .view-all:active { opacity: .6; }
 /* more room between the category filter chips */
 body.phone .rail-item { margin: 0 0 0 1.2rem; }
+
+/* the recordings list and the player of a recording */
+#tvosd.recplay #tvo-rec, #tvosd.recplay #tvo-live, #tvosd.recplay #tvo-strip { display: none; }
+.rec-list { display: flex; flex-direction: column; gap: .6rem; max-height: 55vh; overflow-y: auto; padding: .5rem; }
+.rec-card { display: flex; align-items: center; gap: 1rem; flex: none; width: 100%; padding: .9rem 1.2rem; text-align: right; font: inherit; color: inherit; cursor: pointer;
+  background: rgba(255, 255, 255, .06); border: .16rem solid rgba(255, 255, 255, .12); border-radius: .9rem; }
+.rec-card .rec-txt { flex: 1; min-width: 0; }
+.rec-card b, .rec-card small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rec-card b { font-size: 1.5rem; }
+.rec-card small { font-size: 1.2rem; opacity: .7; margin-top: .2rem; }
+.rec-card .rec-act { flex: none; font-size: 1.3rem; font-weight: 700; }
+.rec-card.focused { background: #f2f2f4; color: #111; border-color: #fff; }
 
 /* Google Drive Cloud Recording & VOD UI */
 .vod-rec-btn {
